@@ -37,16 +37,21 @@ bin/install.sh       # on a fresh clone: rebuild taste.db from data/, link the s
 ```
 
 `tools/paths.py` resolves the root (`$SPOTIFY_HOME`, else the directory above `tools/`); never
-hardcode a home directory in a new tool. The remote is `git@github.com:thatssoheil/spotify.git`
-and `bin/nightly.sh` pushes to it at 23:55.
-
-**Edit this file in the repo, not through `skill_manage`.** The agent store holds a symlink to
-`skill/`, and `skill_view` follows it while `skill_manage` does not ("not found in active
-profile"); a patch through the tool fails and rolls back. Write the file here and commit. `data/*.csv` is the full state, rewritten by
+hardcode a home directory in a new tool. `data/*.csv` is the full state, rewritten by
 `bin/snapshot.py` — `git diff data/plays.csv` is what he listened to that day, `data/lanes.csv`
 is lane membership. The live `taste.db` and `features_cache.json` are ignored; `bin/import.py`
 rebuilds both from `data/`, and `.state/preview_loudness.json` is tracked because it decides
 referee cuts and costs 946 previews to re-measure.
+
+The remote is `git@github.com:thatssoheil/spotify.git` and `bin/nightly.sh` pushes to it at 23:55.
+**It is public on purpose** (his decision, 2026-11-30): the play log, the likes snapshot, the plans
+and this file are readable by anyone, and the nightly job adds a day at a time. Nothing here is a
+credential — never write one into a tracked file; `config/spotify.env` is the only place a key
+belongs. `guest_plays.json` is third-party listening and is published with the rest.
+
+**Edit this file in the repo, not through `skill_manage`.** The agent store holds a symlink to
+`skill/`, and `skill_view` follows it while `skill_manage` does not ("not found in active
+profile"); a patch through the tool fails and rolls back. Write the file here and commit.
 
 ## Setup & Prerequisites
 

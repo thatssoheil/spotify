@@ -80,6 +80,14 @@ The agent-side jobs (`spotify-daily-lanes` at 06:40, the weekly discovery tracke
 live in Hermes' own scheduler, not in this repo — `bin/install.sh` prints the two
 lines needed to recreate them.
 
+## This repo is public
+
+By choice (2026-11-30). The play log, the likes snapshot, the plans and the skill are readable by
+anyone, and the nightly job adds a day at a time. There are no credentials, no location, no
+contacts and nothing about work in here — it is a record of taste. The one third-party file is
+`guest_plays.json`, which holds the windows when someone else used the account: those listeners'
+plays are in the public record too.
+
 ## What is deliberately not tracked
 
 `.state/` (946 audio previews, ~436 MB), logs, dated local backups, cover drafts,
