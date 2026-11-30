@@ -23,6 +23,26 @@ Manage Spotify library data, analyze listening taste, and curate playlists via t
 
 Two gates: mechanical, then world (read every name). `references/lane-identity-and-worlds.md`.
 
+## Where this lives (2026-11-30)
+
+The whole project is one git repo at `~/Music/spotify` — tools, lane config, plans, reports, the
+skill you are reading, and a `data/` export of the live database. Nothing lives under `~/.hermes`
+any more except a symlink to this skill; the repo is the record and a clone runs anywhere.
+
+```bash
+cd ~/Music/spotify
+bin/doctor.sh        # 11 checks: root resolves, config parses, data matches the db, skill linked
+bin/sync.sh          # snapshot data/ -> commit -> push (nightly.sh does this at 23:55)
+bin/install.sh       # on a fresh clone: rebuild taste.db from data/, link the skill, add the poller
+```
+
+`tools/paths.py` resolves the root (`$SPOTIFY_HOME`, else the directory above `tools/`); never
+hardcode a home directory in a new tool. `data/*.csv` is the full state, rewritten by
+`bin/snapshot.py` — `git diff data/plays.csv` is what he listened to that day, `data/lanes.csv`
+is lane membership. The live `taste.db` and `features_cache.json` are ignored; `bin/import.py`
+rebuilds both from `data/`, and `.state/preview_loudness.json` is tracked because it decides
+referee cuts and costs 946 previews to re-measure.
+
 ## Setup & Prerequisites
 
 - **Primary connector (since Oct 12, 2026): Composio platform MCP** — 84 direct `mcp__composio_platform__SPOTIFY_*` tools (reads AND writes). Auth lives in the Composio platform project (Spotify BYO-app OAuth); `COMPOSIO_API_KEY` (`ak_*`) in `~/.hermes/.env`. Setup + gotchas: see the Composio pitfalls below.
