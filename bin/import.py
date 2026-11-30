@@ -116,9 +116,9 @@ def main():
                         continue
                     if c == "artists":
                         try:
-                            v = json.loads(v)
+                            v = json.loads(v)          # a JSON list, as the cache stores it
                         except ValueError:
-                            v = [v]
+                            pass                        # a plain name stays a plain name
                     else:
                         v = _num(v)
                     rec[c] = v

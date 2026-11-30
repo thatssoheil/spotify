@@ -12,8 +12,10 @@ for any day in the history.
 import csv
 import json
 import os
+import shutil
 import sqlite3
 import sys
+import tempfile
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
 from paths import ROOT  # noqa: E402
@@ -87,20 +89,25 @@ def main():
         print("no taste.db — nothing to export (run bin/import.py on a fresh clone)", file=sys.stderr)
         return 1
     os.makedirs(DATA, exist_ok=True)
+    out_dir = DATA
+    if check:
+        # --check is read-only: it must never rewrite data/, or asking "is the export
+        # current?" would itself change the answer (and dirty the tree).
+        out_dir = tempfile.mkdtemp(prefix="spotify-snapshot-")
     conn = sqlite3.connect(f"file:{DB}?mode=ro", uri=True, timeout=10)
     counts = {}
     for table, (cols, order) in TABLES.items():
-        counts[table] = export_table(conn, table, cols, order, DATA)
+        counts[table] = export_table(conn, table, cols, order, out_dir)
     conn.close()
-    counts["features"] = export_features(DATA)
+    counts["features"] = export_features(out_dir)
 
     # One manifest the import step and the human both read. No timestamp: this file is
     # tracked, and a clock in it would commit every night even when nothing moved — the
     # commit date already records when the export ran.
-    manifest = {"counts": counts}
-    with open(os.path.join(DATA, "_manifest.json"), "w", encoding="utf-8") as fh:
-        json.dump(manifest, fh, indent=1)
-        fh.write("\n")
+    if not check:
+        with open(os.path.join(DATA, "_manifest.json"), "w", encoding="utf-8") as fh:
+            json.dump({"counts": counts}, fh, indent=1)
+            fh.write("\n")
 
     if check:
         stale = []
@@ -113,6 +120,7 @@ def main():
                 have = sum(1 for _ in fh) - 1
             if have != n:
                 stale.append(f"{name}: csv {have} vs db {n}")
+        shutil.rmtree(out_dir, ignore_errors=True)
         if stale:
             print("data/ is behind the live db: " + "; ".join(stale))
             return 1

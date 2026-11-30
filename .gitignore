@@ -1,5 +1,8 @@
 # ── derived / regenerable ────────────────────────────────────────────────────
-.state/
+.state/*
+# …except the loudness measurements: they cost 946 downloaded previews to rebuild and
+# they decide referee cuts, so a clone must reproduce them, not re-measure them.
+!.state/preview_loudness.json
 features_cache.json
 features_cache.bak-*.json
 bpm_cache.json
