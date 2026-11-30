@@ -37,7 +37,12 @@ bin/install.sh       # on a fresh clone: rebuild taste.db from data/, link the s
 ```
 
 `tools/paths.py` resolves the root (`$SPOTIFY_HOME`, else the directory above `tools/`); never
-hardcode a home directory in a new tool. `data/*.csv` is the full state, rewritten by
+hardcode a home directory in a new tool. The remote is `git@github.com:thatssoheil/spotify.git`
+and `bin/nightly.sh` pushes to it at 23:55.
+
+**Edit this file in the repo, not through `skill_manage`.** The agent store holds a symlink to
+`skill/`, and `skill_view` follows it while `skill_manage` does not ("not found in active
+profile"); a patch through the tool fails and rolls back. Write the file here and commit. `data/*.csv` is the full state, rewritten by
 `bin/snapshot.py` — `git diff data/plays.csv` is what he listened to that day, `data/lanes.csv`
 is lane membership. The live `taste.db` and `features_cache.json` are ignored; `bin/import.py`
 rebuilds both from `data/`, and `.state/preview_loudness.json` is tracked because it decides
