@@ -46,7 +46,12 @@ def main():
         bits.append("lane config")
     if plans:
         bits.append(f"{len(plans)} plan{'s' if len(plans) != 1 else ''}")
-    subject = f"daily: {date}" + (f" — {', '.join(bits)}" if bits else "")
+    if bits:
+        subject = f"daily: {date} — {', '.join(bits)}"
+    else:
+        # No data movement: a manual change (a tool, the skill, a doc). Name what moved.
+        names = [os.path.basename(p) for p in (new_files + changed)][:6]
+        subject = f"record: {date} — " + ", ".join(names) + (" …" if len(new_files + changed) > 6 else "")
 
     body = []
     if reports:
@@ -62,7 +67,7 @@ def main():
         if lanes:
             body.append("lanes touched: " + ", ".join(f"{k} ({v})" for k, v in lanes.most_common()))
     if not body:
-        body.append(f"{len(status)} file(s) changed")
+        body.append("changed: " + ", ".join(new_files + changed)[:400])
 
     print(subject)
     print()
