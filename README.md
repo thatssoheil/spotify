@@ -233,7 +233,7 @@ location, no contacts and nothing about work here — it is a record of taste. T
 file is `guest_plays.json`: it holds the windows when someone else used the account, so those
 listeners' plays are in the public record too.
 
-Deliberately not tracked: `.state/` audio previews (~436 MB), logs, dated local backups, cover
+Deliberately not tracked: `.state/` audio previews (946 files, ~441 MB), logs, dated local backups, cover
 drafts, the live `taste.db`, `features_cache.json`. Git history replaces the backups, `data/`
 replaces the sqlite, and everything else is regenerable.
 
