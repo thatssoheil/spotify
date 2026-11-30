@@ -47,8 +47,9 @@ Three commitments shape the design:
 | **record** | the live state is exported to diffable text, committed, pushed | `data/*.csv` — a day is a diff |
 | **expand** | the pool widens from the artists, labels and tempo neighbours you already keep | harvest pools, new candidates |
 
-The schedule is configuration, not doctrine — today a daily measure, an on-demand design round, a
-nightly export and a two-hourly poll. The stages are what matter; the timings move.
+The schedule is configuration, not doctrine — today an 08:00 rotation on the collections that run
+themselves, an on-demand design round on the rest, a 14:00 export and a two-hourly poll. The stages
+are what matter; the timings move.
 
 The design rounds are driven by an agent that reads `skill/` — that file is the method: what a
 collection is, how a brief is written, which failure modes already cost a cycle. Without an agent
@@ -70,6 +71,9 @@ A collection — a *lane* in the code — is a playlist plus a definition in `to
 `tools/lanes.json` is the only definition. The roster today is whatever that file says — this
 README deliberately does not list it, because the whole point is that it changes. A retired
 collection keeps its reason in `tools/lanes_retired.json`; nothing is deleted quietly.
+
+`tools/rotation.json` decides which collections curate themselves daily. Everything it does not
+list is manual: measured and reported, never written to unattended.
 
 ## The referee
 
@@ -183,9 +187,16 @@ step 4's re-consent was skipped.
 5 */2 * * * /usr/bin/python3 $HOME/Music/spotify/tools/poll_plays.py >> $HOME/Music/spotify/plays.log 2>&1
 ```
 
-The agent-side jobs live in Hermes' scheduler, not in this repo: a daily measure-and-report pass and
-a nightly export-commit-push. `bin/install.sh` prints the exact lines to recreate them. Without
-Hermes, run `tools/daily_cycle.py` and `bin/nightly.sh` from your own cron — they are plain scripts.
+Two jobs keep the repo alive on its own:
+
+| when | what | how |
+|---|---|---|
+| 08:00 | rotate the collections in `tools/rotation.json` | `bin/rotate.sh` — the mechanical builder per collection, plus a designed set where no builder may choose |
+| 14:00 | export, commit, push | `bin/nightly.sh` |
+
+They live in the scheduler, not in this repo; `bin/install.sh` prints the lines to recreate them.
+Without a scheduler, run `bin/rotate.sh` and `bin/nightly.sh` from your own cron — they are plain
+scripts, and both stay silent when there is nothing to do.
 
 ## Repo map
 
@@ -199,7 +210,7 @@ Hermes, run `tools/daily_cycle.py` and `bin/nightly.sh` from your own cron — t
 | `lanes/` | `_served.json` (live / resting / never), harvest pools, per-collection stacks |
 | `data/` | full-state CSVs exported from `taste.db` — the diffable record |
 | `covers/` | collection art |
-| `bin/` | `nightly.sh`, `sync.sh`, `snapshot.py`, `import.py`, `install.sh`, `doctor.sh` |
+| `bin/` | `rotate.py` + `rotate.sh` (the daily rotation), `nightly.sh`, `sync.sh`, `snapshot.py`, `import.py`, `install.sh`, `doctor.sh` |
 
 ## Data model
 
@@ -220,6 +231,8 @@ decisions instead of re-deriving them.
 
 | Task | Command |
 |---|---|
+| What the 08:00 job would rotate | `bin/rotate.py` (zero API calls) |
+| Rotate the daily collections now | `bin/rotate.sh` · `--dry` to see the sets first |
 | Today's pass, no writes | `python3 tools/daily_cycle.py --dry` |
 | Commit and push now | `bin/sync.sh` |
 | Add a collection | a block in `tools/lanes.json`, then `python3 tools/build_lane.py <Name>` |

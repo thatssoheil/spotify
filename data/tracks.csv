@@ -675,7 +675,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 0aICRZ9KAedtt5js3lQqMq,Piano (feat. Glenn Gould),"['Nick Ward', 'Glenn Gould']",,,,217980,2026-11-18T15:18:38
 0aKwL27ihyHJrmfAYKqB84,The Space Between Us - Original Mix,"['Dominik Eulberg', 'Gabriel Ananda', 'Dominik Eulberg, Gabriel Ananda']",,,,503325,2026-11-18T11:47:41
 0aLoJMrViSzrmAIQAzgeIp,Icaria,['Sven Weisemann'],,,,454127,2026-11-16T12:53:00
-0aNEWht4v7T61S8uREhERE,Purpurreiher,['Dominik Eulberg'],,,,518240,2026-11-18T11:47:41
+0aNEWht4v7T61S8uREhERE,Purpurreiher,Dominik Eulberg,,,,518240,2026-11-18T11:47:41
 0aO0VzGOXaamluotV8aD3U,1 Room,['Perila'],,,,232000,2026-11-03T15:49:23
 0aQeovE8Qn10BrLnZiiIDq,Make This Right (Dub),"['Ruf Dug', 'Lovescene']",,,,278768,2026-11-03T16:58:32
 0aSchN9e2PIuwej57T3eBB,Cariñito,"['Rodolfo Aicardi', 'Los Hispanos']",,,,230306,2026-11-16T12:53:00
@@ -997,7 +997,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 0rZa2GnKCs1p622yxAnYs5,Maple Seed,['Benoît Pioulard'],,,,141483,2026-11-12T20:52:06
 0rclr5nd7iwF4rJTYRLlJq,After The Rain,['Overmono'],,,,195285,2026-11-07T01:58:59
 0relgiFfYogfhMbnKj1CTU,Hityawitdat - Mixed,['Lootpack'],,,,135000,2026-11-18T10:52:40
-0rfLJGjPdvqHXgvDCTdGc6,UUUU - &ME Remix,"['WhoMadeWho', '&ME', 'Rampa']",,,,417346,2026-11-07T01:58:59
+0rfLJGjPdvqHXgvDCTdGc6,UUUU - &ME Remix,"WhoMadeWho, Rampa, &ME",,,,417346,2026-11-07T01:58:59
 0riD4JQzNooqsgz60d9wNP,Mu - Shubostar Remix,"['Coss', 'Iorie', 'Shubostar']",,,,386160,2026-11-03T16:58:32
 0roggTtlD9kDZk7ix2G7hT,Gizoku,['So Inagawa'],,,,419878,2026-11-16T12:53:00
 0rpc7hLrZi8n1aLVwavwrp,Reckoning,"['Jon Hopkins', 'Imogen Heap']",,,,349218,2026-11-07T01:58:59
@@ -2727,7 +2727,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 2KvDr8mlrLggENdWPefd8W,Oh My Days,['Ch!mes'],,,,147000,2026-11-07T01:58:59
 2L52S4jeIP7AHrb24v0cZv,Data Passenger,['Nicola Cruz'],,,,307278,2026-11-18T15:18:38
 2LABRbNpQWBpzG9frhJEOG,Is This Love,"['Roy Rosenfeld', 'Lost Miracle']",,,,244000,2026-11-18T11:47:41
-2LAgN5956cEbkUARGV4xaE,Never (Colyn Remix),"['Joris Voorn', 'Colyn']",,,,217154,2026-11-03T16:58:32
+2LAgN5956cEbkUARGV4xaE,Never (Colyn Remix),"Joris Voorn, Colyn",,,,217154,2026-11-03T16:58:32
 2LDdllWwaDlBKcXv5jTJCG,Late Night (Marten Lou x Foals),"['Marten Lou', 'Foals']",Late Night (Marten Lou x Foals),2025-08-08,,259006,2026-09-23T08:37:02Z
 2LVX3jkelEtz2wzY54rw99,Que Se Pare la Bola - Remastered 2026,"['Ismael Rivera', 'Cortijo Y Su Combo']",,,,207973,2026-11-18T15:18:38
 2La9iDVbBzJhcYvv8VIbOD,Make You Feel,Fahlberg,,,,294812,2026-11-30T00:05:05
@@ -3786,7 +3786,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 3KLfMMx6Db6C9VKgagHaZV,"Schumann: Kinderszenen, Op. 15: No. 1, Von fremden Ländern und Menschen","['Robert Schumann', 'Maria João Pires']",,,,100266,2026-11-18T15:18:38
 3KLj1kkAXjPirQhW4ztXPb,Control Freak,['Schacke'],,,,367764,2026-11-12T20:52:06
 3KN6VfWoVUyBP9lYDaTCyV,Carnival Part 1 - Shlomi Aber Remix,"['Ben Sims', 'Shlomi Aber']",,,,314505,2026-11-03T15:58:30
-3KSQ7Qu7094gKAJayYciII,"My God, You Never Loved Me",['Avangart Tabldot'],,,,314333,2026-11-03T15:49:23
+3KSQ7Qu7094gKAJayYciII,"My God, You Never Loved Me",Avangart Tabldot,,,,314333,2026-11-03T15:49:23
 3KTyKtgAZT8Ltxw6z9Si6r,Game One - Remastered,"Infiniti, Juan Atkins",,,,342887,2026-11-12T21:15:09
 3KXT4z3ZtA8yasFoqltxzP,Solamente una Vez,['Agustín Lara'],,,,161653,2026-11-18T15:18:38
 3KXpreN6Ur8Zg9iLx7RGdV,The Trip,['Truncate'],,,,285760,2026-11-07T01:58:59
@@ -4717,7 +4717,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 45rTCNjSTtOpLrSij9pzOm,Variations sur un thème de Chopin: X. Évocation,"['Federico Mompou', 'Martín García García']",,,,193400,2026-11-18T15:18:38
 45tvwhiwD9ADDxz8c4VnuE,Lost In Complexity,"['Moritz Hofbauer', 'ILAYO']",,,,364200,2026-11-03T16:58:32
 45u7i6Au2xt3igjcAFgVlT,Bassline Ritual,['Boston 168'],,,,202179,2026-11-12T20:52:06
-45ueaBF3PKVpDI4h04r4yk,Pink & Orange Sky,"['Satori', 'Miou Amadée']",,,,369146,2026-11-18T11:47:41
+45ueaBF3PKVpDI4h04r4yk,Pink & Orange Sky,"Satori, Miou Amadée",,,,369146,2026-11-18T11:47:41
 45v3hFMUCWEVSi5eHoxCKy,If We Don't Make It (DJ Nature Remix),"['UNKLE', 'DJ Nature']",,,,452548,2026-11-16T12:53:00
 465P3RcXBPsLkfIDa5a8zk,Transpose,['Sterac'],,,,379866,2026-11-03T16:31:23
 466X6yEtgETBnSc6a5xQ6f,Japanese Elecktronics,['Elecktroids'],,,,371923,2026-11-18T10:52:40
@@ -5249,7 +5249,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 4XN2WN6Y2MUYfBAmhIlpId,Shake Down,"['Bella Boo', 'KURT.']",,,,249743,2026-11-16T13:28:46
 4XQ2Ho0HLKQOGY1ZYhB0L5,"Valses nobles et sentimentales, M. 61: VI. Vif","['Maurice Ravel', 'Steven Osborne']",,,,37773,2026-11-18T15:18:38
 4Xkx6QPBxipcGEgsHDtPSB,Sheets,"['Actress', 'Rainy Miller']",,,,984174,2026-11-07T01:58:59
-4XyU0ejVdU766tdJ0EnIiP,No One Gets Left Behind - Konstantin Sibold Remix,"['DJ Yellow', 'Konstantin Sibold', 'Flowers and Sea Creatures']",,,,410450,2026-11-21T02:11:38
+4XyU0ejVdU766tdJ0EnIiP,No One Gets Left Behind - Konstantin Sibold Remix,"DJ Yellow, Flowers and Sea Creatures, Konstantin Sibold",,,,410450,2026-11-21T02:11:38
 4Y180wGXwIk7s9DFPDHBMe,Onslaught - FJAAK Remix,"Robert Hood, Claude Young, FJAAK",,,,455418,2026-11-12T21:15:09
 4Y4uQhgKPYrrrlhw20J9jx,"Yes, Today",['Stanislav Tolkachev'],,,,258083,2026-11-03T16:31:23
 4Y61q4pIGKqkpHgkNU5aAw,Closer (Derrick Carter Remix),"['Jaden Thompson', 'Derrick Carter']",,,,217032,2026-11-03T15:49:23
@@ -5387,7 +5387,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 4f0X3Zpey98T9apmYnO9Tj,Fleeting_637,['Shinichi Atobe'],,,,446247,2026-11-16T12:53:00
 4f5K0e4N5Wp11pot7VAeto,Last Kiss On Acid - Edit,['Massimiliano Pagliara'],,,,240000,2026-11-03T16:58:32
 4f63PH5pkIruiDqNfCv5DQ,IFEELU,['Kollektiv Turmstrasse'],,,,371693,2026-11-03T15:49:23
-4f6JENKUGM3V51OUFfwe5f,Ordinary - Live Version,['Kollektiv Turmstrasse'],,,,561951,2026-11-03T16:58:32
+4f6JENKUGM3V51OUFfwe5f,Ordinary - Live Version,Kollektiv Turmstrasse,,,,561951,2026-11-03T16:58:32
 4f7FbADJb1alTEJJxt7Doi,The Trace,Anthony Rother,,,,290317,2026-11-12T21:15:09
 4fBqGaGJfEqTQDX4d7Hcil,"Handel: Serse, HWV 40, Act 1: Arioso. ""Ombra mai fù"" (Serse)","['George Frideric Handel', 'Les Arts Florissants', 'William Christie', 'Anne Sofie von Otter']",,,,203760,2026-11-18T15:18:38
 4fJj5d2sms5UUsFyvrNjwr,Whisper To Me,"['Jimi Jules', 'Modern Tales']",,,,226896,2026-11-18T11:47:41
@@ -6799,7 +6799,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 5s9f2Hwet2WgOtfJyuCRsF,Veneno,['Los Visconti'],,,,182306,2026-11-16T12:53:00
 5sB6nWsUKo40L5AeJ7Ja7Q,Make You Scream - yunè pinku Remix,"['VTSS', 'yunè pinku']",,,,164105,2026-11-03T16:31:23
 5sFGw5RFZshnmpC1tpSSK6,Water Margin,['Reedale Rise'],,,,357720,2026-11-03T15:49:23
-5sFx6SyVsHpumNO83hqDvX,Cumulonimbus,['Nicolas Rada'],,,,468099,2026-11-16T15:23:32
+5sFx6SyVsHpumNO83hqDvX,Cumulonimbus,Nicolas Rada,,,,468099,2026-11-16T15:23:32
 5sHP9Y0mhhxC1j7AtsqOvT,Propulsion,['Brendon Moeller'],,,,201029,2026-11-16T12:53:00
 5sHYk8jTiTinHotHHb3vWk,Zukunft von Gestern,"['Vril', 'Aurora Halal']",,,,305703,2026-11-12T20:52:06
 5sHslWL8LQRf5oVSpbuLZh,The Man from Outer Space,Zadig,,,,435282,2026-11-12T21:15:09
@@ -6971,7 +6971,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 60Hf1M4rDX9ZrxP6Jjfh3w,Twins in Virgo + Twins In Virgo - Reprise,['Voices from The Lake'],,,,693416,2026-11-03T16:31:23
 60P4X4J5akassqZlfpG1lM,Como Voy a Olvidarte,"['Varios', 'Rodolfo Aicardi']",,,,211591,2026-11-16T12:53:00
 60R2C0PhXpQ1Ro0KZNqujp,Make It Stay,"['Lauer', 'Dena']",,,,258021,2026-11-03T15:49:23
-60SXh7HWwIy4ZeiQAE8tmK,Lapacha - Original Live Mix,['Kollektiv Turmstrasse'],,,,537927,2026-11-03T16:58:32
+60SXh7HWwIy4ZeiQAE8tmK,Lapacha - Original Live Mix,Kollektiv Turmstrasse,,,,537927,2026-11-03T16:58:32
 60cAn5puZpX0W5DS0POfPF,Androgenous,['Kenny Larkin'],,,,311853,2026-11-18T13:07:12
 60dyhittzt2ETdXgyVAAL6,Prefix,"['Fadi Mohem', 'Ben Klock']",,,,339400,2026-11-12T20:52:06
 60lHEAU0NPcP5jmsMlE6HW,Ódiame,"['Diego Guerrero', 'Muerdo', 'Barbaro Crespo aka Machito']",,,,257770,2026-11-18T15:18:38
@@ -7752,7 +7752,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 6iVSaqH5atcjdQIpe1rAyC,Another World Underneath - Animistic Beliefs Remix,"['Animistic Beliefs', 'The Exaltics']",,,,237550,2026-11-10T13:42:29
 6iVmp7k60sV02mUtHyBbjw,Vaporware 07,['Donato Dozzy'],,,,534893,2026-11-03T16:31:23
 6iXbXmRXqnmpn63mbgj1Sv,Bit,['Galcher Lustwerk'],,,,184917,2026-11-03T16:18:02
-6iYLrMiV3lIt3ONjH8waM8,Streets of Gold,"['Boris Brejcha', 'Ann Clue']",,,,447360,2026-11-03T16:58:32
+6iYLrMiV3lIt3ONjH8waM8,Streets of Gold,"Boris Brejcha, Ann Clue",,,,447360,2026-11-03T16:58:32
 6ibr5q3QBqTXDzANyvVh2c,El Último Barco,"['Vicente Fernández', 'Joan Sebastian']",,,,181200,2026-11-18T15:18:38
 6ierYVYjOYcYJr68TmaMgT,Homenaje a Landero,['Ondatrópica'],,,,220007,2026-11-16T12:53:00
 6iiLojUOziVrZfWHkTbiOa,Chapel,['Jeigo'],,,,324231,2026-11-03T15:49:23
@@ -8342,7 +8342,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 7Cn1NoHRuR0W03oAWLALLz,You Can Always Leave (Curtains) - DJ Sprinkles Remix,"['Francis Harris', 'Gry Bagøien', 'DJ Sprinkles']",,,,728000,2026-11-16T12:53:00
 7CscQhRVoHs50YioshIbuQ,El pavo real,"['Chancha Via Circuito', 'Meridian Brothers']",,,,208005,2026-11-16T12:53:00
 7CtDjbakCjLLtXKB21iVFg,AW08 - Re-defined,Svreca,,,,273301,2026-11-12T21:15:09
-7CuXB3Dr61IvDFEWfqG3sE,More,"['Jan Blomqvist', 'Elena Pitoulis']",,,,216699,2026-11-21T02:11:38
+7CuXB3Dr61IvDFEWfqG3sE,More,"Jan Blomqvist, Elena Pitoulis",,,,216699,2026-11-21T02:11:38
 7CwLAD3y5zws3Gh2539L7i,Never Mind,"['Setaoc Mass', 'Vault Records']",,,,320000,2026-11-03T15:49:23
 7CzLIhJojy1dj1HxraldFz,Subtraction,['Conforce'],,,,424041,2026-11-18T13:07:12
 7D5e5d6l6uEvpUKXBNCBzq,Moving Around the World on Horses,"['Gavin Bryars', 'Percussions Claviers de Lyon']",,,,168000,2026-11-18T15:18:38

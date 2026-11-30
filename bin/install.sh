@@ -44,7 +44,10 @@ fi
 cat <<EOF
 
   Agent-side jobs (Hermes scheduler — recreate them with `cronjob_manage`):
-    · spotify-daily-lanes     40 6 * * *   script spotify-daily-lanes.sh, workdir $ROOT
+    · spotify-daily-rotation  0 8 * * *    script spotify-rotate.sh, workdir $ROOT
+                                           (rotates only the lanes in tools/rotation.json)
+    · spotify-daily-backup    0 14 * * *   script spotify-nightly.sh, no_agent
+                                           (snapshot data/ -> commit -> push)
     · Spotify discovery       Mon 10am     script track_playlist_ranks.py
     The dispatcher stubs they call live in ~/.hermes/scripts/ and resolve
     SPOTIFY_HOME (default: \$HOME/Music/spotify).

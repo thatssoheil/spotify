@@ -32,7 +32,7 @@ any more except a symlink to this skill; the repo is the record and a clone runs
 ```bash
 cd ~/Music/spotify
 bin/doctor.sh        # 11 checks: root resolves, config parses, data matches the db, skill linked
-bin/sync.sh          # snapshot data/ -> commit -> push (nightly.sh does this at 23:55)
+bin/sync.sh          # snapshot data/ -> commit -> push (bin/nightly.sh does this at 14:00)
 bin/install.sh       # on a fresh clone: rebuild taste.db from data/, link the skill, add the poller
 ```
 
@@ -43,7 +43,24 @@ is lane membership. The live `taste.db` and `features_cache.json` are ignored; `
 rebuilds both from `data/`, and `.state/preview_loudness.json` is tracked because it decides
 referee cuts and costs 946 previews to re-measure.
 
-The remote is `git@github.com:thatssoheil/spotify.git` and `bin/nightly.sh` pushes to it at 23:55.
+The remote is `git@github.com:thatssoheil/spotify.git` and `bin/nightly.sh` pushes to it at 14:00
+every day.
+
+### The two scheduled jobs (2026-11-30)
+
+| time | job | what it may do |
+|---|---|---|
+| 08:00 | `spotify-daily-rotation` | rotate the lanes listed in `tools/rotation.json` — today **Deep, Broken, Trip** — and nothing else |
+| 14:00 | `spotify-daily-backup` | snapshot `data/`, commit, push (`bin/nightly.sh`); it never touches a playlist |
+
+`tools/rotation.json` is the authority on which lanes run themselves. Every other lane is manual:
+the job measures it and reports it, and must never write to it. A lane is a candidate only when
+`bin/rotate.py` says DUE and its pool is not short — the same script refuses a lane whose honest
+maximum is below its current set size, because the answer to a thin pool is widening it, never
+padding the set. Deep and Broken rotate through `tools/build_lane.py` (mechanical: pool -> tempo
+chain -> REPLACE -> read-back). Trip has no tempo band, where the method forbids a sorter from
+choosing, so the job designs that set from `lanes/trip_colombia_curated.json` and applies it with
+`tools/trip_colombia_apply.py`.
 **It is public on purpose** (his decision, 2026-11-30): the play log, the likes snapshot, the plans
 and this file are readable by anyone, and the nightly job adds a day at a time. Nothing here is a
 credential — never write one into a tracked file; `config/spotify.env` is the only place a key

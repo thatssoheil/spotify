@@ -1,0 +1,8 @@
+{
+ "_note": "Lanes the daily 08:00 rotation job may curate on its own. Every lane not listed here is manual: the job measures it, never writes to it. Soheil, 2026-11-30.",
+ "lanes": [
+  "Deep",
+  "Broken",
+  "Trip"
+ ]
+}

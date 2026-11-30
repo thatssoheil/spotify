@@ -98,16 +98,29 @@ def longest_chain(rows, maxdb, maxkey):
             best, path = l, p
     return [rows[i] for i in path]
 
+def _title_key(name):
+    # "Bang The Beat - Vocal" and "Bang The Beat - Instrumental" are one record, not two:
+    # a set never carries both. Version markers and parentheticals are stripped before
+    # comparing, because the catalogue does not spell them the same way twice.
+    import re as _re
+    s = str(name or '').lower()
+    s = _re.split(r'\s+-\s+', s)[0]
+    s = _re.sub(r'\(.*?\)|\[.*?\]', '', s)
+    return _re.sub(r'[^a-z0-9]+', '', s)
+
 def trim(chain, used, cfg, max_tracks=None):
     cap, max_min = cfg.get('max_per_artist', 2), cfg.get('max_minutes', 90)
-    out, counts, tot = [], {}, 0.0
+    out, counts, tot, titles = [], {}, 0.0, set()
     for k, tr in enumerate(chain):
         a = str(tr['art']).split(',')[0].strip().lower()
+        k_title = _title_key(tr.get('name'))
         over = (counts.get(a, 0) >= cap or (tot + tr['dur'] > max_min and out)
-                or (max_tracks and len(out) >= max_tracks))
+                or (max_tracks and len(out) >= max_tracks)
+                or k_title in titles)
         if over:
             continue
         out.append(tr); counts[a] = counts.get(a, 0) + 1; tot += tr['dur']
+        titles.add(k_title)
     return out
 
 def write_out(lane, cfg, chain, used, dry):
@@ -126,9 +139,8 @@ def write_out(lane, cfg, chain, used, dry):
     got = execute('SPOTIFY_GET_PLAYLIST_ITEMS', {'playlist_id': pid, 'limit': 50, 'offset': 0})
     rows = [r.get('item') or {} for r in got.get('items') or []]
     print(f'VERIFY  -> {len(rows)} tracks, playable {sum(1 for t in rows if t.get("is_playable"))}/{len(rows)}')
-    SERVED.setdefault('lanes', {})[lane] = sorted(set(SERVED['lanes'].get(lane, [])) | {t['id'] for t in chain})
-    json.dump(SERVED, open(SERVED_PATH, 'w'), indent=1)
-    print(f'[registry] {lane} now bans {len(SERVED["lanes"][lane])} tracks forever')
+    served.record(lane, [t['id'] for t in chain])
+    print(f'[registry] {lane}: {len(chain)} records rested for {served.repeat_days(cfg)} days')
 
 
 def main():
@@ -181,9 +193,8 @@ def main():
     print(f'VERIFY  -> {len(rows)} tracks, playable '
           f'{sum(1 for t in rows if t.get("is_playable"))}/{len(rows)}')
 
-    SERVED.setdefault('lanes', {})[lane] = sorted(set(SERVED['lanes'].get(lane, [])) | {t['id'] for t in chain})
-    json.dump(SERVED, open(SERVED_PATH, 'w'), indent=1)
-    print(f'[registry] {lane} now bans {len(SERVED["lanes"][lane])} tracks forever')
+    served.record(lane, [t['id'] for t in chain])
+    print(f'[registry] {lane}: {len(chain)} records rested for {served.repeat_days(cfg)} days')
 
 if __name__ == '__main__':
     main()

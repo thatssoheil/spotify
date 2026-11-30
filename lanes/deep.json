@@ -2,85 +2,172 @@
  "lane": "Deep",
  "stage": "built",
  "constraints": [
-  4.0,
-  3
+  1.5,
+  1
  ],
  "chain": [
   {
-   "id": "1u7HONURwvAf67LUAWIZkR",
-   "bpm": 122.0,
-   "cam": null,
-   "E": 0.455,
-   "V": 0.325,
-   "name": "THIRST",
+   "id": "1KhiXD8SDMXTdjaFZpYj6x",
+   "bpm": 118.0,
+   "cam": "10B",
+   "E": 0.544,
+   "V": 0.162,
+   "name": "Hologram",
    "art": [
-    "Sames"
+    "Bedouin"
    ],
-   "dur": 3.705033333333333
+   "dur": 8.146883333333333
   },
   {
-   "id": "6eHm8kpxPwQfYhaZ6FbVvY",
-   "bpm": 124.0,
+   "id": "2I1ZR01zrrdviinp5z9aHp",
+   "bpm": 118.0,
    "cam": null,
-   "E": 0.663,
-   "V": 0.145,
-   "name": "Tell Me One More Time - Mona Yim Remix",
+   "E": 0.693,
+   "V": 0.685,
+   "name": "Future Romanze",
    "art": [
-    "DJ Seinfeld",
-    "Mona Yim"
+    "Fiorious",
+    "Dumar",
+    "Bawrut"
    ],
-   "dur": 3.4698333333333333
+   "dur": 2.7523333333333335
   },
   {
-   "id": "1ldQZnqbGD1sidVaIySCOA",
-   "bpm": 125.0,
-   "cam": null,
-   "E": 0.841,
-   "V": 0.481,
-   "name": "Just Us",
+   "id": "6xP9DPvBHvyNGlARsRs0Vg",
+   "bpm": 118.0,
+   "cam": "9B",
+   "E": 0.585,
+   "V": 0.0404,
+   "name": "Mori Shej",
    "art": [
-    "CINTHIE"
+    "Peia",
+    "Satori"
    ],
-   "dur": 6.7628
+   "dur": 4.571016666666667
   },
   {
-   "id": "5yEycNTh0FVoLZDvqTRaTX",
-   "bpm": 126.0,
-   "cam": null,
-   "E": 0.686,
-   "V": 0.409,
-   "name": "She Wants It",
+   "id": "0dEltPN4zAHEKiARt0gdMC",
+   "bpm": 118.0,
+   "cam": "9A",
+   "E": 0.524,
+   "V": 0.401,
+   "name": "The Akashic Records",
    "art": [
-    "CINTHIE"
+    "YokoO",
+    "Retza"
    ],
-   "dur": 5.65265
+   "dur": 6.84745
   },
   {
-   "id": "09bwwB0fpgLQbWQmQ5Q5sm",
-   "bpm": 127.0,
-   "cam": null,
-   "E": 0.912,
-   "V": 0.84,
-   "name": "Good 4 U",
+   "id": "4bHF9OLrhq26zhCjQfQkqG",
+   "bpm": 119.0,
+   "cam": "8A",
+   "E": 0.521,
+   "V": 0.837,
+   "name": "Der Tanz Der Gluehwuermchen",
    "art": [
-    "Luuk Van Dijk",
-    "Kolter"
+    "Dominik Eulberg"
    ],
-   "dur": 3.473883333333333
+   "dur": 6.321633333333334
   },
   {
-   "id": "67f07fNst1iq3wxhlAF4A9",
-   "bpm": 127.0,
-   "cam": null,
-   "E": 0.866,
-   "V": 0.289,
-   "name": "Da Fonk (feat. Joni) - Cinthie Remix",
+   "id": "4naKJYQsRnQcBvYcgAGivQ",
+   "bpm": 119.0,
+   "cam": "8A",
+   "E": 0.691,
+   "V": 0.937,
+   "name": "My City's On Fire",
    "art": [
-    "Mochakk",
-    "CINTHIE",
-    "Joni"
+    "Jimi Jules"
    ],
-   "dur": 7.087033333333333
+   "dur": 3.1182666666666665
+  },
+  {
+   "id": "1clTJy6A3bjlCsdy1FxkfP",
+   "bpm": 120.0,
+   "cam": "8B",
+   "E": 0.935,
+   "V": 0.489,
+   "name": "Nimbus",
+   "art": [
+    "Adana Twins"
+   ],
+   "dur": 6.5381
+  },
+  {
+   "id": "3KSQ7Qu7094gKAJayYciII",
+   "bpm": 120.0,
+   "cam": "9B",
+   "E": 0.493,
+   "V": 0.116,
+   "name": "My God, You Never Loved Me",
+   "art": [
+    "Avangart Tabldot"
+   ],
+   "dur": 5.238883333333333
+  },
+  {
+   "id": "4qoOy1JM2jsd6l1vs8DRuq",
+   "bpm": 120.0,
+   "cam": null,
+   "E": 0.913,
+   "V": 0.477,
+   "name": "Clapa",
+   "art": [
+    "Bawrut"
+   ],
+   "dur": 6.980666666666667
+  },
+  {
+   "id": "1hchcXyOsDcLOM6AA0nFsx",
+   "bpm": 120.0,
+   "cam": "10B",
+   "E": 0.409,
+   "V": 0.181,
+   "name": "Second Sun",
+   "art": [
+    "Ben Böhmer",
+    "Nils Hoffmann"
+   ],
+   "dur": 3.7388666666666666
+  },
+  {
+   "id": "31zTeINz22W9ttYsWqnng1",
+   "bpm": 120.0,
+   "cam": "11B",
+   "E": 0.783,
+   "V": 0.363,
+   "name": "The Trip",
+   "art": [
+    "Eagles & Butterflies"
+   ],
+   "dur": 7.477333333333333
+  },
+  {
+   "id": "7hJdfNjNHfzXMEmO5PIObo",
+   "bpm": 120.0,
+   "cam": "10B",
+   "E": 0.794,
+   "V": 0.0943,
+   "name": "Flores - Meera (NO) Remix",
+   "art": [
+    "Emanuel Satie",
+    "Maga",
+    "meera"
+   ],
+   "dur": 8.266683333333333
+  },
+  {
+   "id": "5cqnF2ZnMMvlqnghj2LP0m",
+   "bpm": 120.0,
+   "cam": "9B",
+   "E": 0.602,
+   "V": 0.257,
+   "name": "The Artist",
+   "art": [
+    "Fahlberg"
+   ],
+   "dur": 8.133333333333333
   }
  ]
 }

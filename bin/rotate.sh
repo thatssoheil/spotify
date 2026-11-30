@@ -1,0 +1,47 @@
+#!/usr/bin/env bash
+# Daily rotation driver — run by the 08:00 job.
+#
+# It measures the lanes Soheil authorised for automatic rotation (tools/rotation.json) and
+# rotates the ones that are due, using the builder that suits each lane:
+#
+#   a lane with a tempo band   -> tools/build_lane.py   (pool -> chain -> REPLACE -> read-back)
+#   a lane without one         -> NEEDS DESIGN: no mechanical builder exists for a no-tempo
+#                                 canon, and the skill is explicit that a sorter must not pick
+#                                 those records. The job designs it, then applies with
+#                                 tools/trip_colombia_apply.py.
+#
+# Every lane NOT in rotation.json is manual. This script never touches one.
+#
+#   bin/rotate.sh          rotate
+#   bin/rotate.sh --dry    measure only, pass --dry to the builder
+set -uo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$ROOT" || exit 1
+
+DRY=""
+[ "${1:-}" = "--dry" ] && DRY="--dry"
+
+OUT=$(/usr/bin/python3 bin/rotate.py)
+echo "$OUT"
+echo
+
+LIST=$(printf '%s\n' "$OUT" | sed -n 's/^ROTATE: //p')
+
+case "$LIST" in
+  ""|none) echo "nothing to rotate"; exit 0 ;;
+esac
+
+IFS=',' read -ra LANES <<< "$LIST"
+FAILED=0
+for L in "${LANES[@]}"; do
+  L="$(echo "$L" | xargs)"
+  [ -z "$L" ] && continue
+  if /usr/bin/python3 -c "import json,sys; sys.exit(0 if json.load(open('tools/lanes.json')).get('$L',{}).get('bpm') else 1)"; then
+    echo "== $L: mechanical build =="
+    /usr/bin/python3 tools/build_lane.py "$L" $DRY || { echo "!! $L build failed"; FAILED=1; }
+  else
+    echo "== $L: NEEDS DESIGN (no tempo band — the job designs this one) =="
+  fi
+  echo
+done
+exit $FAILED
