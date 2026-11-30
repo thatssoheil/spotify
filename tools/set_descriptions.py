@@ -5,8 +5,11 @@ Rules: no BPM, no track counts, no process words. Two sentences at most, sensory
 technical, and each lane has to sound different from its neighbours — a listener
 skimming the nine should be able to tell Room from Peak from Forge by the writing alone.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import json, sys, os, html
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 from refresh_likes import execute
 
 L = json.load(open('tools/lanes.json'))

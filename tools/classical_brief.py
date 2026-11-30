@@ -10,9 +10,10 @@ found by `search_works.py`, and the new end-first rule — and writes it as one 
 usage:
   python3 tools/classical_brief.py [--search .tmp/classical_search_20261115.json] [--cycle 2026-11-15]
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, time, re
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 LANE = json.load(open(os.path.join(ROOT, 'tools/classical.json')))
 
 

@@ -8,12 +8,13 @@ drop below the length the caller asked for.
 usage: python3 stitch_plans.py --lane Broken --out plans/broken-20261103.json \
          plans/broken-open-20261103.json plans/broken-body-20261103.json plans/broken-close-20261103.json
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from refresh_likes import execute
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 FEAT = json.load(open(os.path.join(ROOT, 'features_cache.json')))
 LANES = json.load(open(os.path.join(ROOT, 'tools/lanes.json')))
 MAX_STEP = 2.5

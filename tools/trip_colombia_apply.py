@@ -13,11 +13,12 @@ this applier enforces the rules that actually apply here:
 
 usage:  python3 trip_colombia_apply.py plans/<plan>.json [--dry]
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import json, os, re, sys, time, datetime
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 from refresh_likes import execute
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 LANES = json.load(open(os.path.join(ROOT, 'tools', 'lanes.json')))
 POOL = json.load(open(os.path.join(ROOT, 'lanes', 'trip_colombia_curated.json')))
 SERVED_PATH = os.path.join(ROOT, 'lanes', '_served.json')

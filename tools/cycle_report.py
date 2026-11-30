@@ -7,10 +7,11 @@ BPM span, and the release mix (which the playlist payload carries as album.relea
 
 usage: python3 cycle_report.py [--json out.json]
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, statistics, datetime
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 from refresh_likes import execute
 
 FLOOR = 120000

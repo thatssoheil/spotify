@@ -18,9 +18,12 @@ Each lane owns a hue AND an axis, so the set stays separable in greyscale too:
   Trip      coral    three slack strings, one lit point
   Classical cobalt   twelve descending hairlines
 
-Writes ~/.hermes/spotify/art/vivid/<lane>.jpg at 1400², plus <lane>-150.png thumbs and a contact
+Writes ~/Music/spotify/art/vivid/<lane>.jpg at 1400², plus <lane>-150.png thumbs and a contact
 sheet for judging the set rather than the tile. Seeded grain: a redraw reproduces the same sleeve.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import os, random, math
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -28,7 +31,7 @@ S = 1400
 MARGIN = int(S * 56 / 640)
 RULE_Y = S - MARGIN - int(S * 0.105)
 WORD_SIZE = int(S * 56 / 640 * 1.9)
-OUT = os.path.expanduser('~/.hermes/spotify/art/vivid')
+OUT = os.path.join(ROOT, 'art/vivid')
 os.makedirs(OUT, exist_ok=True)
 
 FONT_CANDIDATES = [

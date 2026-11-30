@@ -5,11 +5,14 @@ Spotify only exposes the last 50 plays, so a 30-minute poll catches everything. 
 missing signal: the old system judged taste from likes and hand-verdicts alone, which is why
 "what he actually plays" could never accumulate.
 
-cron: */30 * * * * /usr/bin/python3 ~/.hermes/spotify/tools/poll_plays.py >> ~/.hermes/spotify/plays.log 2>&1
+cron: */30 * * * * /usr/bin/python3 ~/Music/spotify/tools/poll_plays.py >> ~/Music/spotify/plays.log 2>&1
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import os, sys, json, sqlite3, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 import store
 from refresh_likes import execute
 

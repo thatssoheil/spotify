@@ -31,12 +31,13 @@ usage:
   python3 served.py --free              # ids whose rest has expired (the pool this unlocks)
   python3 served.py selftest            # prove the window can fail, then pass
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import datetime as dt
 import json
 import os
 import sys
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 SERVED_PATH = os.path.join(ROOT, 'lanes/_served.json')
 LANES_PATH = os.path.join(ROOT, 'tools/lanes.json')
 DEFAULT_REPEAT_DAYS = 30

@@ -10,10 +10,13 @@ This one is warm and lower — oxblood-to-near-black, one slack string sagging a
 single champagne point where it was plucked. It says what the lane now is: a room, a voice, a note that
 falls instead of resolving. No photography, no flags, no map of Colombia — the register is the sleeve.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import os, random
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-OUT = os.path.expanduser('~/.hermes/spotify/covers')
+OUT = os.path.join(ROOT, 'covers')
 os.makedirs(OUT, exist_ok=True)
 FONT = os.path.expanduser('~/.fonts/itoll/SpaceGrotesk.ttf')
 

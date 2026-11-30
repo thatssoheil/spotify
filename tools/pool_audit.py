@@ -12,9 +12,10 @@ unscored (a bridge). Slots come from the lane config.
 
 usage: python3 tools/pool_audit.py [Lane ...] [--floor 120000]
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 FEAT = json.load(open(os.path.join(ROOT, 'features_cache.json')))
 LANES = json.load(open(os.path.join(ROOT, 'tools/lanes.json')))
 SERVED = json.load(open(os.path.join(ROOT, 'lanes/_served.json')))

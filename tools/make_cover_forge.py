@@ -6,10 +6,13 @@ with one ember seam for heat. Motif 'anvil': heavy horizontal strata that settle
 solid mass, with a single molten line as the focal point — the one lane whose art carries
 a hot accent, and kept entirely above the label so nothing crosses the type.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import os, random, math
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
-OUT = os.path.expanduser('~/.hermes/spotify/covers')
+OUT = os.path.join(ROOT, 'covers')
 S = 640
 FONT = os.path.expanduser('~/.fonts/itoll/SpaceGrotesk.ttf')
 

@@ -12,9 +12,10 @@ reach proxy. A human decides what joins the roster, then the harvest runs as usu
 usage:
   python3 tools/grounds.py <Lane> [--top 25] [--min-votes 2] [--out plans/grounds-<lane>.json]
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, time, urllib.parse, urllib.request
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 LANES = json.load(open(os.path.join(ROOT, 'tools/lanes.json')))
 ID_CACHE = os.path.join(ROOT, 'lanes/_deezer_ids.json')
 UA = ('Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) '

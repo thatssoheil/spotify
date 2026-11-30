@@ -7,7 +7,7 @@
 #
 # usage: bash chain.sh <stamp> [lane …]
 set -u
-ROOT="$HOME/.hermes/spotify"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"; export SPOTIFY_HOME="$ROOT"
 T="$ROOT/tools"
 LANE_DIR="$ROOT/lanes"
 STAMP="${1:?usage: chain.sh <stamp> [lane …]}"; shift
@@ -46,7 +46,7 @@ PY
   /usr/bin/python3 - "$LANE" <<'PY' >> "$OUT" 2>&1
 import sys, os, json
 lane = sys.argv[1].lower()
-root = os.path.expanduser('~/.hermes/spotify')
+root = os.environ['SPOTIFY_HOME']
 cache = json.load(open(os.path.join(root, 'features_cache.json')))
 ids = [l.strip() for l in open(os.path.join(root, 'lanes', f'{lane}_harvest.txt')) if l.strip()]
 todo = [i for i in ids if not (cache.get(i) or {}).get('tempo')]
@@ -67,7 +67,7 @@ for LANE in "${LANES[@]}"; do
   /usr/bin/python3 - "$LANE" <<'PY' >> "$OUT" 2>&1
 import sys, os, json
 lane = sys.argv[1].lower()
-root = os.path.expanduser('~/.hermes/spotify')
+root = os.environ['SPOTIFY_HOME']
 cache = json.load(open(os.path.join(root, 'features_cache.json')))
 ids = [l.strip() for l in open(os.path.join(root, 'lanes', f'{lane}_harvest.txt')) if l.strip()]
 todo = [i for i in ids if cache.get(i, {}).get('tempo') and not cache.get(i, {}).get('pop')]

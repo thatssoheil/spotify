@@ -13,6 +13,9 @@ trackify's `loudness` (dBFS RMS-ish), and it is not comparable to it without a c
 USE: calibrate first against records trackify already measured (`--calibrate`), then treat the
 ceiling as `preview_lufs - offset`. Never gate on the raw preview number.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import argparse
 import json
 import os
@@ -22,8 +25,6 @@ import sys
 import time
 import urllib.parse
 import urllib.request
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 PROXY = os.environ.get('HTTPS_PROXY') or os.environ.get('https_proxy') or 'http://127.0.0.1:10808'
 CACHE = os.path.join(ROOT, '.state', 'preview_loudness.json')
 

@@ -18,12 +18,13 @@ usage:
             omit it: the plan's own playlist_id is read through the connector.
 exit: 0 clean (warnings allowed) · 2 rejected
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import json
 import os
 import re
 import sys
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import served  # noqa: E402  the registry is a rest window, not a permanent ban
 LANES_PATH = os.path.join(ROOT, 'tools/lanes.json')
@@ -63,7 +64,7 @@ def load_live(plan, cfg):
     if not pid:
         return set()
     try:
-        sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+        sys.path.insert(0, SKILL_SCRIPTS)
         from refresh_likes import execute
         d = execute('SPOTIFY_GET_PLAYLIST_ITEMS', {'playlist_id': pid, 'limit': 50, 'offset': 0})
         return {(r.get('item') or {}).get('id') for r in d.get('items') or [] if (r.get('item') or {}).get('id')}

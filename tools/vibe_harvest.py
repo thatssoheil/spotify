@@ -13,13 +13,14 @@ Removes everything in the served registry, every live lane track, and any id pas
 (the anchors that are already in the playlist). Features are not fetched here — run tools/tf_fetch.py
 on the output (free) and filter on measured values.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import argparse
 import json
 import os
 import sys
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 from refresh_likes import execute  # noqa: E402
 
 

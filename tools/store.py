@@ -20,12 +20,13 @@ usage:
   python3 store.py audit-likes [--write] # classify likes, optionally write the report
   python3 store.py stats
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import os, sys, json, sqlite3, time, datetime
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 DB = os.path.join(ROOT, 'taste.db')
 LANES = json.load(open(os.path.join(ROOT, 'tools/lanes.json')))
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 BAN = ('malibu music', 'freddie gibbs', 'drake', 'hotmood', 'jack harlow', 'adam beyer', 'monolink')
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS tracks(id TEXT PRIMARY KEY, name TEXT, artists TEXT, album TEXT,

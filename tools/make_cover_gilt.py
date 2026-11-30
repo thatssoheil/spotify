@@ -6,11 +6,14 @@ tightens toward the right, so the block reads as light catching stacked gold edg
 a single hairline rule and the wordmark in a tracked serif. Rendered at 1400 so the library
 thumbnail still reads: hairlines at 3 px, wordmark at 132 px (=> ~14 px at 150 px wide).
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import os
 import random
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-OUT = os.path.expanduser('~/.hermes/spotify/covers')
+OUT = os.path.join(ROOT, 'covers')
 os.makedirs(OUT, exist_ok=True)
 S = 1400
 SERIF = '/usr/share/fonts/truetype/noto/NotoSerifDisplay-Regular.ttf'

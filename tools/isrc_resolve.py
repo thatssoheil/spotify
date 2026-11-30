@@ -11,11 +11,12 @@ popularity -> pool_audit -> design) picks them up unchanged.
 usage:
   python3 tools/isrc_resolve.py --in .tmp/broken_labels.jsonl --lane Broken [--limit N] [--dry]
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, time, re
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 MAP = os.path.join(ROOT, '.state/isrc_map.json')
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 from refresh_likes import execute                       # noqa: E402
 
 

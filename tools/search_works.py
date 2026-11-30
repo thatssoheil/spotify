@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Space-separated queries -> track candidates. Prints name/artists/album/dur/id."""
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import json, sys, time
-sys.path.insert(0, '/home/thatssoheil/.hermes/skills/media/spotify/scripts')
+sys.path.insert(0, SKILL_SCRIPTS)
 from refresh_likes import execute
 
 def fmt_ms(ms):
@@ -28,6 +31,6 @@ for q in sys.argv[1:]:
     time.sleep(2.2)
 
 import os
-p = os.environ.get('WORKS_OUT', '/home/thatssoheil/.hermes/spotify/.tmp/classical_search_20261112.json')
+p = os.environ.get('WORKS_OUT', os.path.join(ROOT, '.tmp/classical_search_20261112.json'))
 json.dump(out, open(p, 'w'), indent=1, ensure_ascii=False)
 print('\nsaved ->', p)

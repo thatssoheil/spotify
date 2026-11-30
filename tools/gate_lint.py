@@ -10,11 +10,12 @@ lives nowhere.
 exit 1 if any lane lacks a ceiling and carries no signed exemption, or if a lane's pool cannot supply
 2x its track count inside its own gates.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import json
 import os
 import sys
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import pool_windows as pw                                              # noqa: E402
 

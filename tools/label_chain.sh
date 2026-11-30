@@ -8,7 +8,7 @@
 #
 # usage: bash tools/label_chain.sh Broken [--since 1994] [--floor 40000] [--labels "A" "B"]
 set -uo pipefail
-cd "$HOME/.hermes/spotify" || exit 1
+cd "$(dirname "$(readlink -f "$0")")/.." || exit 1; ROOT="$(pwd)"; export SPOTIFY_HOME="$ROOT"
 
 LANE="${1:?usage: label_chain.sh <Lane> [--since YYYY] [--floor N]}"
 shift || true
@@ -48,7 +48,7 @@ python3 tools/isrc_resolve.py --in "$OUT" --lane "$LANE" 2>&1 | tail -6
 echo "[$(date '+%H:%M:%S')] === tempo + reach for anything new in the pool ==="
 python3 - <<PY
 import json, os
-root = os.path.expanduser('~/.hermes/spotify')
+root = os.environ['SPOTIFY_HOME']
 f = json.load(open(f'{root}/features_cache.json'))
 ids = [l.strip() for l in open(f'{root}/lanes/{LANE.lower()}_harvest.txt') if l.strip()]
 todo = [i for i in ids if not (f.get(i) or {}).get('tempo')]

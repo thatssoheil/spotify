@@ -14,8 +14,11 @@ like the came outta microsoft paint". What was wrong with v1 of this file, from 
      everywhere else, Trip's arc had a kink from its lit dot, Classical's strata were ragged.
      Uniform 2 px, alpha 200, one weight for the whole set; no dots, no glow, no vignette
 
-Writes ~/.hermes/spotify/art/quiet/<lane>.jpg at 1400², <lane>-150.png, row-150.png, contact-sheet.jpg.
+Writes ~/Music/spotify/art/quiet/<lane>.jpg at 1400², <lane>-150.png, row-150.png, contact-sheet.jpg.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import os, random, math
 from PIL import Image, ImageDraw, ImageFont
 
@@ -26,7 +29,7 @@ WORD_SIZE = int(S * 0.050)
 TRACK = 0.30
 TEXT_LEFT = MARGIN + 9        # the first glyph's ink edge, not its advance box
 BLOCK = (TEXT_LEFT, int(S * 0.22), int(S * 0.58), int(S * 0.50))   # l, t, r, b — one gravity for the set
-OUT = os.path.expanduser('~/.hermes/spotify/art/quiet')
+OUT = os.path.join(ROOT, 'art/quiet')
 os.makedirs(OUT, exist_ok=True)
 
 INTER = ['/home/thatssoheil/.fonts/itoll/Inter.ttf',

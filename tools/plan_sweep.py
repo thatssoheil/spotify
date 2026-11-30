@@ -8,6 +8,9 @@ and the same caches, and exits 1 if any gate fails.
 
 usage: python3 plan_sweep.py <plan.json> [--lane Deep]
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import json, os, sys
 from collections import Counter
 from statistics import median

@@ -8,21 +8,23 @@ the file — it never gets to improvise facts.
 
 usage: python3 design_brief.py Broken --to 8 [--pool-min 128 --pool-max 140]
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, time, sqlite3
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 from refresh_likes import execute
 
 # Calibrated 2026-11-16: preview LUFS vs trackify loudness r=0.74, offset -4.3 dB; a -10 dB ceiling
 # becomes -14.3 LUFS with 0.5 dB of margin (Opus ruling), because a 30 s excerpt can open quiet.
 PREVIEW_CUT = -14.8
 try:
-    PREVIEW = json.load(open(os.path.join(os.path.expanduser('~/.hermes/spotify'),
+    PREVIEW = json.load(open(os.path.join(ROOT,
                                           '.state', 'preview_loudness.json')))
 except Exception:
     PREVIEW = {}
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.expanduser('~/.hermes/spotify')
 LANES = json.load(open(os.path.join(HERE, 'lanes.json')))
 FEAT = json.load(open(os.path.join(ROOT, 'features_cache.json')))
 SERVED = json.load(open(os.path.join(ROOT, 'lanes/_served.json')))

@@ -9,12 +9,15 @@ here — the pool is only widened, and popularity.py decides what is worth keepi
 Usage: dig.py <Lane> [--max-albums 15]
 Writes lanes/<lane>_dig.txt (new track ids), appends to features_cache.json.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import json, os, sys
 
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 from refresh_likes import execute
 
-HOME = os.path.expanduser('~/.hermes/spotify')
+HOME = ROOT
 FEAT = os.path.join(HOME, 'features_cache.json')
 LANES = os.path.join(HOME, 'tools', 'lanes.json')
 

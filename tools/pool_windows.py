@@ -19,9 +19,10 @@ usage:
   python3 tools/pool_windows.py Haze Trip       # named lanes
   python3 tools/pool_windows.py --min 4 --json out.json
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, statistics as st
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 # Calibrated 2026-11-16: preview LUFS vs trackify loudness, r=0.74, offset -4.3 dB; a -10 dB
 # ceiling becomes -14.3 LUFS plus 0.5 dB of margin (Opus ruling) because a 30 s excerpt can open
 # quiet over a loud body.

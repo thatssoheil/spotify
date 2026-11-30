@@ -8,9 +8,10 @@ auditioned.
 
 usage: python3 play_depth.py [--gap 25]
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, sqlite3, datetime, collections, statistics
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 GAP = int(sys.argv[sys.argv.index('--gap') + 1]) if '--gap' in sys.argv else 25
 
 

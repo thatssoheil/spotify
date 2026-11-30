@@ -16,10 +16,13 @@ state — and find the music proper to it. So the unit of measurement is not "wh
 
 Played-at values are UTC; local is +3:30.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sqlite3, statistics, collections, datetime, json, os
 
-DB = os.path.expanduser('~/.hermes/spotify/taste.db')
-GUEST = os.path.expanduser('~/.hermes/spotify/guest_plays.json')
+DB = os.path.join(ROOT, 'taste.db')
+GUEST = os.path.join(ROOT, 'guest_plays.json')
 OFFSET = datetime.timedelta(hours=3, minutes=30)
 
 
@@ -28,7 +31,7 @@ def guest_windows():
 
     A friend's plays are not taste evidence, and a read that keeps them invents a listener he
     is not: one guest afternoon produced a whole 'Persian thread' in the 2026-11-30 profile.
-    Windows are local time and inclusive; see ~/.hermes/spotify/guest_plays.json.
+    Windows are local time and inclusive; see ~/Music/spotify/guest_plays.json.
     """
     try:
         with open(GUEST) as f:

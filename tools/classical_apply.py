@@ -12,12 +12,13 @@ usage:
   python3 classical_apply.py plans/classical-refresh-20261112.json --dry
   python3 classical_apply.py plans/classical-refresh-20261112.json
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, re, time, collections
 
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 from refresh_likes import execute
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 LANE_PATH = os.path.join(ROOT, 'tools/classical.json')
 BRIEF_GLOB = 'plans/classical-refresh-brief-*.md'   # newest brief wins; older ones stay legal repertoire
 TARGET = 12

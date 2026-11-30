@@ -28,14 +28,15 @@ Usage:
   python3 daily_cycle.py --dry        # print only
   python3 daily_cycle.py --lane Gilt  # one lane
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, subprocess, sqlite3, datetime, statistics
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 STATE = os.path.join(ROOT, '.state')
 DB = os.path.join(ROOT, 'taste.db')
 PLANS = os.path.join(ROOT, 'plans')
 REPORTS = os.path.join(ROOT, 'reports')
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 import refresh_likes as rl
 
 FEAT = json.load(open(os.path.join(ROOT, 'features_cache.json')))

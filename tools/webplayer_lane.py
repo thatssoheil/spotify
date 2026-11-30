@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Web-player lane writes over CDP — the fallback while the Spotify connector cannot write.
 
-    import sys; sys.path.insert(0, '/home/thatssoheil/.hermes/spotify/tools')
+    import sys; sys.path.insert(0, '~/Music/spotify/tools')
     import webplayer_lane as wpl
     wpl.bind(js, goto_url, wait_for_load)          # the browser_exec helpers
     wpl.open_playlist('<playlist id>'); print(wpl.count())

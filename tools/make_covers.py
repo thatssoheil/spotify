@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Generate the eight lane covers: one typographic system, one palette per lane."""
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import os, math, random
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-OUT = os.path.expanduser('~/.hermes/spotify/covers')
+OUT = os.path.join(ROOT, 'covers')
 os.makedirs(OUT, exist_ok=True)
 S = 640
 FONT = os.path.expanduser('~/.fonts/itoll/SpaceGrotesk.ttf')

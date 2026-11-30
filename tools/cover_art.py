@@ -4,11 +4,14 @@
 Three variants, 1400x1400 (Spotify accepts up to 3000; 1400 is plenty and stays under any limit).
 Everything is drawn, nothing is stock: the grain is seeded so a redraw reproduces the same sleeve.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import os, random, math
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W = H = 1400
-OUT = os.path.expanduser('~/.hermes/spotify/art')
+OUT = os.path.join(ROOT, 'art')
 os.makedirs(OUT, exist_ok=True)
 
 INK_TOP = (10, 12, 15)

@@ -8,13 +8,16 @@ usage:
   python3 harvest.py Broken Leaning            # lane artists + extra names
   python3 harvest.py --artists "Cignol,Jeigo"  # ad-hoc
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, time
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 from refresh_likes import execute
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LANES = json.load(open(os.path.join(HERE, 'lanes.json')))
-LANE_DIR = os.path.expanduser('~/.hermes/spotify/lanes')
+LANE_DIR = os.path.join(ROOT, 'lanes')
 SERVED = json.load(open(os.path.join(LANE_DIR, '_served.json')))
 
 

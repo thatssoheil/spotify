@@ -9,7 +9,7 @@
 #
 # usage: widen_when_free.sh <Lane> "<Artist One,Artist Two,...>" <marker-tag>
 set -u
-cd "$HOME/.hermes/spotify" || exit 0
+cd "$(dirname "$(readlink -f "$0")")/.." || exit 0; ROOT="$(pwd)"; export SPOTIFY_HOME="$ROOT"
 LANE="${1:?lane}"; ARTISTS="${2:?comma-separated artists}"; TAG="${3:?marker tag}"
 MARK=".state/widen-${TAG}.done"
 [ -f "$MARK" ] && exit 0
@@ -23,13 +23,13 @@ LOG="logs/widen-${LOW}-${STAMP}.log"
 cp -f "lanes/${LOW}_harvest.txt" "backups/${LOW}_harvest.before-widen-${STAMP}.txt"
 
 setsid nohup bash -c "
-  cd \"\$HOME/.hermes/spotify\"
+  cd \"$ROOT\"
   {
     echo '--- harvest (widening roster only) ---'
     python3 tools/harvest.py --artists '$ARTISTS'
     python3 - <<PY
 import os
-root=os.path.expanduser('~/.hermes/spotify')
+root=os.environ['SPOTIFY_HOME']
 low='$LOW'
 old=[l.strip() for l in open(f'{root}/lanes/{low}_harvest.txt') if l.strip()]
 try:
@@ -44,7 +44,7 @@ PY
     echo '--- tempo ---'
     python3 - <<PY
 import json, os
-root=os.path.expanduser('~/.hermes/spotify')
+root=os.environ['SPOTIFY_HOME']
 low='$LOW'
 f=json.load(open(f'{root}/features_cache.json'))
 ids=[l.strip() for l in open(f'{root}/.tmp/widen_{low}_new.txt') if l.strip()]
@@ -56,7 +56,7 @@ PY
     echo '--- popularity ---'
     python3 - <<PY
 import json, os
-root=os.path.expanduser('~/.hermes/spotify')
+root=os.environ['SPOTIFY_HOME']
 low='$LOW'
 f=json.load(open(f'{root}/features_cache.json'))
 ids=[l.strip() for l in open(f'{root}/.tmp/widen_{low}_new.txt') if l.strip()]
@@ -71,4 +71,4 @@ PY
   touch '$MARK'
 " >/dev/null 2>&1 &
 
-echo "[$(date '+%H:%M')] Spotify search quota is back — widening $LANE ($ARTISTS). Log: ~/.hermes/spotify/$LOG"
+echo "[$(date '+%H:%M')] Spotify search quota is back — widening $LANE ($ARTISTS). Log: ~/Music/spotify/$LOG"

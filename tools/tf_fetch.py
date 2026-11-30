@@ -7,9 +7,12 @@ danceability/loudness/duration_ms plus trackify's Spotify popularity snapshot.
 usage:
   python3 tf_fetch.py ids.txt [--pace 2.5] [--workers 2]
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, re, time, subprocess, threading, queue
 
-CACHE = os.path.expanduser('~/.hermes/spotify/features_cache.json')
+CACHE = os.path.join(ROOT, 'features_cache.json')
 PROXY = 'socks5h://127.0.0.1:10808'
 UA = ('Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) '
       'Chrome/141.0 Safari/537.36')

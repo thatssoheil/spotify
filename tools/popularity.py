@@ -14,9 +14,10 @@ usage:
   python3 popularity.py --all                     # every cached track (slow, ~2h)
   python3 popularity.py --report                  # distribution per lane from cache
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, time, re, unicodedata, urllib.parse, urllib.request
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 FEAT_PATH = os.path.join(ROOT, 'features_cache.json')
 SERVED_PATH = os.path.join(ROOT, 'lanes/_served.json')
 LANES = json.load(open(os.path.join(ROOT, 'tools/lanes.json')))
@@ -145,7 +146,7 @@ if __name__ == '__main__':
         fetch(list(FEAT)); sys.exit(0)
     if '--lane' in sys.argv:
         lane = sys.argv[sys.argv.index('--lane') + 1]
-        sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+        sys.path.insert(0, SKILL_SCRIPTS)
         from refresh_likes import execute
         d = execute('SPOTIFY_GET_PLAYLIST_ITEMS',
                     {'playlist_id': LANES[lane]['playlist_id'], 'limit': 50, 'offset': 0})

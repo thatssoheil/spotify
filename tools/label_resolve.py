@@ -13,10 +13,11 @@ Output is JSONL: {artist, title, album, year, label, isrc, deezer_track, deezer_
 usage:
   python3 tools/label_resolve.py --lanes Broken [--since 1994] [--floor 40000] [--out .tmp/x.jsonl]
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, time, threading, urllib.parse, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import label_dig
 

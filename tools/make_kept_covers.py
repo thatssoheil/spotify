@@ -12,6 +12,9 @@ Everything is drawn, nothing is stock; the grain is seeded so a redraw reproduce
 
 usage: python3 make_kept_covers.py [lane ...]      (default: every lane with a shell)
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import os
 import random
 import sys
@@ -19,7 +22,7 @@ import sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W = H = 1400
-OUT = os.path.expanduser('~/.hermes/spotify/covers')
+OUT = os.path.join(ROOT, 'covers')
 os.makedirs(OUT, exist_ok=True)
 
 FONTS = [

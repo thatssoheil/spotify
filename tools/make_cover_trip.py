@@ -12,10 +12,13 @@ single cold core — so at 150 px it reads as rings-in-the-dark, not as a second
 
 Renders both the 640 review tile and the 1400 upload file.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import os, math, random
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-OUT = os.path.expanduser('~/.hermes/spotify/covers')
+OUT = os.path.join(ROOT, 'covers')
 os.makedirs(OUT, exist_ok=True)
 FONT = os.path.expanduser('~/.fonts/itoll/SpaceGrotesk.ttf')
 

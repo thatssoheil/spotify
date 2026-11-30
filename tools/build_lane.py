@@ -9,14 +9,17 @@ usage:
   python3 build_lane.py <Lane> --dry          # show the chain, change nothing
   python3 build_lane.py <Lane>                # fill / replace
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, time, functools
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 from refresh_likes import execute
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LANES = json.load(open(os.path.join(HERE, 'lanes.json')))
-FEAT = json.load(open(os.path.expanduser('~/.hermes/spotify/features_cache.json')))
-LANE_DIR = os.path.expanduser('~/.hermes/spotify/lanes')
+FEAT = json.load(open(os.path.join(ROOT, 'features_cache.json')))
+LANE_DIR = os.path.join(ROOT, 'lanes')
 os.makedirs(LANE_DIR, exist_ok=True)
 SERVED_PATH = os.path.join(LANE_DIR, '_served.json')
 SERVED = json.load(open(SERVED_PATH)) if os.path.exists(SERVED_PATH) else {'archive': [], 'lanes': {}}

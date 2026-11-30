@@ -10,11 +10,12 @@ usage:
   python3 check_batch.py --date 20261110 --keep Haze=4,Deep=4,Room=3 [--plans DIR]
 exit 1 if anything is wrong.
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, glob, collections
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 LANES = json.load(open(os.path.join(ROOT, 'tools', 'lanes.json')))
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 
 
 def arg(flag, default=None):

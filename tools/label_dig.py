@@ -15,8 +15,6 @@ usage:
   python3 tools/label_dig.py --lanes Broken --since 2015 --out .tmp/broken_labels.txt
 """
 import sys, os, json, time, urllib.parse, urllib.request, urllib.error
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 UA = 'SoheilSpotifyLanes/1.0 ( personal lane curation; soheil.fakour@gmail.com )'
 MB = 'https://musicbrainz.org/ws/2'
 

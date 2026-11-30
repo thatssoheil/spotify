@@ -7,11 +7,12 @@ artist, stratified across the tempo range so it plays as a run rather than a pil
 
 usage: python3 signal_from_pools.py [--tracks 12] [--floor 150000] [--dry]
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, time
-sys.path.insert(0, os.path.expanduser('~/.hermes/skills/media/spotify/scripts'))
+sys.path.insert(0, SKILL_SCRIPTS)
 from refresh_likes import execute
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 LANES = json.load(open(os.path.join(ROOT, 'tools/lanes.json')))
 FEAT = json.load(open(os.path.join(ROOT, 'features_cache.json')))
 SERVED = json.load(open(os.path.join(ROOT, 'lanes/_served.json')))

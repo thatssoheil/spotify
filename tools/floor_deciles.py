@@ -14,9 +14,10 @@ This prints the deciles and the candidate floor. It never writes lanes.json.
 usage:
   python3 tools/floor_deciles.py Deep [--decile 3] [--band 118 127]
 """
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sys, os, json, statistics as st
-
-ROOT = os.path.expanduser('~/.hermes/spotify')
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import pool_windows as pw
