@@ -1,0 +1,71 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "The brief names Echonomist as proven in this lane, and the pool's only Echonomist material sits at 120-121, so the open is built on it: two Echonomist tracks (within the two-per-artist cap) at 120 and 121. The set then reaches 122 with Yotam Avni, a deep, non-vocal choice that stays clear of the diva/strip-club material he rejected (Cinthie 'Just Us', Luuk van Dijk 'Good 4 U'). Steps are 120 -> 121 -> 122, so no step exceeds 1 BPM and the last track lands exactly on the 122 start of the body block. I skipped the vocal-led and pop-edit candidates (Toni Braxton, Hall & Oates remix, Daddy Squad/Dita Von Teese) and did not pad past the three tracks I could defend. His recent plays (Cignol, Jeigo, efdemin) are darker techno-leaning, so this block stays on the warm melodic side of the lane, which the brief specifies. | Rodriguez Jr. is proven in his log (2 plays, and Kilian already sits in this lane), so the instrumental cut of Au Revoir Paris opens the body at 123, one BPM off the 122 hand-off and with no vocal to risk the strip-clubby rejection. From there the block climbs 1 BPM per step through Yotam Avni's two instrumental tracks and one Harrison BDP track, all drawn from the pool's warm, melodic, instrumental material; the Cignol/Jeigo/efdemin plays show he is listening to instrumental, melodic-leaning house. Yotam Avni is capped at two, Echonomist and the other used artists are excluded, and every Cinthie/Kolter-style vocal-house pick (Just Us, Good 4 U neighbours) was skipped. Last track is 126, one BPM below the 127 close. | The close is a short lift and a soft landing that stays inside the lane's 112-128 band: Fantastic Man rolls in warm at 127, the KiNK remix of Bawrut gives the block its one arpeggiated, hardware-bright peak, and Baltra's wistful lo-fi house ends the session at 128. The evidence: the lane brief asks for warm, melodic and instrumental, and his two 'strip clubby' cuts (Cinthie 'Just Us', Luuk van Dijk / Kolter 'Good 4 U') plus Cinthie's 'U Gotta Believe' rule out hook-led vocal tech-house. That disqualifies most of the 128-130 pool: Luuk van Dijk x4, Kolter, Cloonee/Prospa (Sybil diva vocal), Jaden Thompson, Soulsearcher's 'Can't Get Enough!' sample, Ammo Avenue 'Triple X', and Kerri Chandler's vocal 'You Are In My System'. Fantastic Man and KiNK fit the machine-funk and cosmic side of his recent plays (Radioactive Man 'Sinkhole' x2 in Broken, Moderna in Sun), and Baltra fits the moody, pad-led warmth of the proven Deep holds (Sames 'THIRST', Biesmans 'Creme Brulee'). I left out Cinthie's 'Mellifluous' even though she is in rotation, because two of her tracks were cut and two cuts make a pattern. The block ends on a resolve instead of climbing to 129-130, because a peak there would read as a different lane.",
+ "tracks": [
+  {
+   "id": "0QiofYKq68YJFnwB7PLl9G",
+   "bpm": 120.0,
+   "name": "A Different Frame",
+   "artist": "Echonomist, Alexandros Miaris",
+   "why": "proven lane artist, instrumental warm melodic opener that announces the lane early"
+  },
+  {
+   "id": "48U6cp1sssGQCsi6ElhqVs",
+   "bpm": 120.99,
+   "name": "Secret Places",
+   "artist": "Echonomist, Avangart Tabldot, Alexandros Miaris",
+   "why": "same proven artist, +1 BPM, keeps the melodic warmth without vocals"
+  },
+  {
+   "id": "5nPDwVCHIUxOAyiEkQqzk4",
+   "bpm": 121.99,
+   "name": "Beyond The Dance",
+   "artist": "Yotam Avni",
+   "why": "deep instrumental that lands on 122 to join the body block"
+  },
+  {
+   "id": "20TlBGsyKHFUg9mSKrFrS5",
+   "bpm": 123.0,
+   "name": "Au Revoir Paris - Instrumental",
+   "artist": "Rodriguez Jr., Liset Alea, RJLA",
+   "why": "proven artist, instrumental version, announces the warm-melodic lane without a vocal hook"
+  },
+  {
+   "id": "2hn8ZeS4n8Ze8IbbtWOrwP",
+   "bpm": 123.99,
+   "name": "It Was What It Was",
+   "artist": "Yotam Avni",
+   "why": "vocal-free melodic house, steady +1 step"
+  },
+  {
+   "id": "6SWbKY7mrtDJnMq3yriudU",
+   "bpm": 125.02,
+   "name": "All That Remains",
+   "artist": "Harrison BDP",
+   "why": "melodic instrumental, adds a second voice to the block so it is not all Avni"
+  },
+  {
+   "id": "0MKY1CRH1QkS05cERt3qUJ",
+   "bpm": 127.0,
+   "name": "Pronto Arpeggio - KiNK Remix",
+   "artist": "Bawrut, KiNK",
+   "why": "the block's one lift, with an arpeggiated hardware glow in place of a vocal hook"
+  },
+  {
+   "id": "5X0UooIdk6SnYmqYT4VARD",
+   "bpm": 127.01,
+   "name": "West Coast",
+   "artist": "Fantastic Man",
+   "why": "warm, melodic and instrumental, carrying the body's groove up to the top of the range"
+  },
+  {
+   "id": "19f9HfywJkfvFa9gaYg6XZ",
+   "bpm": 128.0,
+   "name": "Breathe Deep",
+   "artist": "Baltra",
+   "why": "a wistful, pad-led landing that leaves the session warm, not spent"
+  }
+ ],
+ "notes": "stitched from 3 blocks: deep-open-v2-20261103.json, deep-body-v4-20261103.json, deep-close-20261103.json | parent substitution 2026-11-03: Midas Touch (Yotam Avni, third appearance) -> Baril - I Need You at the same 126 BPM. | adversarial review 2026-11-03: Baril - I Need You cut (unverifiable vocal hook in the key transition slot); lane runs 9 tracks rather than 10 because no verified instrumental replacement existed at 126."
+}

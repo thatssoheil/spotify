@@ -1,0 +1,140 @@
+{
+ "lane": "Peak",
+ "stage": "built",
+ "constraints": [
+  1.5,
+  1
+ ],
+ "chain": [
+  {
+   "id": "0LpPhbUeBxuPlw02CLh0k0",
+   "bpm": 122.0,
+   "cam": null,
+   "E": 0.7,
+   "V": 0.306,
+   "name": "Stalker: Cold Love",
+   "art": [
+    "Kollektiv Turmstrasse"
+   ],
+   "dur": 4.3562
+  },
+  {
+   "id": "1e21WWJUeqFhZhDuakGkdd",
+   "bpm": 123.0,
+   "cam": null,
+   "E": 0.714,
+   "V": 0.212,
+   "name": "Subterranean",
+   "art": [
+    "Miss Monique",
+    "AVIRA",
+    "LUNA"
+   ],
+   "dur": 3.512183333333333
+  },
+  {
+   "id": "4TR9UtpelpQFR8sLUglYkB",
+   "bpm": 124.0,
+   "cam": null,
+   "E": 0.655,
+   "V": 0.649,
+   "name": "Dissensions - Moritz Hofbauer Remix",
+   "art": [
+    "Ben Böhmer",
+    "Moritz Hofbauer"
+   ],
+   "dur": 5.6969666666666665
+  },
+  {
+   "id": "1LOgOYqtN79mzVCy7DADuF",
+   "bpm": 124.0,
+   "cam": null,
+   "E": 0.682,
+   "V": 0.0385,
+   "name": "Callisto - Ben Böhmer Remix (Live At The Roundhouse, London)",
+   "art": [
+    "Ben Böhmer",
+    "Stephan Bodzin",
+    "Marc Romboy"
+   ],
+   "dur": 5.163916666666666
+  },
+  {
+   "id": "1rBhIXBniWaeGINWQORMTH",
+   "bpm": 124.0,
+   "cam": null,
+   "E": 0.911,
+   "V": 0.0559,
+   "name": "Touch Me",
+   "art": [
+    "Carlo Whale",
+    "Massano",
+    "TH;EN"
+   ],
+   "dur": 3.70415
+  },
+  {
+   "id": "0h467C8iLWdgfW58aj0X0o",
+   "bpm": 124.0,
+   "cam": null,
+   "E": 0.773,
+   "V": 0.138,
+   "name": "Boavista - Innellea's Arp Attachement",
+   "art": [
+    "Innellea",
+    "Stephan Bodzin"
+   ],
+   "dur": 6.80005
+  },
+  {
+   "id": "4f63PH5pkIruiDqNfCv5DQ",
+   "bpm": 124.0,
+   "cam": null,
+   "E": 0.687,
+   "V": 0.503,
+   "name": "IFEELU",
+   "art": [
+    "Kollektiv Turmstrasse"
+   ],
+   "dur": 6.194883333333333
+  },
+  {
+   "id": "1unXvavR2QS22taOlliPeI",
+   "bpm": 124.0,
+   "cam": null,
+   "E": 0.861,
+   "V": 0.0351,
+   "name": "The Feeling (2022 Remaster)",
+   "art": [
+    "Massano"
+   ],
+   "dur": 6.147333333333333
+  },
+  {
+   "id": "7Bp9rKKDf7Ay1LBNmEU2Bl",
+   "bpm": 125.0,
+   "cam": null,
+   "E": 0.533,
+   "V": 0.422,
+   "name": "Nothing Like You - Agents Of Time Remix",
+   "art": [
+    "Agents Of Time",
+    "Stephan Bodzin",
+    "Luna Semara"
+   ],
+   "dur": 6.53525
+  },
+  {
+   "id": "19nIwUJ2K8fSF2VUoOXEUM",
+   "bpm": 125.0,
+   "cam": null,
+   "E": 0.462,
+   "V": 0.231,
+   "name": "Luna",
+   "art": [
+    "Ann Clue"
+   ],
+   "dur": 3.84
+  }
+ ]
+}

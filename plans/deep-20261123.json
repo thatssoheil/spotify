@@ -1,0 +1,106 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "cycle": "2026-11-23",
+  "mode": "discovery re-cut, 6 holds + new",
+  "rationale": "The Worry opens on the grain of Seekae's voice and Schwarz's clipped pulse, then Parlay sits a beat slower and lets the bass take over. Weißstorch keeps the first stretch melodic, while the hollow vocal in Strange pulls it into shadow without losing the beat. Confused puts the bassline back in front, and the percussion in Aya opens a path to the long, patient build of Stranger In A Strange World. My Only Crime brings back the vocal he returned to twice just before Karuru Falls and Distant Love give the back half its punch. More strips back the drums and brings the voices up close before Connection lands on a firm low-end groove rather than another big lift.",
+  "tracks": [
+    {
+      "id": "7cEJwHLWb9knUzMliivw6s",
+      "bpm": 119.983,
+      "name": "The Worry - Henrik Schwarz Remix",
+      "artist": "Seekae, Henrik Schwarz",
+      "held": true,
+      "why": "Seekae's grainy vocal sits against a tight, repeating pulse"
+    },
+    {
+      "id": "4pOGHiVeBuMP0v3Uc4qsiJ",
+      "bpm": 118.997,
+      "name": "Parlay",
+      "artist": "Galcher Lustwerk",
+      "held": false,
+      "why": "a low-slung bass loop makes room for Galcher's almost-spoken delivery"
+    },
+    {
+      "id": "5QJ7iRiie9SP5kck7pSrXW",
+      "bpm": 120.0,
+      "name": "Weißstorch",
+      "artist": "Dominik Eulberg",
+      "held": true,
+      "why": "a repeating synth figure changes colour over an unhurried kick"
+    },
+    {
+      "id": "7oGpDFkWJdq0l4rRG6fGiO",
+      "bpm": 120.019,
+      "name": "Strange - Acid Pauli & Nu Remix",
+      "artist": "Adana Twins, Acid Pauli, Nu",
+      "held": true,
+      "why": "a haunted vocal refrain hangs over a spare, shuffling groove"
+    },
+    {
+      "id": "2xQjpWINHqfUkSQ0Ybi7p8",
+      "bpm": 120.017,
+      "name": "Confused",
+      "artist": "Monkey Safari, Super Flu",
+      "held": true,
+      "why": "the looping bassline doubles as the hook"
+    },
+    {
+      "id": "3GpHjXjwvoohxCit270wwR",
+      "bpm": 120.992,
+      "name": "Aya - THEMBA's Herd Remix",
+      "artist": "Infinity Ink, Luca Cazal, Ali Love, THEMBA",
+      "held": false,
+      "why": "interlocking hand percussion carries the groove around the vocal refrain"
+    },
+    {
+      "id": "7nvpzty5PCYvDrsN8g88os",
+      "bpm": 122.0,
+      "name": "Stranger In A Strange World",
+      "artist": "Guy J",
+      "held": true,
+      "why": "a rolling low end gives the synth layers time to gather"
+    },
+    {
+      "id": "0ahFA0CiTry3G8WhU85z58",
+      "bpm": 123.016,
+      "name": "My Only Crime - Radio Edit",
+      "artist": "Bedouin, Nandu, Ali Love, Karl Williams",
+      "held": true,
+      "why": "a plaintive male refrain rides a syncopated house pulse"
+    },
+    {
+      "id": "1epASettwF07Y2g9YDiLlu",
+      "bpm": 123.023,
+      "name": "Karuru Falls",
+      "artist": "Braxton",
+      "held": false,
+      "why": "a cascading synth figure gathers force over the bass rather than waiting for a drop"
+    },
+    {
+      "id": "6cJ28NBdNSFrwAvp1sBL6F",
+      "bpm": 123.918,
+      "name": "Distant Love",
+      "artist": "Kollektiv Turmstrasse",
+      "held": false,
+      "why": "broken drums pull a wistful melodic loop across the beat"
+    },
+    {
+      "id": "1TQrMNDH29GjOnQa528bm6",
+      "bpm": 124.01,
+      "name": "Mandjou",
+      "artist": "Bedouin, MoBlack, Salif Keita, Feki Station",
+      "held": false,
+      "why": "the sorrow record: valence 0.04, a griot voice over a Bedouin frame, and it sets up the calm close instead of a second Blomqvist"
+    },
+    {
+      "id": "4IwrYj9eqq6IFjmXqttipX",
+      "bpm": 125.996,
+      "name": "Connection",
+      "artist": "Aera, Ivory (IT)",
+      "held": false,
+      "why": "Ivory's firm low-end loop anchors Aera's hazy synth layers"
+    }
+  ],
+  "notes": "12 tracks, 60 min, 6 holds + 6 new (5 of them outside the old 93-name roster). Swapped the designer's Jan Blomqvist 'More' for Mandjou: Blomqvist is on Deep's 'kept out on purpose' list (he is Gilt's signature artist and Gilt now opens with his Ben Boehmer remix), so he would have crossed the two lanes' identities. Kept as reported-not-blocked: Karuru Falls under the reach floor at 76k, three unmeasured loudness values, the deliberate 1.0 BPM dip into Parlay at #2, and the -0.20 step into Mandjou."
+}

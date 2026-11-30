@@ -1,0 +1,11 @@
+{
+  "lane": "Haze",
+  "playlist_id": "5Da14GhMSe8MEtyzEUM9ul",
+  "rationale": "Three tracks rising 115.5 to 119.2, each carrying a voice so the block avoids the hookless dub that lost him (Loidis x2, Khotin Loss Day). D. Tiffany opens with a woozy vocal house hook; Baril Vocales keeps the vocal-fragment texture, and Baril is already in the lane so the artist is proven; Cid Rim x Petite Noir ends with a sung hook and lands 0.8 under the 120 handoff. Steps are 1.5 and 2.2, both inside 2.5. I left out the strip-club-adjacent vocal styles he rejected (CINTHIE, Luuk Van Dijk) and every Loidis/Khotin-style instrumental dub. Jeigo By My Side (120) was not used because the step from 117 would be 3.",
+  "tracks": [
+    {"id": "27tjcZ22rdeqmrYwets9vU", "bpm": 115.5, "name": "Get Back To You Soon", "artist": "D. Tiffany", "why": "vocal-led woozy house that settles in 2.5 above the 113 handoff"},
+    {"id": "0HEsOTp9hayqqu6gTYPuch", "bpm": 117.0, "name": "Vocales", "artist": "Baril", "why": "vocal-fragment hook over fog, from an artist already in the lane"},
+    {"id": "5YQUg6ziiXUFstP8jjOUZz", "bpm": 119.2, "name": "Swnerve", "artist": "Cid Rim, Petite Noir", "why": "sung hook, lifts into the 120 handoff"}
+  ],
+  "notes": "Not auditioned; picks rest on artist and title evidence only. First track sits exactly 2.5 from 113. Swap-in if D. Tiffany fails: Purelink Personal Velocity 114.1 (id 6QCG5L1q5UO4YYcs4o8J9Q). Baril count: 1 here (plus One More Rush if kept in lane = 2)."
+}

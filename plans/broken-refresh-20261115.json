@@ -1,0 +1,104 @@
+{
+ "lane": "Broken",
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "rationale": "Full refresh, twelve tracks, 128.0 to 142.0 BPM, nothing held and nothing carried from the lane's current contents. Built tail-first: the close was chosen before the body — DJ Stingray's Cryptic, Scanone's Vertabre and the Dexorcist's The Stalker for the last three positions, because those are the strongest machine records the pool has above 138 and because a lane that ends on a groove it trusts is worth more than one that ends at 150 on leftovers. The ceiling is held at 142 rather than the declared 150 on evidence, not taste: the only legal records between 142.5 and 144.9 are techno, trance or ambient (Ben Klock, JakoJako, Basic Channel's ten-minute Phylyps Trak, Hania Rani), the one in-register bridge there (Konduku's remix of Yuto Takei at 143.0) cannot follow a 0.55-energy record without breaking the 0.30 climb limit, and above 145 the reach-qualified material is hard techno and UK bass (Anetha, UFO95, Tim Reaper and Special Request) — the register that got this lane rejected last cycle. Everything inside the band is Detroit lineage or machine funk: E.R.P., DJ Stingray 313, Morphology, Sansibar, Jensen Interceptor, Client_03, Dexorcist, Scanone, Helena Hauff and Fasme carry the French electro line without Carretta's more crowd-facing singles. Valence is 0.24 across the set with every record at or under 0.50, and the shape opens warm, cools through the middle and closes unresolved.",
+ "tracks": [
+  {
+   "id": "6wZN2v80jyhx8KNIh1iITa",
+   "bpm": 128.0,
+   "pop": 123136,
+   "name": "Unleaded 98",
+   "artist": "Mikron, Jensen Interceptor",
+   "why": "thesis: Dutch machine funk, 123,136, valence .12, energy .83 — the lane's argument stated in its first bar, no topline"
+  },
+  {
+   "id": "49H5ykS1l9mrVL48t0POiE",
+   "bpm": 128.0,
+   "pop": 160440,
+   "name": "Demain",
+   "artist": "Fasme",
+   "why": "Fasme, 160,440, 5:52, valence .22 — cold melodic electro from the French axis, the one lift the opening is allowed"
+  },
+  {
+   "id": "0wZ7yAcRnaY9Lz0YJiSizK",
+   "bpm": 130.1,
+   "pop": 110498,
+   "name": "The Smell Of Suds And Steel",
+   "artist": "Helena Hauff",
+   "why": "Hauff, 110,498, valence .04, 8:11 — acid-electro with nothing bright in it, and the tempo the band needs between 128 and 132"
+  },
+  {
+   "id": "5g0O4ifGz2TjwJdc6toc2p",
+   "bpm": 132.0,
+   "pop": null,
+   "name": "Frozen State",
+   "artist": "Morphology",
+   "why": "Morphology, minor, valence .12, 6:11 — Detroit-school machine music, one figure repeated until it stops being a figure"
+  },
+  {
+   "id": "0uHZKtWIXR3ZBGMTns67ps",
+   "bpm": 133.0,
+   "pop": null,
+   "name": "Telenovela",
+   "artist": "E.R.P.",
+   "why": "E.R.P. (Gerard Hanson), valence .30, 5:58 — the Detroit lineage this lane is named for, played straight and unadorned"
+  },
+  {
+   "id": "0CjSFV7RLamxHhYgdZfHzJ",
+   "bpm": 134.0,
+   "pop": null,
+   "name": "Housche - Sansibar Tekkimix",
+   "artist": "Sansibar, emkay",
+   "why": "Sansibar's own Tekkimix, minor, valence .15, 6:58 — Finnish electro with the swing taken out"
+  },
+  {
+   "id": "1BXjDljc0orjQtbfMU3a28",
+   "bpm": 136.0,
+   "pop": null,
+   "name": "Not Human - Client_03 Remix",
+   "artist": "Client_03, CYRK",
+   "why": "Client_03 remixing CYRK, valence .16, energy .92 — UK machine funk, the first hard edge the body is allowed"
+  },
+  {
+   "id": "2CadG8QG89YONIaUe73qIT",
+   "bpm": 137.0,
+   "pop": null,
+   "name": "Currents - Sansibar Remix",
+   "artist": "Sansibar, IDA",
+   "why": "Sansibar remixing IDA, minor, 6:54 — stops the body stiffening and hands the arc its last spacious minute"
+  },
+  {
+   "id": "3yKAffyBHr4EHYmS7akYKh",
+   "bpm": 138.0,
+   "pop": null,
+   "name": "From the Future - Dexorcist Remix",
+   "artist": "Robodroid, Dexorcist",
+   "why": "Dexorcist remixing Robodroid, valence .09, energy .89 — UK electro at its coldest, where the set stops being patient"
+  },
+  {
+   "id": "3ivYsyzVjfR9llXYa5tUkC",
+   "bpm": 140.0,
+   "pop": null,
+   "name": "Cryptic",
+   "artist": "DJ Stingray 313",
+   "why": "DJ Stingray 313, valence .22, 4:43 — Detroit's hardest edge, dry and unbothered, and the start of the close"
+  },
+  {
+   "id": "2buVMjwUc0Dl349eIEmW7l",
+   "bpm": 140.0,
+   "pop": null,
+   "name": "Vertabre - Original Mix",
+   "artist": "Scanone",
+   "why": "Scanone, valence .29, energy .91, 4:26 — the peak, and it is a groove rather than a drop"
+  },
+  {
+   "id": "3oLh52ZerOlct7iNyEisCr",
+   "bpm": 142.0,
+   "pop": null,
+   "name": "The Stalker",
+   "artist": "Controlled Weirdness vs Dexorcist",
+   "why": "close: valence .38, energy .55, 6:51 — lands the set low and leaves it unresolved instead of shouting"
+  }
+ ],
+ "notes": "Runtime 74.9 of the lane's 75-minute cap; artist caps counted on the referee's lead-artist token — sansibar twice (Housche, Currents), everything else once, twelve distinct leads. Ceiling is 142.0, not 150: above 142 the only legal records are techno, trance or ambient, and the sole in-register bridge at 143.0 (Konduku) is a +0.34 energy climb off the 142.0 slot, over the 0.30 limit — so the top of the declared band is declined rather than marched to. REACH, STATED PLAINLY: three picks clear the lane's 110,000 floor on the cached figure (Unleaded 98 123,136 · Demain 160,440 · The Smell Of Suds And Steel 110,498). The other nine are unscored in features_cache, which is the only reason the referee passes them, and I looked all nine up against Deezer myself: two came back at 11,609 and 22,191, the other seven returned no rank at all — so I am not claiming any of them clears the floor. The floor is not satisfiable in this register: in the entire legal pool at 128-150 BPM only eleven records score at or above 110,000 with valence at or under 0.50, and just four of those are this lane's music (Objekt's Ganzfeld, Aloka's View Source and Inta, Drexciya's Digital Tsunami) — all four sit at 145-150, unreachable from 142 because the only bridge at 143.0 fails the energy limit. Of 170 previously-unscored candidates I measured, six cleared 110,000. Holding the floor as a hard gate means filling this lane with UK bass and breaks again; the honest fix is a lower min_pop for Broken, whose canon measures 11k-100k."
+}

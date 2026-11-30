@@ -1,0 +1,24 @@
+{
+  "_lane": "Classical",
+  "_created": "2026-11-11",
+  "_brief": "Quiet luxury in classical: restraint, sorrow as seasoning, hypnosis over hooks. Curated by work and recording, not harvested. Churn exception: half the programme survives a cycle.",
+  "_rule": "no tempo band, no reach floor, no artist cap — those are electronic-lane gates and mean nothing for a 1955 Gould take",
+  "_arc": "opens with a bell, narrows to solo piano, descends into grief, agitates, consoles, releases, closes on grand sorrow",
+  "tracks": [
+    {"name": "Cantus in memoriam Benjamin Britten", "artist": "Arvo Pärt", "performer": "Gidon Kremer, Staatsorchester Stuttgart", "id": "00tv89P61hSbzt5MpL4pBG", "min": "5:00", "why": "the opener: one bell, then a descending scale that never rushes. Expensive silence."},
+    {"name": "Gymnopédie No. 1", "artist": "Erik Satie", "performer": "Philippe Entremont", "id": "5OPT7l9b5SMwfTQgLPoNl7", "min": "3:25", "why": "the definition of quiet luxury — nothing to prove, nothing to sell."},
+    {"name": "Suite bergamasque: Clair de lune", "artist": "Claude Debussy", "performer": "Evgeny Kissin", "id": "129Hl9oHmCBAq1OYx4I642", "min": "6:08", "why": "light without brightness. Kissin keeps it slow enough to be sad."},
+    {"name": "Pavane pour une infante défunte", "artist": "Maurice Ravel", "performer": "Berliner Philharmoniker", "id": "1Iu2YNd9cPyEFhMVMUUEXz", "min": "7:13", "why": "a funeral dance for a child who never existed — sorrow as seasoning, exactly."},
+    {"name": "Goldberg Variations, BWV 988: Aria", "artist": "J.S. Bach", "performer": "Glenn Gould (1981)", "id": "5bu9A6uphPWg39RC3ZKeku", "min": "3:04", "why": "patience as a discipline. Gould's second take is the ego-killer, not the showpiece."},
+    {"name": "Spiegel im Spiegel", "artist": "Arvo Pärt", "performer": "Vladimir Spivakov, Sergei Bezrodny", "id": "4wudbbceOZKjRlhTtbHvAs", "min": "10:36", "why": "a mirror, a scale, no destination. Ten minutes that make time expensive."},
+    {"name": "Symphony No. 3, Op. 36: II. Lento e Largo", "artist": "Henryk Górecki", "performer": "Dawn Upshaw, London Sinfonietta", "id": "4iCn374fZg5UbGD1xFNo1m", "min": "9:27", "why": "the grief peak of the programme. A mother's lament written on a Gestapo cell wall."},
+    {"name": "String Quartet No. 8, Op. 110: II. Allegro molto", "artist": "Dmitri Shostakovich", "performer": "Emerson String Quartet", "id": "4cf3rMJRAhxKln3qN5Gb8E", "min": "2:37", "why": "the only violence in the set — two minutes of a man signing his own name in iron."},
+    {"name": "Mourned by the Wind: I. Molto largo", "artist": "Giya Kancheli", "performer": "Yuri Bashmet", "id": "32f9mdbJywgpx1jv12DBVT", "min": "11:04", "why": "despair with no self-pity. The viola carries it; nothing else moves."},
+    {"name": "The Fruit of Silence", "artist": "Pēteris Vasks", "performer": "Latvian Radio Choir", "id": "6a0XmguKnXraKpMw0GEjl4", "min": "7:27", "why": "consolation, arriving late and quietly. The turn of the programme."},
+    {"name": "All-Night Vigil, Op. 37: V. Nunc dimittis", "artist": "Sergei Rachmaninoff", "performer": "All-Night Vigil recording", "id": "3ODp8MblRxG9Q8hVjfhJ4Z", "min": "3:40", "why": "the lowest bass line in the repertoire — release, permission to stop."},
+    {"name": "Symphony No. 5: IV. Adagietto", "artist": "Gustav Mahler", "performer": "Daniel Barenboim, Chicago Symphony", "id": "0cqcRqZgkNHanWQ8slYA0v", "min": "9:43", "why": "the closer: grand sorrow, unapologetically beautiful, then gone."}
+  ],
+  "_total_minutes": 79,
+  "_survives_cycle": ["Cantus in memoriam Benjamin Britten", "Spiegel im Spiegel", "Symphony No. 3, Op. 36: II. Lento e Largo", "Goldberg Variations, BWV 988: Aria", "Mourned by the Wind: I. Molto largo", "Symphony No. 5: IV. Adagietto"],
+  "_next_cycle_adds": "one Baroque (Bach cello suite or Couperin), one Spanish (Granados, Mompou), one American minimal (Adams, Feldman's late piano), one Russian sacred (Chesnokov), and a second recording of something already here, so he learns to hear the difference a performer makes"
+}

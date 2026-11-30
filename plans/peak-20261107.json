@@ -1,0 +1,92 @@
+{
+ "lane": "Peak",
+ "playlist_id": "14BX2DRNEXBYFt5GYKKrBW",
+ "rationale": "Full refresh, zero carry-over: all 12 tracks are never-served pool picks, each with pop >= 316k, ordered 120 to 128 BPM with steps <= 2. Evidence used: his recent plays skew melodic (ARTBAT/WhoMadeWho, Tinlicker, Marsh/Volen Sentir, Ben Böhmer), so the lane leans on WhoMadeWho, Stephan Bodzin/Massano, XIRA/Innellea and Adriatique-adjacent melodic house, then Brejcha/SLVR/GENESI for the peak. No rejected tracks or artists used; no artist exceeds two leads. Nothing held, as this is a refresh.",
+ "tracks": [
+  {
+   "id": "0rfLJGjPdvqHXgvDCTdGc6",
+   "bpm": 120.0,
+   "name": "UUUU - &ME Remix",
+   "artist": "WhoMadeWho, &ME, Rampa",
+   "why": "pop 397k; &ME-remixed melodic groove, WhoMadeWho proven via Closer"
+  },
+  {
+   "id": "4HubaPJdFWVTWzgHCeeW2f",
+   "bpm": 122.0,
+   "name": "Sorry I Am Late - Summer 2016 Version",
+   "artist": "Kollektiv Turmstrasse",
+   "why": "pop 599k; warm lift-off"
+  },
+  {
+   "id": "3q8D7O6GOuiNMBX8SJSt8K",
+   "bpm": 123.0,
+   "name": "Magic",
+   "artist": "XIRA, Innellea, Afnan Prince, Astrø",
+   "why": "pop 723k; wide lead; Innellea already in lane lineage, XIRA kin to Marsh/Volen Sentir plays"
+  },
+  {
+   "id": "5PmtkO6wsY7Xj2cMm8c9dY",
+   "bpm": 124.0,
+   "name": "Mystery (Tale Of Us & Mathame Remix)",
+   "artist": "Tale Of Us, Adriatique, Mathame",
+   "why": "pop 266k; dark, driving melodic-techno peak remix"
+  },
+  {
+   "id": "2VI5o8Jvk37pQ7qvJMnU5i",
+   "bpm": 124.0,
+   "name": "Healing",
+   "artist": "Massano, Stephan Bodzin, Jem Cooke",
+   "why": "pop 316k; Massano/Bodzin pairing, vocal peak"
+  },
+  {
+   "id": "1NW7RoUrFx7H9H5k258BVM",
+   "bpm": 124.0,
+   "name": "Mind Off",
+   "artist": "WhoMadeWho, Carlita, Orsay",
+   "why": "pop 460k; second WhoMadeWho"
+  },
+  {
+   "id": "3yx9FvpJyHrHd5CwONQUIM",
+   "bpm": 124.0,
+   "name": "Shadows",
+   "artist": "Tiësto, Undercatt",
+   "why": "pop 408k; big-room melodic crossover"
+  },
+  {
+   "id": "6fZmkmoUDRU5rDBbvNyLna",
+   "bpm": 125.0,
+   "name": "Collider",
+   "artist": "Stephan Bodzin",
+   "why": "pop 322k; long-drop lead synth"
+  },
+  {
+   "id": "6MoTeX5dtuPZ3hwaecuBkz",
+   "bpm": 125.0,
+   "name": "Purple Noise",
+   "artist": "Boris Brejcha",
+   "why": "pop 610k; high-tech peak energy"
+  },
+  {
+   "id": "1Pf8x4VO66NuliT2EFwhep",
+   "bpm": 126.0,
+   "name": "Life",
+   "artist": "SLVR, Kevin de Vries, Stella von Lingen",
+   "why": "pop 351k; driving, melodic vocal"
+  },
+  {
+   "id": "5hYSsLVQ6Isk6YZrnsBj4E",
+   "bpm": 128.0,
+   "name": "La La Land",
+   "artist": "Green Velvet, MEDUZA, GENESI, ESSENTIA",
+   "why": "pop 601k; peak-hour hit"
+  },
+  {
+   "id": "2vXLAk4PXwX6MFdyaiZ3Xg",
+   "bpm": 128.0,
+   "name": "Closer (Adriatique x GENESI)",
+   "artist": "GENESI, Emmit Fenn, Adriatique",
+   "why": "pop 548k; melodic closer at the top"
+  }
+ ],
+ "notes": "12 tracks held to quality: pool has little scored material at 126-127 and 129+, so the top end jumps 126 to 128 and stops at 128."
+}

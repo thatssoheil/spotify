@@ -1,0 +1,98 @@
+{
+  "lane": "Trip",
+  "mode": "refresh",
+  "identity": "Colombian, Spanish-language, quiet luxury",
+  "tracks": [
+    {
+      "position": 0,
+      "id": "5B2c3ZFcFSdWoodPxueNPI",
+      "name": "Déjala Llorar",
+      "artist": "Etelvina Maldonado",
+      "why": "Opens on the floor: one cracked bullerengue voice, a tambor and palms in an open yard, mourning before anything moves."
+    },
+    {
+      "position": 1,
+      "id": "5STDVTFO7ziu4LDaaRCx2n",
+      "name": "El Pescador",
+      "artist": "Totó La Momposina",
+      "why": "The cumbia starts walking — tambores and Totó's low, unhurried voice about the fisherman, all air and patience."
+    },
+    {
+      "position": 2,
+      "id": "0WkSkuHCOF5sIRfhmYGs0J",
+      "name": "Anhelos",
+      "artist": "Alfredo Gutierrez",
+      "why": "Accordion that sighs rather than sings, a lament of longing kept dry and close to the mouth."
+    },
+    {
+      "position": 3,
+      "id": "2TxnEs340MH5MVyOSMl0Tf",
+      "name": "Yoro",
+      "artist": "Wganda Kenya",
+      "why": "A circular riff that keeps returning instead of resolving; the hypnotic hinge of the middle."
+    },
+    {
+      "position": 4,
+      "id": "6OIvXRQYGEhmvLjcYNcV4n",
+      "name": "Sin Medir Distancias",
+      "artist": "Diomedes Diaz",
+      "why": "Diomedes at his most direct — a vallenato about loving across distance, sung plainly, with the caja walking under it."
+    },
+    {
+      "position": 5,
+      "id": "4wA0D7Fl3DZPW7nb49HlRb",
+      "name": "Cumbia Africana",
+      "artist": "Son Palenque",
+      "why": "Drums and call-and-response from Palenque; the groove deepens without getting louder."
+    },
+    {
+      "position": 6,
+      "id": "1HP551QE86o7zA5T7Bp0Pb",
+      "name": "Quiero Que Me Salves",
+      "artist": "Lido Pimienta",
+      "why": "Lido's raw plea over Sexteto Tabala's palenque son — the same drums carried forward, tension gathering before the band."
+    },
+    {
+      "position": 7,
+      "id": "1Fp4njyRHJYyMTKP899c0q",
+      "name": "El Preso",
+      "artist": "Fruko Y Sus Tesos",
+      "why": "The one lift: the full Fuentes horn section arrives under a prisoner's lament, confident and grieving at once."
+    },
+    {
+      "position": 8,
+      "id": "0RGST5XWJhxHAsUnbbsq3p",
+      "name": "La Copa Rota",
+      "artist": "Alci Acosta",
+      "why": "After the band, the drinker's bolero — a low baritone and a broken glass, the set stepping back down."
+    },
+    {
+      "position": 9,
+      "id": "4E8SUnxv1UUB44iQzC7Ae0",
+      "name": "Odiame Alma Mía",
+      "artist": "Los Visconti",
+      "why": "Two voices and two guitars in a small room, asking to be hated rather than forgotten; the room shrinks."
+    },
+    {
+      "position": 10,
+      "id": "1t4gqrKnZ8TYjUAuyskN4Q",
+      "name": "Cuando Canto Grito",
+      "artist": "Cerrero",
+      "why": "Lucía Pulido's voice carried almost alone, a poem about women who scream when they sing — the last words of the set."
+    },
+    {
+      "position": 11,
+      "id": "4LIdFQO5kSKc8eD8MCLsH6",
+      "name": "Cumbietiope",
+      "artist": "Frente Cumbiero",
+      "why": "The close: Mad Professor dissolves the cumbia into bass and echo tails until the room is quieter than it was."
+    }
+  ],
+  "sleeve_note": "a cracked voice in a yard at dusk, then the cumbia walking slowly down to the water and a horn section that arrives like a man with nothing left to prove. it ends with glasses set down, guitars in a small room, a lone voice, and a bassline drifting out to sea.",
+  "arc": {
+    "open": "Etelvina Maldonado's bare bullerengue — voice, tambor, palms — then Totó sets the cumbia walking.",
+    "lift": "El Preso: the only time the full band arrives, brass under a prisoner's lament, after Palenque drums have gathered the tension.",
+    "close": "Designed first: bolero, then two guitars, then Lucía Pulido's near-solo voice, then a Mad Professor dub that dissolves into echo and leaves the room quieter."
+  },
+  "notes": "Closer chosen first: Cumbietiope (dub) as the landing, Cuando Canto Grito (single voice) in front of it, so the voice still has the last word before the room empties. Rejected on geography: every El Búho- and Quantic-led track (British producers; also the El Búho remix rule) and Sidestepper (British-led project). Rejected on register: Grupo Niche (glossy salsa romántica; El Preso holds the single salsa/lift slot), La Sonora Dinamita (party cumbia on a famous cover), Binomio de Oro (90s romantic gloss), Bomba Estéreo/Manu Chao and Juan Pablo Vega (pop toplines), Aterciopelados (rock bolero, brighter edge), Meridian Brothers (ironic, novelty risk), Ela Minus (cold synth would break an acoustic body at the descent), Los Hispanos (bright dance tropical), Lucho Bermúdez/Pacho Galán/Michi Sarmiento (big-band brass would be a second lift), Helenita Vargas (mariachi idiom reads Mexican). Rejected on balance: Petrona Martínez (second bullerengue beside the opener), Alejo Durán/Hermanos Zuleta/Jorge Oñate/Escalona (vallenato already carried by Gutiérrez and Diomedes), Tierra Mojá dub (shares Cerrero with slot 11), Ondatrópica (Quantic co-led, long), Peregoyo (near miss). Assumptions: roots/contemporary taken from the table's own labels (Totó 1993 counts contemporary; Etelvina 2006 and Alci 2004 are songbook recordings on later releases, counted roots) — 8:4. Lead artist = first credit; featured Mad Professor (UK) and Sexteto Tabala sit behind Colombian leads. Only one La Copa Rota and one Ódiame are offered, so no re-recording choice arose. Yoro and Cumbietiope are treated as the two near-instrumental pieces; sound descriptions come from repertoire knowledge, not audition. Runtime 52.1 min."
+}

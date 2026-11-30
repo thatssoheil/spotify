@@ -1,0 +1,138 @@
+{
+ "lane": "Classical",
+ "mode": "refresh",
+ "playlist_id": "0xt6DztfBP9lqyOOGgR4IB",
+ "cycle": "2026-11-15",
+ "total_minutes": 85.4,
+ "tracks": [
+  {
+   "position": 0,
+   "id": "5bu9A6uphPWg39RC3ZKeku",
+   "work": "Goldberg Variations, BWV 988: Aria",
+   "composer": "J.S. Bach",
+   "performer": "Glenn Gould (1981)",
+   "minutes": "3:04",
+   "status": "survive",
+   "why": "Position 0 is the thesis and the Aria is the lane in one page: a plain theme stated slowly by one piano. Gould's 1981 reading is the inward one, it drew 3 plays from mid-lane, and no rival Aria is in any verified table, so it stays as it is."
+  },
+  {
+   "position": 1,
+   "id": "5OPT7l9b5SMwfTQgLPoNl7",
+   "work": "Gymnopédie No. 1",
+   "composer": "Erik Satie",
+   "performer": "Philippe Entremont",
+   "minutes": "3:25",
+   "status": "survive",
+   "why": "7 plays, three more than slot 1 gives by default, so it is a real replay; Entremont keeps the pulse plain, and today's table holds no rival Gymnopédie."
+  },
+  {
+   "position": 2,
+   "id": "6a48CvQ2ZktRhAmLUdJW70",
+   "work": "Cantus in memoriam Benjamin Britten",
+   "composer": "Arvo Pärt",
+   "performer": "Paavo Järvi, Estonian National Symphony Orchestra",
+   "minutes": "6:48",
+   "status": "survive",
+   "why": "His top work (9 plays) stays in the heard-every-run head. Järvi's reading replaced the 5:00 Stuttgart one only last cycle, and going back would undo that, so it is kept. It goes no later than slot 2 because its canons pile up to a full-orchestra climax that cuts off, and the final four must hold nothing to brace for."
+  },
+  {
+   "position": 3,
+   "id": "4z2ZCDtZlUI3Ypn09yutOJ",
+   "work": "Les Barricades mystérieuses (Sixième Ordre)",
+   "composer": "François Couperin",
+   "performer": "Jean Rondeau, Thomas Dunford",
+   "minutes": "3:19",
+   "status": "new",
+   "why": "The Baroque miniature the lane file asked for in the middle. Harpsichord and lute blur Couperin's murmuring rondeau into something private, so after the bell and silence that end Cantus the room comes down to two plucked instruments. At 3:19 it is unhurried, not the bright 2:06 kind of reading."
+  },
+  {
+   "position": 4,
+   "id": "1Z1DK8nlqNmV9RywT9QRCB",
+   "work": "Symphony No. 5: IV. Adagietto. Sehr langsam",
+   "composer": "Gustav Mahler",
+   "performer": "Claudio Abbado, Berliner Philharmoniker",
+   "minutes": "9:00",
+   "status": "new",
+   "why": "Mahler returns from the tail of the first lane, as the lane file directed (one play, reached at the very end). This is the first of two hearings: Abbado's 9:00 takes the Adagietto as the love song for strings and harp that Mahler wrote to Alma, moving and unhurried but never stopping."
+  },
+  {
+   "position": 5,
+   "id": "06O078Zw6xX8iMh4lpWn01",
+   "work": "Dido and Aeneas, Z. 626, Act III: When I Am Laid in Earth (Dido's Lament)",
+   "composer": "Henry Purcell",
+   "performer": "Camille Thomas, Brussels Philharmonic, Mathieu Herzog",
+   "minutes": "3:48",
+   "status": "new",
+   "why": "The lament's falling ground bass is sorrow as seasoning in under four minutes. Camille Thomas plays the aria on the cello, so the mourning voice is there with no soprano delivery to resist, and the voice count stays at two."
+  },
+  {
+   "position": 6,
+   "id": "46tPGzCXCI2oKsemztDA9u",
+   "work": "Parce mihi, Domine",
+   "composer": "Cristóbal de Morales",
+   "performer": "The Hilliard Ensemble, Jan Garbarek",
+   "minutes": "6:42",
+   "status": "new",
+   "why": "European sacred polyphony from Officium, the original ECM release and not a compilation copy. Four low male voices sing Morales' Office of the Dead plainly while Garbarek's saxophone drifts above without taking over. It is one of the lane's two voiced tracks."
+  },
+  {
+   "position": 7,
+   "id": "1FDMJ0sheMse5ELss1p7s0",
+   "work": "Symphony No. 5: IV. Adagietto. Sehr langsam",
+   "composer": "Gustav Mahler",
+   "performer": "Pierre Boulez, Wiener Philharmoniker",
+   "minutes": "10:59",
+   "status": "new",
+   "why": "The second recording of the cycle: the same Adagietto that slot 4 played, now nearly two minutes slower (10:59 against 9:00). No piece shows more clearly what a performer changes, because its recorded tempos range so widely that the tempo decides whether it is a love song or an elegy. Separated by three short rooms, the second hearing is a return rather than a repeat, and Boulez's slower Vienna reading turns Abbado's song into the elegy that leads into the last third."
+  },
+  {
+   "position": 8,
+   "id": "4iCn374fZg5UbGD1xFNo1m",
+   "work": "Symphony No. 3, Op. 36: II. Lento e Largo",
+   "composer": "Henryk Górecki",
+   "performer": "Dawn Upshaw, David Zinman, London Sinfonietta",
+   "minutes": "9:27",
+   "status": "survive",
+   "why": "It opens the last third because it is a certain work: 4 plays from slot 6, well past the default openers. Upshaw sings the prisoner's prayer plainly over a tranquillissimo bed, and no rival reading is in the table, so it is unchanged."
+  },
+  {
+   "position": 9,
+   "id": "1Iu2YNd9cPyEFhMVMUUEXz",
+   "work": "Pavane pour une infante défunte",
+   "composer": "Maurice Ravel",
+   "performer": "Herbert von Karajan, Berliner Philharmoniker",
+   "minutes": "7:13",
+   "status": "survive",
+   "why": "5 plays from slot 3, the strongest result past the openers, so it moves into slots 8–10, where the most certain works belong. It is a slow processional with no climax, so after Górecki's prayer the voice leaves and only Karajan's horn and strings remain. The table holds no rival Pavane."
+  },
+  {
+   "position": 10,
+   "id": "5MDBJdIArlsT5dknF14VYq",
+   "work": "Spiegel im Spiegel",
+   "composer": "Arvo Pärt",
+   "performer": "Tasmin Little, Martin Roscoe",
+   "minutes": "8:14",
+   "status": "re_recording",
+   "why": "A survivor that is re-recorded, because recordings rotate and works stay. Little and Roscoe use the same violin and piano scoring as Spivakov, so the performer is the only thing that changes. At 8:14 against 10:36 the mirror moves at a walking pace, and the deepest stillness is left to the landing. This id is from the Pärt: Fratres album, not the sleep-compilation copy."
+  },
+  {
+   "position": 11,
+   "id": "2wBh7YJa3BmeAGe4Vokzkw",
+   "work": "Lonely Angel",
+   "composer": "Pēteris Vasks",
+   "performer": "Margaret Batjer, Los Angeles Chamber Orchestra, Jeffrey Kahane",
+   "minutes": "13:23",
+   "status": "new",
+   "why": "The landing is the long violin meditation the lane file reserved. Spiegel's violin carries straight over, but the piano and its pulse are gone, leaving a solo line above a held string halo. Its one swell is a slow string crescendo, not an attack, and the piece ends with the violin climbing into silence, so the lane ends in stillness and not in a crescendo. The Tavener's departure frees the long-meditation slot."
+  }
+ ],
+ "survive_next_cycle": [
+  "Gymnopédie No. 1",
+  "Cantus in memoriam Benjamin Britten",
+  "Pavane pour une infante défunte",
+  "Symphony No. 3, Op. 36: II. Lento e Largo",
+  "Symphony No. 5: IV. Adagietto. Sehr langsam",
+  "Lonely Angel"
+ ],
+ "notes": "CLOSE FIRST. The last two are Pärt's Spiegel im Spiegel (Little/Roscoe), then Vasks' Lonely Angel (Batjer, LACO). Spiegel brings the pulse down to one pattern of piano triads that never changes. The Angel then takes the piano and the meter away and keeps only the violin, which climbs over held strings until there is nothing left, so after an hour of work the lane ends in near-silence. The last third is four works that each carry less than the one before: Górecki (voice and orchestra, a prayer), the Pavane (orchestra only, a slow processional), Spiegel (two instruments), then the Angel (one line over a held chord). Slots 8–10 are all survivors with replay evidence (4, 5 and 3 plays), so the most certain works are reached before the landing. Nothing in the final four builds to anything to brace for. Cantus, the only survivor with a real climax, stays at slot 2. SHAPE. The head (0–2) is the thesis (the Goldberg Aria), then the Gymnopédie (7 plays) and Cantus (9 plays, his top work). These slots are heard on every run, so they hold chosen works. The middle (3–7) alternates short rooms with the two Adagiettos: Couperin (harpsichord and lute), Mahler/Abbado 9:00, Purcell's lament on the cello, Morales and the Hilliard Ensemble, then Mahler/Boulez 10:59. THE PAIRING. The second recording has to be a new work. Of the survivors, only the two Pärt works have rival readings in the table, and hearing either one twice would make three Pärt tracks against the cap of two. The Adagietto is the right work to hear twice because it is the clearest case of a performer deciding what a piece means. The set therefore holds 11 distinct works in 12 slots: 6 survivors (5 the same recording, Spiegel re-recorded), 5 new works and 1 second recording. COUNTS. 85:22 in total. There are two voiced tracks (Upshaw, and the Hilliard Ensemble, which the referee's keyword check does not detect but which is counted here), and no composer has more than two tracks (Pärt 2, Mahler 2). LEFT OUT. A second Palais de Mari reading (Liebner, Takahashi) cannot be used, because Palais rotates out this cycle and a rotating work may not return in it. Both readings are held for its return. Pärt's Nunc dimittis, Fratres and Silouan's Song are all blocked by the Pärt cap. Kancheli's Lament runs 41:58, almost half the budget, and the Batiashvili track is a medley built on his themes, not the work itself, so the Kancheli direction stays open. Barber's Adagio is American against a European charter, is the most overexposed work in the table, and has a fortissimo climax to brace for. Scherchen's Mahler 10 Adagio (23:15) would bring that work's dissonant cluster climax into the set. The sung Didos (Christie, Emelyanychev) are operatic soprano and mezzo deliveries, which the taste brief rejects. Vasks' Cantabile would crowd the Angel. Volodos' other Música callada numbers, the other Silvestrov Bagatellen and the other Bach Sarabandes come from the same cycles as the works rotating out, so using them would be a rotation in name only. OUT THIS CYCLE: Silvestrov's Bagatelle I, Chesnokov, the Bach Sarabande (Lechner), Mompou's Música callada IV, Tavener and Feldman. NEXT. Spiegel and the Goldberg Aria are the weakest survivors by replay (3 plays each) and should rotate out, the Aria until a rival reading such as Gould 1955 is verified. Re-rank the survivors by this cycle's plays before the next brief."
+}

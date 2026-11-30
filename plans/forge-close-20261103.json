@@ -1,0 +1,36 @@
+{
+  "lane": "Forge",
+  "playlist_id": "6IaBYtQyAkVh5VAsiyx6A9",
+  "rationale": "The close is one last wave over 21 minutes: two surges (Hacker at energy 0.98, Noise Theory at 0.95), one breath at Jommtones (0.72), then a short final burst on Home Invasion (0.96, valence 0.93, 3:18), so the session ends on a rise instead of fading out. I kept it on the electro and machine-funk side because his log shows that's where he goes: Broken is his best lane, he chased Radioactive Man twice, Gearbox (which he liked) carried Assembler Code at 146, and Jensen Interceptor's Boy U Nasty got looped twice. I left out the six Dax J tracks because they are the flat industrial pounding he skipped in Redline and Quell ('Celestial Dub' also risks his hookless-dub rejection), and Thistle because its Skrillex/MC topline breaks the no-headliner and no-shouty-vocal rules. The keys line up too: the body ends on Ben Sims at 141.0 in 9B, and the close runs 9B to 10B to 10B to 10A, with tempo steps of 1.9, 2.1, 2.0 and 1.0.",
+  "tracks": [
+    {
+      "id": "1S68zWyMoBRRdxNO8UdHGO",
+      "bpm": 142.9,
+      "name": "Hacker - Umwelt Remix",
+      "artist": "SALOME, Umwelt",
+      "why": "an Umwelt rave-electro remix at energy 0.98 in the same key as the body's last track (9B), so the tempo lift reads as the final push starting, not a new song"
+    },
+    {
+      "id": "5NKnHlUns65CCwBn3r60R8",
+      "bpm": 145.0,
+      "name": "Noise Theory",
+      "artist": "Assembler Code, Jensen Interceptor",
+      "why": "both artists are already proven in his log (Gearbox, Echoes loops); a hard electro surge that holds the energy and moves up one key to 10B"
+    },
+    {
+      "id": "6qW1YKFqYHU0mQNa0BvrPQ",
+      "bpm": 147.0,
+      "name": "Jommtones",
+      "artist": "Radioactive Man",
+      "why": "his most-chased artist, in the same key (10B); the lower energy (0.72) is the breath before the last burst"
+    },
+    {
+      "id": "2vG511LTlQMvFUg2bObF0b",
+      "bpm": 148.0,
+      "name": "Home Invasion",
+      "artist": "Randomer",
+      "why": "the peak: top of the close's tempo band, energy 0.96, the brightest track in the pool (valence 0.93), and only 3:18, so the session ends hard and short"
+    }
+  ],
+  "notes": "Track 1 has to sit within 2.5 BPM of the body's last track (Ben Sims, 141.0), so only the 142.9-143.3 tracks can open this block. The pool supports four picks without a filler. Lane-wide artist count: Radioactive Man appears twice in total (Under The Counter in body1, plus Jommtones here), which is at the cap, so no further Radioactive Man can be added anywhere in Forge. Not auditioned: the Hacker remix's vocal content is unverified. If it carries a sung topline, swap it for Laser Dome - Dexorcist Remix (4C2DoyECtHUNVNPqr53rh8, 143.0); the steps stay within 2.0. Fallback for slot 2 is Get Right (Assembler Code, 0P7uwVCRXKFp7fUIY3aqTE, 145.0, key 10A). Deliberately left out: Ride (150.0) is above the lane's 148 close ceiling, and both 'Ride - Dagga Remix' ids are duplicate releases. Total runtime is about 20.9 min."
+}

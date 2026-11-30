@@ -1,0 +1,11 @@
+{
+  "lane": "Room",
+  "playlist_id": "3lKNH019IV4mxpUsoGCEGP",
+  "rationale": "The lane's only plays so far are DVS1 and efdemin, with Oscar Mulero, Len Faki, Surgeon and Wata Igarashi already in the lane, so the block stays in that dark, patient Mulero/Surgeon territory. It opens at 136.0, the bottom of the window, so the block below joins with a minimal step. The middle is Surgeon's 'First' at 137.7. Surgeon is already in the lane with Coaster, which makes two and stays within the cap. It closes on Shifted Phases at 138.5, the lowest candidate that meets the 138.5 floor, so the step into the 141.0 closing block is exactly 2.5. I skipped Rene Wise 'Raptor' because he already has two tracks in the lane. I also skipped the 140 BPM Karenn/Sterac/Len Faki floor material because it is too hard and rushed for a late-night headphone lane. His rejections (Loidis, Cinthie, Luuk Van Dijk, strip-club vocals, Khotin/Area 3) are not touched.",
+  "tracks": [
+    {"id": "4xlH4ifZzuK6crTWEyc72y", "bpm": 136.0, "name": "Escape a mi lugar seguro", "artist": "Oscar Mulero", "why": "Mulero is already in the lane (Reaction Pair), this is the lowest tempo available, and it is instrumental and dark."},
+    {"id": "3yfDfvbWQcSJuDnUHnyR2k", "bpm": 137.7, "name": "First", "artist": "Surgeon", "why": "Surgeon's Coaster is in the lane, and this is a patient, cavernous step up of 1.7 BPM."},
+    {"id": "5SWgKbxEKX8qgsNcINni1I", "bpm": 138.5, "name": "Dance Of The Celestial Druids", "artist": "Shifted Phases", "why": "It is the lowest pool track at the 138.5 floor, with a step of 0.8 in and 2.5 out to the 141.0 block."}
+  ],
+  "notes": "Artist counts in the block plus the lane: Oscar Mulero 2, Surgeon 2, Shifted Phases 1. No excluded artists. The joint into the 141.0 block is exactly 2.5, which is the maximum allowed. Short on headroom: the 2.5x rule asks for about 7-8 candidates, and the pick is only the best of those that sit near the lane's feel. 'Between the Stars' (Mulero, Isabel Soto) was passed over as a possible vocal track. It is an untested fallback for the first slot."
+}

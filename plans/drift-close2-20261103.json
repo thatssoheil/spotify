@@ -1,0 +1,29 @@
+{
+  "lane": "Drift",
+  "playlist_id": "54wT4k3eOBKOpH0gTRMEvY",
+  "rationale": "His play log holds no Drift plays at all (it is techno and house), so the only evidence for this lane is the current lane itself, and the close is built from the artists already held there. It opens on Fred again.. and Brian Eno's 'I Saw You', from the same project as 'Enough', the current lane's top track at 85.7. That makes the join a continuation, and it announces the lane within seconds. Alva Noto's 'A Forest' carries over the Alva Noto/Sakamoto 'Conversation 1' thread in the middle: digital, sparse, all texture and no counted beat. The set then settles onto Hiroshi Yoshimura's 'Something blue', kankyo ongaku, which is quieter than anything before it and ends the session without asking anything of him. I left out every Khotin and Loidis candidate, kept Pendant and Bibio out so their lane counts stay at one, and chose three steps of about 2.1 BPM so no mood shift happens just to hit a tempo.",
+  "tracks": [
+    {
+      "id": "4LYwnQN8yP032iEZLHpN6g",
+      "bpm": 90.8,
+      "name": "I Saw You",
+      "artist": "Fred again.., Brian Eno",
+      "why": "continues the held 'Enough' (85.7), so the close joins the lane without a seam"
+    },
+    {
+      "id": "6MB7zOLjSrtY06e5ykZVGw",
+      "bpm": 92.9,
+      "name": "A Forest",
+      "artist": "Alva Noto",
+      "why": "artist proven in the lane through 'Conversation 1'; textural middle with no counted pulse"
+    },
+    {
+      "id": "2TFFRyPHLMp9b5d6SPBHRG",
+      "bpm": 95.0,
+      "name": "Something blue",
+      "artist": "Hiroshi Yoshimura",
+      "why": "closer: environmental-music calm that settles the session rather than resolving it"
+    }
+  ],
+  "notes": "Steps are +2.1 and +2.1, all inside 88-96. Lead-artist counts across the playlist are Fred again.. 2 (Enough, I Saw You), Alva Noto 2 (Conversation 1, A Forest) and Hiroshi Yoshimura 1, so nobody is at three. No Khotin, Loidis or Huerco S. All 10 current lane tracks sit below 88 and are untouched by this block. The body still has to bridge 85.7 to 90.8, a 5.1 BPM gap that needs at least two tracks with no step over 2.5. Fallback if 'A Forest' turns out to have a hard click-pulse: Kaitlyn Aurelia Smith & Emile Mosseri 'Moon In Your Eye' (2H5hsIskRNVnO5IIbOfcko, 91.7), then Pendant 'In The Great Night My Heart Will Go Out' (4GY0z7vXXWa0N17GMO9r8N, 93.3), then Something blue (95.0). Steps are 1.6 and 1.7, and Pendant comes to 2 in the lane. Do not simply drop A Forest: 90.8 to 95.0 is a 4.2 step, which breaks the 2.5 rule. The brief was found at plans/drift-close-brief.md, not drift-close2-brief.md; its content is the 88-96 close2 brief."
+}

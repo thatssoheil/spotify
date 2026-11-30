@@ -1,0 +1,10 @@
+{
+  "lane": "Peak",
+  "playlist_id": "14BX2DRNEXBYFt5GYKKrBW",
+  "rationale": "A hard open of two, because that is what the pool supports. The 112, 114 and 117 candidates cannot be chained: 117 to the first 119.5+ track is a 3.0 step, over the 2.5 limit, so everything below 120 is unreachable and a gentle ramp is not available. Both picks sit at 120-121 and land on the 122.0 joint (Stalker: Cold Love) with a 1.0 step. The Adana Twins tracks (four versions) are skipped as the weaker fit for a hard night; Ordinary and Last Day are skipped because Kollektiv Turmstrasse already holds two lane slots (Stalker, IFEELU). Ann Clue (Luna, 125, in lane) and Miss Monique (Subterranean, 123, in lane) each reach exactly two tracks across the playlist. No current lane track was dropped, and none is held that falls in this window. The log (DVS1, efdemin, Cignol, Jeigo) leans darker than either pick, so both were chosen as the most driving melodic options left, not as proven matches.",
+  "tracks": [
+    {"id": "053FOrIRjARWjqnsecCIve", "bpm": 120.0, "name": "Kindness - Ann Clue Remix", "artist": "Giorgia Angiuli, Ann Clue", "why": "melodic-driving remix by an artist already in the lane; arrives with intent at 120"},
+    {"id": "1tvYWv4r2XR2zDy3CfWGbZ", "bpm": 121.0, "name": "Don't Come Back (feat. JOSEFINA)", "artist": "Miss Monique, Nahue Sintes, JOSEFINA", "why": "peak-time melodic step up to 121, 1.0 from the 122 joint, same artist as lane's Subterranean so it reads as one family"}
+  ],
+  "notes": "Short block by design: 2 tracks. Pool below 120 breaks the 2.5 step rule. Banned ids respected (A Different Frame, Dream Ivory, Innellea, Bodzin). Artist counts across playlist: Ann Clue 2, Miss Monique 2, Kollektiv Turmstrasse 2 (unchanged). Not audited by ear: the vocal on Don't Come Back is unverified against his strip-club-vocal rejections (Just Us, Good 4 U). If the executor can preview it and it reads that way, drop it and ship a block of one, or swap in Adana Twins - Strange (Acid Pauli & Nu Remix) 7oGpDFkWJdq0l4rRG6fGiO at 120 (it would then end below 121, still above 119.5)."
+}

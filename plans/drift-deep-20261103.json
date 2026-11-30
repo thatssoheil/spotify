@@ -1,0 +1,11 @@
+{
+  "lane": "Drift",
+  "playlist_id": "54wT4k3eOBKOpH0gTRMEvY",
+  "rationale": "The pool has a hard gap between 62.8 and 67.9, so no chain from the 61-62 BPM tracks can reach the 71.3 joint at 2.5 BPM per step; the only workable chain starts at 68.5. I opened on the Biosphere remix because Biosphere is the most drone-like, weightless texture in the pool and announces the lane within ten seconds. Terekke 'unother' bridges at 69.9 and Suso Saiz 'Brushed Thoughts' lands at 71.8, which is 2.0 below the next block's 73.8. Nothing in his played log or rejection list is ambient, so there is no direct evidence on this end. Rejections (Loidis, Khotin) were avoided, and Suso Saiz is used once, leaving his other tracks free. I held no current-lane tracks: Perila '1 Room' (71.0) falls under the 71.3 joint floor, and Sakamoto and Pendant are excluded.",
+  "tracks": [
+    {"id": "1NhidkgDigx4Gz9sVlZb4h", "bpm": 68.5, "name": "Motorbåt - Biosphere Remix", "artist": "Ævestaden, Biosphere", "why": "Biosphere's weightless, arctic drone texture opens the lane and asks nothing."},
+    {"id": "363mTP8zzRAr36wlbcdHRP", "bpm": 69.9, "name": "unother", "artist": "Terekke", "why": "Soft, hazy bridge, a step up in warmth and pulse from the opener."},
+    {"id": "6KsGYqYZ20azENM3GSc7q7", "bpm": 71.8, "name": "Brushed Thoughts", "artist": "Suso Saiz", "why": "Quiet, unhurried landing at 71.8, 2.0 under the 73.8 joint."}
+  ],
+  "notes": "Three tracks, not more. 61-63 BPM pool tracks (Perila Nia, Ulla/U.e. Mute, Jon Hopkins Sit Around The Fire, Terekke Fandn) were left out: the 62.8 to 67.9 gap makes them unreachable under the 2.5 step rule. The Terekke pick is the least certain on texture; I did not audition it. If it is too beat-forward, swap in Suso Saiz 'Looking You In Silence' (67.9) as the opener and 'Watching Walk' (71.1)/'Healthy Digestion' (72.1), staying within two Suso tracks. Artist counts: Suso Saiz 1, Terekke 1, Biosphere 1."
+}

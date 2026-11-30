@@ -1,0 +1,11 @@
+{
+  "lane": "Drift",
+  "playlist_id": "54wT4k3eOBKOpH0gTRMEvY",
+  "rationale": "The lane is drumless ambient, and his log shows no ambient plays at all, so no held-track evidence exists; the pool is chosen on fit alone, and no current lane tracks are held in this block. Starting tempo is 85.4, the lowest the music allows: the last track must be at least 88.3 and steps are capped at 2.5, so 84.0 and 84.1 (Biosphere) can't reach it in three tracks. Kali Malone's organ drone announces the lane immediately, Gigi Masin's Tuvalu adds warm Mediterranean synth texture, and Susumu Yokota's Long Long Silk Bridge closes at 89.5, 1.3 below the 90.8 joint. Skipped: Fennesz (three tracks and a 3.5 BPM gap), Pendant BBN-UWZ and IBX-BZC (Pendant is already in the lane), and the Biosphere pair (unreachable). Lead artists are one each, so there is no stacking.",
+  "tracks": [
+    {"id": "2BqFBCxmlTAYLklSuyWi7y", "bpm": 85.4, "name": "Spectacle Of Ritual", "artist": "Kali Malone", "why": "pipe-organ drone, no pulse, announces the lane within ten seconds"},
+    {"id": "3lPvmFluPF0ckWEfZ9p0ws", "bpm": 87.9, "name": "Tuvalu", "artist": "Gigi Masin, Tempelhof", "why": "warm synth haze, patient and low-lit, step of 2.5"},
+    {"id": "1V5Dp4puHLcNQqwPjnldNE", "bpm": 89.5, "name": "Long Long Silk Bridge", "artist": "Susumu Yokota", "why": "soft felt-not-counted pulse, 1.6 step, lands 1.3 under the 90.8 joint"}
+  ],
+  "notes": "Steps are 2.5 and 1.6 (the first sits exactly at the cap). 84.0 and 84.1 are infeasible with the 88.3 joint: the middle track would need to sit within 2.5 of both ends. Block runs 85.4-89.5, inside 84-90.5."
+}

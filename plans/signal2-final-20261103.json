@@ -1,0 +1,106 @@
+{
+ "lane": "Signal",
+ "playlist_id": "3FZBWklojma5FXhtxdAPZ1",
+ "rationale": "The audition bin now passes the same gate as every other lane: nothing under 120,000, one track per artist, and a real tempo ladder. Of every legal chain in the unserved pool this is the one with the highest average reach, so the bin holds the best of what is new rather than whatever turned up first.",
+ "tracks": [
+  {
+   "id": "61aw1V0KLPD4XIjqNsGqo9",
+   "bpm": 117.98,
+   "name": "Forever (feat. The Hacker & Electric Youth)",
+   "artist": "Gesaffelstein, The Hacker, Electric Youth",
+   "why": "410,586 — new, unfiled, above the floor"
+  },
+  {
+   "id": "2cRYvcyWfz7jieYIBkI7JR",
+   "bpm": 118.06,
+   "name": "lovers’ carvings",
+   "artist": "Bibio",
+   "why": "486,533 — new, unfiled, above the floor"
+  },
+  {
+   "id": "11lcWjr6YXEH0EOCcU7Pfp",
+   "bpm": 119.22,
+   "name": "Space 4",
+   "artist": "Nala Sinephro",
+   "why": "429,139 — new, unfiled, above the floor"
+  },
+  {
+   "id": "5sqHOvj1wi2xCwFvAlM2cA",
+   "bpm": 120.44,
+   "name": "Amore",
+   "artist": "Ryuichi Sakamoto",
+   "why": "396,313 — new, unfiled, above the floor"
+  },
+  {
+   "id": "7uTnU6npz09UgqCYA29bnK",
+   "bpm": 121.0,
+   "name": "Panko Day",
+   "artist": "Sébastien Léger, Roy Rosenfeld",
+   "why": "304,208 — new, unfiled, above the floor"
+  },
+  {
+   "id": "5cWtZM21FH4YL0aWq3Syfv",
+   "bpm": 123.01,
+   "name": "Roar - Adana Twins Remix",
+   "artist": "Patrice Bäumel, Adana Twins",
+   "why": "276,586 — new, unfiled, above the floor"
+  },
+  {
+   "id": "3mK7ll5qJEKgsV3IQtpJJP",
+   "bpm": 124.85,
+   "name": "Frank Sinatra",
+   "artist": "Miss Kittin, The Hacker",
+   "why": "517,680 — new, unfiled, above the floor"
+  },
+  {
+   "id": "5n4uWPmWMbg4XLzrkck25e",
+   "bpm": 125.0,
+   "name": "Bring",
+   "artist": "Randomer",
+   "why": "487,078 — new, unfiled, above the floor"
+  },
+  {
+   "id": "4GG1GssO3nNtSnxox9aBDw",
+   "bpm": 126.98,
+   "name": "Alkitran - Original Mix",
+   "artist": "Jonas Kopp",
+   "why": "458,894 — new, unfiled, above the floor"
+  },
+  {
+   "id": "63IgbFgnPSWCQWzyH3ipAs",
+   "bpm": 128.0,
+   "name": "You Are In My System - Club Mix",
+   "artist": "Kerri Chandler, Dennis Quin, Troy Denari",
+   "why": "598,999 — new, unfiled, above the floor"
+  },
+  {
+   "id": "477I4wif0etzeupmlQzTxl",
+   "bpm": 128.01,
+   "name": "Wide Open - Len Faki DjEdit",
+   "artist": "DJ Hyperactive, Len Faki",
+   "why": "354,181 — new, unfiled, above the floor"
+  },
+  {
+   "id": "2sW7CSAb02YOAF32uRXBbX",
+   "bpm": 130.01,
+   "name": "Black Russian",
+   "artist": "DVS1",
+   "why": "292,592 — new, unfiled, above the floor"
+  },
+  {
+   "id": "6Y15zfIyNgpixjpBvbav54",
+   "bpm": 131.05,
+   "name": "Charles List",
+   "artist": "Sidney Charles",
+   "why": "267,612 — new, unfiled, above the floor"
+  },
+  {
+   "id": "0EMrYjvRTAB86EgslzOLq8",
+   "bpm": 133.01,
+   "name": "Gangster Boogie - Radio-Edit",
+   "artist": "Kolter",
+   "why": "263,810 — new, unfiled, above the floor"
+  }
+ ],
+ "notes": "Range is constrained by the 2.5 BPM step rule: the unserved pool is dense between 115 and 135 and near-empty above 150, so a chain that spanned the whole 70-160 band would need thirty-odd tracks. This one runs where the new material actually is."
+}

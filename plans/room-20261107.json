@@ -1,0 +1,78 @@
+{
+ "lane": "Room",
+ "playlist_id": "3lKNH019IV4mxpUsoGCEGP",
+ "rationale": "Full refresh, zero carry-over: all ten tracks are unserved pool picks, none from the old lane (rule 1a waived by standing instruction). Shape is a single 130-to-140 climb in steps of 1-2 BPM, opening on Planetary Assault Systems and closing on the Speedy J/Rødhåd floor mix, keeping the dark spacious functional-techno core. Every pick has pop >= 147k, mostly top-half of its tempo window; no more than two per lead artist (PAS, Vril twice). Nothing near the rejected strip-club-vocal tracks; no vocal-led picks. Kept to 10 since the pool supported it at that standard.",
+ "tracks": [
+  {
+   "id": "06fru2HSlNlVwTeL9kzat0",
+   "bpm": 130.0,
+   "name": "Desert Races",
+   "artist": "Planetary Assault Systems",
+   "why": "thesis: dark, heavy-lidded PAS groove, pop 221k"
+  },
+  {
+   "id": "7sgNTIMjlnHb1uUGBR0PlT",
+   "bpm": 130.0,
+   "name": "Bad Boy",
+   "artist": "Marcel Dettmann, Ben Klock",
+   "why": "Berghain-grade pressure, pop 216k"
+  },
+  {
+   "id": "7mMdF2sUgI8X1qpfA2dTC7",
+   "bpm": 131.0,
+   "name": "In The Noise We Found A Signal",
+   "artist": "Vril, AZARI",
+   "why": "spacious and hypnotic, pop 197k"
+  },
+  {
+   "id": "3UM5TsxmNFzL7hSjzwxnlp",
+   "bpm": 132.0,
+   "name": "Rüyam",
+   "artist": "Vril, Verraco",
+   "why": "deepens the dark, pop 220k"
+  },
+  {
+   "id": "4oA149RsCb6SVrFE5RnzYs",
+   "bpm": 133.0,
+   "name": "190205",
+   "artist": "Rene Wise, Rødhåd",
+   "why": "Rødhåd weight, pop 147k"
+  },
+  {
+   "id": "1xA7XZzinOriT0eHA39fYR",
+   "bpm": 134.0,
+   "name": "Page 4",
+   "artist": "James Ruskin, DVS1",
+   "why": "DVS1 lineage, pop 212k"
+  },
+  {
+   "id": "42Nbp4cNwh3VbncOXjnEkM",
+   "bpm": 135.0,
+   "name": "Steady Pace",
+   "artist": "VTSS, Boys Noize",
+   "why": "most-played in window, pop 254k"
+  },
+  {
+   "id": "2Ceqh11ZEaxh092hTd8SJl",
+   "bpm": 136.0,
+   "name": "Signal to Noise",
+   "artist": "efdemin",
+   "why": "airy relief before the climb, pop 159k"
+  },
+  {
+   "id": "3YPZHSb9Q648r7a4OUBBD4",
+   "bpm": 138.0,
+   "name": "Sermon of the Light Tides",
+   "artist": "Planetary Assault Systems",
+   "why": "returns to the opener's world, pop 163k"
+  },
+  {
+   "id": "0sF4nY6rLMU3lDRAXpI3LC",
+   "bpm": 140.0,
+   "name": "Double Shot (Floor Mix) [260119.1]",
+   "artist": "Speedy J, Rødhåd, The Department Of Almost",
+   "why": "peak-hour landing, pop 148k"
+  }
+ ],
+ "notes": ""
+}

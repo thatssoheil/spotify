@@ -1,0 +1,81 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "End-first rebuild for the character ruling: the close (Far Behind, Goodbye, Gravity, Dust) carries the set's two most song-shaped records and its only garage swing, so a session that dies at track 8 still lands on material. The arc opens with Peia's chant on Mori Shej as the thesis, dips through Saiz hypnosis and a Hraach cello lament, and climbs back via the Schwarz classical-club Melody. Evidence used: the 11-18 session played 7 of 9 and skipped the 12.5-minute Distant Shores, so nothing here runs past 8 minutes except the Dust closer, and no two neighbours share a texture.",
+ "tracks": [
+  {
+   "id": "6xP9DPvBHvyNGlARsRs0Vg",
+   "bpm": 118.0,
+   "name": "Mori Shej",
+   "artist": "Peia, Satori",
+   "why": "ceremonial mountain chant riding a rolling groove \u2014 the thesis inside ten seconds"
+  },
+  {
+   "id": "63XQAKlZDwweHUzoLeEibo",
+   "bpm": 120.0,
+   "name": "Of Muses and Slaves",
+   "artist": "Henry Saiz",
+   "why": "murmured low-lit hypnosis, smoke drifting over a steady pulse"
+  },
+  {
+   "id": "4F6dlpCLyi8jWWFEjdxCQ0",
+   "bpm": 121.0,
+   "name": "Moments - Ben B\u00f6hmer & Nils Hoffmann Remix",
+   "artist": "Kidnap, Ben B\u00f6hmer, Nils Hoffmann",
+   "why": "piano figure that blooms into open sunrise \u2014 the set's most melodic lift"
+  },
+  {
+   "id": "0nsncaknBg9eWke0e7FPZJ",
+   "bpm": 122.0,
+   "name": "Deep Strings",
+   "artist": "Hraach",
+   "why": "cello lament over a bare heartbeat kick, the set's quietest nerve"
+  },
+  {
+   "id": "4wmtjVvJE2EkHfJDa5IILU",
+   "bpm": 122.0,
+   "name": "Birdsong - Super Flu Remix",
+   "artist": "Claptone, Zola Blood, Super Flu",
+   "why": "feathered vocal chop bounced on a rubber low-end groove"
+  },
+  {
+   "id": "5k1S9YYZUlxD8R57KFjh8p",
+   "bpm": 123.0,
+   "name": "The Melody - Henrik Schwarz Remix",
+   "artist": "Carl Craig, Henrik Schwarz",
+   "why": "classical piano-and-orchestra theme held inside club pressure \u2014 the class record"
+  },
+  {
+   "id": "4bPXeyETDREX5DiU1zMoes",
+   "bpm": 123.0,
+   "name": "Far Behind",
+   "artist": "Panama, Nils Hoffmann",
+   "why": "wistful indie vocal carried by Hoffmann's melodic lift; kept the original over the Jeremy Olander remix for its song shape"
+  },
+  {
+   "id": "6bM8DrDD0hOuU0e06LKehN",
+   "bpm": 124.0,
+   "name": "Goodbye",
+   "artist": "Monkey Safari",
+   "why": "elegiac synth farewell, the set's emotional crest before the close"
+  },
+  {
+   "id": "5EGaUEnzZjoNiIlFzbyNK1",
+   "bpm": 125.0,
+   "name": "Gravity",
+   "artist": "Delhia De France, Monkey Safari",
+   "why": "airy vocal floating over the deepest low end in the set"
+  },
+  {
+   "id": "4q6GWOra2QtvBmTv2KsDl7",
+   "bpm": 127.0,
+   "name": "Dust",
+   "artist": "Harrison BDP",
+   "why": "swung garage-house closer \u2014 Rhodes and shuffling hats, the only swing in the hour"
+  }
+ ],
+ "length_notes": {
+  "4q6GWOra2QtvBmTv2KsDl7": "Closer at 9.4 min: the set's only garage swing and the comedown after Gravity; earns the length as the comedown record, cut first if it loops instead of developing."
+ },
+ "notes": "One rendering per tune: Far Behind original kept over the Jeremy Olander remix; no Hold Me Close, Safe, or Maelstrom renderings used; no (Mixed)/ABGT/radio cuts anywhere. Full refresh \u2014 none of the 9 live records kept. Zero unscored picks, zero peaks; 9 of 10 in the 0.45-0.72 band."
+}

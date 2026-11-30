@@ -1,0 +1,11 @@
+{
+  "lane": "Haze",
+  "playlist_id": "5Da14GhMSe8MEtyzEUM9ul",
+  "rationale": "The open climbs 108.0, 110.0, 112.1 in steps of 2.0 and 2.1, ending 0.9 under the 113 BPM next block. 'Pure Tibet' opens with Palmbomen II's hazy melodic synth writing, an artist with the same lo-fi dream-electronica DNA as the Jeigo and Cignol plays in his log, and it sets the fog without hookless dub. 'Lost In London' puts a real sung voice (Petite Noir) over a woozy pulse. 'Sexy Boy - Vegyn Remix' closes on the vocoder voice, a recognisable hook that holds on repeat listens. No artist repeats, no rejected artist or strip-club vocal is used, and the tempo step cap is respected. I considered Air's 'Kelly Watch the Stars - Vegyn Remix' (107.0) as opener, but no 3-track path from it stays within 2.5 per step and still ends within 2.5 of 113.",
+  "tracks": [
+    {"id": "4fjIgwChGPXIm6UasXTa1X", "bpm": 108.0, "name": "Pure Tibet", "artist": "Palmbomen II", "why": "hazy melodic synth line sets the fog in the first seconds"},
+    {"id": "40v6yqYFGdN2BWveonhtQz", "bpm": 110.0, "name": "Lost In London", "artist": "The Shoes, Petite Noir", "why": "sung voice over a woozy pulse, step of 2.0"},
+    {"id": "4LtgB8Rg2PJXqNuRs97rXl", "bpm": 112.1, "name": "Sexy Boy - Vegyn Remix", "artist": "Air, Vegyn", "why": "vocoder voice hook, step of 2.1, lands 0.9 under the 113 BPM next block"}
+  ],
+  "notes": "Pure Tibet's hook strength is judged from artist character, not heard; if the opener feels thin, Kelly Watch the Stars (65HglZ8oT5RoiXit0sweZP, 107.0) cannot replace it because the next step to 110.0 is 3.0."
+}

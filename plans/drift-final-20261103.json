@@ -1,0 +1,120 @@
+{
+ "lane": "Drift",
+ "playlist_id": "54wT4k3eOBKOpH0gTRMEvY",
+ "rationale": "The pool has a hard gap between 62.8 and 67.9, so no chain from the 61-62 BPM tracks can reach the 71.3 joint at 2.5 BPM per step; the only workable chain starts at 68.5. I opened on the Biosphere remix because Biosphere is the most drone-like, weightless texture in the pool and announces the lane within ten seconds. Terekke 'unother' bridges at 69.9 and Suso Saiz 'Brushed Thoughts' lands at 71.8, which is 2.0 below the next block's 73.8. Nothing in his played log or rejection list is ambient, so there is no direct evidence on this end. Rejections (Loidis, Khotin) were avoided, and Suso Saiz is used once, leaving his other tracks free. I held no current-lane tracks: Perila '1 Room' (71.0) falls under the 71.3 joint floor, and Sakamoto and Pendant are excluded. | Three tracks chosen on texture, with tempo following: a three-track block that must end at or above 76.3 cannot start below 71.3 (two steps of at most 2.5), so the open sits in the 73-78 band rather than at the bottom of the window. Oto (Fennesz with Ryuichi Sakamoto) opens as the thesis: soft, beatless, grainy piano and haze that asks nothing, and Sakamoto is the one artist already kept in the current lane (Bibo no Aozora), so it sits beside that without strain. Stars Of The Lid follows with two long drone pieces (Don't Bother They're Here, then Requiem for Dying Mothers Pt. 1), which is the patient, low-light texture the lane is for, and it is two tracks by one artist, within the limit. Steps are 1.8 and 2.3, and the last track lands at 77.9, 0.9 under the 78.8 joint. His log (2026-11-02/03) is all techno and house with no ambient evidence and no ambient plays, so no held current track had evidence to outrank these; none were kept or dropped by this block. Nothing here touches his rejections (Loidis, Khotin, CINTHIE, strip-club vocals) or the excluded artists. | The joint forces the shape: the last track must be >=82.9 and no step may exceed 2.5, so the only reachable path is a middle track at 80.7-81.1 and an opener no lower than 78.8. That makes Steve Roach 'Towards The Dream' (78.8) the lowest opener the music allows, and it announces the lane within seconds as slow, drumless synth ambience. 'Infinite Shore' (81.1) continues the same warm register, then Sarah Davachi 'Gradual of Image' (83.2) closes on organ drone, 2.2 under the next block's 85.4. His play log is all techno/house (Cignol, Jeigo, DVS1, efdemin) with no ambient plays, so no held lane track has evidence behind it; the held tracks (Petals 76.6, Ebony Pendant 77.5, Nala Sinephro 78.0, XRAY 82.5) are all unplayed and cannot be chained to a >=82.9 finish without a gap over 2.5, so they are not kept here. Steve Roach appears twice (the maximum), every other artist once, and no excluded or rejected artist is used. Two tracks I would not defend (Terekke, Ebony Pendant) were left out of consideration for the same reason. | The lane is drumless ambient, and his log shows no ambient plays at all, so no held-track evidence exists; the pool is chosen on fit alone, and no current lane tracks are held in this block. Starting tempo is 85.4, the lowest the music allows: the last track must be at least 88.3 and steps are capped at 2.5, so 84.0 and 84.1 (Biosphere) can't reach it in three tracks. Kali Malone's organ drone announces the lane immediately, Gigi Masin's Tuvalu adds warm Mediterranean synth texture, and Susumu Yokota's Long Long Silk Bridge closes at 89.5, 1.3 below the 90.8 joint. Skipped: Fennesz (three tracks and a 3.5 BPM gap), Pendant BBN-UWZ and IBX-BZC (Pendant is already in the lane), and the Biosphere pair (unreachable). Lead artists are one each, so there is no stacking. | His play log holds no Drift plays at all (it is techno and house), so the only evidence for this lane is the current lane itself, and the close is built from the artists already held there. It opens on Fred again.. and Brian Eno's 'I Saw You', from the same project as 'Enough', the current lane's top track at 85.7. That makes the join a continuation, and it announces the lane within seconds. Alva Noto's 'A Forest' carries over the Alva Noto/Sakamoto 'Conversation 1' thread in the middle: digital, sparse, all texture and no counted beat. The set then settles onto Hiroshi Yoshimura's 'Something blue', kankyo ongaku, which is quieter than anything before it and ends the session without asking anything of him. I left out every Khotin and Loidis candidate, kept Pendant and Bibio out so their lane counts stay at one, and chose three steps of about 2.1 BPM so no mood shift happens just to hit a tempo.",
+ "tracks": [
+  {
+   "id": "1NhidkgDigx4Gz9sVlZb4h",
+   "bpm": 68.51,
+   "name": "Motorbåt - Biosphere Remix",
+   "artist": "Ævestaden, Biosphere",
+   "why": "Biosphere's weightless, arctic drone texture opens the lane and asks nothing."
+  },
+  {
+   "id": "363mTP8zzRAr36wlbcdHRP",
+   "bpm": 69.9,
+   "name": "unother",
+   "artist": "Terekke",
+   "why": "Soft, hazy bridge, a step up in warmth and pulse from the opener."
+  },
+  {
+   "id": "6KsGYqYZ20azENM3GSc7q7",
+   "bpm": 71.77,
+   "name": "Brushed Thoughts",
+   "artist": "Suso Saiz",
+   "why": "Quiet, unhurried landing at 71.8, 2.0 under the 73.8 joint."
+  },
+  {
+   "id": "0VhkCytrhq2EjntoAkbjvZ",
+   "bpm": 73.81,
+   "name": "Oto",
+   "artist": "Fennesz, Ryuichi Sakamoto",
+   "why": "beatless, grainy piano and haze; announces the lane at once and shares Sakamoto with the kept Bibo no Aozora"
+  },
+  {
+   "id": "477naywDON3t1iAF4COlOV",
+   "bpm": 75.63,
+   "name": "Don't Bother They're Here",
+   "artist": "Stars Of The Lid",
+   "why": "slow-swelling drone, the patient texture that asks nothing"
+  },
+  {
+   "id": "4iCjh6ybA5uiLSIAlcrFuV",
+   "bpm": 77.92,
+   "name": "Requiem for Dying Mothers, Pt. 1",
+   "artist": "Stars Of The Lid",
+   "why": "warm string-drone close at 77.9, 0.9 below the 78.8 joint"
+  },
+  {
+   "id": "1jiRyT554zRsBkbYxelXef",
+   "bpm": 78.85,
+   "name": "Towards The Dream - High Definition Remaster",
+   "artist": "Steve Roach",
+   "why": "lowest feasible opener; patient synth pads announce the lane at once"
+  },
+  {
+   "id": "3VnaYz5d8HPGRzB8zaaWYb",
+   "bpm": 81.06,
+   "name": "Infinite Shore",
+   "artist": "Steve Roach",
+   "why": "same warm register, a 2.3 step that sets up the 83.2 landing"
+  },
+  {
+   "id": "5m2Tets6QqS5IMuL0v8pf4",
+   "bpm": 83.23,
+   "name": "Gradual of Image",
+   "artist": "Sarah Davachi",
+   "why": "organ drone closer, clears the 82.9 joint and sits 2.2 under 85.4"
+  },
+  {
+   "id": "2BqFBCxmlTAYLklSuyWi7y",
+   "bpm": 85.44,
+   "name": "Spectacle Of Ritual",
+   "artist": "Kali Malone",
+   "why": "pipe-organ drone, no pulse, announces the lane within ten seconds"
+  },
+  {
+   "id": "3lPvmFluPF0ckWEfZ9p0ws",
+   "bpm": 87.89,
+   "name": "Tuvalu",
+   "artist": "Gigi Masin, Tempelhof",
+   "why": "warm synth haze, patient and low-lit, step of 2.5"
+  },
+  {
+   "id": "1V5Dp4puHLcNQqwPjnldNE",
+   "bpm": 89.47,
+   "name": "Long Long Silk Bridge",
+   "artist": "Susumu Yokota",
+   "why": "soft felt-not-counted pulse, 1.6 step, lands 1.3 under the 90.8 joint"
+  },
+  {
+   "id": "4LYwnQN8yP032iEZLHpN6g",
+   "bpm": 90.8,
+   "name": "I Saw You",
+   "artist": "Fred again.., Brian Eno",
+   "why": "continues the held 'Enough' (85.7), so the close joins the lane without a seam"
+  },
+  {
+   "id": "6Mk96t3t5qR5YJ8ftCW18V",
+   "bpm": 91.16,
+   "name": "Blue Sky And Yellow Sunflower",
+   "artist": "Susumu Yokota",
+   "why": "bridge: the reviewer's replacement sat 2.52 above its neighbour, a hair over the cap; this holds the step at 0.4"
+  },
+  {
+   "id": "4GY0z7vXXWa0N17GMO9r8N",
+   "bpm": 93.32,
+   "name": "In The Great Night My Heart Will Go Out",
+   "artist": "Pendant",
+   "why": "reviewer: replaces the one track its own author doubted (possible click-pulse) with a textural piece that holds the step"
+  },
+  {
+   "id": "2TFFRyPHLMp9b5d6SPBHRG",
+   "bpm": 95.02,
+   "name": "Something blue",
+   "artist": "Hiroshi Yoshimura",
+   "why": "closer: environmental-music calm that settles the session rather than resolving it"
+  }
+ ],
+ "notes": "stitched from 2 blocks: drift-deep-20261103.json, drift-20261103.json"
+}

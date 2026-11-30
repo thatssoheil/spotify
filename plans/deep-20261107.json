@@ -1,0 +1,92 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "Full refresh, zero carry-over: all 12 tracks come from the never-served pool, none from the current lane. Opens on RÜFÜS DU SOL, the clearest statement of warm melodic house with hooks, then climbs 120 to 128 BPM in steps of at most 1 BPM. It leans on his liked canon (RÜFÜS, WhoMadeWho, Stereoclip, Nico Morano/Mewhy) and proven Dennis Quin and Harrison BDP, and every pick has Deezer pop of 207k or more. It avoids the rejected strip-club vocal and Kolter/Luuk Van Dijk/CINTHIE material. No lead artist appears more than twice.",
+ "tracks": [
+  {
+   "id": "2ouFrmMwYik8nQX2n9SeZu",
+   "bpm": 120.0,
+   "name": "On My Knees",
+   "artist": "RÜFÜS DU SOL",
+   "why": "lane thesis: warm, melodic, hooky, his canon artist, pop 688k"
+  },
+  {
+   "id": "3hAfmM8O1VgtFmSfbm5FSc",
+   "bpm": 120.0,
+   "name": "All The Love",
+   "artist": "WhoMadeWho, Everything Is Art",
+   "why": "WhoMadeWho is in his liked canon; pop 372k"
+  },
+  {
+   "id": "1NKjc6bRHutPoaVtYclFC3",
+   "bpm": 121.0,
+   "name": "Your Body",
+   "artist": "Marten Lou",
+   "why": "warm melodic house, pop 631k"
+  },
+  {
+   "id": "6CGMZijOAZvTXG21T8t6R0",
+   "bpm": 122.0,
+   "name": "Innerbloom",
+   "artist": "RÜFÜS DU SOL",
+   "why": "signature RÜFÜS build, pop 828k"
+  },
+  {
+   "id": "2SxeNZphx2bH5kju5Ntu8P",
+   "bpm": 123.0,
+   "name": "Airplane Lesson",
+   "artist": "Stereoclip",
+   "why": "Stereoclip in liked canon; pop 476k"
+  },
+  {
+   "id": "2yJEXuseBBFIJ8f1yVdfjP",
+   "bpm": 123.0,
+   "name": "In My Head",
+   "artist": "Nico Morano, Mewhy",
+   "why": "his most-played artist (10 plays); pop 255k"
+  },
+  {
+   "id": "1HcMzDtW4fgP7s0BZLVNBp",
+   "bpm": 124.0,
+   "name": "Chemical (feat. Ross Quinn)",
+   "artist": "Ross Quinn, Marten Lou",
+   "why": "warm melodic house with a hook, Marten Lou second slot; pop 401k"
+  },
+  {
+   "id": "24VEUvUO29kl6DgdmgvFNs",
+   "bpm": 125.0,
+   "name": "Lost in Brussels",
+   "artist": "Stereoclip",
+   "why": "second Stereoclip; pop 408k"
+  },
+  {
+   "id": "2d5i2HUJpBVgM9aRkoQpVj",
+   "bpm": 125.0,
+   "name": "Breather",
+   "artist": "S.A.M., Chris Stussy",
+   "why": "popular warm groove, pop 574k"
+  },
+  {
+   "id": "61k7UiVsYL4S19A2XgJYhi",
+   "bpm": 126.0,
+   "name": "Drive",
+   "artist": "Prunk, Dennis Quin",
+   "why": "Dennis Quin proven in his plays; pop 346k"
+  },
+  {
+   "id": "1IPrjsTNfq2sMuMrDuiGBP",
+   "bpm": 127.0,
+   "name": "Give It All",
+   "artist": "Emanuel Satie",
+   "why": "melodic lift, pop 417k"
+  },
+  {
+   "id": "5Zemvx9rfDrJG6FMyOIrKR",
+   "bpm": 128.0,
+   "name": "Eternal Space",
+   "artist": "Harrison BDP",
+   "why": "Harrison BDP proven (Parallax played); pop 207k"
+  }
+ ],
+ "notes": "Pool held quality at 12 slots; pop floor 120000 met by every pick, no unscored tracks used."
+}

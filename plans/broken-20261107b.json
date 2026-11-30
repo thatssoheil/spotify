@@ -1,0 +1,57 @@
+{
+ "lane": "Broken",
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "rationale": "Full refresh, no carry-over. The 134-136 BPM electro core of the pool is where the reach is, so I built a tight 7 there: Rother and Dopplereffekt dungeon electro and Plaid IDM at the bottom, rising to Miss Kittin & The Hacker as the vocal electro high point. Evidence: he hand-kept the Dopplereffekt/Plaid/Cignol corner and reacted strongest to Radioactive Man's Sinkhole (its pool tracks score 21-68k, below the floor, so excluded). Five picks clear 120k; two unscored Detroit/IDM bridges fill the rest. Cignol, Ten Lifetimes, OptimismOutputNode, Rocket Scientist, Atom and Back were claimed by other designs.",
+ "tracks": [
+  {
+   "id": "6DAHXd8wn5VagzVTDG9pvq",
+   "bpm": 134.4,
+   "name": "Superior Race",
+   "artist": "Dopplereffekt",
+   "why": "pop 245k; he already had this in the lane, so the sound is proven for him (a different pressing/id, unserved)"
+  },
+  {
+   "id": "0b2XsgdCJ8Q4DFlz4GEOZk",
+   "bpm": 134.8,
+   "name": "You and Us",
+   "artist": "Miss Kittin, The Hacker",
+   "why": "pop 202k; the vocal-electro anchor, classic Hacker bassline"
+  },
+  {
+   "id": "6FOcmnl7KXS6yA2iiFs4rU",
+   "bpm": 135.0,
+   "name": "Back Home",
+   "artist": "Anthony Rother",
+   "why": "pop 267k; the pool's biggest Rother, melodic but heavy electro"
+  },
+  {
+   "id": "7AjZMA0nF1Hd5uJmPgZlNF",
+   "bpm": 135.0,
+   "name": "Bad To The Bone",
+   "artist": "Anthony Rother",
+   "why": "pop 212k; hard electro drive, second and last Rother"
+  },
+  {
+   "id": "0wl66vlFhLMB7SeKkoCz0g",
+   "bpm": 135.0,
+   "name": "Hypoalgesia",
+   "artist": "DJ Stingray 313",
+   "why": "unscored bridge: Stingray 313 is a Detroit electro master (Drexciya orbit), 135.0 sits exactly between the 135.0 pair and CLOCK 135.9, same dungeon-electro sound as Sinkhole"
+  },
+  {
+   "id": "64DPqR5nCaDDDBI8XgvNoA",
+   "bpm": 135.9,
+   "name": "CLOCK",
+   "artist": "Plaid",
+   "why": "pop 226k; IDM centrepiece, kept-artist lineage from his earlier lane"
+  },
+  {
+   "id": "1BXjDljc0orjQtbfMU3a28",
+   "bpm": 136.0,
+   "name": "Not Human - Client_03 Remix",
+   "artist": "Client_03, CYRK",
+   "why": "unscored bridge: a Client_03 remix at 136.0 closes the lane; Client_03 tracks in the pool score 112k-174k and he is the same dark-IDM electro world, 0.1 BPM from CLOCK"
+  }
+ ],
+ "notes": "Shipped 7, not 8: the 134-136 BPM core holds only 6 scored picks over 120k, and Anthony Rother has three of them (cap is two), so the weakest Rother (When The Sun Goes Down) was dropped. Every other candidate is under the floor or out of tempo reach; a third unscored bridge would be padding. Window 134.4-136.0."
+}

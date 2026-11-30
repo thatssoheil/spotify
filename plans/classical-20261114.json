@@ -1,0 +1,99 @@
+{
+ "lane": "Classical",
+ "playlist_id": "0xt6DztfBP9lqyOOGgR4IB",
+ "cycle": "20261114",
+ "tracks": [
+  {
+   "id": "17i5jLpzndlQhbS4SrTd0B",
+   "name": "Prélude, Cello Suite No. 1",
+   "composer": "J.S. Bach",
+   "performer": "Yo-Yo Ma",
+   "min": 2.53,
+   "why": "opens alone — one cello, no tricks, the most expensive two and a half minutes in the repertoire"
+  },
+  {
+   "id": "6a48CvQ2ZktRhAmLUdJW70",
+   "name": "Pärt: Cantus in memoriam Benjamin Britten",
+   "min": 6.81,
+   "note": "survives the cycle"
+  },
+  {
+   "id": "3RP1hNjiVVanR6PXVHPwc2",
+   "name": "Música callada IV: No. 28, Lento",
+   "min": 4.19,
+   "note": "survives the cycle"
+  },
+  {
+   "id": "5bu9A6uphPWg39RC3ZKeku",
+   "name": "Goldberg Variations, BWV 988: Aria",
+   "min": 3.08,
+   "note": "survives the cycle"
+  },
+  {
+   "id": "5yRE1m1bxsFjLYEyc4ipfm",
+   "name": "Goldberg Aria (1955)",
+   "composer": "J.S. Bach",
+   "performer": "Glenn Gould",
+   "min": 1.87,
+   "why": "the same notes as the previous track, recorded 26 years earlier by the same man — this pairing is the lesson of the cycle"
+  },
+  {
+   "id": "5spthK02Rcx15XtkxPFsFx",
+   "name": "Intermission 6",
+   "composer": "Morton Feldman",
+   "performer": "Olivér Joakim",
+   "min": 4.5,
+   "why": "notes with no destination — Feldman is patience as a discipline"
+  },
+  {
+   "id": "71ZPcQItrSukXDZaaHzFZM",
+   "name": "Post scriptum: II. Andantino",
+   "composer": "Valentin Silvestrov",
+   "performer": "Gidon Kremer",
+   "min": 3.95,
+   "why": "music written as the echo of music; posthumous by temperament"
+  },
+  {
+   "id": "4iCn374fZg5UbGD1xFNo1m",
+   "name": "Symphony No. 3, Op. 36: II. Lento e Largo - Tranquillissimo",
+   "min": 9.47,
+   "note": "survives the cycle"
+  },
+  {
+   "id": "2VqG2R7ndQg9nT46uyrN0b",
+   "name": "Do not reject me in my old age",
+   "composer": "Pavel Chesnokov",
+   "performer": "Male Choir of St. Petersburg",
+   "min": 5.8,
+   "why": "the darkest unaccompanied sound of the programme — Russian sacred bass"
+  },
+  {
+   "id": "7jwTDrbtWg8E9Io6xLG5AV",
+   "name": "Tavener: The Protecting Veil: I. The Protecting Veil",
+   "min": 8.79,
+   "note": "survives the cycle"
+  },
+  {
+   "id": "1gRJOkMPSNUddnnfb0g2fF",
+   "name": "Fratres",
+   "composer": "Arvo Pärt",
+   "performer": "Gidon Kremer",
+   "min": 11.47,
+   "why": "hypnosis built from a single figure — the ego-killer"
+  },
+  {
+   "id": "4wudbbceOZKjRlhTtbHvAs",
+   "name": "Spiegel im Spiegel (Version for Violin & Piano) - Version for Violin and Piano",
+   "min": 10.6,
+   "note": "survives the cycle"
+  }
+ ],
+ "rotated_out": [
+  "Gymnopédie No. 1",
+  "Pavane pour une infante défunte",
+  "Bagatelles I-XIII: Bagatelle I",
+  "Salvation Is Created",
+  "Cello Suite I: IV. Sarabande",
+  "Palais de Mari"
+ ]
+}

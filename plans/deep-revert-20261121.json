@@ -1,0 +1,68 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "REVERT, not a new design. Soheil's 2026-11-21 review: the 11-18 character cut was confirmed 'really great' at 11:27 and then wiped by an 11:45 full refresh that replaced all ten records; the replacement was called 'absolute trash'. Behavioural record behind the ruling: the 11-18 cut took 39 plays across 63 hours (all 10 records played, five of them 4-6x) while the 11-21 cut took 4 plays in one hour and never got past slot 2 except one replay of the opener. The register arithmetic did not move (median energy 0.58 vs 0.56); what moved is character - the 11-18 set is song-shaped and warm (Peia chant, Saiz hypnosis, Bohmer, Hraach's cello, Schwarz's classical-club Melody, Monkey Safari vocals, Harrison BDP), the 11-21 set is cold and restrained (two Recondite dread records, Gerber/Dixon engine room, Wiedemann arps), i.e. back toward the quiet-luxury reading he rejected on 11-18. Order and ids are the 11-18 plan's, unchanged.",
+ "tracks": [
+  {
+   "id": "6xP9DPvBHvyNGlARsRs0Vg",
+   "name": "Mori Shej",
+   "artist": "Peia, Satori",
+   "bpm": 118.0
+  },
+  {
+   "id": "63XQAKlZDwweHUzoLeEibo",
+   "name": "Of Muses and Slaves",
+   "artist": "Henry Saiz",
+   "bpm": 120.0
+  },
+  {
+   "id": "4F6dlpCLyi8jWWFEjdxCQ0",
+   "name": "Moments - Ben B\u00f6hmer & Nils Hoffmann Remix",
+   "artist": "Kidnap, Ben B\u00f6hmer, Nils Hoffmann",
+   "bpm": 121.0
+  },
+  {
+   "id": "0nsncaknBg9eWke0e7FPZJ",
+   "name": "Deep Strings",
+   "artist": "Hraach",
+   "bpm": 122.0
+  },
+  {
+   "id": "4wmtjVvJE2EkHfJDa5IILU",
+   "name": "Birdsong - Super Flu Remix",
+   "artist": "Claptone, Zola Blood, Super Flu",
+   "bpm": 122.0
+  },
+  {
+   "id": "5k1S9YYZUlxD8R57KFjh8p",
+   "name": "The Melody - Henrik Schwarz Remix",
+   "artist": "Carl Craig, Henrik Schwarz",
+   "bpm": 123.0
+  },
+  {
+   "id": "4bPXeyETDREX5DiU1zMoes",
+   "name": "Far Behind",
+   "artist": "Panama, Nils Hoffmann",
+   "bpm": 123.0
+  },
+  {
+   "id": "6bM8DrDD0hOuU0e06LKehN",
+   "name": "Goodbye",
+   "artist": "Monkey Safari",
+   "bpm": 124.0
+  },
+  {
+   "id": "5EGaUEnzZjoNiIlFzbyNK1",
+   "name": "Gravity",
+   "artist": "Delhia De France, Monkey Safari",
+   "bpm": 125.0
+  },
+  {
+   "id": "4q6GWOra2QtvBmTv2KsDl7",
+   "name": "Dust",
+   "artist": "Harrison BDP",
+   "bpm": 127.0
+  }
+ ],
+ "notes": "Restore cycle. Requires the ten ids un-banned from _served.lanes.Deep first (they were retired by the 11-21 refresh), then apply_plan.py --dry, then the real run. Prepared 2026-11-21 while the Spotify API was refusing every call (account on Spotify Free)."
+}

@@ -1,0 +1,29 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "rationale": "This close is built from popular records only. All three are above 200k, and the average is 294k, close to his liked-songs median of 309k. It opens on Harrison BDP's Parallax (219,576), the highest-scoring track from an artist this lane has already proven: he played All That Remains through on 2026-11-03. It lifts into Dennis Quin's Dedication To House Music (262,219), the most-listened 129-130 record left once the diva and strip-club risks are removed (Moth To A Flame / Jazzy 419,935, Can't Get Enough / Soulsearcher 226,035, and Luuk Van Dijk's 222,960 and 213,176, since Luuk is half of the rejected Good 4 U). It lands on Vitess's Blue Vision (399,633), the most popular track in the whole window that also sits in the warm, dreamy, hook-led register of Stereoclip and Marsh. Three higher-scoring tracks were left out because they break the lane, not because of tempo: Free Your Mind (950,329, Sybil diva vocal), Good Girl (813,793, the exact strip-club tech-house he cut) and Seeing & Believing (323,136, a Kolter remix). Of the current lane, I am not holding the 127-128 tracks (Pronto Arpeggio, West Coast, Breathe Deep). They came from the obscure-cut rebuild he rejected, and Pronto Arpeggio's only play was a straight play-through of that lane, which is not an endorsement.",
+  "tracks": [
+    {
+      "id": "0K60r7QmZ0eHcVzGQxlcGz",
+      "bpm": 128.0,
+      "name": "Parallax",
+      "artist": "Harrison BDP",
+      "why": "pop 219,576; the top-scoring track by an artist he already played through in this lane, and warm melodic progressive that states the lane straight away"
+    },
+    {
+      "id": "6kIhCX9g6lUgOvNheDYmk9",
+      "bpm": 130.0,
+      "name": "Dedication To House Music",
+      "artist": "Dennis Quin",
+      "why": "pop 262,219; the most-listened 129-130 track left after removing the diva, strip-club and Luuk Van Dijk risks; Kerri Chandler-orbit deep house that drives the last lift"
+    },
+    {
+      "id": "6CuOPPm0CihFGZEGhme2y1",
+      "bpm": 131.0,
+      "name": "Blue Vision",
+      "artist": "Vitess",
+      "why": "pop 399,633; the most popular lane-fitting track in the whole window, dreamy and hook-led like Stereoclip and Marsh, a warm landing that leaves him wanting the next session"
+    }
+  ],
+  "notes": "Steps: 128 -> 130 (+2.0) -> 131 (+1.0). Re-check both against the raw cache floats before stitching. Artist cap: Harrison BDP now counts 2 if the body holds All That Remains (125), so the body must not add Dark Water, Perspective, Eternal Space or any other Harrison BDP. Dennis Quin and Vitess are at 1 each. The body can join at 126-128 (Parallax is 128.0). Vocal assumption to test at review, since I cannot hear audio: Dedication To House Music is assumed to be a groove or sample record, not a diva topline. If the reviewer cuts it, the legal same-slot fallbacks are karma - Baltra Remix - Edit (130.0, pop 129,532, soft Gab Ferreira vocal, safer in character but below his 25th percentile) or Only One by Jaden Thompson (129.0, pop 169,485). Do not swap in Moth To A Flame, Can't Get Enough!, Get My Luv or Everything. Runner by Vitess (131.0, pop 224,847) is the reserve closer if Blue Vision fails availability. Ceiling chosen: 131, because the strongest material lives there."
+}

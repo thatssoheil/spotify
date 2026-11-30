@@ -1,0 +1,12 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "rationale": "The body is a 123→126 climb in 1-BPM steps, built only from artists already proven in his Deep log (Rodriguez Jr., Echonomist, DJ Seinfeld) and kept instrumental or near-instrumental after the Cinthie 'Just Us' and Luuk van Dijk 'Good 4 U' rejections. It opens with the instrumental cut of Au Revoir Paris (123, within 1 of the 122 opener), settles into Echonomist's The Story Behind (124), lifts with the Jan Blomqvist x Rodriguez Jr. Extended Mix (125, male, restrained, melodic), and lands on DJ Seinfeld's These Things Will Come To Be (126), one BPM from the 127 closer. No Cinthie, no diva hooks; Sames THIRST, Kilian, Biesmans and the Seinfeld/Mona Yim remix were left to the neighbouring blocks to avoid duplicates.",
+  "tracks": [
+    {"id": "20TlBGsyKHFUg9mSKrFrS5", "bpm": 123.0, "name": "Au Revoir Paris - Instrumental", "artist": "Rodriguez Jr., Liset Alea, RJLA", "why": "Proven artist, instrumental cut avoids the vocal; announces warm melodic lane immediately."},
+    {"id": "4vGCn4GY1qhQFzREzW5mf3", "bpm": 124.0, "name": "The Story Behind", "artist": "Echonomist, OVEOUS", "why": "Echonomist is proven and instrumental-leaning; keeps the roll steady."},
+    {"id": "0v5PIy22vY76r9qUEVCEMc", "bpm": 125.0, "name": "Destination Lost - Extended Mix", "artist": "Jan Blomqvist, Rodriguez Jr.", "why": "Melodic lift with Rodriguez Jr. connection; understated male vocal, not a diva hook."},
+    {"id": "27cgqh0VRhVeM61ugTnorD", "bpm": 126.0, "name": "These Things Will Come To Be", "artist": "DJ Seinfeld", "why": "Dreamy instrumental, ties to the DJ Seinfeld remix already in lane, 1 BPM from the 127 closer."}
+  ],
+  "notes": "Full 4 tracks. Spans 123-126. Weakest slot is 125 (Destination Lost has a sparse male vocal); if rejected, swap in Regis is for Regisford (Yotam Avni, 71cwbIghqGfC88diqUYX0m, 125) — unverified by his log. Rodriguez Jr. appears as lead once and as a feature once; within the two-per-artist cap."
+}

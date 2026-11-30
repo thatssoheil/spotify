@@ -1,0 +1,78 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "Rebuilt for contrast: opens low (0.40-0.54 over Around One, Tarantism, After Dark, Pachamama), builds through Menq and Better Than This, peaks at 0.83 on Luna at position 8, then eases 0.76/0.73 to land. Back half carries Better Than This, Luna, Love Is All You Need and One Too Many Times so tail reach holds against the head. The two credited-singer records (Reach with David O'Dowda, Mandjou with Salif Keita) are gone and every credit was rechecked; no named vocalist remains. All valence <= 0.45, all scored, no mixes or radio edits, ~68.9 min.",
+ "tracks": [
+  {
+   "id": "4CkuYeUgX6NdJKe8j4327i",
+   "bpm": 120.0,
+   "name": "Around One",
+   "artist": "Petar Dundov",
+   "why": "long Dundov arrangement, 0.40 energy, quiet-luxury opener (9.7 min)"
+  },
+  {
+   "id": "58zYpJ1sE0nuSZgtwRjRTa",
+   "bpm": 120.0,
+   "name": "Tarantism",
+   "artist": "YokoO, Retza",
+   "why": "instrumental, 0.52 energy, first lift"
+  },
+  {
+   "id": "2ROhi2EHKwlBcHWyylPJa4",
+   "bpm": 121.0,
+   "name": "After Dark",
+   "artist": "Hraach",
+   "why": "0.54, 7.4 min slow burn"
+  },
+  {
+   "id": "6dQqBZrWOzrQtTENStfHrH",
+   "bpm": 121.0,
+   "name": "Pachamama",
+   "artist": "YokoO, Retza",
+   "why": "213k reach, 0.48, breathing 8.4 min"
+  },
+  {
+   "id": "4uWFK5qbPLrwuoTZipEPmz",
+   "bpm": 122.0,
+   "name": "Menq - Nick Warren & Nicolas Rada Remix",
+   "artist": "Hraach, Nick Warren, Nicolas Rada, Armen Miran",
+   "why": "long progressive build, 0.63"
+  },
+  {
+   "id": "12W6ykZdXtGPmNfgJzJmEP",
+   "bpm": 123.0,
+   "name": "Better Than This",
+   "artist": "Bedouin",
+   "why": "338k reach, 0.66 bridge into the climb"
+  },
+  {
+   "id": "5TzXZQrDCWsnDSfJYhqLTz",
+   "bpm": 123.0,
+   "name": "Windspeak",
+   "artist": "Marino Canal",
+   "why": "reference name, 0.76, 8.6 min"
+  },
+  {
+   "id": "4LLpiFfpE2N88GXETASspt",
+   "bpm": 124.0,
+   "name": "Luna",
+   "artist": "TWO LANES, Recondite",
+   "why": "297k reach, peak 0.83"
+  },
+  {
+   "id": "2YgoqabVqFY4BhOBsBQ7zs",
+   "bpm": 124.0,
+   "name": "Love Is All You Need",
+   "artist": "Henry Saiz, Sasha",
+   "why": "176k reach, instrumental, 0.76 easing off"
+  },
+  {
+   "id": "1oFjDjMtZCbcwmBrnD7PUg",
+   "bpm": 126.0,
+   "name": "One Too Many Times",
+   "artist": "Nico Morano, Mewhy",
+   "why": "proven rotation artist, 0.73 landing"
+  }
+ ],
+ "notes": "Around One runs 9.7 min: kept deliberately as the long-form, low-energy thesis opener (Petar Dundov, 0.40 energy, 0.04 valence)."
+}

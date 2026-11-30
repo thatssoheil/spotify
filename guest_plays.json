@@ -1,0 +1,30 @@
+{
+  "_why": "Soheil, 2026-11-30: 'ignore the persian lane, it was my friends using my spotify. i never listen to persian music'. Plays inside these local-time windows are other people's listening, not his, and must not enter any taste read, dwell statistic, lane verdict or discovery brief.",
+  "_method": "Windows are local time (+03:30) and INCLUSIVE. environment_profile.py drops every play inside them and nulls the dwell of the play that follows a dropped block (the gap belongs to the guest, not to him). Add a window here whenever he says a session was not him - the point is that the data never argues with him twice.",
+  "windows": [
+    {
+      "from": "2026-11-25T23:45:00",
+      "to": "2026-11-25T23:59:00",
+      "reason": "friends on his account",
+      "tracks": ["Asemoon Hamine", "BoOo Sarde"]
+    },
+    {
+      "from": "2026-11-27T00:00:00",
+      "to": "2026-11-27T00:10:00",
+      "reason": "friends on his account",
+      "tracks": ["KHAZAN - Shahram Nazeri"]
+    },
+    {
+      "from": "2026-11-27T16:45:00",
+      "to": "2026-11-27T16:55:00",
+      "reason": "friends on his account",
+      "tracks": ["To Mitooni - Shahram Shabpareh", "Bezan Baran - Habib"]
+    },
+    {
+      "from": "2026-11-27T21:40:00",
+      "to": "2026-11-27T22:30:00",
+      "reason": "friends on his account",
+      "tracks": ["In Lahzeha", "Too Moshtam", "Zemestoon", "Dooset Daram", "Pir Shodim Vali Bozorg Na", "Khabarat", "Delam Tang Shode", "Doori o Doosti", "Fesi Piria"]
+    }
+  ]
+}

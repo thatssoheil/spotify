@@ -1,0 +1,92 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "A 120-to-131 BPM arc in 12 one-BPM steps, opening on On My Knees. Four current tracks are held for merit: On My Knees and Innerbloom (RÜFÜS DU SOL, 9 recent plays, 688k/827k reach), In My Head (Nico Morano/Mewhy, 10 recent plays) and Breather (574k, the Chris Stassy sound). The other eight come from the unserved pool, chosen by reach within each tempo and fit to warm melodic house. Cloonee/Prospa, CINTHIE and Kolter-led tracks were skipped as club or diva-leaning, matching his rejections. No unscored bridges were needed.",
+ "tracks": [
+  {
+   "id": "2ouFrmMwYik8nQX2n9SeZu",
+   "bpm": 120.0,
+   "name": "On My Knees",
+   "artist": "RÜFÜS DU SOL",
+   "why": "KEPT: thesis opener, warm hook, 688k"
+  },
+  {
+   "id": "5EtqS2ue330CHHO1b9AHYS",
+   "bpm": 121.0,
+   "name": "Another Life (Marten Lou Remix)",
+   "artist": "Naomi Sharon, Marten Lou",
+   "why": "523k, Marten Lou is in his canon"
+  },
+  {
+   "id": "6CGMZijOAZvTXG21T8t6R0",
+   "bpm": 122.0,
+   "name": "Innerbloom",
+   "artist": "RÜFÜS DU SOL",
+   "why": "KEPT: highest reach in lane, 827k"
+  },
+  {
+   "id": "2yJEXuseBBFIJ8f1yVdfjP",
+   "bpm": 123.0,
+   "name": "In My Head",
+   "artist": "Nico Morano, Mewhy",
+   "why": "KEPT: Nico Morano/Mewhy 10 recent plays"
+  },
+  {
+   "id": "27Vxc5UngiYQ3LbuOKqfa7",
+   "bpm": 124.0,
+   "name": "Knockout",
+   "artist": "Maga, Emanuel Satie, Mâhfoud",
+   "why": "323k, Satie already proven in lane"
+  },
+  {
+   "id": "2d5i2HUJpBVgM9aRkoQpVj",
+   "bpm": 125.0,
+   "name": "Breather",
+   "artist": "CHRIS STASSY, S.A.M.",
+   "why": "KEPT: 574k, Stassy sound anchors the mid-arc"
+  },
+  {
+   "id": "0Ey2dkFC72NoYbSBPMq6a0",
+   "bpm": 126.0,
+   "name": "Moving On",
+   "artist": "Maga, Sean Doron, Emanuel Satie",
+   "why": "348k, melodic Satie/Maga run continues"
+  },
+  {
+   "id": "7xa08WQouRXXLnwMC5whsW",
+   "bpm": 127.0,
+   "name": "Lifegame",
+   "artist": "Dosem",
+   "why": "232k, melodic and hooky, top of 127 window excluding mixed ABGT cut"
+  },
+  {
+   "id": "3mFxa40cBrV52tHF9xJ740",
+   "bpm": 128.0,
+   "name": "You Are In My System",
+   "artist": "Kerri Chandler, Dennis Quin, Troy Denari",
+   "why": "599k, warm deep-house classic, avoids the Cloonee club tracks"
+  },
+  {
+   "id": "3Z23sDc2J9ZkmFiMStRoIp",
+   "bpm": 129.0,
+   "name": "High On Me",
+   "artist": "Jazzy, Rossi.",
+   "why": "562k, smooth vocal house, most listened at 129 that isn't a rejected artist"
+  },
+  {
+   "id": "4HIyXZ63ucWnHXCfrlWWOq",
+   "bpm": 130.0,
+   "name": "U know me",
+   "artist": "Chris Stussy, Marz Fay",
+   "why": "406k, Stussy again, melodic"
+  },
+  {
+   "id": "6uQvNeVRlCltMrJVPRE2I4",
+   "bpm": 131.0,
+   "name": "What's Going On",
+   "artist": "M-High",
+   "why": "287k, soulful close"
+  }
+ ],
+ "notes": ""
+}

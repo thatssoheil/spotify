@@ -1,0 +1,43 @@
+{
+ "lane": "Broken",
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "rationale": "Full refresh, zero carry-over. The 120k popularity floor leaves only four unserved tracks in the pool (Hodges, Client_03, Dopplereffekt Rocket Scientist, James Shinra Back), the rest of the >=120k tracks being current-lane tracks excluded by the refresh. I built a short, strong 5-track climb 133.8 to 140.0 with one unscored bridge at 138.0, because Radioactive Man (his Sinkhole reaction) and Cignol only exist in the pool below the floor. James Shinra was hand-kept by him.",
+ "tracks": [
+  {
+   "id": "0sYVuKnsIBXThImQbMBh34",
+   "bpm": 133.8,
+   "name": "Ten Lifetimes",
+   "artist": "Ethan Hodges",
+   "why": "pop 286846, melodic vocal-edge electro opener"
+  },
+  {
+   "id": "6Sm7sewqz3nJH2MisoCjPI",
+   "bpm": 135.0,
+   "name": "OptimismOutputNode",
+   "artist": "Client_03",
+   "why": "pop 174093, IDM core"
+  },
+  {
+   "id": "4bFeFtkSl1L1J2dESZAwlY",
+   "bpm": 136.9,
+   "name": "Rocket Scientist",
+   "artist": "Dopplereffekt",
+   "why": "pop 159448, electro from an artist already in his lane"
+  },
+  {
+   "id": "4IFeorc3giRvV4J5HrvCGQ",
+   "bpm": 138.0,
+   "name": "Atom",
+   "artist": "Bluetoof, Jossy Mitsu, BLUMITSU",
+   "why": "pop '?': nothing scored sits between 136.9 and 140.0, needed to bridge"
+  },
+  {
+   "id": "7LMsaXfR5tKxVDv4hcUWq8",
+   "bpm": 140.0,
+   "name": "Back",
+   "artist": "James Shinra",
+   "why": "pop 120189; James Shinra hand-kept by him"
+  }
+ ],
+ "notes": "Shortened to 5 from 10: pool cannot support more at pop>=120000 without breaking the floor. Radioactive Man (Trespasser 48k, Yew Got 2 B Yew 68k) and Cignol Near Earth Objects (119751) were the best candidates but fell under the floor."
+}

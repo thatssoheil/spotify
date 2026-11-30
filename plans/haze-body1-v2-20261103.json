@@ -1,0 +1,11 @@
+{
+  "lane": "Haze",
+  "playlist_id": "5Da14GhMSe8MEtyzEUM9ul",
+  "rationale": "The constraints are arithmetically infeasible with this pool: the left joint needs a first track <=114.6 and the right joint needs a last track >=119.5, so a 3-track chain with steps <=2.5 needs a first track >=114.5. The only pool tracks <=114.6 are In Trance (113.0) and Personal Velocity (114.1), and 114.1+2.5+2.5 = 119.1. This is the closest plan: it passes the left joint (112.1 -> 114.1 = 2.0) and every internal step, but ends at 119.0, which is 3.0 below the 122.0 block (0.5 over the limit). Hubble puts a string/orchestra hook in the middle, and Galcher Lustwerk's spoken vocal supplies the voice over the fog at the close, per the hookless-dub rejections (Loidis, Khotin).",
+  "tracks": [
+    {"id": "6QCG5L1q5UO4YYcs4o8J9Q", "bpm": 114.1, "name": "Personal Velocity", "artist": "Purelink", "why": "only sub-114.6 pool track that is not a dub-pad; fog opener, 2.0 above the 112.1 seam"},
+    {"id": "0SxrRiPi9jqOhISdjBelfU", "bpm": 116.5, "name": "Hubble", "artist": "Actress, London Contemporary Orchestra", "why": "string hook floating over the haze, step 2.4"},
+    {"id": "6iXbXmRXqnmpn63mbgj1Sv", "bpm": 119.0, "name": "Bit", "artist": "Galcher Lustwerk", "why": "voice over fog, step 2.5, highest tempo reachable"}
+  ],
+  "notes": "INFEASIBLE AS SPECIFIED: last track is 119.0, below the required 119.5, so the 122.0 joint is a 3.0 jump and the stitcher will reject it. No 3-track chain exists in the pool (needs first >=114.5; pool has 113.0 and 114.1 only). Fixes: (a) relax the right joint to 3.0, (b) lift the left limit to >=114.5 (e.g. 115.0 Brainwaltzera 'Fwd: Re: late' -> 117.5 -> 120.0 Lampshade/Come Here Let's Commune: needs a 117.4 Cashmere Carey in the middle), or (c) make the block 4 tracks (114.1 -> 116.5 -> 118.0 -> 120.0). Artist counts: 1 each, no String Game/Pearl Leaf/Tom VR."
+}

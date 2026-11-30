@@ -1,0 +1,11 @@
+{
+  "lane": "Haze",
+  "playlist_id": "5Da14GhMSe8MEtyzEUM9ul",
+  "rationale": "Three tracks climbing 122 to 125 in 1.5 BPM steps, so the join from the previous block's 120 is 2.0 and the exit to the next block's 126 is 1.0. Every pick is vocal- or melody-led house rather than hookless dub, which is where he rejected Loidis twice and Khotin's Loss Day. Jeigo opens because he played two Jeigo tracks on 2026-11-02 (We Are Not Nothing, I.Y.E.F.U), the strongest taste evidence in the pool. Eris Drew's Hold Me is the vocal-fragment centrepiece. Octo Octa's I'm Trying carries a voice and a melody into the 126 neighbour. No artist appears twice; the pool offered no other candidate I would defend next to these, so I kept the block at three.",
+  "tracks": [
+    {"id": "3zFYl1LtnRN7OUorbSWXTB", "bpm": 122.0, "name": "Wing Systems", "artist": "Jeigo", "why": "Jeigo is proven in his last two sessions, and this is a melodic opener for the fog block."},
+    {"id": "1igRDinuruKXDDLHFqOYvL", "bpm": 123.5, "name": "Hold Me - T4T Embrace Mix", "artist": "Eris Drew", "why": "Full mix with a vocal hook floating over a hazy bed, the centrepiece of the block."},
+    {"id": "28vQdg4AnfUMNsPZDbM1at", "bpm": 125.0, "name": "I'm Trying", "artist": "Octo Octa", "why": "Vocal-fragment melodic house that lands 1.0 BPM under the 126 neighbour."}
+  ],
+  "notes": "Chosen from titles, artist history and the measured BPM only; I did not audition the audio, so the vocal and hook claims for Hold Me and I'm Trying are unverified. Fallbacks: Hold Me - Synth-a-pella (401IoxkzMv0h4kkuNWyyfZ, 123.5) or Call Me by Octo Octa (6WoF7xygBsu3tGnsgTNWXe, 123.0). I did not touch the lane's current tracks, so the executor should reconcile them. Other blocks may also use Jeigo, so check the playlist-wide two-per-artist cap (this block uses one)."
+}

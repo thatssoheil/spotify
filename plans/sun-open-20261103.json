@@ -1,0 +1,11 @@
+{
+  "lane": "Sun",
+  "playlist_id": "67XUka6BK834WAu2LwWxMM",
+  "rationale": "The open sits at 110-113 BPM, leaving the 107-109 tracks unused so the lane doesn't start sluggish after a long night, and it climbs 110 -> 112 -> 113 to hand off to the 115 block with a 2-BPM step. Track 1 is the Gigi Masin / Tempelhof remix because that pairing is the warmest, most horizontal cosmic-balearic signature in the pool. Space Patrol and Aerobica keep the psychedelic, sunrise-synth colour without adding drive. None of the three artists are in his recent log or rejection list, and none overlap with the reserved artists, so there are no repeats or near-misses with the rejected CINTHIE/Loidis/Khotin/Luuk Van Dijk material. Selection is by artist and style knowledge only; the pool carries no audio features beyond tempo.",
+  "tracks": [
+    {"id": "2bnmZbitKm2k03jaJowQPD", "bpm": 110.0, "name": "Red Venus - Reverso 68 Remix", "artist": "Reverso 68, Gigi Masin, Tempelhof", "why": "Gigi Masin's warmth under a Reverso 68 disco pulse: the lane's thesis, unhurried and sun-lit."},
+    {"id": "2GwlhKZJnapEyw8nb4q6Bn", "bpm": 112.0, "name": "Space Patrol - Oceanvs Orientalis Remix", "artist": "Ichisan, Oceanvs Orientalis", "why": "Cosmic-disco lift in a 2-BPM step, still floating rather than driving."},
+    {"id": "1wdqzVUNwslEZt36OzI4Bd", "bpm": 113.0, "name": "Aerobica", "artist": "Roe Deers", "why": "Roe Deers' indie-disco groove clears the 112.5 joint and hands off to 115 with a 2-BPM step."}
+  ],
+  "notes": "Three tracks, not padded: the other candidates were held back as weaker fits. Heaven (DJ Lostboi Edit, 112.4) misses the 112.5 floor by 0.1. A Vision of Panorama and Mushrooms Project have three or four candidates each but are mostly 107-110, and I would not defend them over the picks above without hearing them. Artists are unproven in his log (none in recent rotation). The tracks were not auditioned, so if the executor can check the first ten seconds of Red Venus, do. Lead artists: Reverso 68 x1, Ichisan x1, Roe Deers x1."
+}

@@ -1,0 +1,91 @@
+{
+ "lane": "Gilt",
+ "playlist_id": "338FfSywmKSb1FBov53ali",
+ "cycle": "2026-11-23",
+ "full_refresh": true,
+ "mode": "full rotation",
+ "rationale": "I Feel Space sets the register with a bright Italo pulse, followed by the wider, heavier melodic-techno sound that carries the set. The middle opens up melodically, takes a breather in the bass groove, then builds pressure again. All That Matters - ARTBAT Remix gets the big vocal and synth peak at slot eight, with one track to ease off the pressure before Nothing Like You brings the set home on a softer vocal.",
+ "tracks": [
+  {
+   "id": "2XwqNJ0IynowN5SEk3A6wP",
+   "bpm": 122.06,
+   "name": "I Feel Space",
+   "artist": "Lindstrøm",
+   "held": false,
+   "why": "Sets the glossy register with a looping Italo synth line"
+  },
+  {
+   "id": "73RyhUtQnXgHB0Ko51EniR",
+   "bpm": 123.02,
+   "name": "All I Ever Wanted",
+   "artist": "Adriatique, Marino Canal",
+   "held": false,
+   "why": "Adds Adriatique and Marino Canal’s melodic weight without losing the opener’s sheen"
+  },
+  {
+   "id": "5ekNKqNTF8reaoGIzT2J5j",
+   "bpm": 123.01,
+   "name": "Dream Machine",
+   "artist": "Dominik Eulberg, Essáy",
+   "held": false,
+   "why": "Opens out the melody over a rolling pulse"
+  },
+  {
+   "id": "7HTTX1bAueqIsakTgH5len",
+   "bpm": 124.01,
+   "name": "North Star",
+   "artist": "Tale Of Us",
+   "held": false,
+   "why": "Turns the open melody into a more urgent synth-led climb"
+  },
+  {
+   "id": "3MDEbfPekrI2EzxFTUzu5m",
+   "bpm": 124.01,
+   "name": "Zulu",
+   "artist": "Stephan Bodzin",
+   "held": false,
+   "why": "the Bodzin record that carries the lane instead of the festival-minimal one; low valence, wide synth"
+  },
+  {
+   "id": "72TEUKkFT1sBWGG4jw5QTD",
+   "bpm": 124.99,
+   "name": "It's All Over",
+   "artist": "Colyn",
+   "held": false,
+   "why": "Rebuilds tension with a darker, slow-burning synth figure"
+  },
+  {
+   "id": "38AQsCtT6RScepHqFA43ds",
+   "bpm": 126.0,
+   "name": "KIDS - Undercatt Remix",
+   "artist": "Kölsch, Neon Capital, Undercatt",
+   "held": false,
+   "why": "Pushes the synth hook forward for the last lift into the peak"
+  },
+  {
+   "id": "6MUrwiKZCEc80rbKU7cvbd",
+   "bpm": 125.0,
+   "name": "All That Matters - ARTBAT Remix",
+   "artist": "ARTBAT, Kölsch, Troels Abrahamsen",
+   "held": false,
+   "why": "Gives the vocal and the big synths the full room at the peak"
+  },
+  {
+   "id": "2cVGCUx6xnmcdIz2Ns9OLw",
+   "bpm": 126.02,
+   "name": "Safe - Joris Voorn Remix",
+   "artist": "Joris Voorn, Monkey Safari",
+   "held": false,
+   "why": "Keeps the kick moving as the pressure comes off"
+  },
+  {
+   "id": "7ujvbItuOqPEA659UYI6xh",
+   "bpm": 124.99,
+   "name": "Nothing Like You",
+   "artist": "Stephan Bodzin, Luna Semara",
+   "held": false,
+   "why": "Lets the set settle into Luna Semara’s vocal"
+  }
+ ],
+ "notes": "I left out the live cuts for a true refresh, festival-branded and orchestral crossover versions to keep the set club-focused, and radio edits and Mixed cuts to preserve full arrangements; the descending BPM steps are 2→3 (−0.01), 5→6 (−0.01), 7→8 (−1.00), 9→10 (−1.03). | Parent: Boris Brejcha's 'Ginger' is out - high-tech minimal is the festival EDM the lane excludes no matter how well it scores - and Stephan Bodzin's 'Zulu' takes the slot (he is now on two cuts, both his)."
+}

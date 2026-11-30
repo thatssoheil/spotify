@@ -1,0 +1,92 @@
+{
+ "lane": "Broken",
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "rationale": "Full replacement, 12 tracks climbing 126.0 to 140.0 BPM in six legs: dub-electro open (Aux 88, Swayzak, Mount Sims at energy 0.36-0.60), a Rother-led electro lift to 131, a bridge into the 134-136 body where vocal electro (Miss Kittin) and IDM (Plaid) sit with Dopplereffekt, then a hard run 136.9-140 ending on James Shinra's Back (energy 0.94). Two unscored bridges (Smoke Machine, +(82)) only where no scored track exists in the gap. Anthony Rother capped at two (Disco Light, Back Home); Voice Modulation counts against Aux 88. Inta (150) left out as an island. No current-lane tracks used.",
+ "tracks": [
+  {
+   "id": "5Jd2hlvxIL1G1HX8MPBdrl",
+   "bpm": 126.0,
+   "name": "Voice Modulation - Anthony Rother Remix",
+   "artist": "Aux 88, Anthony Rother",
+   "why": "thesis: low-energy (0.59) dub-electro, Detroit machine funk with real low-end; counts against Aux 88, not Rother"
+  },
+  {
+   "id": "5KoutNJZAGGihrevphv86g",
+   "bpm": 127.9,
+   "name": "State Of Grace - Silicon Scally Rework",
+   "artist": "Swayzak, Silicon Scally",
+   "why": "dub end of the lane, lowest energy in the plan (0.36), 150k reach"
+  },
+  {
+   "id": "6n83wvge1cLedK7S2sCs9B",
+   "bpm": 130.0,
+   "name": "No Yellow Lines",
+   "artist": "Mount Sims",
+   "why": "174k reach; first drum-led lift out of the dub floor"
+  },
+  {
+   "id": "3QQi0Gwt1va5WASkL57ZoM",
+   "bpm": 131.0,
+   "name": "Disco Light",
+   "artist": "Anthony Rother",
+   "why": "Rother pick 1 of 2: 197k reach, cold electro at the end of the open"
+  },
+  {
+   "id": "5FPC1JLhBbrwKQ4yn94ALd",
+   "bpm": 132.9,
+   "name": "Smoke Machine",
+   "artist": "Scanone",
+   "why": "UNSCORED bridge: no scored track exists between 131.0 and 134.4; at 132.9 it splits 131.0->134.4 into 1.9 and 1.5, energy 0.72 keeps the cold-drum character"
+  },
+  {
+   "id": "6DAHXd8wn5VagzVTDG9pvq",
+   "bpm": 134.4,
+   "name": "Superior Race",
+   "artist": "Dopplereffekt",
+   "why": "244k reach, the pool's strongest cold-electro body anchor"
+  },
+  {
+   "id": "0b2XsgdCJ8Q4DFlz4GEOZk",
+   "bpm": 134.8,
+   "name": "You and Us",
+   "artist": "Miss Kittin, The Hacker",
+   "why": "201k reach; the vocal-electro strand of the lane"
+  },
+  {
+   "id": "6FOcmnl7KXS6yA2iiFs4rU",
+   "bpm": 135.0,
+   "name": "Back Home",
+   "artist": "Anthony Rother",
+   "why": "Rother pick 2 of 2: highest reach in the pool (267k), energy 0.90"
+  },
+  {
+   "id": "64DPqR5nCaDDDBI8XgvNoA",
+   "bpm": 135.9,
+   "name": "CLOCK",
+   "artist": "Plaid",
+   "why": "226k reach; the IDM breather at the middle of the climb"
+  },
+  {
+   "id": "4bFeFtkSl1L1J2dESZAwlY",
+   "bpm": 136.9,
+   "name": "Rocket Scientist",
+   "artist": "Dopplereffekt",
+   "why": "159k reach, energy 0.87; start of the hard run"
+  },
+  {
+   "id": "6IWmhnlcOE86iB3LsZUpFL",
+   "bpm": 138.0,
+   "name": "+(82)",
+   "artist": "Privacy",
+   "why": "UNSCORED bridge: nothing scored exists between 136.9 and 140.0 (3.1 gap); at 138.0 it splits it 1.1/2.0, energy 0.91 holds the forward push"
+  },
+  {
+   "id": "7LMsaXfR5tKxVDv4hcUWq8",
+   "bpm": 140.0,
+   "name": "Back",
+   "artist": "James Shinra",
+   "why": "close: 120k reach, energy 0.94, hardest scored track in the window, in his kept-artist roster (James Shinra)"
+  }
+ ],
+ "notes": ""
+}

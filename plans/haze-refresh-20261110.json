@@ -1,0 +1,92 @@
+{
+ "lane": "Haze",
+ "playlist_id": "5Da14GhMSe8MEtyzEUM9ul",
+ "rationale": "Full refresh: all 12 tracks from the pool, none from the old lane. Arc 115 to 130 BPM in steps of at most 2, every pick at or above 140k pop, favouring melodic/vocal records near his canon (Bicep, Maribou State, Ross from Friends, Bonobo) over hookless dub. Slot 7 changed after the batch gate caught Jayda G's 'All Day' in the Sun lane too (Sun keeps it): Jayda G's only other in-window pool record is an Edit of the 'Both Of Us' that sits in this lane today, which a full refresh cannot keep, so the slot went to RÜFÜS DU SOL's 'Next to Me' at 124.0 (147k, and RÜFÜS is 9 plays deep in his log) - steps 122.0 -> 124.0 -> 124.8 stay legal. Release date ignored; fit and reach decided. Max two per artist (Bicep x2).",
+ "tracks": [
+  {
+   "id": "2AxGUdCW0me3Wkx5SAh3im",
+   "bpm": 115.0,
+   "name": "Fallin Into Space",
+   "artist": "Perila",
+   "why": "hazy melodic opener, 143k reach"
+  },
+  {
+   "id": "5xKb4N3I7NKmDy899KMTJr",
+   "bpm": 116.0,
+   "name": "Vacuum Boogie",
+   "artist": "Floating Points",
+   "why": "warm melodic groove"
+  },
+  {
+   "id": "3qGGMGlMmSOufEbb5LKApZ",
+   "bpm": 118.0,
+   "name": "I Neva Seen",
+   "artist": "Galcher Lustwerk",
+   "why": "woozy vocal fragment"
+  },
+  {
+   "id": "0DMOAMHZM2MkdVVeUjgnT8",
+   "bpm": 119.0,
+   "name": "Lowdown",
+   "artist": "Aleksandir",
+   "why": "melodic, 171k"
+  },
+  {
+   "id": "0HZtVLVL6oLU9WobKQxqGu",
+   "bpm": 120.0,
+   "name": "Lido",
+   "artist": "Bicep",
+   "why": "proven artist, hooky"
+  },
+  {
+   "id": "3JNaX9HIye0QI4cnWhLHDY",
+   "bpm": 122.0,
+   "name": "Cool Air",
+   "artist": "DJ Counselling, Allie Donelly",
+   "why": "vocal hook over fog"
+  },
+  {
+   "id": "46t35n9EPoBfbombVdXKFM",
+   "bpm": 124.0,
+   "name": "Next to Me - Adana Twins 'A Night At Revolver' Version",
+   "artist": "RÜFÜS DU SOL, Adana Twins",
+   "why": "RÜFÜS vocal over a rolling bass, 147k"
+  },
+  {
+   "id": "5DAjrJqXqYtgr67pVhmUeR",
+   "bpm": 124.8,
+   "name": "Kerala",
+   "artist": "Bonobo",
+   "why": "canon-adjacent, 502k"
+  },
+  {
+   "id": "2oJ8Il24SIiDCJv39RYzPp",
+   "bpm": 126.0,
+   "name": "Nervous Tics (feat. Holly Walker)",
+   "artist": "Maribou State, Holly Walker",
+   "why": "Maribou vocal"
+  },
+  {
+   "id": "5FT8BSRVjOxiedA391z0ym",
+   "bpm": 127.0,
+   "name": "Epiphany",
+   "artist": "Ross from Friends",
+   "why": "liked-canon artist"
+  },
+  {
+   "id": "4Nv1liSp522fuF1AGu6Yxs",
+   "bpm": 129.0,
+   "name": "Gunk",
+   "artist": "Overmono",
+   "why": "big reach, lift"
+  },
+  {
+   "id": "2aJDlirz6v2a4HREki98cP",
+   "bpm": 130.0,
+   "name": "Glue",
+   "artist": "Bicep",
+   "why": "closer, 738k"
+  }
+ ],
+ "notes": "Pool has nothing scored >=120k at 114 or 131, so span is 115.0-130.0. No unscored bridges used."
+}

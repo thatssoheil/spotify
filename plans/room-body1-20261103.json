@@ -1,0 +1,11 @@
+{
+  "lane": "Room",
+  "playlist_id": "3lKNH019IV4mxpUsoGCEGP",
+  "rationale": "The lane's two plays today (DVS1 Lower Wacker Drive, efdemin Mirror Phase) and its current holds (Len Faki, Wata Igarashi, Dasha Rush) point to patient, cavernous, dub-heavy techno rather than peak-time drive, so the block opens at the pool's floor of 131.0 to give the opening block the lowest possible join. It climbs in two ~2 BPM steps (131.0 > 133.0 > 134.9) with Peter Van Hoesen as a measured, spacious middle and DVS1 as the closer, since DVS1 is the one pool artist he has actually played in this lane today. The last track at 134.9 clears the 133.5 floor and sits 1.1 BPM under the 136.0 joint. Cinthie, Loidis, Khotin/Area 3 and Luuk Van Dijk were skipped as rejected; the vocal/club-leaning Rene Wise and Boys Noize picks were passed over as off-mood. Lead-artist counts: Setaoc Mass 1, Peter Van Hoesen 1, DVS1 1 new pool pick (plus Lower Wacker Drive already in the lane, so 2 total, within the cap).",
+  "tracks": [
+    {"id": "3SpB3u3Z0LdM0ufng3hUq7", "bpm": 131.0, "name": "Search Lights", "artist": "Setaoc Mass", "why": "lowest tempo in the pool and a dark, wide-open techno lead-in that lets the opening block join low"},
+    {"id": "77XfghW5h1rlBCXPPFr4JL", "bpm": 133.0, "name": "Opal Balance", "artist": "Peter Van Hoesen", "why": "measured, spacious mid-point that matches the 133 BPM core of the lane"},
+    {"id": "0Kk56hNXWGksDmJtbOysXt", "bpm": 134.9, "name": "Searching", "artist": "DVS1", "why": "DVS1 is the proven artist in today's Room plays, and 134.9 sets up the 136.0 joint with a 1.1 BPM step"}
+  ],
+  "notes": "Picks are chosen from artist reputation and measured BPM; no audio was auditioned. Pool has a duplicate Lower Wacker Drive (4AQeI6W7OPfa869PrdQgRP) that I did not use because the lane already holds that track. DVS1 appears twice in the lane overall only if Lower Wacker Drive is kept (Reaction Pair is led by Oscar Mulero)."
+}

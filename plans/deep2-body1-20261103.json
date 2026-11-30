@@ -1,0 +1,11 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "rationale": "Popularity led every slot, and all three picks come from his liked canon. Juno Love (Nico Morano, Mewhy, pop 579,725) opens at 120.0 as the lane thesis: it is the most-listened fitting track in the window, and about 1.9x his 309k median. Never Let Go (Of Me) by Baltra (419,461) is the top non-vocal-diva record at 122.0, a 2.0 step up. Ascension (Marsh x Volen Sentir, 245,157) lands at 123.0, within 1.9 of the 124.9 joint, so the last track clears the 122.4 floor. I skipped Toni Braxton (623k), Hall & Oates (440k) and Roland Clark (283k) because they are diva or vocal-pop picks and he rejected two as strip clubby. Every pick sits well above his 25th percentile of 173,558, with no artist used more than once.",
+  "tracks": [
+    {"id": "3FLkS2oPHsvaQUBRCU7pFc", "bpm": 120.0, "name": "Juno Love", "artist": "Nico Morano, Mewhy", "why": "pop 579,725, the most-listened fitting record at 120; liked-canon duo with a warm melodic hook and no diva topline"},
+    {"id": "2IxPD80hhWrq9mwYYW8ge7", "bpm": 122.0, "name": "Never Let Go (Of Me)", "artist": "Baltra", "why": "pop 419,461, the top 122 BPM record; melodic and warm, and a 2.0 step from the opener"},
+    {"id": "6Gi53jMV1JLVFYOS2iywxA", "bpm": 123.0, "name": "Ascension", "artist": "Marsh, Volen Sentir", "why": "pop 245,157, liked-canon Marsh at 123.0; a 1.9 step to the 124.9 joint, above his 173k 25th percentile"}
+  ],
+  "notes": "Current-lane tracks in this range (Echonomist x2, Yotam Avni x2, Rodriguez Jr.) were not kept in this block, so they are dropped and retired if applied. Yotam Avni 'It Was What It Was' (124.0) was played on 2026-11-03; the parent may want to hold it, since a 124.0 closer would also satisfy the joint. Runner-up for the third slot: Trainmann, Tensnake Franceman Mix (Lauer), pop 303,666 at 123.0. I left it out because it is more disco than the lane and Lauer is not in his canon. Nico Morano appears once, so In My Head (255k) and Maya (236k) are available if a swap is needed."
+}

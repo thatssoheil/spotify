@@ -1,0 +1,11 @@
+{
+  "lane": "Forge",
+  "playlist_id": "6IaBYtQyAkVh5VAsiyx6A9",
+  "rationale": "Body 1 climbs 130.6 -> 133.0 -> 135.0 BPM, joining the opening block (129.0) with a 1.6 step and handing off to the next block (137.0) with a 2.0 step; every step is within 2.5. The rejected attempt opened at 132.0, a 3.0 jump, so the block now starts lower and uses the 130-131 pool. Track 1 is Truncate's Terminal 5, a driving techno pulse that should be findable in seconds. Dax J adds a heavier, bass-forward second stretch, and Rotorwerks by Assembler Code / Jensen Interceptor lifts into the 135 handoff with electro-leaning rhythm. Three different lead artists, all rhythm-forward and instrumental-leaning, with no diva toplines. Choices rest on the brief's lane description, the measured tempos and general knowledge of these artists; the brief held no play-log evidence, and I did not audition the audio.",
+  "tracks": [
+    {"id": "3lfSe6EaHoABpfHc9vHQ5Z", "bpm": 130.6, "name": "Terminal 5 - Mixed", "artist": "Truncate", "why": "driving techno pulse that opens within 2.5 of 129 and announces the lane"},
+    {"id": "2s4tv8kqPdS0rgnGRQ6Gta", "bpm": 133.0, "name": "Protect The Prophecy", "artist": "Dax J", "why": "bass-forward, heavier work-stretch push at a 2.4 step"},
+    {"id": "3YwICGCRLBS5tluow0RmLI", "bpm": 135.0, "name": "Rotorwerks", "artist": "Assembler Code, Jensen Interceptor", "why": "electro-leaning rhythmic lift sitting 2.0 from the 137 handoff"}
+  ],
+  "notes": "Steps: 129.0->130.6 (1.6), 130.6->133.0 (2.4), 133.0->135.0 (2.0), 135.0->137.0 (2.0). Picks were not audio-verified; check pulse and intro length if a preview is available. Fallbacks: Under The Counter (Radioactive Man, 135.0, 3n1T4o9YybYzGw06iGceKG) for slot 3; Acid Od (Ben Sims, 133.0, 1KzzlhrJs6HBN6yl7a7zRe) for slot 2."
+}

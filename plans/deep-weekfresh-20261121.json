@@ -1,0 +1,91 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "End-first rebuild for a full refresh: with the 128.0 closer rejected out of band, the close is the vocal peak (Soñando at 317k), Âme's Howling, and Cleric's eight-minute comedown, so a session that dies at track 8 still lands the best material. Nervous Tics states the hook early at track 3 — Holly Walker's vocal turned instrument over DJ Tennis's rolling groove, where the climb can carry it — then the body moves through the Fur Coat builder into the Gerber-Dixon engine room, the Eagles & Butterflies lament and the Wiedemann-Dundov arps, and the open states the thesis with Cornelia's voice over Saiz. Evidence used: he played Birdsong from the top on 11-21 so the tune is already in his ear and stays retired; the 11-18 session skipped the 12.5-minute Distant Shores, so the three records past eight minutes each carry a stated reason and nothing crosses ten. Eleven is the honest length: dropping to ten leaves only seven records in the 0.45-0.72 register against eight required — tail median 175k holds the bar of 139k off the head's 174k.",
+ "tracks": [
+  {
+   "id": "6qB3U3IsEQvYiRCA6klIKr",
+   "bpm": 121.0,
+   "name": "Fill Me Up",
+   "artist": "Henry Saiz, Cornelia",
+   "why": "Cornelia's breathy vocal floating over Saiz's hypnotic low end \u2014 the voice-as-instrument thesis inside ten seconds"
+  },
+  {
+   "id": "18jBaFUwyhKymDDDVHX6l6",
+   "bpm": 121.0,
+   "name": "Felicity",
+   "artist": "Recondite",
+   "why": "Recondite's brooding sub-bass murk, all restraint and dread"
+  },
+  {
+   "id": "6FEDMxhIewYQdzxFuB5640",
+   "bpm": 121.0,
+   "name": "Nervous Tics - DJ Tennis Remix",
+   "artist": "Maribou State, DJ Tennis, Holly Walker",
+   "why": "Holly Walker's vocal chopped into an instrument over Maribou State's rolling groove, DJ Tennis's dubbed-out signature swing — the set's hook, stated early as a promise the close keeps"
+  },
+  {
+   "id": "50S31EmFBfCgwWht3UwhpA",
+   "bpm": 121.0,
+   "name": "There's No Time",
+   "artist": "Fur Coat",
+   "why": "Fur Coat's patient low-end builder that earns its nine minutes by arrangement rather than loop"
+  },
+  {
+   "id": "1StFabgkE3HjyWzbCsS9fK",
+   "bpm": 122.0,
+   "name": "How Can I Let Go",
+   "artist": "Monkey Safari, Verboten Berlin",
+   "why": "Monkey Safari's smoky after-hours murmur with Verboten Berlin"
+  },
+  {
+   "id": "7ugIm8ReiveXtrK9jpqOJ4",
+   "bpm": 122.0,
+   "name": "No Distance",
+   "artist": "Guy Gerber, Dixon",
+   "why": "Gerber and Dixon's heads-down hypnotic roller, the set's engine room"
+  },
+  {
+   "id": "6rlVW1pUazyFiyDsiavxt3",
+   "bpm": 123.0,
+   "name": "The Last Dance",
+   "artist": "Eagles & Butterflies",
+   "why": "Eagles & Butterflies' slow-blooming melodic lament, the set's emotional midpoint"
+  },
+  {
+   "id": "0MwZ8Tu0oFIbm85sq8I7Tr",
+   "bpm": 124.0,
+   "name": "The Lattice - Frank Wiedemann Remix",
+   "artist": "Frank Wiedemann, Petar Dundov",
+   "why": "Wiedemann and Dundov's interlocking synth arps \u2014 two melodic technicians trading lines"
+  },
+  {
+   "id": "6FM7prTIgZCPVNAIfIaERA",
+   "bpm": 125.0,
+   "name": "So\u00f1ando Contigo - Kiko's Rework Of Yotam Avni Remix Edit",
+   "artist": "Kiko Navarro, Buika, Yotam Avni",
+   "why": "Buika's flamenco-tinged voice carried on Kiko Navarro's groove \u2014 the set's peak and most song-shaped record"
+  },
+  {
+   "id": "2G2xPagxfid41ngZD9ySi2",
+   "bpm": 125.9,
+   "name": "Howling - \u00c2me Remix",
+   "artist": "RY X, \u00c2me, Frank Wiedemann",
+   "why": "RY X's Howling vocal refracted through \u00c2me's cathedral-sized remix"
+  },
+  {
+   "id": "4bGr8OqIy8bpi0Z670bH06",
+   "bpm": 126.0,
+   "name": "Cleric",
+   "artist": "Recondite",
+   "why": "Recondite's dread-filled late-set roller holding the tension after the peak"
+  }
+ ],
+ "length_notes": {
+  "50S31EmFBfCgwWht3UwhpA": "9.1 min: Fur Coat's builder needs its full run-up \u2014 the second-half lift is the record's idea, cutting it leaves only the setup",
+  "6rlVW1pUazyFiyDsiavxt3": "9.5 min: the set's emotional midpoint, a slow-blooming lament that only pays off with the full arc",
+  "4bGr8OqIy8bpi0Z670bH06": "8.3 min: Recondite's late-set tension-holder; the comedown after the vocal peak needs the full length to land"
+ },
+ "notes": "Full refresh: all ten live records retired, no holds kept. Eleven tracks ending on Cleric's comedown; median energy 0.556, 8 of 11 in register, zero records at 0.75+, tail median 175k against head 174k (bar 139k). Placement note: the strongest record (Soñando, 317k) sits at position 9 — the approved 8-10 placement, so a session that ends at track 8 still lands the best material.",
+ "full_refresh": true
+}

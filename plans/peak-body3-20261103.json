@@ -1,0 +1,11 @@
+{
+  "lane": "Peak",
+  "playlist_id": "14BX2DRNEXBYFt5GYKKrBW",
+  "rationale": "All three held Peak tracks sit outside this window: Dissensions, Callisto and Boavista measure 124.0, below the 124.2 floor, and Callisto and Boavista are also Bodzin-led while Bodzin and Moritz Hofbauer (Dissensions) are on the excluded list, so none can be used in this block; they are left for other blocks and not dropped by this plan. The only measured tempo in the candidate pool is 125.0, which sits inside the window, 1.0 above Obnoxious Desire and 1.0 below the 126 peak, so every step is at most 1.0 and the block holds a plateau rather than peaking early. I took only instrumental, non-featured tracks and skipped Brejcha Gravity/Spicy (vocals), Kollektiv Turmstrasse (already two in the lane) and the Bodzin/Ann Clue 125s (excluded). Stereo Express leads the opening pair (Rebirth, then Endurance with Einmusik), which is two tracks by that lead artist, and Boris Brejcha Timelapse closes with a heavier, driving lift into the 126 peak. None of the three has any listening history from him, so all are unproven picks, chosen to fit the brief's melodic, vocal-free profile.",
+  "tracks": [
+    {"id": "2maR9zs9UfgQpB1hr9UjpS", "bpm": 125.0, "name": "Rebirth", "artist": "Stereo Express", "why": "instrumental melodic opener that announces the lane without vocals"},
+    {"id": "2FvqtihuL3XkSvzfRRZ39B", "bpm": 125.0, "name": "Endurance", "artist": "Einmusik, Stereo Express", "why": "Einmusik co-credit keeps the melodic build going; no featured vocalist"},
+    {"id": "2ivnsOi3RcEbskFvTS9zt3", "bpm": 125.0, "name": "Timelapse", "artist": "Boris Brejcha", "why": "driving instrumental closer that hands off to the 126 peak; not one of the rejected vocal tracks"}
+  ],
+  "notes": "All three tracks measure 125.0, so there is no BPM climb inside the block (equal tempos, steps of 0). Held tracks Dissensions/Callisto/Boavista (124.0) were not usable here (below 124.2 and/or excluded artists); the executor must not drop them because of this plan. Stereo Express count is 2 (cap). Boris Brejcha count in this block is 1. Pool had no track measuring anything other than 125.0, so no variety in tempo was available. Audio was not auditioned; picks rest on artist/title metadata only."
+}

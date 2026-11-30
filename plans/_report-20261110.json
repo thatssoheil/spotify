@@ -1,0 +1,164 @@
+{
+ "Haze": {
+  "n": 12,
+  "minutes": 63.2,
+  "median_pop": 459942,
+  "min_pop": 137728,
+  "under_floor": 0,
+  "artists": 17,
+  "bpm": [
+   115.0,
+   130.0
+  ],
+  "years": [
+   3,
+   5,
+   4
+  ],
+  "year_known": 12
+ },
+ "Deep": {
+  "n": 12,
+  "minutes": 52.5,
+  "median_pop": 464689,
+  "min_pop": 231852,
+  "under_floor": 0,
+  "artists": 20,
+  "bpm": [
+   120.0,
+   131.0
+  ],
+  "years": [
+   1,
+   4,
+   7
+  ],
+  "year_known": 12
+ },
+ "Peak": {
+  "n": 12,
+  "minutes": 67.2,
+  "median_pop": 498884,
+  "min_pop": 260961,
+  "under_floor": 0,
+  "artists": 23,
+  "bpm": [
+   120.0,
+   130.0
+  ],
+  "years": [
+   4,
+   2,
+   6
+  ],
+  "year_known": 12
+ },
+ "Sun": {
+  "n": 12,
+  "minutes": 78.8,
+  "median_pop": 319895,
+  "min_pop": 165106,
+  "under_floor": 0,
+  "artists": 14,
+  "bpm": [
+   112.0,
+   130
+  ],
+  "years": [
+   7,
+   2,
+   3
+  ],
+  "year_known": 12
+ },
+ "Broken": {
+  "n": 12,
+  "minutes": 57.3,
+  "median_pop": 174259,
+  "min_pop": 120189,
+  "under_floor": 0,
+  "artists": 11,
+  "bpm": [
+   126.0,
+   140.0
+  ],
+  "years": [
+   5,
+   1,
+   6
+  ],
+  "year_known": 12
+ },
+ "Forge": {
+  "n": 12,
+  "minutes": 71.9,
+  "median_pop": 160974,
+  "min_pop": 121800,
+  "under_floor": 0,
+  "artists": 13,
+  "bpm": [
+   126.0,
+   145.0
+  ],
+  "years": [
+   6,
+   2,
+   4
+  ],
+  "year_known": 12
+ },
+ "Room": {
+  "n": 10,
+  "minutes": 60.2,
+  "median_pop": 155168,
+  "min_pop": 126542,
+  "under_floor": 0,
+  "artists": 13,
+  "bpm": [
+   128.0,
+   140.0
+  ],
+  "years": [
+   4,
+   4,
+   2
+  ],
+  "year_known": 10
+ },
+ "Drift": {
+  "n": 12,
+  "minutes": 61.4,
+  "median_pop": 288266,
+  "min_pop": 141829,
+  "under_floor": 0,
+  "artists": 11,
+  "bpm": [
+   67.2,
+   86.0
+  ],
+  "years": [
+   5,
+   2,
+   5
+  ],
+  "year_known": 12
+ },
+ "Signal": {
+  "n": 12,
+  "minutes": 61.4,
+  "median_pop": 210689,
+  "min_pop": 152300,
+  "under_floor": 0,
+  "artists": 20,
+  "bpm": [
+   51.3,
+   160.0
+  ],
+  "years": [
+   0,
+   6,
+   6
+  ],
+  "year_known": 12
+ }
+}

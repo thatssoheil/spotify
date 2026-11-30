@@ -1,0 +1,50 @@
+{
+ "lane": "Drift",
+ "playlist_id": "54wT4k3eOBKOpH0gTRMEvY",
+ "rationale": "Full refresh: all six picks are new to the lane and come from the pool, none held. Only 17 pool tracks clear the 120k reach floor, and they form three islands (67.3-69.8, 73.8-75.7, 81.1-86.4) separated by gaps over the 2.5 BPM step cap with no scored or unscored bridge available. I took the island with the strongest texture and reach: sustained drones by Kali Malone, Biosphere, Stars Of The Lid and Fennesz-led pieces, all beatless and patient. The 64 to 88 arc could not be built; the lane sits near 74-76 BPM and ascends only slightly.",
+ "tracks": [
+  {
+   "id": "537mVBuMmwMGk29mXYnYlD",
+   "bpm": 73.8,
+   "name": "No Sun To Burn (for brass)",
+   "artist": "Kali Malone",
+   "why": "sustained brass drone, announces the lane at once"
+  },
+  {
+   "id": "2IB1P4oT2EHRFJA5O7eRnC",
+   "bpm": 74.6,
+   "name": "Dissolving Clouds",
+   "artist": "Biosphere",
+   "why": "arctic drift, patient and beatless"
+  },
+  {
+   "id": "77mUbfjjDRv5sOmjf2TdVy",
+   "bpm": 75.0,
+   "name": "On My Mind",
+   "artist": "King Midas Sound, Fennesz",
+   "why": "Fennesz haze under a slow dub murmur"
+  },
+  {
+   "id": "7m2iqOIBuCT0XvMkv4wYNv",
+   "bpm": 75.0,
+   "name": "Requiem for Dying Mothers, Pt. 2",
+   "artist": "Stars Of The Lid",
+   "why": "long-form orchestral drone"
+  },
+  {
+   "id": "4AfknbFS9CCIZyUm9lIPcq",
+   "bpm": 75.6,
+   "name": "Sounding A Void",
+   "artist": "Kali Malone",
+   "why": "most-heard drone in the pool, slow organ swell"
+  },
+  {
+   "id": "596h29uN0X9X4ah0p2NHBt",
+   "bpm": 75.7,
+   "name": "Lifeblood",
+   "artist": "Huerco S.",
+   "why": "soft dissolving close"
+  }
+ ],
+ "notes": "Shortened to 6 (below the 8 minimum) on purpose: no legal bridge exists. Gaps: 69.8->73.8 and 75.7->81.1 (nearest tracks under 120k pop). The 81.1-86.4 island (Good Morning, Sheets, Canto Duo, Chukhung, SHEEP, Xerrox Xenonym) and the 67.3-69.8 island were left out. Parent may choose to lower the floor for bridge tracks to restore the arc."
+}

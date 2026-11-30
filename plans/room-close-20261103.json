@@ -1,0 +1,29 @@
+{
+  "lane": "Room",
+  "playlist_id": "3lKNH019IV4mxpUsoGCEGP",
+  "rationale": "The close climbs in two even 2.0 BPM steps (141 -> 143 -> 145), so the session rises without a jolt and lands at the top of what the pool can support. The only Room evidence in his log is two plays, Mirror Phase (efdemin) and Lower Wacker Drive (DVS1): deep, patient, hypnotic techno. Every pick here is from that same dark, spacious register, not the harder, rawer end of the pool (Karenn, Developer, the Skrillex/Blawan collaboration). efdemin cannot be used because Mirror Phase and Trophic Cascade already fill his two-track cap, so Good Winds would be a third and get the plan rejected. Instead the block extends two artists who are already in the lane, Amotik (Chihattar) and Answer Code Request (Sequel), and puts Ben Klock with Etapp Kyle at the centre, which keeps the character certain rather than novel. I stopped at three tracks with no filler, ending on Resonate as the deep, atmospheric landing rather than a peak-time banger.",
+  "tracks": [
+    {
+      "id": "0HgXqFZOCpHebW8vBjw3mG",
+      "bpm": 141.0,
+      "name": "Adsath",
+      "artist": "Amotik",
+      "why": "carries the lane's existing Amotik thread (Chihattar, 136) up into the close with the same deep, dubby, cavernous pressure"
+    },
+    {
+      "id": "3qyGJQDBXmxipn9Dy74cwz",
+      "bpm": 143.0,
+      "name": "A Friend Of A Friend",
+      "artist": "Ben Klock, Etapp Kyle",
+      "why": "the most certain dark, hypnotic character in the 142-144 slot, sitting naturally beside DVS1 and efdemin"
+    },
+    {
+      "id": "16OA4WqX5zLLRjiFytaRGL",
+      "bpm": 145.0,
+      "name": "Resonate",
+      "artist": "Answer Code Request",
+      "why": "spacious, atmospheric top-of-range closer by an artist already in the lane, so it ends in character instead of on a hard hit"
+    }
+  ],
+  "notes": "Lead-artist counts across the whole playlist with this block: Amotik 2 (Chihattar hold + Adsath), Answer Code Request 2 (Sequel hold + Resonate), Ben Klock 1, and efdemin is already at 2 in the lane. Body designers must exclude Amotik, Answer Code Request (this includes 'What's New') and efdemin (this includes 'Good Winds'). If the Chihattar or Sequel hold is dropped, that cap frees up. 'A Friend Of A Friend' has two pool ids; I used 3qyGJQDBXmxipn9Dy74cwz, and 673SofWYu17pDQJBAII6ak is the alternate if the first one reads back unavailable (item null). The join below the block is 141.0, so the body must reach at least 138.5 at its top. Its natural run-in candidates are 140.0 tracks such as Len Faki's 'Sexuality (My Reality) - Hardspace Mix' (Len Faki would be at 2 with the ZERA hold), Planetary Assault Systems' 'Lynx' at 141, or Setaoc Mass. Assumptions: I have not heard these tracks, and their character and energy are judged by artist and catalogue, not by audio. I could not check durations or intros from the brief. I rejected the untitled Etapp Kyle ids at 144.9 (name 'None', metadata is too thin to defend), 'Thistle' (not this lane's register), Karenn (too raw for headphones) and the Moderat bonus track (melodic crossover risk)."
+}

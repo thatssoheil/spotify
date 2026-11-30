@@ -1,0 +1,99 @@
+{
+ "lane": "Haze",
+ "playlist_id": "5Da14GhMSe8MEtyzEUM9ul",
+ "rationale": "The open climbs 108.0, 110.0, 112.1 in steps of 2.0 and 2.1, ending 0.9 under the 113 BPM next block. 'Pure Tibet' opens with Palmbomen II's hazy melodic synth writing, an artist with the same lo-fi dream-electronica DNA as the Jeigo and Cignol plays in his log, and it sets the fog without hookless dub. 'Lost In London' puts a real sung voice (Petite Noir) over a woozy pulse. 'Sexy Boy - Vegyn Remix' closes on the vocoder voice, a recognisable hook that holds on repeat listens. No artist repeats, no rejected artist or strip-club vocal is used, and the tempo step cap is respected. I considered Air's 'Kelly Watch the Stars - Vegyn Remix' (107.0) as opener, but no 3-track path from it stays within 2.5 per step and still ends within 2.5 of 113. | The constraints are arithmetically infeasible with this pool: the left joint needs a first track <=114.6 and the right joint needs a last track >=119.5, so a 3-track chain with steps <=2.5 needs a first track >=114.5. The only pool tracks <=114.6 are In Trance (113.0) and Personal Velocity (114.1), and 114.1+2.5+2.5 = 119.1. This is the closest plan: it passes the left joint (112.1 -> 114.1 = 2.0) and every internal step, but ends at 119.0, which is 3.0 below the 122.0 block (0.5 over the limit). Hubble puts a string/orchestra hook in the middle, and Galcher Lustwerk's spoken vocal supplies the voice over the fog at the close, per the hookless-dub rejections (Loidis, Khotin). | The previous block now ends at 119.0, so the block opens at 121.0 (join 2.0), climbs 2.5 to 123.5, then 1.5 to 125.0, which is 2.0 under the 127.0 closing block. Every pick carries a voice or sung/sampled hook, which is the lane's winning trait. Loidis and Khotin lost him as hookless dub, so I excluded instrumental dub. Galcher Lustwerk's spoken-vocal haze opens, Eris Drew's vocal-led T4T mix sits in the middle, and Octo Octa's vocal-sample house closes. No artist appears twice in the block, and the block avoids Cinthie, Loidis, Khotin and every track listed as used elsewhere. | The close is a short, gentle rise from 127 to 129 rather than a push to 132: it ends on the most proven material in the window, not the fastest. Jeigo is the strongest evidence available. He sits in his recent rotation with two fresh plays ('We Are Not Nothing', 'I.Y.E.F.U'), so 'Pearl Leaf' closes the session on an artist he is actively chasing. 'String Game' is held because it already survived in the one lane he finishes at full length, and its string hook and Leyla's voice are the lane's thesis at 128. Tom VR's 'Soared Straight Through Me' opens the block one BPM above the body's 126 handoff with a floating vocal fragment over the fog. That keeps the block clear of the hookless dub he cut (Loidis x2, Khotin 'Loss Day') and of the rave-diva register of the Octo Octa and Eris Drew cuts.",
+ "tracks": [
+  {
+   "id": "4fjIgwChGPXIm6UasXTa1X",
+   "bpm": 108.02,
+   "name": "Pure Tibet",
+   "artist": "Palmbomen II",
+   "why": "hazy melodic synth line sets the fog in the first seconds"
+  },
+  {
+   "id": "40v6yqYFGdN2BWveonhtQz",
+   "bpm": 110.01,
+   "name": "Lost In London",
+   "artist": "The Shoes, Petite Noir",
+   "why": "sung voice over a woozy pulse, step of 2.0"
+  },
+  {
+   "id": "4LtgB8Rg2PJXqNuRs97rXl",
+   "bpm": 112.1,
+   "name": "Sexy Boy - Vegyn Remix",
+   "artist": "Air, Vegyn",
+   "why": "vocoder voice hook, step of 2.1, lands 0.9 under the 113 BPM next block"
+  },
+  {
+   "id": "45BbvAVQz4ArP31cEvRmsP",
+   "bpm": 113.0,
+   "name": "In Trance",
+   "artist": "Palmbomen II",
+   "why": "reviewer: replaces an elimination pick with the artist already opening the lane"
+  },
+  {
+   "id": "27tjcZ22rdeqmrYwets9vU",
+   "bpm": 115.5,
+   "name": "Get Back To You Soon",
+   "artist": "D. Tiffany",
+   "why": "reviewer: bridges 113.0 into Hubble at 116.5 legally"
+  },
+  {
+   "id": "0SxrRiPi9jqOhISdjBelfU",
+   "bpm": 116.5,
+   "name": "Hubble",
+   "artist": "Actress, London Contemporary Orchestra",
+   "why": "string hook floating over the haze, step 2.4"
+  },
+  {
+   "id": "6iXbXmRXqnmpn63mbgj1Sv",
+   "bpm": 119.0,
+   "name": "Bit",
+   "artist": "Galcher Lustwerk",
+   "why": "voice over fog, step 2.5, highest tempo reachable"
+  },
+  {
+   "id": "7mkGyBb7Bhftg5St3Aka5K",
+   "bpm": 121.0,
+   "name": "Warming Up",
+   "artist": "Galcher Lustwerk",
+   "why": "murmured vocal over slow fog, announces the lane in the first bars, joins 119.0 at +2.0"
+  },
+  {
+   "id": "1igRDinuruKXDDLHFqOYvL",
+   "bpm": 123.49,
+   "name": "Hold Me - T4T Embrace Mix",
+   "artist": "Eris Drew",
+   "why": "vocal-led, warm and woozy, +2.5 step"
+  },
+  {
+   "id": "28vQdg4AnfUMNsPZDbM1at",
+   "bpm": 124.99,
+   "name": "I'm Trying",
+   "artist": "Octo Octa",
+   "why": "vocal-sample house hook, +1.5 step, hands off to 127.0 at +2.0"
+  },
+  {
+   "id": "6iiLojUOziVrZfWHkTbiOa",
+   "bpm": 126.0,
+   "name": "Chapel",
+   "artist": "Jeigo",
+   "why": "reviewer: Jeigo is in his recent plays; Tom VR had none"
+  },
+  {
+   "id": "0J5Ug7LvA0yjInnuDaeAjN",
+   "bpm": 128.0,
+   "name": "String Game",
+   "artist": "Aleksandir, Leyla",
+   "why": "held: string hook plus voice, already proven in the lane he finishes"
+  },
+  {
+   "id": "7tHr0ZuignrPodrXZWhcJc",
+   "bpm": 128.98,
+   "name": "Pearl Leaf",
+   "artist": "Jeigo",
+   "why": "closer by the artist in his live rotation, a melodic hook that leaves him wanting the next session"
+  }
+ ],
+ "notes": "stitched from 4 blocks: haze-open-20261103.json, haze-body1-v2-20261103.json, haze-body2-v2-20261103.json, haze-close-20261103.json | adversarial review 2026-11-03: cut Purelink (elimination pick, Drift material) and Tom VR (no plays, contradicted the closer rationale); added Palmbomen II In Trance, D. Tiffany, Jeigo Chapel."
+}

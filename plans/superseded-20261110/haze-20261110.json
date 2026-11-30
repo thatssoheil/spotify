@@ -1,0 +1,92 @@
+{
+ "lane": "Haze",
+ "playlist_id": "5Da14GhMSe8MEtyzEUM9ul",
+ "rationale": "A 15 BPM arc from 115 to 130 with a voice or clear hook in nearly every slot. Held 4: Midas (opener/thesis), Cirrus (Bonobo, pop 553k, at 119.0 — swapped in for A Brand New Start, pop 177k, because the stronger record from the same lane should be kept rather than retired), Air (Bicep, mid-arc anchor) and Howl (pool has no strong hook at 127). The 8 new picks are chosen by fit and reach (all pop 138k+), not release date; Loidis/Khotin-style hookless dub and rejected artists are avoided. Dropped current tracks: Bunny, A Brand New Start, Blurry, Tell Me Are We, Different, Next to Me, Talk to Me, Apricots (Apricots left out to keep Bicep at 2). Cool Air (122) replaced by Between Summers (121.0, pop 148k) because 119.0 -> 122 would be 3.0 BPM; Bonobo is at 2 (Cirrus, Uncasually).",
+ "tracks": [
+  {
+   "id": "6VNooTY5w9A9wg1YUsEbKB",
+   "bpm": 115.0,
+   "name": "Midas",
+   "artist": "Maribou State, Holly Walker",
+   "why": "KEPT: thesis, voice over fog, pop 542k"
+  },
+  {
+   "id": "1iJMe8DXAElvQi2KMpfqyp",
+   "bpm": 116.0,
+   "name": "4k Murmurs",
+   "artist": "Purelink, J",
+   "why": "vocal-fragment melodic, pop 138k, top half of 116 slot"
+  },
+  {
+   "id": "1RL9gghbn6lqDyCTPteNfB",
+   "bpm": 118.0,
+   "name": "Loops For Healing",
+   "artist": "Octo Octa",
+   "why": "chopped-vocal hook, pop 175k, one of top at 118"
+  },
+  {
+   "id": "2lJ4d8MCT6ZlDRHKJ1br14",
+   "bpm": 119.0,
+   "name": "Cirrus",
+   "artist": "Bonobo",
+   "why": "HELD: pop 553k, Bonobo canon at 119.0; replaces A Brand New Start (pop 177k)"
+  },
+  {
+   "id": "13DXZIONTc2FTW2W7jfGAG",
+   "bpm": 121.0,
+   "name": "Between Summers",
+   "artist": "Aleksandir",
+   "why": "melodic, pop 148k, 121.0 bridges 119.0 -> 123 within 2.5 BPM"
+  },
+  {
+   "id": "2yTjbIZDwHO41HIwDNPB8K",
+   "bpm": 123.0,
+   "name": "Miracle - RÜFÜS DU SOL Remix",
+   "artist": "WhoMadeWho, RÜFÜS DU SOL, Adriatique",
+   "why": "RÜFÜS in rotation, melodic vocal, pop 278k"
+  },
+  {
+   "id": "7q584VOAZLMPaIQ9pedKFl",
+   "bpm": 124.0,
+   "name": "Both Of Us",
+   "artist": "Jayda G",
+   "why": "vocal hook, pop 496k"
+  },
+  {
+   "id": "2infXICqVSUM3bbGSOgFOY",
+   "bpm": 125.1,
+   "name": "Air",
+   "artist": "BICEP, SOARR",
+   "why": "KEPT: Bicep canon, vocal, pop 496k, centre of arc"
+  },
+  {
+   "id": "23XvXxNvhca5O77qJoVmew",
+   "bpm": 126.0,
+   "name": "Uncasually",
+   "artist": "Bonobo",
+   "why": "melodic, pop 549k, top of 126 slot"
+  },
+  {
+   "id": "3360fzHkXtFCGSnTpyBMRA",
+   "bpm": 127.0,
+   "name": "Howl",
+   "artist": "Elderbrook, Tourist",
+   "why": "KEPT: vocal hook, pop 525k, pool thin at 127 for hooks"
+  },
+  {
+   "id": "2MYCuBzahZPmZFd0nfMz2z",
+   "bpm": 129.0,
+   "name": "Bésala Mucho",
+   "artist": "Tourist, Tamara Flores",
+   "why": "vocal, pop 220k, best-fit at 129"
+  },
+  {
+   "id": "09cgbbadzZSKFd1hGN23p5",
+   "bpm": 130.0,
+   "name": "Water",
+   "artist": "Bicep, Clara La San",
+   "why": "vocal close, pop 424k"
+  }
+ ],
+ "notes": "No '?' bridges used. Span 115-130: pool above 130 is sub-floor (Gi Gi 18k) and 114.1 Purelink is 68k, so ends were not stretched."
+}

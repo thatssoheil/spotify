@@ -1,0 +1,79 @@
+{
+  "lane": "Broken",
+  "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+  "full_refresh": true,
+  "rationale": "Lake Haze was the first pick: Drexciya has 13 plays in Soheil’s rotation, so the second Drexciya slot goes to track nine rather than another early Detroit cut. Mothra makes space for it by easing off the longer Conforce remix at almost exactly the same tempo; Scattering Pulsars takes it out darker, not brighter. The last set got one complete play and no repeats, so this close adds pace without returning to the loudness of the rejected finish. Starlight has the most reach, but at 0.365 energy it sets the pulse rather than delivering the payoff.",
+  "tracks": [
+    {
+      "id": "0A0x8CYuw3OUADxNBx7g8O",
+      "bpm": 126.986,
+      "name": "Starlight",
+      "artist": "Model 500",
+      "why": "Model 500 states the Detroit machine pulse at a whisper."
+    },
+    {
+      "id": "7oaSI9Xo4n9ZignIwM72RL",
+      "bpm": 128.815,
+      "name": "Channel B",
+      "artist": "Mono Junk",
+      "why": "Mono Junk gives the broken rhythm room to stretch at the set’s lowest loudness."
+    },
+    {
+      "id": "4o2JPdrx6awjDliDK5TUxo",
+      "bpm": 130.021,
+      "name": "Reprise",
+      "artist": "Carl Finlow",
+      "why": "Finlow takes the weight out of the drums before Drexciya’s short interlude."
+    },
+    {
+      "id": "5UyhEIbwazIQXghuGpq3dX",
+      "bpm": 130.74,
+      "name": "C to the Power of X+C to the Power of X=unknown",
+      "artist": "Drexciya",
+      "why": "This two-and-a-half-minute low point bridges the tempo gap from Finlow to Autechre."
+    },
+    {
+      "id": "5bDoDCXsZmM9BSzr9qA38Y",
+      "bpm": 132.749,
+      "name": "Oval Moon - IBC mx",
+      "artist": "Autechre",
+      "why": "Autechre brings the energy back into register without bringing up the volume."
+    },
+    {
+      "id": "3nKi108qWZGC4Ba7Fvtyt0",
+      "bpm": 132.786,
+      "name": "Warning",
+      "artist": "Model 500",
+      "why": "This sole unscored bridge supplies the eighth in-register slot while darkening the pulse before Conforce."
+    },
+    {
+      "id": "1jcELDwu4BADKjLljG05vz",
+      "bpm": 133.001,
+      "name": "Parallel Space - Conforce Remix",
+      "artist": "Forest Drive West, Conforce",
+      "why": "Conforce puts the long, tense side of the 133 BPM pair first."
+    },
+    {
+      "id": "0PIaYuOTABJPMOb6GxrDEm",
+      "bpm": 133.043,
+      "name": "Mothra - Edit",
+      "artist": "Leon Vynehall",
+      "why": "The short edit eases the pressure at the same pulse before Lake Haze."
+    },
+    {
+      "id": "45NxlLhlt2eBKaUtUrGndN",
+      "bpm": 134.85,
+      "name": "Lake Haze",
+      "artist": "Drexciya",
+      "why": "Drexciya’s second slot gives the close its 148,114-reach anchor at 0.622 energy."
+    },
+    {
+      "id": "29bzZNPQndfXjNOXfQ04V5",
+      "bpm": 135.691,
+      "name": "Scattering Pulsars",
+      "artist": "Shifted Phases",
+      "why": "The darkest record in the set lets the pulse quicken once more without crossing 0.680 energy."
+    }
+  ],
+  "notes": "Ceiling: 135.691 BPM. Scattering Pulsars ends at the register’s upper edge; extending to Strange Forms at 138 would take the last record outside it. Ten tracks keep Lake Haze at nine and leave the second unscored allowance unused. Scored median reach is 114,108 in the first six versus 112,325.5 in the last four (98.4%); no tail exemption."
+}

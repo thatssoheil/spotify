@@ -1,0 +1,71 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "Built from the close backwards: positions 6-8 (Sansula 277k, Levo 362k, Dance Machine 297k) are the strongest reach in the pool at their tempos, and the last-40% median (297k) sits well above the head (184k) so the tail is not a discount - the same back-weighted placement his 2026-11-17 session confirms, where he went deep to #7 At The End and #6 Kiczo. The pool's energy profile then dictated the body: the only sub-2.5 BPM join from the 118 block into the 120s is 119.995 -> 120.006, and the 126-127 window holds 3 legal candidates and is refused, so the set tops out at 125. Everything is built to stay in the lane's mid register - median energy 0.544, nothing above 0.70, no step falling more than 0.065 - and valence is held at a median of 0.10 so the set cannot turn into the bright 0.52-0.63 vocal block that ended the previous cycle. 9 Days is the single seam across that 119.995-120.006 join: with it excluded no chain of 8 legal records exists in this pool at all, so it is spent as one bridge, not as a block, and the remaining seven picks carry no topline credit.",
+ "tracks": [
+  {
+   "id": "2mNJADsO7l51mVhoCEESz7",
+   "bpm": 116.0,
+   "name": "Una Mattina - Original Mix",
+   "artist": "Hraach",
+   "why": "thesis opener - piano-led, -15.3 dB, restrained, announces the lane in ten seconds"
+  },
+  {
+   "id": "4lqiX5e9QW0W5F5c5X8oEV",
+   "bpm": 117.0,
+   "name": "Lockdown",
+   "artist": "Baril",
+   "why": "first real groove, valence 0.10, preview-measured -17.0 LUFS"
+  },
+  {
+   "id": "1KhiXD8SDMXTdjaFZpYj6x",
+   "bpm": 118.0,
+   "name": "Hologram",
+   "artist": "Bedouin",
+   "why": "249k reach, the widest-recognised warm opener in the window"
+  },
+  {
+   "id": "1ict89NEwXPIoyNqbKTaGq",
+   "bpm": 120.0,
+   "name": "Distant Shores",
+   "artist": "Petar Dundov",
+   "why": "12.5-minute arrangement, low valence, the long body this lane wants"
+  },
+  {
+   "id": "32fdWZrgtAX2VRqCGkIuaF",
+   "bpm": 120.0,
+   "name": "9 Days",
+   "artist": "Julia Church, Nils Hoffmann",
+   "why": "the only legal seam from 118 into the 120s, spent once"
+  },
+  {
+   "id": "64TNpXsQO1uX6E1aY4OuWd",
+   "bpm": 121.0,
+   "name": "Sansula - Max Cooper's \"Lost in Sound\" Mix",
+   "artist": "Dominik Eulberg",
+   "why": "277k, 8.1 minutes, mid-band - the first record of the weighted close"
+  },
+  {
+   "id": "1oRWajDDMOomxjqyCEL4u1",
+   "bpm": 123.0,
+   "name": "Levo - (Club Edit)",
+   "artist": "Recondite",
+   "why": "362k, the highest reach in the pool at 123 and grimly low valence 0.04"
+  },
+  {
+   "id": "0aKwL27ihyHJrmfAYKqB84",
+   "bpm": 124.0,
+   "name": "The Space Between Us - Original Mix",
+   "artist": "Dominik Eulberg, Gabriel Ananda",
+   "why": "394k, the highest reach in the pool; parent-inserted at #8 where the brief wants the weight, after the referee's duplicate-credit defect was fixed"
+  },
+  {
+   "id": "3CuZD2maWsyM00rBiTDNuW",
+   "bpm": 125.0,
+   "name": "Dance Machine",
+   "artist": "Stereoclip, Jim Henderson",
+   "why": "297k close - lifts without shouting, 0.042 valence"
+  }
+ ],
+ "notes": "8 tracks, not 10, and the reason is measured rather than aesthetic. Of the 40 candidates, 24 survive the pool floor (80k), the 0.45 valence ceiling, the -10 dB loudness ceiling and the legal 2-BPM windows (114 is outside the band, 126-127 holds 3 legal candidates and the referee refuses it). The binding constraint is the energy arc: 119.995 Distant Shores (0.631) is a wall, because the only record within 2.5 BPM of it that the fall rule (max 0.10) can step down into is 120.006 (9 Days, 0.569) - 120.991 Felicity (0.445) is a 0.186 fall and 118.000 Hologram is 2.99 BPM away. With the topline credits removed (15 candidates) the longest chain that satisfies the step rules is 5, ending at Distant Shores; with them, exactly one 9-track variant exists and its 9th slot is Silver Cord (unscored, 0.685 energy, above the band) - refused rather than filled, both because it is the hottest record in a quiet set and because drops are retired forever. One bridge is therefore unavoidable and is disclosed: 9 Days is vocal-led (Julia Church) and is spent as a single seam at #5, not as a block; every other pick has no topline credit. Design numbers: median energy 0.544, mean 0.540, first half 0.566 / second half 0.513, median valence 0.103, median register (energy+valence)/2 0.353, 8 of 8 records in 0.35-0.65 energy, 1 unscored pick (Una Mattina), 56.1 minutes total, tempo 116.0 -> 125.0 with max step 2.01 BPM, artist cap clear (Eulberg 2 credits on Sansula, Recondite 2 on Levo, every other name once). Nothing from the current lane is reused. PARENT CORRECTION (2026-11-18): the delivered 8-track chain left a legal ninth slot on the table \u2014 The Space Between Us (124.0, E 0.487, V 0.35, 394k, 8.4 min) sits between Levo (123.0/0.461) and Dance Machine (125.0/0.501) with a 0.96 BPM step and a 0.026 energy rise, and it is the pool's highest-reach record, which the brief wants at 8-10. It had been excluded only because the referee counted 'Dominik Eulberg, Dominik Eulberg' as two appearances on one recording (trackify duplicate credit), putting that artist at the cap on a single track; apply_plan.py now dedupes identical names inside one credit. Re-measured on the 9: median energy 0.523, 9/9 in the 0.35-0.65 band, 0 at >=0.70, max fall 0.065, max step 2.01 BPM, 64.5 min, 1 unscored (Una Mattina), tail median reach 329k vs head 217k, no twin-id collision with the served registry."
+}

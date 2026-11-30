@@ -1,0 +1,159 @@
+{
+ "lane": "Room",
+ "stage": "built",
+ "constraints": [
+  1.5,
+  1
+ ],
+ "chain": [
+  {
+   "id": "6wc7oMfuHz6rutpZOKkoUi",
+   "bpm": 133.0,
+   "cam": null,
+   "E": 0.838,
+   "V": 0.226,
+   "name": "Lower Wacker Drive",
+   "art": [
+    "DVS1"
+   ],
+   "dur": 4.0300666666666665
+  },
+  {
+   "id": "1scaF79QhPxBgxVplGyinr",
+   "bpm": 133.0,
+   "cam": null,
+   "E": 0.871,
+   "V": 0.381,
+   "name": "Mirror Phase",
+   "art": [
+    "efdemin"
+   ],
+   "dur": 4.757133333333333
+  },
+  {
+   "id": "1AUX5R2IXetbDOl1cnAphl",
+   "bpm": 133.0,
+   "cam": null,
+   "E": 0.737,
+   "V": 0.0399,
+   "name": "ZERA (HARDSPACE MIX)",
+   "art": [
+    "Len Faki"
+   ],
+   "dur": 6.108333333333333
+  },
+  {
+   "id": "73xya8DVSuBz0YYmJ8STap",
+   "bpm": 133.0,
+   "cam": null,
+   "E": 0.854,
+   "V": 0.216,
+   "name": "Reaction Pair",
+   "art": [
+    "Oscar Mulero",
+    "DVS1"
+   ],
+   "dur": 5.209883333333333
+  },
+  {
+   "id": "1pgOxuh7detTTpsURRAHjX",
+   "bpm": 134.0,
+   "cam": null,
+   "E": 0.958,
+   "V": 0.313,
+   "name": "Cross Passage",
+   "art": [
+    "Wata Igarashi",
+    "Polygonia"
+   ],
+   "dur": 6.309533333333333
+  },
+  {
+   "id": "0K4XZheeKpMkQhTjlTxcxI",
+   "bpm": 134.9,
+   "cam": null,
+   "E": 0.844,
+   "V": 0.263,
+   "name": "Coaster - Slam Mix",
+   "art": [
+    "Surgeon",
+    "Slam"
+   ],
+   "dur": 6.032416666666666
+  },
+  {
+   "id": "3gDLtjszvSDOxvXmUnBBm7",
+   "bpm": 135.0,
+   "cam": null,
+   "E": 0.975,
+   "V": 0.269,
+   "name": "El Kinky",
+   "art": [
+    "Dasha Rush"
+   ],
+   "dur": 3.3768666666666665
+  },
+  {
+   "id": "4iTD09SbhEauGj5JX6t7b2",
+   "bpm": 135.0,
+   "cam": null,
+   "E": 0.356,
+   "V": 0.0696,
+   "name": "Trophic Cascade",
+   "art": [
+    "efdemin"
+   ],
+   "dur": 5.15555
+  },
+  {
+   "id": "5Gjy4xKZSHLlFjWaQ0qgTu",
+   "bpm": 135.0,
+   "cam": null,
+   "E": 0.91,
+   "V": 0.358,
+   "name": "Pleasure Note",
+   "art": [
+    "Rene Wise"
+   ],
+   "dur": 5.2539
+  },
+  {
+   "id": "4EFktfRptjqB0ATgVXSFSu",
+   "bpm": 135.0,
+   "cam": null,
+   "E": 0.875,
+   "V": 0.357,
+   "name": "Swamp Dancer",
+   "art": [
+    "Rene Wise"
+   ],
+   "dur": 5.527
+  },
+  {
+   "id": "5xCKccG6kVi9djFpuseSK9",
+   "bpm": 136.0,
+   "cam": null,
+   "E": 0.472,
+   "V": 0.363,
+   "name": "Chihattar",
+   "art": [
+    "Amotik",
+    "Tina Ramamurthy"
+   ],
+   "dur": 5.7951
+  },
+  {
+   "id": "3F2IQWBtuM3eYBcxCH1sb6",
+   "bpm": 136.0,
+   "cam": null,
+   "E": 0.666,
+   "V": 0.0785,
+   "name": "Sequel",
+   "art": [
+    "Answer Code Request",
+    "Paul Claude"
+   ],
+   "dur": 6.65555
+  }
+ ]
+}

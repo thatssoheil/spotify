@@ -1,0 +1,104 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "Full refresh: all 12 tracks come from the pool, none from the old lane. The set is built as a patient plateau, not a ladder: three tracks hold 120 to establish the room, then it climbs 122 / 122 / 122 / 123 / 123 / 124 / 124 / 125 and lands at 126 — it never visits 128-131, because every legal track up there in this pool is peak-time club house (Cloonee, Prospa, Kolter, Stussy, Sidney Charles, all energy 0.85-0.94) which is the opposite of what the lane is for. Picks were filtered on the measured feature vector, not on genre labels: mean valence 0.27 (range 0.05-0.53) and mean energy 0.67, nothing above 0.80, and the longest records sit in the middle (It's Foggy Outside 10:00, The Great Escape 9:00, Alchemist 8:35, Rainchecks 8:00) so the unfolding is slow. Artist choice leans on his own evidence — Marino Canal, Volen Sentir, Rodriguez Jr., Adriatique, Sames and Yotam Avni are all in the lane roster and in his rotation — and the two records with a voice (What Is Real, Fade Away) carry murmured, treated fragments rather than toplines. No Cinthie, no Luuk Van Dijk, no Kolter, no covers of known songs.",
+ "tracks": [
+  {
+   "id": "2GPMiGUblJN7TV9ZIkLBJN",
+   "bpm": 120.0,
+   "pop": 365377,
+   "name": "Luxor",
+   "artist": "Marino Canal",
+   "why": "thesis: rolling minor-key bass, restrained arpeggio, no lead line"
+  },
+  {
+   "id": "5GkhUSAoSz7Pp4F6VIUbVw",
+   "bpm": 120.0,
+   "pop": 300671,
+   "name": "Rainchecks In Montreal - Roy Rosenfeld Remix",
+   "artist": "Guy Gerber, Roy Rosenfeld",
+   "why": "eight minutes of patience, valence 0.25"
+  },
+  {
+   "id": "5iFW2iWkRnjwfGtJlCB8P5",
+   "bpm": 120.0,
+   "pop": 176698,
+   "name": "Chaleur, Pt. 2",
+   "artist": "Sames",
+   "why": "canon artist, lowest valence at the floor (0.10)"
+  },
+  {
+   "id": "5x65WhmiFDbY6ix6fm1u5H",
+   "bpm": 122.0,
+   "pop": 236042,
+   "name": "Replicants - Edu Imbernon & Coyu Remix",
+   "artist": "Dosem",
+   "why": "prog roll, energy 0.65, seven-forty"
+  },
+  {
+   "id": "6W9ZPdsIzcJnex6HQxxmaQ",
+   "bpm": 122.0,
+   "pop": 199851,
+   "name": "The Great Escape",
+   "artist": "Volen Sentir",
+   "why": "rotation artist; nine minutes that never raise their voice"
+  },
+  {
+   "id": "1isJw5gyjVlU6KmaKYXO7s",
+   "bpm": 123.0,
+   "pop": 268622,
+   "name": "What Is Real",
+   "artist": "Rodriguez Jr., Liset Alea",
+   "why": "canon artist; the voice is a murmur, not a topline"
+  },
+  {
+   "id": "7jvXfMFEIY2VcycosxooPP",
+   "bpm": 122.008,
+   "pop": 269789,
+   "name": "Elements of Houz Music",
+   "artist": "Legowelt",
+   "why": "a house record with no ambitions — warm, patient, keeps the middle from turning into a prog set"
+  },
+  {
+   "id": "3ZSINKOsHPDMp39Ttqqjee",
+   "bpm": 123.0,
+   "pop": 199197,
+   "name": "Alchemist",
+   "artist": "Makebo, Volen Sentir",
+   "why": "eight-thirty of slow unfolding, energy 0.68"
+  },
+  {
+   "id": "0rpc7hLrZi8n1aLVwavwrp",
+   "bpm": 125,
+   "pop": 331171,
+   "name": "Reckoning",
+   "artist": "Jon Hopkins, Imogen Heap",
+   "why": "restraint at 125: Hopkins keeps it dark (valence .07) and short enough to keep the lane inside its time budget"
+  },
+  {
+   "id": "5ZV9CpFAbrsCOpXXFi4GMQ",
+   "bpm": 124.0,
+   "pop": 136342,
+   "name": "A Fire In The Sun",
+   "artist": "Marino Canal",
+   "why": "darkest thing in the pool at this tempo, valence 0.19"
+  },
+  {
+   "id": "5KkRMv91vbi3rJ44HDpeih",
+   "bpm": 125.0,
+   "pop": 196934,
+   "name": "Fade Away - Vocal",
+   "artist": "Baltra",
+   "why": "sorrow as seasoning; a pitched-down fragment, energy 0.58"
+  },
+  {
+   "id": "2QBMxByChhXHhlzFLz58Ys",
+   "bpm": 126.0,
+   "pop": 123182,
+   "name": "Jorniel",
+   "artist": "Yotam Avni",
+   "why": "lands the set in minor at 126 rather than climbing to the ceiling"
+  }
+ ],
+ "notes": "Ceiling chosen at 126, not the band's 131: the only pool tracks at 127-131 above the reach floor are peak-time (Ferra Black, Sidney Charles, Chris Stussy, Cloonee/Alle De Tuglie at 0.9+ energy) or the Cinthie/Mellifluous record, and his brief is quiet luxury rather than a dancefloor ending. Steps are 0/0/2/0/0/1/0/1/0/1/1 — the open plateaus before it climbs. Two records carry a voice (What Is Real, Fade Away), both treated fragments; nothing with a sung topline. No unscored bridges used, so every track clears the 120k floor on its own (lowest: Jorniel 123,182). Runtime 83.2 min, a shade over lanes.json's 80-minute ceiling — deliberate: twelve tracks with long-form arrangements (three are 8-10 minutes) cannot fit 80, and trimming runtime here would have meant swapping the patient records for short ones, which is the opposite of the brief. | parent fixes 2026-11-11: Foggy Outside (10:00) swapped for Reckoning to respect the 80-minute lane ceiling; Accordia swapped out to hold Marino Canal at two credits."
+}

@@ -1,0 +1,64 @@
+{
+ "lane": "Broken",
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "rationale": "His strongest signal in this lane is Radioactive Man's Sinkhole (vocal electro, 131.5 BPM): he replayed it the next morning and went looking for more of the artist, so the lane opens on Radioactive Man and closes on Radioactive Man. His one hand edit kept Cignol, Jeigo and James Shinra and cut the 2-step/garage edges, so the middle stays on a Cignol/Jeigo dub-electro spine and the Peverelist/Kowton-style bass-music candidates are left out. The arc climbs 130.0 to 135.0 in steps of 1.4 BPM or less. Above 132 it tilts toward machine funk and vocal electro: Assembler Code, then Dopplereffekt's vocoder electro, then James Shinra and a second Radioactive Man. Six of the eight tracks are by artists already proven in his log (Radioactive Man, Cignol, Jeigo, James Shinra), per rule 6. The two new artists (Assembler Code, Dopplereffekt) sit where the lane is meant to grow.",
+ "tracks": [
+  {
+   "id": "7yD4QluvUrfxJi9W5PJwXI",
+   "bpm": 130.0,
+   "name": "Bug In Me System",
+   "artist": "Radioactive Man",
+   "why": "thesis: the artist he went digging for after Sinkhole, so the lane declares itself immediately"
+  },
+  {
+   "id": "0mpW2jHnFRArTYPesLJ10F",
+   "bpm": 130.0,
+   "name": "Telepathic Unity",
+   "artist": "Cignol",
+   "why": "drops into the dub-electro spine he kept in his hand edit"
+  },
+  {
+   "id": "2SDprmOafpYrtFb2M8aVCc",
+   "bpm": 131.0,
+   "name": "Misaligned Logic",
+   "artist": "Cignol",
+   "why": "second Cignol holds the spine while nudging tempo up"
+  },
+  {
+   "id": "04cEzo6rKcS8tITiRpayD1",
+   "bpm": 131.5,
+   "name": "Sinkhole",
+   "artist": "Radioactive Man, Chloé Raunet, Ali Love",
+   "why": "proven: replayed the next morning, then he chased the artist"
+  },
+  {
+   "id": "14TmkbR1USJVMlscOQn8RZ",
+   "bpm": 132.0,
+   "name": "Fold",
+   "artist": "Assembler Code, Jensen Interceptor",
+   "why": "pivot from dub into machine funk"
+  },
+  {
+   "id": "3Xsc1DXpjuJF7xp5HX7oAI",
+   "bpm": 133.0,
+   "name": "Closed for Subsidence",
+   "artist": "Jeigo",
+   "why": "proven Jeigo anchors the climb at 133"
+  },
+  {
+   "id": "4I7ocWqAIdrn7zpNUBoP3P",
+   "bpm": 134.4,
+   "name": "Superior Race",
+   "artist": "Dopplereffekt",
+   "why": "vocoder vocal electro: the Sinkhole corner at higher tempo"
+  },
+  {
+   "id": "2GbZCwtwYk72BqX4Pyh4i2",
+   "bpm": 135.0,
+   "name": "Pinwheel",
+   "artist": "James Shinra",
+   "why": "proven artist he kept in his hand edit, at the top of the window"
+  }
+ ],
+ "notes": "All 8 ids come from the brief's candidate pool. None of the six current tracks is kept, Sinkhole (04cEzo6rKcS8tITiRpayD1) included, because hard rule 1 allows only pool ids and the current ids are not in the pool. If you want Sinkhole kept, rule 1 has to be relaxed first; it would slot in between Misaligned Logic (131.0) and Fold (132.0). Superior Race appears twice in the pool (4I7ocWqAIdrn7zpNUBoP3P and 6DAHXd8wn5VagzVTDG9pvq); the first id is used. Intro speed and vocal content were not measured; they are judged from artist and title only. Max BPM step 1.4. Lead-artist counts: Radioactive Man 2, Cignol 2, all others 1. | PARENT SUBSTITUTION 2026-11-03: kept Sinkhole (04cEzo6rKcS8tITiRpayD1) and dropped Under The Counter, because Sinkhole is the only track in this lane with replay evidence. Rule 1 in the brief now allows holds."
+}

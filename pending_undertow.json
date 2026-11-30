@@ -1,0 +1,117 @@
+{
+ "name_options": [
+  "Undertow",
+  "Nightbloom",
+  "Substrata"
+ ],
+ "description": "sibling of Undercurrent — 138→148, every step ≤1 BPM. bloom-and-drive: the digs family's fresh cuts; built to mix.",
+ "tracks": [
+  {
+   "pos": 1,
+   "artist": "Inox Traxx",
+   "title": "Amor",
+   "bpm": 138,
+   "uri": "spotify:track:6GI84XvBK6re5QXDiQRHEO"
+  },
+  {
+   "pos": 2,
+   "artist": "Ignez",
+   "title": "Moonblur",
+   "bpm": 138,
+   "uri": "spotify:track:1Ib6mLgQBSFoQsR9ttN3fC"
+  },
+  {
+   "pos": 3,
+   "artist": "Ignez",
+   "title": "A Love Dream",
+   "bpm": 139,
+   "uri": "spotify:track:1SpEjVfxvVmuY4WNtcSRbB"
+  },
+  {
+   "pos": 4,
+   "artist": "Altinbas",
+   "title": "Sidereal",
+   "bpm": 140,
+   "uri": "spotify:track:33GOlIUNB1pfTt6t0SRvbY"
+  },
+  {
+   "pos": 5,
+   "artist": "Alarico",
+   "title": "Ivory",
+   "bpm": 141,
+   "uri": "spotify:track:4pXX3F5Dn7Fums0nGpSfGc"
+  },
+  {
+   "pos": 6,
+   "artist": "Inox Traxx",
+   "title": "Mind",
+   "bpm": 142,
+   "uri": "spotify:track:2HhZY6lFI3WYjuDlzLmTHC"
+  },
+  {
+   "pos": 7,
+   "artist": "Toobris",
+   "title": "The Silver Platter Strikes Again",
+   "bpm": 143,
+   "uri": "spotify:track:0bMqewRefAOpYGiMWUCeHP"
+  },
+  {
+   "pos": 8,
+   "artist": "KUSS",
+   "title": "Artificial Serenity",
+   "bpm": 144,
+   "uri": "spotify:track:1o1t5RGwRhb9d1GKfJSRma"
+  },
+  {
+   "pos": 9,
+   "artist": "Yanamaste",
+   "title": "Lahante",
+   "bpm": 145,
+   "uri": "spotify:track:6HYyTdlycKGA2k078rkWmc"
+  },
+  {
+   "pos": 10,
+   "artist": "FENIM0RE",
+   "title": "Mercycist",
+   "bpm": 146,
+   "uri": "spotify:track:4vLM4EVXb0Q1SHDextCirJ"
+  },
+  {
+   "pos": 11,
+   "artist": "Alarico",
+   "title": "Never Enough",
+   "bpm": 147,
+   "uri": "spotify:track:7cNKFKboEkWj2NvURSj9nR"
+  },
+  {
+   "pos": 12,
+   "artist": "Alarico",
+   "title": "Skin",
+   "bpm": 147,
+   "uri": "spotify:track:4CILyR2BGCZppvB2JtyfiL"
+  },
+  {
+   "pos": 13,
+   "artist": "Alarico",
+   "title": "Skullcrusher",
+   "bpm": 148,
+   "uri": "spotify:track:0QQrCfCVuKXVqOcMIcd8Sa"
+  }
+ ],
+ "bench": [
+  "Inox Traxx — Melancholic Stranger (142/138)",
+  "Ignez — Lunfardo (140)",
+  "Alarico — Spit (141)",
+  "Ignez — Scene (135)",
+  "Beste Hira — In Zone (134)",
+  "Nesa Azadikhah — Wanderer's Path (135)",
+  "Beste Hira — Pembe Bulutlar (72/144?)",
+  "Yanamaste — Modulation Detected (150)",
+  "Yanamaste & Alarico — Connection (130)",
+  "Sam Ama/GRÜV — Bauer Space Station (119)",
+  "ANNĒ — Sweet Seventeen (145, his own)"
+ ],
+ "filled": true,
+ "playlist_name": "Substrata",
+ "playlist_id": "405FzQb9sVJjT5vCmHVtiW"
+}

@@ -1,0 +1,92 @@
+{
+ "lane": "Broken",
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "rationale": "Full refresh, twelve tracks, 128.0 to 139.9 BPM, no holds and nothing carried from the lane's current contents. The pool I measured holds 38 reach-qualified records between 126 and 142 and 12 slots need 30 at 2.5x, so this is a designed arc rather than a scavenge. It opens on the pool's highest-reach record (Lightyears, 409k) and spends the first third in dub and dark minor before the Detroit body arrives at 132 — UR, then Drexciya's Andreaen Sand Dunes as the centre of gravity. The last third holds a plateau: Stingray, Legowelt, Blanked at 7:12, then UR and Pangaea at the same 138 beat before Drexciya lands the close low and unresolved at 139.9. Nine lead artists, two each at most, and eleven of twelve carry measured reach — the set is aimed at the expensive end of his log, not at novelty.",
+ "tracks": [
+  {
+   "id": "4SFEzGRviQqJpZHtQjDAA5",
+   "bpm": 128.0,
+   "name": "Lightyears",
+   "artist": "Juan Atkins, Moritz Von Oswald",
+   "why": "thesis: dub chords, hiss and a deep sub at 6:07 — the pool's highest-reach record (409k), Atkins and Von Oswald at their most expensive"
+  },
+  {
+   "id": "4uRXAyNL5T4KY7iawdfJBZ",
+   "bpm": 130.0,
+   "name": "Eutow",
+   "artist": "Autechre",
+   "why": "Autechre in minor at 4:15, energy .51 — machine-timed and unbothered, 320k reach, the cold spine of the open"
+  },
+  {
+   "id": "2AFtfheEQwKT3d4CYKO9Ix",
+   "bpm": 130.8,
+   "name": "Common Land",
+   "artist": "James Holden",
+   "why": "Holden's darkest measured cut: minor, valence .12, 5:21 of patient space; 131k"
+  },
+  {
+   "id": "2TUSbKRL9amtnbH5bwYnt0",
+   "bpm": 131.2,
+   "name": "Track Ten",
+   "artist": "Juan Atkins",
+   "why": "Atkins electro at 385k, the join between the dub open and the Detroit body"
+  },
+  {
+   "id": "6eALRFRrtNNC9RdEOhs2ma",
+   "bpm": 132.4,
+   "name": "Nannytown",
+   "artist": "Underground Resistance",
+   "why": "UR at 5:01, minor, hard-edged and impersonal — the body starts moving without announcing a drop"
+  },
+  {
+   "id": "5vcCF1Q328JhaZj4MS6XqO",
+   "bpm": 132.8,
+   "name": "Andreaen Sand Dunes",
+   "artist": "Drexciya",
+   "why": "Drexciya, 285k, 6:16 — the pool's strongest aquatic minor record; the set's centre of gravity"
+  },
+  {
+   "id": "0wl66vlFhLMB7SeKkoCz0g",
+   "bpm": 135.0,
+   "name": "Hypoalgesia",
+   "artist": "DJ Stingray 313",
+   "why": "bridge: the only verified material between 133 and 135.8; Stingray is the lane's coldest name, energy .44, valence .13, and unscored is a structural allowance, not a quality claim"
+  },
+  {
+   "id": "4xmG3sTytCISzGQHnN9goo",
+   "bpm": 135.8,
+   "name": "Sturmvogel",
+   "artist": "Legowelt",
+   "why": "Legowelt in minor at 5:30, 152k — dark electro rather than the Disco Rout anthem sitting next to it"
+  },
+  {
+   "id": "6WqZvEowE6CAAq93piITpv",
+   "bpm": 136.0,
+   "name": "Blanked",
+   "artist": "Pearson Sound",
+   "why": "Pearson Sound, 7:12, 194k — long, patient, no hook, tempo held flat behind the bridge"
+  },
+  {
+   "id": "7o8KnfGSB4rmxmc9ZHJUNP",
+   "bpm": 138.0,
+   "name": "The Final Frontier (Nomadico Remix)",
+   "artist": "Underground Resistance, Nomadico",
+   "why": "UR again, valence .17, 6:57 — the darkest record in the pool's fast end, and the peak"
+  },
+  {
+   "id": "0Ic9ROvLn2af743GSOtZIA",
+   "bpm": 138.0,
+   "name": "Router",
+   "artist": "Pangaea",
+   "why": "Pangaea at 6:30, energy .56 — plateau, then the floor drops away rather than building to a hook"
+  },
+  {
+   "id": "2J3g4zwpM6wL9JWzcIDuDD",
+   "bpm": 139.9,
+   "name": "Species of the Pod",
+   "artist": "Drexciya",
+   "why": "close: Drexciya in minor, 3:55, energy .61 — cold and unresolved, lands at 139.9 instead of shouting at 142"
+  }
+ ],
+ "notes": "Single bridge: Hypoalgesia (DJ Stingray 313, 135.0, unscored) — nothing scored >=120k exists between 133 and 135.8, so it carries the 2.16 BPM seam into Sturmvogel; it is the only unscored pick and it is the lane's coldest artist, not filler. Start is 128.0, not 126: below 128 the pool's only reach-qualified material is Lump (241k, Holden's organic live-drum piece — wrong machine character), 10101 (122.5k) and a Thai TV-series pop song I refused as a misfit. Close is 139.9, not 142: above 140 the only >=120k records are Autechre's Slip (valence .94, the brightest thing in the pool) and a jungle vocal — neither belongs at the end of a cold electro lane, so the ceiling is an option I declined. Eleven scored picks run 130,859 to 409,415, median 164,516; no track is a hold and every id is pool-only."
+}

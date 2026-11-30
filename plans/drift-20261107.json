@@ -1,0 +1,92 @@
+{
+ "lane": "Drift",
+ "playlist_id": "54wT4k3eOBKOpH0gTRMEvY",
+ "rationale": "Full refresh, zero carry-over: all 12 tracks come from the never-served pool, ordered 67.2 to 84.0 BPM with steps of 2.5 or less. Every pick has pop >= 120k, so none comes from the bottom quartile. I judged ambient texture and patience, not just tempo, so I skipped vocal, glitch and beat-leaning tracks such as Snooze and Sheets. I favoured artists already in the lane's history (Stars Of The Lid, Roach, Davachi, Malone, Yokota, Yoshimura, Biosphere, Terekke, Eno), with no more than 2 tracks per artist. The opener is a 338k-pop Stars Of The Lid drone that sets the room. The lane then deepens through organ and synth washes and ends on soft Biosphere.",
+ "tracks": [
+  {
+   "id": "4TrCvd1PrqI14lZb7tEtYo",
+   "bpm": 67.2,
+   "name": "A Meaningful Moment Through a Meaning(less) Process",
+   "artist": "Stars Of The Lid",
+   "why": "drumless string/guitar drone, 338k pop; announces the lane at once"
+  },
+  {
+   "id": "6qdwDI0a8FJMSOl4lr6ghT",
+   "bpm": 67.7,
+   "name": "Reflections in Suspension - 30th Anniversary Remaster",
+   "artist": "Steve Roach",
+   "why": "deep patient synth wash, 214k"
+  },
+  {
+   "id": "0cSdWJzO18liElNMCAYCig",
+   "bpm": 69.0,
+   "name": "Gilded",
+   "artist": "Sarah Davachi",
+   "why": "warm organ drone, 124k"
+  },
+  {
+   "id": "7cgpn5IRAcVVVNOfOMlkPI",
+   "bpm": 71.1,
+   "name": "Hagoromo",
+   "artist": "Susumu Yokota",
+   "why": "soft ambient, 175k"
+  },
+  {
+   "id": "0Ja17Ff1J2RBcP83OUrIzq",
+   "bpm": 72.1,
+   "name": "Grieving Figure",
+   "artist": "Kali Malone",
+   "why": "slow organ, 416k"
+  },
+  {
+   "id": "0fzYA55s7e6OF1EafxOxaN",
+   "bpm": 74.4,
+   "name": "Secret",
+   "artist": "Fred again.., Brian Eno",
+   "why": "Eno-textured, 371k, Eno-adjacent to current lane"
+  },
+  {
+   "id": "5qQiAyGH1zJtCwPDRvs1wa",
+   "bpm": 75.9,
+   "name": "Space 5",
+   "artist": "Nala Sinephro",
+   "why": "harp/synth ambience, 164k"
+  },
+  {
+   "id": "7kMkCy1ieRxHbTVcne2eN5",
+   "bpm": 76.4,
+   "name": "GREEN",
+   "artist": "Hiroshi Yoshimura",
+   "why": "long, 403k, proven artist"
+  },
+  {
+   "id": "77tLlkMyrgvMYb8T9kd7YL",
+   "bpm": 78.0,
+   "name": "l8r h8r",
+   "artist": "Terekke",
+   "why": "hazy texture, 219k"
+  },
+  {
+   "id": "2Px24p2YvxnJt2nF4VShyO",
+   "bpm": 80.4,
+   "name": "Sphere Of No-Form - Alternative Version",
+   "artist": "Biosphere",
+   "why": "cold drifting texture, 142k"
+  },
+  {
+   "id": "3QLjojWFdM4wbvEqWDWKmh",
+   "bpm": 82.0,
+   "name": "Time after time",
+   "artist": "Hiroshi Yoshimura",
+   "why": "gentle, 228k"
+  },
+  {
+   "id": "7jTgLeiWj82MJSCuocsX4v",
+   "bpm": 84.0,
+   "name": "a simple bunny girl",
+   "artist": "biosphere",
+   "why": "soft landing, 231k"
+  }
+ ],
+ "notes": "Shortfall: none. The lane tops out at 84 BPM, since the pop>=120k pool above that thins out and step limits would force weaker picks."
+}

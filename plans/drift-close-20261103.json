@@ -1,0 +1,29 @@
+{
+  "lane": "Drift",
+  "playlist_id": "54wT4k3eOBKOpH0gTRMEvY",
+  "rationale": "The close takes the 100-104 cluster because in this pool the top of the window is the calmest material: 96-100 is mostly Tempelhof/Gigi Masin Balearic remixes with counted drums, while Continuum 1, The Sea in Your Eyes and Tobiume are harp, piano and slow loops. Nala Sinephro is a hold in the lane (Continuum 3 at 78.0), so Continuum 1 sounds like the body coming back rather than a new idea. It hands over to Gigi Masin's piano, which sits naturally next to the lane opener (Sakamoto, Bibo no Aozora). Susumu Yokota's Tobiume ends the set where it began, on Japanese piano-and-air ambient, and it is soft enough to leave the session open instead of resolving it loudly. His play log has no ambient plays, so none of these picks rests on a play. The evidence is the lane's held artists and his rejections: the two Loidis cuts are Brian Leeds, who also records as Huerco S., so both Huerco S. pool tracks stay out, and Khotin, cut once with Loss Day, is not trusted with the ending.",
+  "tracks": [
+    {
+      "id": "0DeymXCmEkaP84aGgzoI6I",
+      "bpm": 101.7,
+      "name": "Continuum 1",
+      "artist": "Nala Sinephro",
+      "why": "same Endlessness suite as the held Continuum 3, so the close opens on the lane's own voice"
+    },
+    {
+      "id": "7z2JjXKTrvv25vklj9URoh",
+      "bpm": 102.4,
+      "name": "The Sea in Your Eyes",
+      "artist": "Gigi Masin, Jonny Nash",
+      "why": "slow, unhurried piano that could sit next to the Sakamoto opener"
+    },
+    {
+      "id": "6qsZP3u6wkeRDFd4GiLLOg",
+      "bpm": 104.0,
+      "name": "Tobiume",
+      "artist": "Susumu Yokota",
+      "why": "Sakura-era Japanese ambient that brings the set back to its opening and leaves it unresolved"
+    }
+  ],
+  "notes": "Ceiling chosen: 104.0, the top of the window, because here the top is quieter than the middle (96-100 is drum-led Balearic remixes). Steps: 0.7, 1.6. Artist cap: Nala Sinephro reaches 2 across the playlist if Continuum 3 stays held, so exclude Nala from every other block. Gigi Masin is at 1 in this block, and any Tempelhof & Gigi Masin remix elsewhere counts toward him. Seam for the body: the lane currently tops out at 85.7, which is 16 BPM below this block's 101.7, so the body needs at least 6 tracks. A drum-free route exists: Old Graffiti 94.8 / Something blue 95.0 / AAE-KZT 95.7 -> Fountain, Growth 98.0 -> Towards the Continuum (Steve Roach) 100.2 -> 101.7. I left Roach and Yoshimura for the body on purpose. Unheard assumptions, to check by ear: Continuum 1 has felt, not counted, percussion, and Tobiume has no steady beat. If Tobiume carries a counted beat, close instead on Towards the Continuum 100.2 (4FILAKnpjLMdgxBUcQiM2M) -> Continuum 1 -> The Sea in Your Eyes. Brief conflict: the lane header says 'work-hours, at a desk', but the occasion given to me is 'unwinding, low light, nothing to do'. I designed for the occasion I was given. The play log holds no ambient plays, so no pick here cites his listening."
+}

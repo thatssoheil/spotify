@@ -1,0 +1,71 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "Popularity led every slot, and all three picks come from his liked canon. Juno Love (Nico Morano, Mewhy, pop 579,725) opens at 120.0 as the lane thesis: it is the most-listened fitting track in the window, and about 1.9x his 309k median. Never Let Go (Of Me) by Baltra (419,461) is the top non-vocal-diva record at 122.0, a 2.0 step up. Ascension (Marsh x Volen Sentir, 245,157) lands at 123.0, within 1.9 of the 124.9 joint, so the last track clears the 122.4 floor. I skipped Toni Braxton (623k), Hall & Oates (440k) and Roland Clark (283k) because they are diva or vocal-pop picks and he rejected two as strip clubby. Every pick sits well above his 25th percentile of 173,558, with no artist used more than once. | Popularity leads: all three picks are the most-listened fits in their tempo slots and all sit above his liked-songs median of 309,000 or close to it (319,353 / 480,413 / 275,964, none near the 173,558 25th percentile). Destination Lost (Jan Blomqvist & Rodriguez Jr., pop 319,353) opens as the thesis: warm, melodic, male-vocal hook, with Rodriguez Jr. from his liked canon. Closer (ARTBAT & WhoMadeWho, pop 480,413, the highest in the whole pool) is the WhoMadeWho canon pick and the strongest hook in the window. DJ Seinfeld's These Things Will Come To Be (pop 275,964) lands at 126.0, clearing the 125.5 joint into the 128 block with a 2.0 step. I held no current-lane tracks in this block: the three in the 123-127 range are either Harrison BDP (excluded), already played and covered elsewhere, or sit in neighbouring blocks. Steps are 0.1 and 1.0 BPM, one track per artist, and none of the three has a diva or shouty topline. | This close is built from popular records only. All three are above 200k, and the average is 294k, close to his liked-songs median of 309k. It opens on Harrison BDP's Parallax (219,576), the highest-scoring track from an artist this lane has already proven: he played All That Remains through on 2026-11-03. It lifts into Dennis Quin's Dedication To House Music (262,219), the most-listened 129-130 record left once the diva and strip-club risks are removed (Moth To A Flame / Jazzy 419,935, Can't Get Enough / Soulsearcher 226,035, and Luuk Van Dijk's 222,960 and 213,176, since Luuk is half of the rejected Good 4 U). It lands on Vitess's Blue Vision (399,633), the most popular track in the whole window that also sits in the warm, dreamy, hook-led register of Stereoclip and Marsh. Three higher-scoring tracks were left out because they break the lane, not because of tempo: Free Your Mind (950,329, Sybil diva vocal), Good Girl (813,793, the exact strip-club tech-house he cut) and Seeing & Believing (323,136, a Kolter remix). Of the current lane, I am not holding the 127-128 tracks (Pronto Arpeggio, West Coast, Breathe Deep). They came from the obscure-cut rebuild he rejected, and Pronto Arpeggio's only play was a straight play-through of that lane, which is not an endorsement.",
+ "tracks": [
+  {
+   "id": "3FLkS2oPHsvaQUBRCU7pFc",
+   "bpm": 120.0,
+   "name": "Juno Love",
+   "artist": "Nico Morano, Mewhy",
+   "why": "pop 579,725, the most-listened fitting record at 120; liked-canon duo with a warm melodic hook and no diva topline"
+  },
+  {
+   "id": "2IxPD80hhWrq9mwYYW8ge7",
+   "bpm": 121.99,
+   "name": "Never Let Go (Of Me)",
+   "artist": "Baltra",
+   "why": "pop 419,461, the top 122 BPM record; melodic and warm, and a 2.0 step from the opener"
+  },
+  {
+   "id": "6Gi53jMV1JLVFYOS2iywxA",
+   "bpm": 123.0,
+   "name": "Ascension",
+   "artist": "Marsh, Volen Sentir",
+   "why": "pop 245,157, liked-canon Marsh at 123.0; a 1.9 step to the 124.9 joint, above his 173k 25th percentile"
+  },
+  {
+   "id": "2YpD9Go9kzxCc325pgJTjM",
+   "bpm": 124.93,
+   "name": "Destination Lost",
+   "artist": "Jan Blomqvist, Rodriguez Jr.",
+   "why": "pop 319,353 (above his 309k median); warm melodic hook with Rodriguez Jr. from his liked canon; announces the lane in seconds"
+  },
+  {
+   "id": "1rGnpPG0QHfqjDgM8cIf4A",
+   "bpm": 125.0,
+   "name": "Closer",
+   "artist": "ARTBAT, WhoMadeWho",
+   "why": "pop 480,413, the most-listened track in the pool; WhoMadeWho is in his liked canon; melodic, not a diva topline"
+  },
+  {
+   "id": "27cgqh0VRhVeM61ugTnorD",
+   "bpm": 126.0,
+   "name": "These Things Will Come To Be",
+   "artist": "DJ Seinfeld",
+   "why": "pop 275,964, best-known record at 126; warm instrumental that clears the 125.5 joint into the 128.0 block"
+  },
+  {
+   "id": "0K60r7QmZ0eHcVzGQxlcGz",
+   "bpm": 128.01,
+   "name": "Parallax",
+   "artist": "Harrison BDP",
+   "why": "pop 219,576; the top-scoring track by an artist he already played through in this lane, and warm melodic progressive that states the lane straight away"
+  },
+  {
+   "id": "6kIhCX9g6lUgOvNheDYmk9",
+   "bpm": 130.0,
+   "name": "Dedication To House Music",
+   "artist": "Dennis Quin",
+   "why": "pop 262,219; the most-listened 129-130 track left after removing the diva, strip-club and Luuk Van Dijk risks; Kerri Chandler-orbit deep house that drives the last lift"
+  },
+  {
+   "id": "6CuOPPm0CihFGZEGhme2y1",
+   "bpm": 130.99,
+   "name": "Blue Vision",
+   "artist": "Vitess",
+   "why": "pop 399,633; the most popular lane-fitting track in the whole window, dreamy and hook-led like Stereoclip and Marsh, a warm landing that leaves him wanting the next session"
+  }
+ ],
+ "notes": "stitched from 3 blocks: deep2-body1-20261103.json, deep2-body2-20261103.json, deep2-close-20261103.json"
+}

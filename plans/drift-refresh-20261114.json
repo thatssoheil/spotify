@@ -1,0 +1,105 @@
+{
+ "lane": "Drift",
+ "playlist_id": "54wT4k3eOBKOpH0gTRMEvY",
+ "cycle": "20261114",
+ "rationale": "Drift is no longer wallpaper ambient. It is now NOIR: dark jazz and night ambient — Bohren & der Club of Gore, Kilimanjaro Darkjazz Ensemble, Dale Cooper Quartet, Svarte Greiner, Deaf Center — held together by an ambient spine (A Winged Victory for the Sullen, Abul Mogard, Sarah Davachi, Jon Hassell, Stars of the Lid). It descends from filmic to funeral: horns and bowed metal instead of tasteful pads. The Frahm / Arnalds / Rani register is retired; it was the reason the lane got two plays in nine days.",
+ "tracks": [
+  {
+   "id": "5EaAEXfa0YHt4wf0r3O0ua",
+   "bpm": 86.0,
+   "pop": 187683,
+   "name": "So That The City Can Begin To Exist",
+   "artist": "A Winged Victory for the Sullen, Adam Bryanbaum Wiltzie, Dustin O'Halloran",
+   "why": "film cue rather than ambient: string swell, no percussion, energy 0.06, and a title that reads as an opening credit"
+  },
+  {
+   "id": "6lNUewdE3ZY4vUMxXpHtIC",
+   "bpm": 0,
+   "pop": null,
+   "name": "White Lake",
+   "artist": "Deaf Center",
+   "why": "Nordic piano and tape — sorrow at a whisper"
+  },
+  {
+   "id": "28kFbeS43berzA8BOzBAA0",
+   "bpm": 0,
+   "pop": null,
+   "name": "Embers",
+   "artist": "The Kilimanjaro Darkjazz Ensemble",
+   "why": "doom jazz with a pulse, closer to a score than a song"
+  },
+  {
+   "id": "7EVB8TpxzTh6llHIcPANAi",
+   "bpm": 80.0,
+   "pop": 228754,
+   "name": "Last Night The Moon Came",
+   "artist": "Jon Hassell",
+   "why": "the actual dark jazz in this pool: muted trumpet, dub space, eleven minutes, energy 0.08 - the record the lane was rebuilt around"
+  },
+  {
+   "id": "3KJeOdlwj5W0c9XIrjqzY0",
+   "bpm": 0,
+   "pop": null,
+   "name": "Constant Fear",
+   "artist": "Bohren & der Club of Gore",
+   "why": "the record that invented funeral jazz: sax over a beat played at half speed"
+  },
+  {
+   "id": "2OgcWXwTLxlFb1nuyQkBw3",
+   "bpm": 82.6,
+   "pop": 184120,
+   "name": "Canto Duo",
+   "artist": "Sarah Davachi",
+   "why": "bowed strings at the edge of audibility (energy 0.0002) - the room tone the rest of the set sits in"
+  },
+  {
+   "id": "0FaVlbuY15EljynrzCw7Fx",
+   "bpm": 0,
+   "pop": null,
+   "name": "Une Cellier",
+   "artist": "The Dale Cooper Quartet",
+   "why": "drone-jazz, French and grey — Twin Peaks without the joke"
+  },
+  {
+   "id": "6f8oPer4BSAmcGeWJJI1sp",
+   "bpm": 84.9,
+   "pop": 130152,
+   "name": "In a studded procession",
+   "artist": "Abul Mogard",
+   "why": "eight minutes of funeral-pace organ, the lane's gloomiest sustained tone and the lowest reach it can legally carry"
+  },
+  {
+   "id": "0gwMlY7SeSB7IwkeGq1sYU",
+   "bpm": 0,
+   "pop": null,
+   "name": "Lobby",
+   "artist": "The Kilimanjaro Darkjazz Ensemble",
+   "why": "the corridor between the two worlds of this playlist"
+  },
+  {
+   "id": "6shFSMxTjCAK20k5N3LeRA",
+   "bpm": 0,
+   "pop": null,
+   "name": "Midnight Radio Track 1",
+   "artist": "Bohren & der Club of Gore",
+   "why": "a late jam with no resolution — the room after everyone leaves"
+  },
+  {
+   "id": "7IF5qCvNQvk8DCJsglqlmU",
+   "bpm": 0,
+   "pop": null,
+   "name": "Final Sleep",
+   "artist": "Svarte Greiner",
+   "why": "bowed metal and dread; the darkest point of the night"
+  },
+  {
+   "id": "4TrCvd1PrqI14lZb7tEtYo",
+   "bpm": 67.2,
+   "pop": 337979,
+   "name": "A Meaningful Moment Through a Meaning(less) Process",
+   "artist": "Stars Of The Lid",
+   "why": "hold and close: bowed strings and tape hiss at the lane's floor tempo, the quietest thing it owns - ends in near-silence, not a swell"
+  }
+ ],
+ "notes": "Seven of the twelve come from the noir canon, which has no measurable BPM and no Deezer rank; Drift is flagged allow_untempoed because an ambient lane is ordered by intent, not beat-matched. Two each from Bohren and Kilimanjaro, one from everyone else."
+}

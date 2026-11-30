@@ -1,0 +1,78 @@
+{
+ "lane": "Room",
+ "playlist_id": "3lKNH019IV4mxpUsoGCEGP",
+ "rationale": "Full refresh: all 10 tracks from the pool, none from the old lane. Only ~15 pool tracks clear the 120k floor; none exist between 130.2 and 133.9 BPM, and none above 140, so a 128-142 arc is impossible without breaking the floor or the 2.5 step. I built the legal arc 134->140 on high-reach dark/functional records (Surgeon, Karenn, DVS1, Mulero, Dozzy, Rødhåd), with one unscored bridge at 137 where 136->139 would exceed 2.5. Reach-ranked within tempo, max 2 per lead artist.",
+ "tracks": [
+  {
+   "id": "0wk0n9lSQ7RtNbOeUUxo0W",
+   "bpm": 134.0,
+   "name": "Solah",
+   "artist": "Amotik",
+   "why": "dark Amotik opener, spacious pulse"
+  },
+  {
+   "id": "4BBJIOZIz1F7mehcQgNJ8e",
+   "bpm": 134.0,
+   "name": "On Request",
+   "artist": "Karenn",
+   "why": "Karenn grit, same-tempo follow"
+  },
+  {
+   "id": "5w24rUIHal7dDjgbgTEX7a",
+   "bpm": 134.0,
+   "name": "The Clock - Surgeon Remix",
+   "artist": "Thom Yorke, Surgeon",
+   "why": "Surgeon-stamped darkness"
+  },
+  {
+   "id": "71OUxUXaySfJVXY4MWDoiK",
+   "bpm": 135.0,
+   "name": "PASSERI - Floor Mix",
+   "artist": "JakoJako, Rødhåd",
+   "why": "functional floor tool, high reach"
+  },
+  {
+   "id": "1UND649eyBUmUnsyRpIdlM",
+   "bpm": 135.0,
+   "name": "Magneze - 2014 Remaster",
+   "artist": "Surgeon",
+   "why": "older Surgeon classic, 2 of 2"
+  },
+  {
+   "id": "11LPEAMF3f6tqSga1QYHCr",
+   "bpm": 135.1,
+   "name": "Running",
+   "artist": "DVS1",
+   "why": "DVS1 driving, spare"
+  },
+  {
+   "id": "3MSaRoybIkhQsFfH3M5S3c",
+   "bpm": 136.0,
+   "name": "Between the Stars",
+   "artist": "Oscar Mulero, Isabel Soto",
+   "why": "Mulero depth, steady lift"
+  },
+  {
+   "id": "3rBZNc7X9DqNG3JApxvtJ5",
+   "bpm": 137.0,
+   "name": "Wide Range",
+   "artist": "Answer Code Request, Amotik",
+   "why": "unscored bridge, only gap 136-139"
+  },
+  {
+   "id": "2Z1Z3eyNAs4tDwUzyCUsfr",
+   "bpm": 139.0,
+   "name": "Hypno Trance 0",
+   "artist": "Donato Dozzy",
+   "why": "hypnotic late-night lift"
+  },
+  {
+   "id": "4MyfCSvggKffu9jZUpDHfD",
+   "bpm": 140.0,
+   "name": "Crush the Mushrooms",
+   "artist": "Karenn",
+   "why": "peak close, Karenn 2 of 2"
+  }
+ ],
+ "notes": "Compromise: BPM span 134-140, not 128-142 (pool gap under floor: 130.2-133.9 and 140.1+; low 128-130 tracks with pop>=120k exist but cannot connect). One '?' bridge (Wide Range)."
+}

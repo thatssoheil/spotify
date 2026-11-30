@@ -1,0 +1,11 @@
+{
+  "lane": "Drift",
+  "playlist_id": "54wT4k3eOBKOpH0gTRMEvY",
+  "rationale": "The joint forces the shape: the last track must be >=82.9 and no step may exceed 2.5, so the only reachable path is a middle track at 80.7-81.1 and an opener no lower than 78.8. That makes Steve Roach 'Towards The Dream' (78.8) the lowest opener the music allows, and it announces the lane within seconds as slow, drumless synth ambience. 'Infinite Shore' (81.1) continues the same warm register, then Sarah Davachi 'Gradual of Image' (83.2) closes on organ drone, 2.2 under the next block's 85.4. His play log is all techno/house (Cignol, Jeigo, DVS1, efdemin) with no ambient plays, so no held lane track has evidence behind it; the held tracks (Petals 76.6, Ebony Pendant 77.5, Nala Sinephro 78.0, XRAY 82.5) are all unplayed and cannot be chained to a >=82.9 finish without a gap over 2.5, so they are not kept here. Steve Roach appears twice (the maximum), every other artist once, and no excluded or rejected artist is used. Two tracks I would not defend (Terekke, Ebony Pendant) were left out of consideration for the same reason.",
+  "tracks": [
+    {"id": "1jiRyT554zRsBkbYxelXef", "bpm": 78.8, "name": "Towards The Dream - High Definition Remaster", "artist": "Steve Roach", "why": "lowest feasible opener; patient synth pads announce the lane at once"},
+    {"id": "3VnaYz5d8HPGRzB8zaaWYb", "bpm": 81.1, "name": "Infinite Shore", "artist": "Steve Roach", "why": "same warm register, a 2.3 step that sets up the 83.2 landing"},
+    {"id": "5m2Tets6QqS5IMuL0v8pf4", "bpm": 83.2, "name": "Gradual of Image", "artist": "Sarah Davachi", "why": "organ drone closer, clears the 82.9 joint and sits 2.2 under 85.4"}
+  ],
+  "notes": "Steps: 78.8->81.1 (2.3), 81.1->83.2 (2.1). Joint to next block: 83.2->85.4 (2.2). Held lane tracks (Petals, Ebony Pendant, Continuum 3, XRAY) are dropped from this block and so retired if the executor applies the plan; they could not meet the joint. Opener could not go below 78.8 and still reach 82.9 within 2.5 steps."
+}

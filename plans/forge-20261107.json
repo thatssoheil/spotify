@@ -1,0 +1,92 @@
+{
+ "lane": "Forge",
+ "playlist_id": "6IaBYtQyAkVh5VAsiyx6A9",
+ "rationale": "Full refresh, zero carry-over: every track is from the never-served pool, ordered 128 to 145 with steps of 2.0 or less. Warm-up 128-132 uses the highest-streamed Hauff/Kittin/Maceo Plex pulses, the work block 133-140 leans on Rother and Ben Sims, and the close 142-145 is Dax J into Randomer. Artist caps held (Kittin 2, Rother 2, Dax J 2, Randomer 2 counting the AIROD remix). All picks are pop >=120k except Eye C, the only '?' (nothing scored fits 137.5-139.9). Rejected tracks and artists were avoided.",
+ "tracks": [
+  {
+   "id": "4v2EuZGI2keGtmUoOBucwk",
+   "bpm": 128.0,
+   "name": "Spur",
+   "artist": "Helena Hauff",
+   "why": "hard, bass-forward electro pulse, announces the lane at once; pop 188k"
+  },
+  {
+   "id": "66dTaa2NpjgS2Sm5w39ZbV",
+   "bpm": 129.9,
+   "name": "Stock Exchange",
+   "artist": "Miss Kittin, The Hacker",
+   "why": "proven duo, driving warm-up groove; pop 278k"
+  },
+  {
+   "id": "3XcOZI2CsBIGJyA8eZNh7g",
+   "bpm": 130.0,
+   "name": "Destination Mars (feat. Josh Wink)",
+   "artist": "Maceo Plex, Josh Wink",
+   "why": "rolling bass-led build; pop 181k"
+  },
+  {
+   "id": "5naPQFvHKRHo2iNgUOgMX1",
+   "bpm": 131.9,
+   "name": "1982",
+   "artist": "Miss Kittin, The Hacker",
+   "why": "most-streamed Hacker pulse, swell and release; pop 309k"
+  },
+  {
+   "id": "5xrWAghzKsJAHUk62sqV5j",
+   "bpm": 133.0,
+   "name": "Father",
+   "artist": "Anthony Rother",
+   "why": "peak-pop electro anchor into the work block; pop 377k"
+  },
+  {
+   "id": "7pIPQpZ3AuJhTvmy6eLQEZ",
+   "bpm": 135.0,
+   "name": "Back Home",
+   "artist": "Anthony Rother",
+   "why": "second Rother, hold-zone drive; pop 267k"
+  },
+  {
+   "id": "5AV4vIwIoJPLgXvibSohmX",
+   "bpm": 137.0,
+   "name": "Dubs 3",
+   "artist": "Ben Sims",
+   "why": "hard groove bridge; pop 122k"
+  },
+  {
+   "id": "6cy9NvMwdipy9Lpaop1eZK",
+   "bpm": 138.0,
+   "name": "Eye C - Josh Wink Remix",
+   "artist": "Josh Wink, Chris Liebing",
+   "why": "pop '?': no scored track >=120k exists at 137.5-139.9; bridges the gap"
+  },
+  {
+   "id": "5jOzCLCwDcc2rZfQbuxCvr",
+   "bpm": 140.0,
+   "name": "Universe Of 90's Techno Parties - Randomer Remix",
+   "artist": "AIROD, Randomer",
+   "why": "top-popularity track at 140; peak-hold; pop 132k"
+  },
+  {
+   "id": "0tBBrJyM0hVEVt7cj5U0hE",
+   "bpm": 142.0,
+   "name": "Sphinx",
+   "artist": "Dax J",
+   "why": "start of the close, Dax J already proven in lane; pop 132k"
+  },
+  {
+   "id": "7wpixkoYBCLX7Q1rIzqLIi",
+   "bpm": 144.0,
+   "name": "Femme Fatale",
+   "artist": "Dax J",
+   "why": "peak-intensity push; pop 173k"
+  },
+  {
+   "id": "0GV5aOtmFsFvWmXBnHY6KA",
+   "bpm": 145.0,
+   "name": "I Saw The World Melt",
+   "artist": "Randomer",
+   "why": "release-style closer at the top of the window; pop 136k"
+  }
+ ],
+ "notes": "12 tracks, no current-lane ids reused (Father here is a different id from the old lane's). One unscored slot at 138.0."
+}

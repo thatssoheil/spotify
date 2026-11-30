@@ -1,0 +1,2414 @@
+{
+ "fetched_at": "2026-11-30T14:04:44.494186",
+ "total": 344,
+ "all": [
+  {
+   "added": "2026-11-29",
+   "name": "Plastic Head Tv",
+   "artists": "Fairmont",
+   "album": "Four to the Floor 16",
+   "uri": "spotify:track:2ZiJgam20N2lwWTbhfOpMP"
+  },
+  {
+   "added": "2026-11-29",
+   "name": "Say You Will",
+   "artists": "Yellow House",
+   "album": "Psalms of Yellow House",
+   "uri": "spotify:track:7yXoBxYhK4lQ6DG9x4pisC"
+  },
+  {
+   "added": "2026-11-28",
+   "name": "Cumbia Sobre el Mar - El Búho Remix",
+   "artists": "El Búho, Quantic",
+   "album": "Tributaries: A Remix Album (El Búho Remixes)",
+   "uri": "spotify:track:4TobIFLwvzPSraqUQBEZUI"
+  },
+  {
+   "added": "2026-11-27",
+   "name": "Yo Me Llamo Cumbia",
+   "artists": "Totó La Momposina",
+   "album": "La Bodega",
+   "uri": "spotify:track:3rKrypBgAbjWzSN9ajvyXE"
+  },
+  {
+   "added": "2026-11-27",
+   "name": "Rosa",
+   "artists": "Totó La Momposina",
+   "album": "Gaitas y Tambores",
+   "uri": "spotify:track:3xzNf8DSa20K2iqSrxwpDR"
+  },
+  {
+   "added": "2026-11-27",
+   "name": "This Old Day",
+   "artists": "Jeigo",
+   "album": "Sea Thrift in Boscastle",
+   "uri": "spotify:track:16BxEAL4mbMWFmuebtW3oO"
+  },
+  {
+   "added": "2026-11-26",
+   "name": "Spontaneity",
+   "artists": "Bahamadia",
+   "album": "Kollage",
+   "uri": "spotify:track:27suNKKvG7BIVPjTbsLnXT"
+  },
+  {
+   "added": "2026-11-25",
+   "name": "Dream Of Love - Anjunadeep 11 Mix",
+   "artists": "Mimi Page, Nox Vahn",
+   "album": "Anjunadeep pres. Reflections Vol. 1",
+   "uri": "spotify:track:5A77eAkcJ3ys26Y9jOakWq"
+  },
+  {
+   "added": "2026-11-25",
+   "name": "Love & Hate",
+   "artists": "Michael Kiwanuka",
+   "album": "Love & Hate",
+   "uri": "spotify:track:7oOEFDLSQscl0uGulnIEmG"
+  },
+  {
+   "added": "2026-11-24",
+   "name": "Nothing Feels The Same",
+   "artists": "Ida Engberg",
+   "album": "Speicher 135",
+   "uri": "spotify:track:2emwvq1hG1UUqpyM3W3EgX"
+  },
+  {
+   "added": "2026-11-23",
+   "name": "Let's Pretend",
+   "artists": "Helsloot",
+   "album": "Never Tried",
+   "uri": "spotify:track:6nAiTDFQHYwkcjIPnpf2Ay"
+  },
+  {
+   "added": "2026-11-23",
+   "name": "Fool's Paradise - Joris Voorn Remix",
+   "artists": "Mees Salomé, Joris Voorn, Celine Cairo",
+   "album": "Fool's Paradise (Joris Voorn Remix)",
+   "uri": "spotify:track:4SH7CUxlrgvN9vf3oWa05d"
+  },
+  {
+   "added": "2026-11-20",
+   "name": "Club Hölle (HITMAN III)",
+   "artists": "Niels Bye Nielsen",
+   "album": "HITMAN World of Assassination (Original Score)",
+   "uri": "spotify:track:1d5BZ7nGmNCPFo2rcBB9wQ"
+  },
+  {
+   "added": "2026-11-20",
+   "name": "Cello Tears",
+   "artists": "Boris Brejcha, Sascha Kid",
+   "album": "Cello Tears",
+   "uri": "spotify:track:1QKZiCinTk7RyaE8DLjOIY"
+  },
+  {
+   "added": "2026-11-20",
+   "name": "Mercedes",
+   "artists": "deadmau5",
+   "album": "while(1<2)",
+   "uri": "spotify:track:1fZegy85XHLCvanMmpTP6e"
+  },
+  {
+   "added": "2026-11-12",
+   "name": "Take Me There",
+   "artists": "DA TI",
+   "album": "Take Me There",
+   "uri": "spotify:track:5Xlm6r0hBIxe0OvtfUG9UX"
+  },
+  {
+   "added": "2026-11-09",
+   "name": "Esc - Prins Thomas Diskomiks",
+   "artists": "Lauer, Prins Thomas",
+   "album": "Borndom Remixes",
+   "uri": "spotify:track:5Se07Pvjv6wy51S50HjEXV"
+  },
+  {
+   "added": "2026-11-09",
+   "name": "Tonite - Remaster",
+   "artists": "M.A.N.D.Y.",
+   "album": "Tonite (Remixes)",
+   "uri": "spotify:track:2V6lvpD58Hk0sNbFFSXfPJ"
+  },
+  {
+   "added": "2026-11-09",
+   "name": "Back Home",
+   "artists": "Anthony Rother",
+   "album": "Popkiller",
+   "uri": "spotify:track:6FOcmnl7KXS6yA2iiFs4rU"
+  },
+  {
+   "added": "2026-11-09",
+   "name": "Feel the Love",
+   "artists": "Mr. Sosa",
+   "album": "Orion",
+   "uri": "spotify:track:7fLvum3wqCxIFQ4pyHY6Ru"
+  },
+  {
+   "added": "2026-11-09",
+   "name": "Glass Mistress",
+   "artists": "Joyce Muniz",
+   "album": "Glass Mistress",
+   "uri": "spotify:track:3KujpctQPlPiH2IYLH7Paw"
+  },
+  {
+   "added": "2026-11-09",
+   "name": "Mother",
+   "artists": "Anthony Rother",
+   "album": "Popkiller 2",
+   "uri": "spotify:track:03VJSK6Nz1W8yscGk7ydIJ"
+  },
+  {
+   "added": "2026-11-05",
+   "name": "Hide U - Tinlicker Extended Remix",
+   "artists": "Kosheen, Tinlicker",
+   "album": "Hide U (Tinlicker Remix)",
+   "uri": "spotify:track:4lAGIM7txtIOKtzB0RKJ93"
+  },
+  {
+   "added": "2026-11-02",
+   "name": "Rhyl",
+   "artists": "Function, Inland",
+   "album": "Odeon/Rhyl",
+   "uri": "spotify:track:2ulcvAX1cYWYLd4qlT0v8J"
+  },
+  {
+   "added": "2026-11-02",
+   "name": "World of Imagination - Club Edit",
+   "artists": "TMPLE",
+   "album": "Thousand Eyes",
+   "uri": "spotify:track:3CDHReD2xVaExdhZkXmJVR"
+  },
+  {
+   "added": "2026-11-02",
+   "name": "I Used To Dream",
+   "artists": "Aleksandir",
+   "album": "Skin",
+   "uri": "spotify:track:1fASxizDXuywMFIKNnVWec"
+  },
+  {
+   "added": "2026-11-01",
+   "name": "Into You",
+   "artists": "Sames",
+   "album": "Yellow Tape",
+   "uri": "spotify:track:0gybTCrAMkkWjkZzDdYSbN"
+  },
+  {
+   "added": "2026-11-01",
+   "name": "Moonlit",
+   "artists": "James Shinra",
+   "album": "Meteorites",
+   "uri": "spotify:track:1BJhOmB7QKCq6sYfnyr5GA"
+  },
+  {
+   "added": "2026-11-01",
+   "name": "JTD",
+   "artists": "Jeigo",
+   "album": "Habits",
+   "uri": "spotify:track:3ovupCJaRGYkxIxGHYsEwK"
+  },
+  {
+   "added": "2026-11-01",
+   "name": "Plains of Neptune",
+   "artists": "Cignol",
+   "album": "Misaligned Logic",
+   "uri": "spotify:track:06cK1qRR4NZpGwts1OKnwb"
+  },
+  {
+   "added": "2026-10-27",
+   "name": "In My Mind",
+   "artists": "Lenzman, IAMDDB",
+   "album": "Earth Tones",
+   "uri": "spotify:track:40prxciKL5v9ynUcWfkg17"
+  },
+  {
+   "added": "2026-10-25",
+   "name": "Radiance",
+   "artists": "Marino Canal",
+   "album": "Siamese Anthology III",
+   "uri": "spotify:track:2891mRPPYy7bXZMFzhbTAe"
+  },
+  {
+   "added": "2026-10-25",
+   "name": "Save Your Soul",
+   "artists": "Maga, Emanuel Satie",
+   "album": "Save Your Soul",
+   "uri": "spotify:track:7qUEBUkDNa6vQPJhe5PnMD"
+  },
+  {
+   "added": "2026-10-23",
+   "name": "The Summit",
+   "artists": "Braxton",
+   "album": "Reunion EP",
+   "uri": "spotify:track:2Jzbk1NzZFCoV5SL5GxJYy"
+  },
+  {
+   "added": "2026-10-23",
+   "name": "A Swedish Love Story",
+   "artists": "Fahlberg",
+   "album": "Nordic Melodic Vol 3",
+   "uri": "spotify:track:47WSYoYh33EvtzIcOGobEi"
+  },
+  {
+   "added": "2026-10-23",
+   "name": "Planetary Dust",
+   "artists": "ANNĒ",
+   "album": "Symbiosis II",
+   "uri": "spotify:track:134Zw1mkulupOfITu5QzbY"
+  },
+  {
+   "added": "2026-10-21",
+   "name": "Mercycist",
+   "artists": "FENIM0RE",
+   "album": "Mercycist",
+   "uri": "spotify:track:4vLM4EVXb0Q1SHDextCirJ"
+  },
+  {
+   "added": "2026-10-21",
+   "name": "Hamstring",
+   "artists": "WhoMadeWho, Michael Mayer",
+   "album": "Synchronicity",
+   "uri": "spotify:track:250pkQCPDUGYRwER87fA92"
+  },
+  {
+   "added": "2026-10-20",
+   "name": "Mi Pena",
+   "artists": "Birds of Mind",
+   "album": "Mi Pena",
+   "uri": "spotify:track:4H1WX8N0IRyPn2kG1TrJEI"
+  },
+  {
+   "added": "2026-10-13",
+   "name": "Fortune Teller",
+   "artists": "Dina Summer, Kalipo, Local Suicide",
+   "album": "Who Am I",
+   "uri": "spotify:track:78Un6mOUf2ubqRxXbUNZll"
+  },
+  {
+   "added": "2026-10-13",
+   "name": "Echoes Of The Past",
+   "artists": "Kalipo, Local Suicide, Dina Summer",
+   "album": "WUT",
+   "uri": "spotify:track:25yFIb4x438niHV77uRU8p"
+  },
+  {
+   "added": "2026-10-13",
+   "name": "Spaces In Between - Rodriguez Jr. Remix",
+   "artists": "Qess, Ursula Rucker, Rodriguez Jr.",
+   "album": "Spaces In Between (Rodriguez Jr. Remix)",
+   "uri": "spotify:track:6mTqV6noH012f7Pq2RgTAf"
+  },
+  {
+   "added": "2026-10-12",
+   "name": "Asesino Sicotico",
+   "artists": "Moderna, Theus Mago",
+   "album": "Dog Is Calling You",
+   "uri": "spotify:track:1WTlBDGuAKB0gOP7kyWPA7"
+  },
+  {
+   "added": "2026-10-12",
+   "name": "Solace",
+   "artists": "Alarico",
+   "album": "Solace pt. 1",
+   "uri": "spotify:track:4svjYcqdCVT4uxPapiIDIp"
+  },
+  {
+   "added": "2026-10-11",
+   "name": "BABE2",
+   "artists": "Beste Hira",
+   "album": "VS10YRS Part Two",
+   "uri": "spotify:track:2WS0kc1KDJxl4qmvDVQljK"
+  },
+  {
+   "added": "2026-10-11",
+   "name": "Surrender (Jennifer Cardini Remix)",
+   "artists": "Curses, Jen Cardini",
+   "album": "Surrender",
+   "uri": "spotify:track:6ZYb7WaUWXO2SdgU1dSgH1"
+  },
+  {
+   "added": "2026-10-11",
+   "name": "Moustache",
+   "artists": "Local Suicide, Skelesys",
+   "album": "Eros Anikate",
+   "uri": "spotify:track:0FCdzbJHCxLyAyYHrDePtH"
+  },
+  {
+   "added": "2026-10-11",
+   "name": "Iruka",
+   "artists": "Alarico",
+   "album": "Sonora",
+   "uri": "spotify:track:3RHjzsJWvCWfrp0QCZHUA2"
+  },
+  {
+   "added": "2026-10-10",
+   "name": "Tangerine Beam",
+   "artists": "Biesmans, Johannes Albert",
+   "album": "Tangerine Beam",
+   "uri": "spotify:track:1SqHcDudA8IaVanKMayoeq"
+  },
+  {
+   "added": "2026-10-10",
+   "name": "Page Blanche",
+   "artists": "Johannes Brecht",
+   "album": "Page Blanche",
+   "uri": "spotify:track:5GRj4JNlVzjmOUQ9c70J2g"
+  },
+  {
+   "added": "2026-10-10",
+   "name": "Memories From the Future",
+   "artists": "Malandra Jr.",
+   "album": "Memories From the Future EP",
+   "uri": "spotify:track:1n6EXrBj4wdVNBnftnytlZ"
+  },
+  {
+   "added": "2026-10-10",
+   "name": "Chaleur",
+   "artists": "Sames",
+   "album": "Chaleur EP",
+   "uri": "spotify:track:0HBUq9Ixk7kHZhyAHqrBKd"
+  },
+  {
+   "added": "2026-10-08",
+   "name": "I Let You Go",
+   "artists": "Supply & Demand (US), Dantiez",
+   "album": "I Let You Go",
+   "uri": "spotify:track:4444uuNgCACeA81SRfOTxy"
+  },
+  {
+   "added": "2026-10-07",
+   "name": "Rain God",
+   "artists": "Dawn Wall",
+   "album": "Rain God",
+   "uri": "spotify:track:7prqZ9Le5L0z6DRYcnhghP"
+  },
+  {
+   "added": "2026-10-07",
+   "name": "If I Survive - Original",
+   "artists": "Hybrid",
+   "album": "Wider Angle",
+   "uri": "spotify:track:4QGyv4XyaA5OJy8NWT4RnI"
+  },
+  {
+   "added": "2026-10-05",
+   "name": "My Love My Kisses",
+   "artists": "Chevals",
+   "album": "My Love My Kisses (Sorley Remix)",
+   "uri": "spotify:track:5I3l2Hl7VaOpRGwiqDKDrh"
+  },
+  {
+   "added": "2026-10-05",
+   "name": "Viha",
+   "artists": "Soul Of Void",
+   "album": "Samsara",
+   "uri": "spotify:track:7v4pIFN7qy0O7WwqZmByDx"
+  },
+  {
+   "added": "2026-10-04",
+   "name": "Thief of Your Heart",
+   "artists": "Amarone",
+   "album": "Thief of Your Heart",
+   "uri": "spotify:track:5K2XRHW0ZdFsPyc7m0NxRs"
+  },
+  {
+   "added": "2026-10-03",
+   "name": "One More Rush",
+   "artists": "Baril",
+   "album": "One More Rush",
+   "uri": "spotify:track:6NLD3MEG76JQTXZXdmewgI"
+  },
+  {
+   "added": "2026-10-02",
+   "name": "Kelly",
+   "artists": "Auggië, Denis Horvat",
+   "album": "Kelly",
+   "uri": "spotify:track:254oxYreqMBCUf1yFT0GoI"
+  },
+  {
+   "added": "2026-10-02",
+   "name": "Save Me - Extended Mix",
+   "artists": "Prana Flow, Soul Of Void",
+   "album": "Save Me",
+   "uri": "spotify:track:7o5d7eKNgcThoeTKALapKp"
+  },
+  {
+   "added": "2026-09-30",
+   "name": "Underworld - Tuff City Kids Remix",
+   "artists": "Edu Imbernon, Duologue, Tuff City Kids",
+   "album": "Future Disco - A Disco Fantasy",
+   "uri": "spotify:track:0th80LnmEy8G2yhq6DBUOp"
+  },
+  {
+   "added": "2026-09-30",
+   "name": "Interloper",
+   "artists": "WhoMadeWho, Echonomist",
+   "album": "Synchronicity I",
+   "uri": "spotify:track:1UgMLFmeVyphjePcN1TNpq"
+  },
+  {
+   "added": "2026-09-30",
+   "name": "Flash - Pachanga Boys remix",
+   "artists": "Slove, Sarah Rebecca",
+   "album": "Flash",
+   "uri": "spotify:track:46dbNNs7pD8UtZJdw2U8VG"
+  },
+  {
+   "added": "2026-09-29",
+   "name": "Lovebreak - Original Mix",
+   "artists": "Tube & Berger, Milan Euringer",
+   "album": "Kittball Konspiracy: Vol. 5",
+   "uri": "spotify:track:32WaOb0VKF4qIa6n5R6Sqy"
+  },
+  {
+   "added": "2026-09-28",
+   "name": "Vdol Po Rechenke",
+   "artists": "Volen Sentir",
+   "album": "Vdol Po Rechenke",
+   "uri": "spotify:track:4mUjjQnqsOsmktALGjxuIE"
+  },
+  {
+   "added": "2026-09-26",
+   "name": "Ocean Call",
+   "artists": "Nico Morano, Mewhy",
+   "album": "Opposite Minds",
+   "uri": "spotify:track:59Mx8wxoOdoRHj6X3ppIV0"
+  },
+  {
+   "added": "2026-09-25",
+   "name": "Shine",
+   "artists": "MDROM",
+   "album": "Shine",
+   "uri": "spotify:track:1ykUzDwu2ehqQcgYdU8wWo"
+  },
+  {
+   "added": "2026-09-25",
+   "name": "Naive",
+   "artists": "Tom Glass",
+   "album": "Naïve",
+   "uri": "spotify:track:6ennOao82v5SHBLi6ssSrK"
+  },
+  {
+   "added": "2026-09-25",
+   "name": "Shadows - Samm (BE) Remix",
+   "artists": "Demayä, Aleksandra Krstic, Samm, Samm",
+   "album": "Shadows",
+   "uri": "spotify:track:65BrSCF5Nkaci7hoslEQhX"
+  },
+  {
+   "added": "2026-09-24",
+   "name": "Lost N Free - Original Mix",
+   "artists": "Kruse & Nuernberg, Brolin",
+   "album": "Lost N Free",
+   "uri": "spotify:track:4YlnbH4WRdobbhhlFOf2Qi"
+  },
+  {
+   "added": "2026-09-24",
+   "name": "Guessing Game",
+   "artists": "TMPLE",
+   "album": "Guessing Game",
+   "uri": "spotify:track:5vEBHrs1m3fgWll4pidr5y"
+  },
+  {
+   "added": "2026-09-23",
+   "name": "Late Night (Marten Lou x Foals)",
+   "artists": "Marten Lou, Foals",
+   "album": "Late Night (Marten Lou x Foals)",
+   "uri": "spotify:track:2LDdllWwaDlBKcXv5jTJCG"
+  },
+  {
+   "added": "2026-09-23",
+   "name": "Nightfall",
+   "artists": "Hot Since 82, TMPLE",
+   "album": "Recovery",
+   "uri": "spotify:track:2iT2jsukd43TG8qqTYg4Lo"
+  },
+  {
+   "added": "2026-09-22",
+   "name": "Thousand Eyes",
+   "artists": "TMPLE",
+   "album": "Thousand Eyes",
+   "uri": "spotify:track:4LUPt50fnmLE7cppxatHZS"
+  },
+  {
+   "added": "2026-09-20",
+   "name": "Erotic Trip",
+   "artists": "Yet More",
+   "album": "Erotic Trip",
+   "uri": "spotify:track:7LHfYT7JpqNz8uFFYPj8WR"
+  },
+  {
+   "added": "2026-09-20",
+   "name": "Patience",
+   "artists": "Mall Grab, Nia Archives",
+   "album": "What I Breathe",
+   "uri": "spotify:track:0MYqjhoG0r9K23MAk4ok5A"
+  },
+  {
+   "added": "2026-09-20",
+   "name": "YUGUR",
+   "artists": "Josef Tumari",
+   "album": "MAQOL98",
+   "uri": "spotify:track:0F8AbvKKUnMtAyw4MDbFbg"
+  },
+  {
+   "added": "2026-09-19",
+   "name": "K1",
+   "artists": "Aloka",
+   "album": "K1 / K2",
+   "uri": "spotify:track:0zKvWsZYll1fcjqnnc7Gvb"
+  },
+  {
+   "added": "2026-09-19",
+   "name": "Loving You Like Always - Rodriguez Jr. Remix",
+   "artists": "NTO, Rodriguez Jr., Tricky",
+   "album": "Loving You Like Always (Rodriguez Jr. Remix)",
+   "uri": "spotify:track:16qXHjHXikXPue7pYMgLx5"
+  },
+  {
+   "added": "2026-09-17",
+   "name": "Kika Uma Vez",
+   "artists": "Amor Satyr",
+   "album": "Baile do Satyr #2",
+   "uri": "spotify:track:2Ko5FKQeorEB8UN7xJsNdx"
+  },
+  {
+   "added": "2026-09-15",
+   "name": "De Orde Van De Nacht - Extended Mix",
+   "artists": "Eelke Kleijn",
+   "album": "De Orde Van De Nacht",
+   "uri": "spotify:track:5NStaQcRZH4vk1I88EAnXE"
+  },
+  {
+   "added": "2026-09-15",
+   "name": "Everything I Own",
+   "artists": "Nico Morano, Mewhy",
+   "album": "Opposite Minds",
+   "uri": "spotify:track:6IHrZyNauvxO41ZU7gfgb4"
+  },
+  {
+   "added": "2026-09-15",
+   "name": "Rainbow",
+   "artists": "8Kays",
+   "album": "Rainbow",
+   "uri": "spotify:track:1467Zd8OEpN4uMLVrplVlr"
+  },
+  {
+   "added": "2026-09-15",
+   "name": "Something Right - Super Flu Remix",
+   "artists": "Eric Luttrell, Molly Moonwater, Super Flu",
+   "album": "Life at Full Speed (Remixed)",
+   "uri": "spotify:track:02JSR4Qbi75or8gVaEJYm2"
+  },
+  {
+   "added": "2026-09-15",
+   "name": "Secret Places - Club Version",
+   "artists": "Echonomist, Avangart Tabldot, Alexandros Miaris",
+   "album": "Secret Places",
+   "uri": "spotify:track:6wFMuwk68ucO68swNiFZbI"
+  },
+  {
+   "added": "2026-09-14",
+   "name": "Questionable Conduct feat. boy",
+   "artists": "Kthxbye",
+   "album": "Questionable Conduct feat. boy",
+   "uri": "spotify:track:7aFEetrB0D0FsJ2rAhjJT6"
+  },
+  {
+   "added": "2026-09-12",
+   "name": "Gausa",
+   "artists": "Super Flu",
+   "album": "Musik 3",
+   "uri": "spotify:track:3V7VfiZgAkWvVYOMQDNC2T"
+  },
+  {
+   "added": "2026-09-12",
+   "name": "Love Will Tear Us Apart - Tensnake Extended Remix",
+   "artists": "R Plus, Amelia Fox, Tensnake",
+   "album": "Love Will Tear Us Apart (Tensnake Remix)",
+   "uri": "spotify:track:5jHnc8pQu6ZriWY0B8pm4h"
+  },
+  {
+   "added": "2026-09-12",
+   "name": "MZ",
+   "artists": "Sascha Funke",
+   "album": "MZ (Remixes)",
+   "uri": "spotify:track:0bAZO6gxR6RWpnRfmWnYO9"
+  },
+  {
+   "added": "2026-09-12",
+   "name": "Tempest",
+   "artists": "Pional",
+   "album": "Miracle / Tempest",
+   "uri": "spotify:track:3NI5LmmAZ8khMBn2JBQeUO"
+  },
+  {
+   "added": "2026-09-12",
+   "name": "Learn to Fly - Maceo Plex Flight Home Remix",
+   "artists": "Odd Parents, Maceo Plex",
+   "album": "Balance Presents Kölsch (Un-Mixed Version)",
+   "uri": "spotify:track:1ktLD6jS8MNBRXSpF81itE"
+  },
+  {
+   "added": "2026-09-08",
+   "name": "Tough Love - Jonas Mantey's Triebkraft I Remix",
+   "artists": "Sailor & I, Jonas Mantey",
+   "album": "Tough Love",
+   "uri": "spotify:track:45B8IKXfIbHHp76pLSJuOr"
+  },
+  {
+   "added": "2026-09-08",
+   "name": "Monkey Biznizz - Club Version",
+   "artists": "Daniel Bortz",
+   "album": "Patchwork Memories Remixed",
+   "uri": "spotify:track:23Z6tIwsI8bgJ0eMVKlFit"
+  },
+  {
+   "added": "2026-09-06",
+   "name": "Yellow Raincoats (Frank Wiedemann Remixes) - Club Version",
+   "artists": "I Have A Tribe, Frank Wiedemann",
+   "album": "Yellow Raincoats (Frank Wiedemann Remixes)",
+   "uri": "spotify:track:1tEVTeIkDjaRH5WnrX3TPX"
+  },
+  {
+   "added": "2026-09-05",
+   "name": "Panama - Edit",
+   "artists": "HVOB",
+   "album": "Panama (Edit)",
+   "uri": "spotify:track:3ox0xz7cCUBjFLsx8mrZmK"
+  },
+  {
+   "added": "2026-09-05",
+   "name": "I Fell In Love",
+   "artists": "Gidge",
+   "album": "Autumn Bells",
+   "uri": "spotify:track:7nooTU7jO9LuRoMurNHN4Q"
+  },
+  {
+   "added": "2026-09-04",
+   "name": "Calma Calma",
+   "artists": "Robag Wruhme",
+   "album": "Speicher 115",
+   "uri": "spotify:track:2oQQa2t9mRmoqBuf1LVzb3"
+  },
+  {
+   "added": "2026-09-04",
+   "name": "Everything You've Done Before - Dixon Remix",
+   "artists": "Mano Le Tough, Dixon",
+   "album": "Changing Days (Remixes)",
+   "uri": "spotify:track:6GGGeMdoTtghgu7Kbnbfoq"
+  },
+  {
+   "added": "2026-09-04",
+   "name": "Sleep Talk",
+   "artists": "Einmusik, Valentine",
+   "album": "I.D.C.",
+   "uri": "spotify:track:1fr1VSukgTWOv6ADGhRzqB"
+  },
+  {
+   "added": "2026-09-01",
+   "name": "Quer Dançar?",
+   "artists": "Amor Satyr",
+   "album": "Quer Dançar?",
+   "uri": "spotify:track:2tpaQkgGiBIplXgW2Rl8U8"
+  },
+  {
+   "added": "2026-08-31",
+   "name": "Закрывай глаза",
+   "artists": "Глум",
+   "album": "Рваньё",
+   "uri": "spotify:track:2sFjN2k02HLGy3hem8dZzy"
+  },
+  {
+   "added": "2026-08-31",
+   "name": "Anchor Point",
+   "artists": "Ahmed Spins, Stevo Atambire",
+   "album": "Anchor Point EP",
+   "uri": "spotify:track:6tE5zuD7eC7cV2O1IyjRLX"
+  },
+  {
+   "added": "2026-08-31",
+   "name": "Body to Body",
+   "artists": "Inxec & Droog, Dina Moursi",
+   "album": "Second to None",
+   "uri": "spotify:track:5ctDWkYKP7HdbNlFNNWEUi"
+  },
+  {
+   "added": "2026-08-31",
+   "name": "La Passion",
+   "artists": "GIGI D'AGOSTINO",
+   "album": "L'Amour Toujours",
+   "uri": "spotify:track:76BWoWI8m8XEiUZWogaPEy"
+  },
+  {
+   "added": "2026-08-29",
+   "name": "One And Only",
+   "artists": "Reznik, good guy mikesh, Keinemusik",
+   "album": "One And Only",
+   "uri": "spotify:track:4iA5MckI9OGxFgNDGtuRoZ"
+  },
+  {
+   "added": "2026-08-24",
+   "name": "Always - Monkey Safari Remix",
+   "artists": "RÜFÜS DU SOL, Monkey Safari",
+   "album": "Surrender (Remixes)",
+   "uri": "spotify:track:6hAII4Wyrr0eV4MmPnsTuY"
+  },
+  {
+   "added": "2026-08-24",
+   "name": "Overtones",
+   "artists": "Frost",
+   "album": "Overtones",
+   "uri": "spotify:track:3fZo9f1RF24iMVBaC6fAiA"
+  },
+  {
+   "added": "2026-08-24",
+   "name": "Lailonie",
+   "artists": "Marsh",
+   "album": "Lailonie",
+   "uri": "spotify:track:1xxVuNcCyuHBmoCeeajQjU"
+  },
+  {
+   "added": "2026-05-29",
+   "name": "8 Million Stories",
+   "artists": "A Tribe Called Quest",
+   "album": "Midnight Marauders",
+   "uri": "spotify:track:0tBlp6zZ4j238CbdXCYy7A"
+  },
+  {
+   "added": "2026-05-29",
+   "name": "Jazz (We've Got)",
+   "artists": "A Tribe Called Quest",
+   "album": "The Low End Theory",
+   "uri": "spotify:track:7AgMX97ljLm9BzszyyXEYZ"
+  },
+  {
+   "added": "2026-05-13",
+   "name": "Ya Galbi",
+   "artists": "Shkoon",
+   "album": "Rima",
+   "uri": "spotify:track:40hEbUuBmLbMMVIcwdV68r"
+  },
+  {
+   "added": "2026-05-02",
+   "name": "World Of Sound",
+   "artists": "Alessandro Pierozzi",
+   "album": "World of Sound",
+   "uri": "spotify:track:37JuRzV6YDSjQHo4Cxuvka"
+  },
+  {
+   "added": "2026-02-11",
+   "name": "Concave",
+   "artists": "Aloka",
+   "album": "Concave / Convex",
+   "uri": "spotify:track:5Do1iYJ5MELHEcrRFXUCqS"
+  },
+  {
+   "added": "2026-01-04",
+   "name": "BELIEVE ME",
+   "artists": "BSEARL, CA$PAR",
+   "album": "BELIEVE ME",
+   "uri": "spotify:track:6qRzSv0mqhhGXzRETbe6wO"
+  },
+  {
+   "added": "2026-01-01",
+   "name": "Dogs",
+   "artists": "HVOB",
+   "album": "HVOB",
+   "uri": "spotify:track:2SnTIfeVfEEGrFGR3o6KTL"
+  },
+  {
+   "added": "2025-12-31",
+   "name": "Kick Up",
+   "artists": "Dj Jabbar",
+   "album": "Raveolution",
+   "uri": "spotify:track:2dPtfFnT6v1BIqkLbpMgye"
+  },
+  {
+   "added": "2025-12-31",
+   "name": "Another Road",
+   "artists": "Dj Jabbar",
+   "album": "Raveolution",
+   "uri": "spotify:track:5OwF8cbynnrg0Bl0OhCioa"
+  },
+  {
+   "added": "2025-12-19",
+   "name": "Les",
+   "artists": "Childish Gambino",
+   "album": "Camp",
+   "uri": "spotify:track:7ghKr0pCYyPPyp7t1FH8k4"
+  },
+  {
+   "added": "2025-12-15",
+   "name": "The Clown's Corridor",
+   "artists": "Brunello, Connan",
+   "album": "The Clown's Corridor",
+   "uri": "spotify:track:4nCO6fJEjqZv7OJzV7LBEd"
+  },
+  {
+   "added": "2025-12-15",
+   "name": "Damn Frogs",
+   "artists": "Kosh",
+   "album": "Endless Quest",
+   "uri": "spotify:track:6y7NWyLxycbZoWatJJUlZp"
+  },
+  {
+   "added": "2025-12-09",
+   "name": "Right Here",
+   "artists": "Justin Bieber, Drake",
+   "album": "Believe",
+   "uri": "spotify:track:2Rmuzh89p29BeTIF63Opwo"
+  },
+  {
+   "added": "2025-12-08",
+   "name": "One of the Girls",
+   "artists": "Otha",
+   "album": "One of the Girls",
+   "uri": "spotify:track:2FucjATNZ2BiiwJ1sa8jAo"
+  },
+  {
+   "added": "2025-12-08",
+   "name": "one of these days - dyfmh flip",
+   "artists": "Butschi, Sandsy",
+   "album": "one of these days",
+   "uri": "spotify:track:31BLzRXastt5tTprMSkr5Q"
+  },
+  {
+   "added": "2025-12-08",
+   "name": "Paris 1985",
+   "artists": "Lecomte De Brégeot, Elle Valenci",
+   "album": "Paris 1985",
+   "uri": "spotify:track:71QaSt8styoSuQhCIkKNzW"
+  },
+  {
+   "added": "2025-12-08",
+   "name": "Another Life",
+   "artists": "Jadu Heart",
+   "album": "Hyper Romance",
+   "uri": "spotify:track:0NG81T1PPzZv0AJDyVM1XU"
+  },
+  {
+   "added": "2025-12-08",
+   "name": "Rigid",
+   "artists": "Rosa Anschütz",
+   "album": "Rigid",
+   "uri": "spotify:track:4YAua78UGmmO8E7mUN7qeD"
+  },
+  {
+   "added": "2025-12-08",
+   "name": "Time to Fall",
+   "artists": "Enfant Sauvage",
+   "album": "Petrichor",
+   "uri": "spotify:track:1IiYostGuEMNmzebj4Lb29"
+  },
+  {
+   "added": "2025-12-01",
+   "name": "RACER",
+   "artists": "Adriatique, Argy",
+   "album": "RACER",
+   "uri": "spotify:track:7IqrsY0SHIDdWgIJMIUzpZ"
+  },
+  {
+   "added": "2025-12-01",
+   "name": "Save Me",
+   "artists": "Marten Lou, CAMELPHAT",
+   "album": "Save Me",
+   "uri": "spotify:track:1GaDH1dJfouYubhkaS2gy5"
+  },
+  {
+   "added": "2025-11-27",
+   "name": "FML",
+   "artists": "Kanye West",
+   "album": "The Life Of Pablo",
+   "uri": "spotify:track:30Zcjs7pgEkmJA1lEbGSWT"
+  },
+  {
+   "added": "2025-11-22",
+   "name": "ID - ID",
+   "artists": "Gre.S",
+   "album": "ID - ID",
+   "uri": "spotify:track:3CzWF2ZTazx5caTSLckEj5"
+  },
+  {
+   "added": "2025-11-21",
+   "name": "VISION 5",
+   "artists": "SteeVitt",
+   "album": "VISION 5",
+   "uri": "spotify:track:3zB1BlFtJfi3jIx5xn4mbq"
+  },
+  {
+   "added": "2025-11-21",
+   "name": "Approaching",
+   "artists": "Ziggan",
+   "album": "Approaching",
+   "uri": "spotify:track:0xRGSKkThfNcbkJEhlosec"
+  },
+  {
+   "added": "2025-11-21",
+   "name": "de Diamants",
+   "artists": "Irène Drésel",
+   "album": "de Diamants",
+   "uri": "spotify:track:1DzpIekjesZHPNoVqzQZ5j"
+  },
+  {
+   "added": "2025-11-21",
+   "name": "Divergence - Original Mix",
+   "artists": "Ramtin Danesh",
+   "album": "Phantom EP (Original Mix)",
+   "uri": "spotify:track:4tht5VLxNYyaW2RA5bgkT1"
+  },
+  {
+   "added": "2025-11-21",
+   "name": "Phantom - Original Mix",
+   "artists": "Ramtin Danesh",
+   "album": "Phantom EP (Original Mix)",
+   "uri": "spotify:track:5H6EiZcRdvv4eZ59G0GmVV"
+  },
+  {
+   "added": "2025-11-03",
+   "name": "Hibernation",
+   "artists": "WhoMadeWho, Sainte Vie",
+   "album": "Synchronicity",
+   "uri": "spotify:track:2VIe5CnoDarbQZxDXfnWCS"
+  },
+  {
+   "added": "2025-11-01",
+   "name": "Veränderung spüren",
+   "artists": "Lukas Meunier",
+   "album": "Körper & Seele",
+   "uri": "spotify:track:6wrBO7hR1NSRibumvdQj4J"
+  },
+  {
+   "added": "2025-11-01",
+   "name": "Kein Vorbei",
+   "artists": "Ben Techy",
+   "album": "Kein Vorbei",
+   "uri": "spotify:track:1F3b4RaUKSSOK0wd7sXDrY"
+  },
+  {
+   "added": "2025-10-24",
+   "name": "New York - Fahlberg Remix",
+   "artists": "RÜFÜS DU SOL, Fahlberg",
+   "album": "Inhale / Exhale Remixed, Vol. 1",
+   "uri": "spotify:track:7uQ6n8cAnm3yTb5QSwrTVR"
+  },
+  {
+   "added": "2025-10-19",
+   "name": "Surfing",
+   "artists": "Odd Vision, Trendy Audio",
+   "album": "Freedom",
+   "uri": "spotify:track:0PMdVSTJszPL0BRjS6Nhii"
+  },
+  {
+   "added": "2025-10-18",
+   "name": "Tokyo Nights",
+   "artists": "Kevin de Vries, Lehar",
+   "album": "Tokyo Nights",
+   "uri": "spotify:track:5Qnlnqiq360QFO852tbYr0"
+  },
+  {
+   "added": "2025-10-10",
+   "name": "Alliance - Original Mix",
+   "artists": "Ramtin Danesh",
+   "album": "Alliance (Original Mix)",
+   "uri": "spotify:track:2sb5mFHXyY3rXZkte2t1B8"
+  },
+  {
+   "added": "2025-09-30",
+   "name": "Cover Up My Face",
+   "artists": "southstar",
+   "album": "Cover Up My Face",
+   "uri": "spotify:track:5bad0bmasmpiK5EdAQDXrG"
+  },
+  {
+   "added": "2025-09-30",
+   "name": "Miss You",
+   "artists": "southstar",
+   "album": "Miss You",
+   "uri": "spotify:track:4tRhRLBxIZ34Iw0eCuiC03"
+  },
+  {
+   "added": "2025-06-02",
+   "name": "Immer wenn du fehlst",
+   "artists": "Kalte Liebe",
+   "album": "Immer wenn du fehlst",
+   "uri": "spotify:track:1pLRmnVMAz4br5qJThj1vO"
+  },
+  {
+   "added": "2025-05-27",
+   "name": "Europaträume",
+   "artists": "Brutalismus 3000",
+   "album": "GOODBYE SALÒ",
+   "uri": "spotify:track:4qrBAShPdBpxCe0Yl2DXYT"
+  },
+  {
+   "added": "2025-05-27",
+   "name": "9mm",
+   "artists": "Brutalismus 3000",
+   "album": "GOODBYE SALÒ",
+   "uri": "spotify:track:6qn1myMSexJDtT0AGLwTXc"
+  },
+  {
+   "added": "2025-05-25",
+   "name": "Forbidden Voices",
+   "artists": "Odymel, Funk Tribu",
+   "album": "Forbidden Voices",
+   "uri": "spotify:track:21kPwrdkfoolgxjiRQeGiH"
+  },
+  {
+   "added": "2025-05-24",
+   "name": "Gucci",
+   "artists": "Odymel",
+   "album": "Gucci",
+   "uri": "spotify:track:3gRnR33Z7eBeMXYrhPXRIX"
+  },
+  {
+   "added": "2025-05-20",
+   "name": "Solid (feat. Drake)",
+   "artists": "Young Stoner Life, Young Thug, Gunna, Drake",
+   "album": "Slime Language 2",
+   "uri": "spotify:track:6rTInqW3YECMkQsBEHw4sd"
+  },
+  {
+   "added": "2025-05-20",
+   "name": "The London (feat. J. Cole & Travis Scott)",
+   "artists": "Young Thug, J. Cole, Travis Scott",
+   "album": "So Much Fun",
+   "uri": "spotify:track:3s4mrPrEFFPF0LmAfutW0n"
+  },
+  {
+   "added": "2025-05-06",
+   "name": "Jorja Interlude",
+   "artists": "Drake",
+   "album": "More Life",
+   "uri": "spotify:track:13e6f8t7RKXuxZ0JdaaJRG"
+  },
+  {
+   "added": "2025-05-05",
+   "name": "That’s How You Feel",
+   "artists": "Drake",
+   "album": "Scorpion",
+   "uri": "spotify:track:41a7dZcq30Ss5kPMayWRV0"
+  },
+  {
+   "added": "2025-05-04",
+   "name": "Stay Schemin",
+   "artists": "Rick Ross, French Montana, Drake",
+   "album": "Stay Schemin",
+   "uri": "spotify:track:0nq6sfr8z1R5KJ4XUk396e"
+  },
+  {
+   "added": "2025-05-01",
+   "name": "TIL FURTHER NOTICE (feat. James Blake & 21 Savage)",
+   "artists": "Travis Scott, James Blake, 21 Savage",
+   "album": "UTOPIA",
+   "uri": "spotify:track:76gcXhY3Zv6wW0BTe9nHJo"
+  },
+  {
+   "added": "2025-04-30",
+   "name": "Help Me",
+   "artists": "Real Boston Richey",
+   "album": "Help Me",
+   "uri": "spotify:track:487JCvAXVblflZyDJn3fSp"
+  },
+  {
+   "added": "2025-04-25",
+   "name": "Can't Have Everything",
+   "artists": "Drake",
+   "album": "More Life",
+   "uri": "spotify:track:5f5r2N4Lp9WoULWPH9zp2W"
+  },
+  {
+   "added": "2025-04-24",
+   "name": "Pipe Down",
+   "artists": "Drake",
+   "album": "Certified Lover Boy",
+   "uri": "spotify:track:11pEKMLmavDu8fxOB5QjbQ"
+  },
+  {
+   "added": "2025-04-21",
+   "name": "After Hours",
+   "artists": "The Weeknd",
+   "album": "After Hours",
+   "uri": "spotify:track:2p8IUWQDrpjuFltbdgLOag"
+  },
+  {
+   "added": "2025-04-19",
+   "name": "What Can I Do",
+   "artists": "Portrait",
+   "album": "What Can I Do",
+   "uri": "spotify:track:4aEKZ3X6SFcrMwI1ejbZ9l"
+  },
+  {
+   "added": "2025-04-19",
+   "name": "Focus (feat. CLOVES)",
+   "artists": "John Summit, CLOVES",
+   "album": "Focus (feat. CLOVES)",
+   "uri": "spotify:track:0xaXwvcjq7aAKwMKe22Bw7"
+  },
+  {
+   "added": "2025-04-19",
+   "name": "Forever",
+   "artists": "ZULAN",
+   "album": "Forever",
+   "uri": "spotify:track:32GOfiLnbER2VOOxJkg29P"
+  },
+  {
+   "added": "2025-04-18",
+   "name": "Hier encore",
+   "artists": "Charles Aznavour",
+   "album": "Que c'est triste Venise",
+   "uri": "spotify:track:66TDFKCZpMRfLcgJpa15xq"
+  },
+  {
+   "added": "2025-04-13",
+   "name": "We Are The People - ARTBAT Remix",
+   "artists": "Empire Of The Sun, ARTBAT",
+   "album": "We Are The People (ARTBAT Remix)",
+   "uri": "spotify:track:0L6223jyrD2qFSxSmjpEMP"
+  },
+  {
+   "added": "2025-04-08",
+   "name": "Butterfly",
+   "artists": "Vegas (Brazil)",
+   "album": "Butterfly",
+   "uri": "spotify:track:46nGBoGjWpf8Y5X2IzC3gT"
+  },
+  {
+   "added": "2025-04-08",
+   "name": "Walk With Me - Edit",
+   "artists": "felix jaehn, Shouse",
+   "album": "Walk With Me",
+   "uri": "spotify:track:25NtKz5cq30ec81fhDM9rU"
+  },
+  {
+   "added": "2025-04-08",
+   "name": "Love Tonight (David Guetta Remix Edit)",
+   "artists": "Shouse, David Guetta",
+   "album": "Love Tonight (David Guetta Remix)",
+   "uri": "spotify:track:2prnn41CblB8B4yWACDljP"
+  },
+  {
+   "added": "2025-04-08",
+   "name": "Say Yes To Heaven - Anyma Remix",
+   "artists": "Lana Del Rey, Anyma",
+   "album": "Say Yes To Heaven (Anyma Remix)",
+   "uri": "spotify:track:6YzWNNWyxVGC0eczvuUtmF"
+  },
+  {
+   "added": "2025-04-07",
+   "name": "RAINING IN HOUSTON",
+   "artists": "Drake",
+   "album": "$ome $exy $ongs 4 U",
+   "uri": "spotify:track:2xxb5zW09uwbgyLprALi9E"
+  },
+  {
+   "added": "2025-04-07",
+   "name": "Beso (Fruta Fresca)",
+   "artists": "Wakyin, Carlos Vives",
+   "album": "Beso (Fruta Fresca)",
+   "uri": "spotify:track:0r3nMF80NSIuPIxeod4aoG"
+  },
+  {
+   "added": "2025-04-04",
+   "name": "Masterclass",
+   "artists": "Fantasm",
+   "album": "Masterclass",
+   "uri": "spotify:track:5ab2DmPuDhye9JMpftJCwt"
+  },
+  {
+   "added": "2025-04-04",
+   "name": "Si Ai - Marshmello & UKAY Remix",
+   "artists": "Tayna, Marshmello, UKAY",
+   "album": "Si Ai (Marshmello & UKAY Remix)",
+   "uri": "spotify:track:14e2ob5d6fW1TTn5ZlXF5N"
+  },
+  {
+   "added": "2025-04-04",
+   "name": "Je veux",
+   "artists": "Zaz",
+   "album": "Zaz",
+   "uri": "spotify:track:734dz1YaFITwawPpM25fSt"
+  },
+  {
+   "added": "2025-03-30",
+   "name": "GLY",
+   "artists": "Catching Flies",
+   "album": "Tides",
+   "uri": "spotify:track:5PZsj7kYWzCrceyOaZ7kw5"
+  },
+  {
+   "added": "2025-03-30",
+   "name": "Kelly (end of a nightmare)",
+   "artists": "Fred again.., Wet",
+   "album": "Actual Life 3 (January 1 - September 9 2022)",
+   "uri": "spotify:track:3fVFXcRvNI7Xm8ZT0uWFb4"
+  },
+  {
+   "added": "2025-03-29",
+   "name": "act ii: date @ 8 (feat. Drake) - remix",
+   "artists": "4batz, Drake",
+   "album": "act ii: date @ 8 (feat. Drake) [remix]",
+   "uri": "spotify:track:3QS9ZCtoSCJhmaJ7QNXSAS"
+  },
+  {
+   "added": "2025-03-28",
+   "name": "Different Time",
+   "artists": "Swimming Paul",
+   "album": "Different Time",
+   "uri": "spotify:track:5xnovZUHcYKyREGwXrq3uc"
+  },
+  {
+   "added": "2025-03-28",
+   "name": "Family Matters",
+   "artists": "Drake",
+   "album": "Family Matters",
+   "uri": "spotify:track:1wFFFzJ5EsKbBWZriAcubN"
+  },
+  {
+   "added": "2025-03-28",
+   "name": "Housekeeping Knows (feat. Latto)",
+   "artists": "Drake, Latto",
+   "album": "100 GIGS",
+   "uri": "spotify:track:3YPEtDvQWStCH8eCq0Fl8Z"
+  },
+  {
+   "added": "2025-03-27",
+   "name": "Talk To Me",
+   "artists": "Drakeo the Ruler, Drake",
+   "album": "The Truth Hurts",
+   "uri": "spotify:track:3Kwdm0iLyEiRB8InsZoo6n"
+  },
+  {
+   "added": "2025-03-22",
+   "name": "Nachts wach (Lila Wolken Bootleg)",
+   "artists": "Miksu / Macloud, makko",
+   "album": "Nachts wach",
+   "uri": "spotify:track:5qEGAHerczFt3HmL9lhh4j"
+  },
+  {
+   "added": "2025-03-22",
+   "name": "Vielleicht Vielleicht",
+   "artists": "MilleniumKid, JBS",
+   "album": "Vielleicht Vielleicht",
+   "uri": "spotify:track:559mLg44MrcA7JzYGbpXfL"
+  },
+  {
+   "added": "2025-03-21",
+   "name": "tell you straight",
+   "artists": "jigitz",
+   "album": "tell you straight",
+   "uri": "spotify:track:3fMPJ47HnAKqzLYmxnjZ39"
+  },
+  {
+   "added": "2025-03-21",
+   "name": "Hiding",
+   "artists": "Ben Böhmer, Lykke Li",
+   "album": "Bloom",
+   "uri": "spotify:track:0K5k3iEb2POh3xjhb536NG"
+  },
+  {
+   "added": "2025-03-21",
+   "name": "Dazed",
+   "artists": "Kaz James, Nick Morgan",
+   "album": "Dazed",
+   "uri": "spotify:track:5h9LH9pKBhyVpLTLQTfC78"
+  },
+  {
+   "added": "2025-03-21",
+   "name": "Naturish",
+   "artists": "Nox Vahn, Marsh",
+   "album": "Come Together / Naturish",
+   "uri": "spotify:track:4uvtA8xloyMuvAdKLSIkCd"
+  },
+  {
+   "added": "2025-03-19",
+   "name": "Saga",
+   "artists": "Kevin de Vries, Y do I",
+   "album": "Saga",
+   "uri": "spotify:track:1uujki6DaepMXtCRv4ySKi"
+  },
+  {
+   "added": "2025-03-18",
+   "name": "Wicked Games (feat. Anna Naklab) - Radio Edit",
+   "artists": "Parra for Cuva, Anna Naklab",
+   "album": "Wicked Games (feat. Anna Naklab) [Radio Edit]",
+   "uri": "spotify:track:18m3qPfrUd1MS5qukDJu0d"
+  },
+  {
+   "added": "2025-03-17",
+   "name": "Until the Sun Needs to Rise",
+   "artists": "RÜFÜS DU SOL",
+   "album": "Bloom",
+   "uri": "spotify:track:1VJgMkxFY3JSgiUWZNeycd"
+  },
+  {
+   "added": "2025-03-17",
+   "name": "Next to Me",
+   "artists": "RÜFÜS DU SOL",
+   "album": "Surrender",
+   "uri": "spotify:track:46haIwbQpVUkpAQj9V84Gp"
+  },
+  {
+   "added": "2025-03-16",
+   "name": "Hooked",
+   "artists": "NOTION",
+   "album": "Hooked",
+   "uri": "spotify:track:4v7kKFlEDmpVToHOICsXaM"
+  },
+  {
+   "added": "2025-03-16",
+   "name": "Dele Man",
+   "artists": "Canis, Mehrad Hidden",
+   "album": "AKA",
+   "uri": "spotify:track:6sfCFsIMHYomdvo3pSnJZE"
+  },
+  {
+   "added": "2025-03-16",
+   "name": "NOKIA",
+   "artists": "Drake",
+   "album": "$ome $exy $ongs 4 U",
+   "uri": "spotify:track:2u9S9JJ6hTZS3Vf22HOZKg"
+  },
+  {
+   "added": "2025-03-14",
+   "name": "Takatum",
+   "artists": "Bigfett",
+   "album": "Takatum / Raya",
+   "uri": "spotify:track:68eF2bd20dVIFhD3NOYjE8"
+  },
+  {
+   "added": "2025-03-14",
+   "name": "Sometime",
+   "artists": "Øfdream",
+   "album": "Sometime",
+   "uri": "spotify:track:7n8KIoK18ZU4OY3NBcMv6B"
+  },
+  {
+   "added": "2025-03-14",
+   "name": "Angel Eyes",
+   "artists": "Chrxs Beats",
+   "album": "Angel Eyes",
+   "uri": "spotify:track:0Jz3GcgLrrIHgmMYf9A9NR"
+  },
+  {
+   "added": "2025-03-14",
+   "name": "no good",
+   "artists": "Asal",
+   "album": "no good",
+   "uri": "spotify:track:0Yikrv7UA3irIFlaeqIiaE"
+  },
+  {
+   "added": "2025-03-14",
+   "name": "wait",
+   "artists": "lucidbeatz",
+   "album": "wait",
+   "uri": "spotify:track:2ZNAsiQRXFA1JAhnOgTPkt"
+  },
+  {
+   "added": "2025-03-14",
+   "name": "when tears fall from ur eyes",
+   "artists": "Roman Nasenmensch, purity., domi4wave",
+   "album": "when tears fall from ur eyes",
+   "uri": "spotify:track:6gDABiY0cKvkTdOSfgKQsd"
+  },
+  {
+   "added": "2025-03-13",
+   "name": "Top Freestyle",
+   "artists": "Central Cee",
+   "album": "CAN'T RUSH GREATNESS",
+   "uri": "spotify:track:2Vl3QjdFTFYF9MGyFIxATt"
+  },
+  {
+   "added": "2025-03-12",
+   "name": "Peace Of Mind (Electrosoul)",
+   "artists": "Claro Intelecto",
+   "album": "In Vitro - Volume One",
+   "uri": "spotify:track:4qoa6zOFpSuuwSwJ0SMmFD"
+  },
+  {
+   "added": "2025-03-12",
+   "name": "Daddy",
+   "artists": "Behzad Leito",
+   "album": "Daddy",
+   "uri": "spotify:track:7dl0Q9GI5FmSvd2huJQFyq"
+  },
+  {
+   "added": "2025-03-11",
+   "name": "Mano To",
+   "artists": "Arta, Arman Miladi",
+   "album": "HITMAN",
+   "uri": "spotify:track:77ai8lk0wpXJr5eXrhWM38"
+  },
+  {
+   "added": "2025-03-07",
+   "name": "Love",
+   "artists": "BUNT., Johan Lenox",
+   "album": "Levi Don't Do It",
+   "uri": "spotify:track:0Zwn67tX4xwrgk4lVroMCS"
+  },
+  {
+   "added": "2025-03-07",
+   "name": "F o r C e r t a i n",
+   "artists": "PARTYNEXTDOOR",
+   "album": "PARTYNEXTDOOR 4 (P4)",
+   "uri": "spotify:track:2d93r7U06Wx7uJfU2q9Nza"
+  },
+  {
+   "added": "2025-03-06",
+   "name": "Space Song",
+   "artists": "Beach House",
+   "album": "Depression Cherry",
+   "uri": "spotify:track:1ujxjsoNvh4XgS2fUNwkZ2"
+  },
+  {
+   "added": "2025-03-03",
+   "name": "Starburster",
+   "artists": "Fontaines D.C.",
+   "album": "Romance",
+   "uri": "spotify:track:09ttHg3ZNVgDlYBZa1ZBw0"
+  },
+  {
+   "added": "2025-02-20",
+   "name": "Nikes on My Feet",
+   "artists": "Mac Miller",
+   "album": "K.I.D.S.",
+   "uri": "spotify:track:7cAFB83sEKAmwekVvQtGZj"
+  },
+  {
+   "added": "2025-02-13",
+   "name": "Youth",
+   "artists": "Daughter",
+   "album": "If You Leave",
+   "uri": "spotify:track:2Ck6gblyk3UFCVPTh8o3TN"
+  },
+  {
+   "added": "2025-02-05",
+   "name": "you & i",
+   "artists": "lucidbeatz, Emilia Ali",
+   "album": "you & i",
+   "uri": "spotify:track:7k5tAo1fAZnJdkdKjzmvwr"
+  },
+  {
+   "added": "2025-01-29",
+   "name": "cold air",
+   "artists": "Sace, DJ Pointless",
+   "album": "cold air",
+   "uri": "spotify:track:38DXmaJO68ykrILEbKLNSl"
+  },
+  {
+   "added": "2025-01-28",
+   "name": "Things Will Get Better",
+   "artists": "Cleo Sol",
+   "album": "Gold",
+   "uri": "spotify:track:72p6EgDYckzaHhqx9Sbxmz"
+  },
+  {
+   "added": "2025-01-24",
+   "name": "All The Things She Said (Techno)",
+   "artists": "Astech",
+   "album": "All The Things She Said (Techno)",
+   "uri": "spotify:track:0bRygxau6wABXiIJTJDMaI"
+  },
+  {
+   "added": "2025-01-24",
+   "name": "Wimbo",
+   "artists": "G&J",
+   "album": "Wimbo",
+   "uri": "spotify:track:286Zy1XErg0w3Vv9ol59uM"
+  },
+  {
+   "added": "2025-01-18",
+   "name": "places to be",
+   "artists": "Fred again.., Anderson .Paak, CHIKA",
+   "album": "ten days",
+   "uri": "spotify:track:1qfJ6OvxrspQTmcvdIEoX6"
+  },
+  {
+   "added": "2025-01-14",
+   "name": "Daydream",
+   "artists": "Wallace Collection",
+   "album": "Laughing Cavalier",
+   "uri": "spotify:track:6nS5KDw4yXhzNqUbNmipWu"
+  },
+  {
+   "added": "2025-01-14",
+   "name": "The Percocet & Stripper Joint",
+   "artists": "Future",
+   "album": "DS2 (Deluxe)",
+   "uri": "spotify:track:1yCVsVH2hQ72SxNI8QTDaB"
+  },
+  {
+   "added": "2025-01-06",
+   "name": "denver luna - acappella",
+   "artists": "Underworld",
+   "album": "Strawberry Hotel",
+   "uri": "spotify:track:04raIrgqXXjCnsLTv0lhqB"
+  },
+  {
+   "added": "2024-12-29",
+   "name": "denver luna",
+   "artists": "Underworld",
+   "album": "Strawberry Hotel",
+   "uri": "spotify:track:4jFz4l28oyj1K5285HmW7M"
+  },
+  {
+   "added": "2024-12-28",
+   "name": "Somebody's Watching Me",
+   "artists": "Rockwell",
+   "album": "Somebody's Watching Me",
+   "uri": "spotify:track:7jwQlYGpOml9ETGre1HqGA"
+  },
+  {
+   "added": "2024-12-18",
+   "name": "Fata Morgana",
+   "artists": "Nina Chuba",
+   "album": "Fata Morgana",
+   "uri": "spotify:track:1v1cijv1qjMJ5o9OvMWACS"
+  },
+  {
+   "added": "2024-11-20",
+   "name": "Asturias",
+   "artists": "Isaac Albéniz, John C. Williams",
+   "album": "Spanish Guitar Music",
+   "uri": "spotify:track:10DQJX3VFBR8Y6gY7o5aUd"
+  },
+  {
+   "added": "2024-09-30",
+   "name": "Shook Ones, Pt. III",
+   "artists": "Mobb Deep, Nick Morgan",
+   "album": "Shook Ones, Pt. III",
+   "uri": "spotify:track:6WsJk0dyKBXgNv5VH5kCKj"
+  },
+  {
+   "added": "2024-08-31",
+   "name": "Things Are Brewing",
+   "artists": "isaintjames",
+   "album": "This Could Be",
+   "uri": "spotify:track:6iyOxPULguqhPUSB0PMgg4"
+  },
+  {
+   "added": "2024-07-09",
+   "name": "Original Sin",
+   "artists": "SOFI TUKKER",
+   "album": "WET TENNIS",
+   "uri": "spotify:track:6a5AULmLVw7BHqDsX2OsuX"
+  },
+  {
+   "added": "2024-05-29",
+   "name": "Selected",
+   "artists": "Charlotte de Witte",
+   "album": "Selected EP",
+   "uri": "spotify:track:3l6gjCdW8oJwJ4eLw6HFnT"
+  },
+  {
+   "added": "2024-03-04",
+   "name": "Break from Toronto",
+   "artists": "PARTYNEXTDOOR",
+   "album": "PARTYNEXTDOOR",
+   "uri": "spotify:track:5fEB6ZmVkg63GZg9qO86jh"
+  },
+  {
+   "added": "2024-02-21",
+   "name": "I Love L.A.",
+   "artists": "Randy Newman",
+   "album": "Trouble in Paradise",
+   "uri": "spotify:track:1pJHnQCWY4hn8ZWuNJ75jt"
+  },
+  {
+   "added": "2024-02-08",
+   "name": "I Wanna Get High",
+   "artists": "Cypress Hill",
+   "album": "Black Sunday",
+   "uri": "spotify:track:2icouZbxwqoL63gHhO2vGd"
+  },
+  {
+   "added": "2024-01-25",
+   "name": "Tadow",
+   "artists": "Masego, FKJ",
+   "album": "Lady Lady",
+   "uri": "spotify:track:51rPRW8NjxZoWPPjnRGzHw"
+  },
+  {
+   "added": "2024-01-20",
+   "name": "Donkers",
+   "artists": "Gonzi, Creeds",
+   "album": "Donkers",
+   "uri": "spotify:track:6kvjzDjx2Z3z23xRq13xMu"
+  },
+  {
+   "added": "2024-01-03",
+   "name": "Party And Bullshit",
+   "artists": "The Notorious B.I.G.",
+   "album": "Whos The Man ? Soundtrack",
+   "uri": "spotify:track:5mqPg2dyqb1gBNyg9ycGcT"
+  },
+  {
+   "added": "2023-12-30",
+   "name": "Can't Tell Me Nothing",
+   "artists": "Kanye West",
+   "album": "Graduation",
+   "uri": "spotify:track:0mEdbdeRFQwBhN4xfyIeUM"
+  },
+  {
+   "added": "2023-12-27",
+   "name": "Slowdown (girl what's up)",
+   "artists": "YellowStraps",
+   "album": "Slowdown (girl what's up)",
+   "uri": "spotify:track:4xexPtg7VSPCf9hM3aZdfZ"
+  },
+  {
+   "added": "2023-12-11",
+   "name": "Tars",
+   "artists": "Damien N-Drix",
+   "album": "Tars",
+   "uri": "spotify:track:2GS6ggBQikj0QLKlRNLVWh"
+  },
+  {
+   "added": "2023-11-30",
+   "name": "L’enfer",
+   "artists": "Stromae",
+   "album": "Multitude",
+   "uri": "spotify:track:1CsuHmKOfCYxPoO4xjlAWV"
+  },
+  {
+   "added": "2023-11-29",
+   "name": "New Orleans",
+   "artists": "Gary U.S. Bonds",
+   "album": "Rockmasters International Network Presents Dance 'Til Quarter to Three With U.S. Bonds",
+   "uri": "spotify:track:02Pnl8bz7IBddYpUWogdYT"
+  },
+  {
+   "added": "2023-11-25",
+   "name": "Free Your Body",
+   "artists": "Chris Lake, Solardo",
+   "album": "Free Your Body",
+   "uri": "spotify:track:5TQxS54o7gw5KOxikHxnUi"
+  },
+  {
+   "added": "2023-11-25",
+   "name": "It's A Killa",
+   "artists": "Shermanology, FISHER",
+   "album": "It's A Killa",
+   "uri": "spotify:track:0bsdfTgzxOPN4RcZcGJJ3t"
+  },
+  {
+   "added": "2023-11-25",
+   "name": "Deep End - SIDEPIECE Remix",
+   "artists": "John Summit, SIDEPIECE",
+   "album": "Deep End (SIDEPIECE Remix)",
+   "uri": "spotify:track:5WNa0eaGNwQ1ZXTHVlULpd"
+  },
+  {
+   "added": "2023-11-25",
+   "name": "Cola",
+   "artists": "CAMELPHAT, Elderbrook",
+   "album": "Cola",
+   "uri": "spotify:track:1HrMWH5GUdK6Yi94rbANJA"
+  },
+  {
+   "added": "2023-11-22",
+   "name": "How Do I Let a Good Man Down?",
+   "artists": "Sharon Jones & The Dap-Kings",
+   "album": "Naturally",
+   "uri": "spotify:track:4E3pn4V6cDAMRe6hXjQcXe"
+  },
+  {
+   "added": "2023-11-19",
+   "name": "Faded",
+   "artists": "Berner, B-Real, Snoop Dogg, Vital",
+   "album": "Prohibition",
+   "uri": "spotify:track:44WG43lprS0ZO3zQEBBOEc"
+  },
+  {
+   "added": "2023-11-19",
+   "name": "Wicked Games (feat. Anna Naklab)",
+   "artists": "Parra for Cuva, Anna Naklab",
+   "album": "Now That's What I Call Music! 89",
+   "uri": "spotify:track:63x7wg53ec0pXoeuFsaPgr"
+  },
+  {
+   "added": "2023-11-19",
+   "name": "Love$ick (feat. A$AP Rocky)",
+   "artists": "Mura Masa, A$AP Rocky",
+   "album": "Mura Masa",
+   "uri": "spotify:track:3sTN90bIP2cJ1783ctHykO"
+  },
+  {
+   "added": "2023-11-17",
+   "name": "Hustlers & Hardcore",
+   "artists": "Domingo, Eminem",
+   "album": "Behind the Doors of the 13th Floor",
+   "uri": "spotify:track:0vp5pZCe3OtLbKSyMf7UrR"
+  },
+  {
+   "added": "2023-11-16",
+   "name": "Matka",
+   "artists": "Tomy Wahl",
+   "album": "Terra Incognita, Vol. 3",
+   "uri": "spotify:track:0p6PpE8jYE85OwULXmP3M8"
+  },
+  {
+   "added": "2023-11-16",
+   "name": "Drunk Groove",
+   "artists": "MARUV, Boosin",
+   "album": "Drunk Groove",
+   "uri": "spotify:track:7xVzkiXvUfwI72l0qh03Fj"
+  },
+  {
+   "added": "2023-11-15",
+   "name": "Lost",
+   "artists": "Phaxe, Morten Granau",
+   "album": "Lost",
+   "uri": "spotify:track:2x1GoZKREbFkQJ8FUaz3Lc"
+  },
+  {
+   "added": "2023-11-12",
+   "name": "Herbert the Pervert",
+   "artists": "Infected Mushroom",
+   "album": "Legend of the Black Shawarma",
+   "uri": "spotify:track:14Jj9DyzVHdobC3lzjZhUH"
+  },
+  {
+   "added": "2023-10-07",
+   "name": "Trespass",
+   "artists": "Klimeks",
+   "album": "Mysteria",
+   "uri": "spotify:track:5ee0jTD77Rsq5JWC8MjolP"
+  },
+  {
+   "added": "2023-10-06",
+   "name": "Old Friends",
+   "artists": "AleXZavesa",
+   "album": "Old Friends",
+   "uri": "spotify:track:3VJpAiJTzTvlPlUatyhnKT"
+  },
+  {
+   "added": "2023-09-23",
+   "name": "Prospect (feat. ÄTNA)",
+   "artists": "Solomun, ÄTNA",
+   "album": "Nobody Is Not Loved",
+   "uri": "spotify:track:2vjpKwwyeGT8LtWMQ98Ywz"
+  },
+  {
+   "added": "2023-09-17",
+   "name": "Diamond Therapy",
+   "artists": "Diplo, Walker & Royce, Channel Tres",
+   "album": "Diamond Therapy",
+   "uri": "spotify:track:5lSfq3EFWwD9yylL0zaqqj"
+  },
+  {
+   "added": "2023-09-14",
+   "name": "On The Radar Freestyle",
+   "artists": "Drake, Central Cee",
+   "album": "On The Radar Freestyle",
+   "uri": "spotify:track:1L0OmJV0LnPDWuHCIGmBV6"
+  },
+  {
+   "added": "2023-09-11",
+   "name": "Gimme Some More",
+   "artists": "Busta Rhymes",
+   "album": "Extinction Level Event: The Final World Front",
+   "uri": "spotify:track:47wZfF4OdME3xkIPhhpSSF"
+  },
+  {
+   "added": "2023-09-05",
+   "name": "Night Drive",
+   "artists": "Wilee",
+   "album": "Night Drive",
+   "uri": "spotify:track:4jrXcjE0rKXu4svwQ7IYzD"
+  },
+  {
+   "added": "2023-09-05",
+   "name": "Resonance",
+   "artists": "Home",
+   "album": "Odyssey",
+   "uri": "spotify:track:10cBpoAnh6wMAO2ujxHQUz"
+  },
+  {
+   "added": "2023-08-31",
+   "name": "Mad Mad World",
+   "artists": "Shaggy, Sizzla, Collie Buddz",
+   "album": "Intoxication",
+   "uri": "spotify:track:3hPbdPIXZPpyywSxnKNtYh"
+  },
+  {
+   "added": "2023-08-17",
+   "name": "Say Yes To Heaven - sim0ne & Melo Nada Remix",
+   "artists": "Lana Del Rey, sim0ne, Melo Nada",
+   "album": "Say Yes To Heaven (sim0ne & Melo Nada Remix)",
+   "uri": "spotify:track:2A7n6aoRd0pxfwasvN4Fh9"
+  },
+  {
+   "added": "2023-08-05",
+   "name": "The Color Violet",
+   "artists": "Tory Lanez",
+   "album": "Alone At Prom",
+   "uri": "spotify:track:3azJifCSqg9fRij2yKIbWz"
+  },
+  {
+   "added": "2023-07-31",
+   "name": "Universo",
+   "artists": "Astrix, Rising Dust",
+   "album": "Universo",
+   "uri": "spotify:track:5DRGuHS0xJ3X3OZjCrglTI"
+  },
+  {
+   "added": "2023-07-31",
+   "name": "Heute Nacht",
+   "artists": "Maddix",
+   "album": "Heute Nacht",
+   "uri": "spotify:track:1eMUGMEWrvTXYWrPobq2dH"
+  },
+  {
+   "added": "2023-07-25",
+   "name": "How To Listen To This Album",
+   "artists": "Stereoclip",
+   "album": "Echoes",
+   "uri": "spotify:track:0Py4iHLT1CPUOB6UJCrKeq"
+  },
+  {
+   "added": "2023-07-23",
+   "name": "Spiritual but Not Religious",
+   "artists": "Oliver Koletzki",
+   "album": "The Arc of Tension",
+   "uri": "spotify:track:6fxq63aKjMmi1WMI9iKX5w"
+  },
+  {
+   "added": "2023-07-21",
+   "name": "Bushmills",
+   "artists": "Yppah",
+   "album": "Tiny Pause",
+   "uri": "spotify:track:5cjBttolslxyUQSSabanA8"
+  },
+  {
+   "added": "2023-07-20",
+   "name": "A Haze Of Patriotic Fervor",
+   "artists": "Tangerine Dream, Woody Jackson, The Alchemist, Oh No, DJ Shadow",
+   "album": "The Music of Grand Theft Auto V, Vol. 2: The Score",
+   "uri": "spotify:track:7vRplv4cDf3zUzYJk6CgVI"
+  },
+  {
+   "added": "2023-07-18",
+   "name": "Everything in It's Right Place - Remix",
+   "artists": "Mantis Ritual",
+   "album": "Sun Worship",
+   "uri": "spotify:track:7toXWjfsYRdrgLSXwrjtga"
+  },
+  {
+   "added": "2023-07-16",
+   "name": "Discopolis 2.0 - MEDUZA Remix",
+   "artists": "Lifelike, Kris Menace, MEDUZA",
+   "album": "Discopolis 2.0 (MEDUZA Remix)",
+   "uri": "spotify:track:1zu8sQCLjW5jtzf7JVpGop"
+  },
+  {
+   "added": "2023-07-13",
+   "name": "Quiet Distortion - Bart Skils Remix",
+   "artists": "Gregor Tresher, Bart Skils",
+   "album": "Quiet Distortion (Bart Skils Remix)",
+   "uri": "spotify:track:2Dp0PXgdEfQSZSGIzYe4N9"
+  },
+  {
+   "added": "2023-07-10",
+   "name": "Scrape",
+   "artists": "$uicideboy$",
+   "album": "Scrape",
+   "uri": "spotify:track:0KOcyzTV6w4mKvuHwk0Xpv"
+  },
+  {
+   "added": "2023-07-07",
+   "name": "Artificial Serenity",
+   "artists": "KUSS",
+   "album": "Rush Hour",
+   "uri": "spotify:track:1o1t5RGwRhb9d1GKfJSRma"
+  },
+  {
+   "added": "2023-07-06",
+   "name": "Forever - Extended Mix",
+   "artists": "marche",
+   "album": "Forever",
+   "uri": "spotify:track:3pn28WedJfQqDVGXkYS018"
+  },
+  {
+   "added": "2023-07-03",
+   "name": "Feel The Game - Remix",
+   "artists": "Stereoclip",
+   "album": "Echoes",
+   "uri": "spotify:track:5ze8PU3lJhTxbOg5HgiFCn"
+  },
+  {
+   "added": "2023-07-03",
+   "name": "Sf",
+   "artists": "Stereoclip",
+   "album": "Echoes",
+   "uri": "spotify:track:1EHBSrr2pavrLkYwHn9IHD"
+  },
+  {
+   "added": "2023-07-01",
+   "name": "Come Together",
+   "artists": "Nox Vahn, Marsh",
+   "album": "Come Together / Naturish",
+   "uri": "spotify:track:7n8sDrEcuMt0yezLDhIbnN"
+  },
+  {
+   "added": "2023-07-01",
+   "name": "Satisfied - Edit",
+   "artists": "Catching Flies",
+   "album": "Silver Linings",
+   "uri": "spotify:track:378c4bnvmnfAoMTSIOveDX"
+  },
+  {
+   "added": "2023-06-27",
+   "name": "Industria",
+   "artists": "HI-LO, Eli Brown, Oliver Heldens",
+   "album": "Industria",
+   "uri": "spotify:track:6Kv4u43WIqxp6eBTXaaCiM"
+  },
+  {
+   "added": "2023-06-19",
+   "name": "Hold Out",
+   "artists": "Lithe, FRVRFRIDAY",
+   "album": "Hold Out",
+   "uri": "spotify:track:4E2wIuFOblfmOxZburqG4d"
+  },
+  {
+   "added": "2023-06-19",
+   "name": "Beautiful People Beautiful Problems (feat. Stevie Nicks)",
+   "artists": "Lana Del Rey, Stevie Nicks",
+   "album": "Lust For Life",
+   "uri": "spotify:track:3O7p9Itz8PXUoAjD2vmuM6"
+  },
+  {
+   "added": "2023-06-09",
+   "name": "Feel U",
+   "artists": "Good Luck",
+   "album": "Feel U",
+   "uri": "spotify:track:2Fjp1oasJTL5nYhTX510Yk"
+  },
+  {
+   "added": "2023-06-09",
+   "name": "Late Night Drive",
+   "artists": "Alx Beats",
+   "album": "Late Night Drive",
+   "uri": "spotify:track:2iWDkAWh9ZlrUg6EkTjxAH"
+  },
+  {
+   "added": "2023-06-05",
+   "name": "I Want to Know What Love Is - 1999 Remaster",
+   "artists": "Foreigner",
+   "album": "Agent Provocateur",
+   "uri": "spotify:track:1JLn8RhQzHz3qDqsChcmBl"
+  },
+  {
+   "added": "2023-06-01",
+   "name": "Begin Again",
+   "artists": "Ben Böhmer",
+   "album": "Begin Again",
+   "uri": "spotify:track:6j9hfHxpXEaYzFwcSK4MhH"
+  },
+  {
+   "added": "2023-05-30",
+   "name": "Millenium",
+   "artists": "Joachim Pastor",
+   "album": "Eternity",
+   "uri": "spotify:track:6T5hiZikP7CNI2uXdWYlCg"
+  },
+  {
+   "added": "2023-05-19",
+   "name": "Club der Ewigkeiten",
+   "artists": "DJ Koze",
+   "album": "Knock Knock",
+   "uri": "spotify:track:2ywFTaCXKedBFlYA0XcHJM"
+  },
+  {
+   "added": "2023-05-15",
+   "name": "I Believe in Bass",
+   "artists": "MARIA Die RUHE",
+   "album": "I Believe in Bass",
+   "uri": "spotify:track:0dUCqSb59SrJm7I2sl8HSY"
+  },
+  {
+   "added": "2023-05-11",
+   "name": "Right On",
+   "artists": "The Roots, Joanna Newsom, STS",
+   "album": "How I Got Over",
+   "uri": "spotify:track:0QZkqy0yPdZ4KR8mroQ8CN"
+  },
+  {
+   "added": "2023-05-10",
+   "name": "Prototype",
+   "artists": "Paul Sabin",
+   "album": "Stalk 2 (Original Series Soundtrack - Saison 2)",
+   "uri": "spotify:track:7GVpekLp0RwWirORbciWzS"
+  },
+  {
+   "added": "2023-05-07",
+   "name": "Future Sound",
+   "artists": "Jurassic 5",
+   "album": "Feedback",
+   "uri": "spotify:track:7lCKURYSMt34SE1KJ955w8"
+  },
+  {
+   "added": "2023-04-30",
+   "name": "Wanted To",
+   "artists": "Infected Mushroom",
+   "album": "Army of Mushrooms",
+   "uri": "spotify:track:1yey095z4Io8RXrdp5TnTX"
+  },
+  {
+   "added": "2023-04-24",
+   "name": "Double Fantasy (with Future)",
+   "artists": "The Weeknd, Future",
+   "album": "Double Fantasy",
+   "uri": "spotify:track:4h1ncL7WXq5VPEFFT8czFd"
+  },
+  {
+   "added": "2023-04-11",
+   "name": "Call You",
+   "artists": "Manuel Pisu",
+   "album": "Feeling High",
+   "uri": "spotify:track:7q3jq5ultaAmSCB05jqy38"
+  },
+  {
+   "added": "2023-04-11",
+   "name": "Resonate",
+   "artists": "Oliver Immer, Nadeka",
+   "album": "Resonate",
+   "uri": "spotify:track:7wfFz4ZMPelzmvPcnHzcIT"
+  },
+  {
+   "added": "2023-04-09",
+   "name": "Fado Boemio E Vadio",
+   "artists": "Universal Production Music",
+   "album": "Europe, Vol. 1: France, Italy, Portugal, Spain, Greece",
+   "uri": "spotify:track:63ceHEvolYSFHG4W4T8V32"
+  },
+  {
+   "added": "2023-04-09",
+   "name": "Overdue (with Travis Scott)",
+   "artists": "Metro Boomin, Travis Scott",
+   "album": "NOT ALL HEROES WEAR CAPES (Deluxe)",
+   "uri": "spotify:track:6LyAwkJsHlW7RQ8S1cYAtM"
+  },
+  {
+   "added": "2023-04-08",
+   "name": "Temporary (feat. Don Toliver)",
+   "artists": "6LACK, Don Toliver",
+   "album": "Since I Have A Lover",
+   "uri": "spotify:track:0bTiLwSo2xmhA6BcCXTOkx"
+  },
+  {
+   "added": "2023-04-04",
+   "name": "All Eyez On Me",
+   "artists": "DJ Belite",
+   "album": "All Eyez On Me",
+   "uri": "spotify:track:0MC0XrSB9VlufcxjajG92k"
+  },
+  {
+   "added": "2023-03-30",
+   "name": "Down On Me",
+   "artists": "Jeremih, 50 Cent",
+   "album": "All About You",
+   "uri": "spotify:track:0x3TibRgnSqzkcwrqBd4iX"
+  },
+  {
+   "added": "2023-03-26",
+   "name": "Sleepless",
+   "artists": "AVAION, PaulWetz, Nu Aspect, YUMA",
+   "album": "Sleepless",
+   "uri": "spotify:track:75HBVc7kJLjC2LlPc4ScfH"
+  },
+  {
+   "added": "2023-03-24",
+   "name": "Break 42 - Original Mix",
+   "artists": "URI",
+   "album": "COLOR VA02",
+   "uri": "spotify:track:4J0937OJLtaj7atAcOEMZy"
+  },
+  {
+   "added": "2023-03-23",
+   "name": "Les Vitrines",
+   "artists": "Kid Francescoli, Julia Minkin",
+   "album": "Play Me Again",
+   "uri": "spotify:track:6GT72G3CGkc6XZO3CJYujL"
+  },
+  {
+   "added": "2023-03-10",
+   "name": "RUNAWAY",
+   "artists": "poobon",
+   "album": "RUNAWAY",
+   "uri": "spotify:track:500aPIEhSxeCf5EEXiAmG2"
+  },
+  {
+   "added": "2023-03-09",
+   "name": "Enter My Life",
+   "artists": "Two Another",
+   "album": "Another Tape",
+   "uri": "spotify:track:7rTRyPvNnqgYCuWT8EcAlH"
+  },
+  {
+   "added": "2023-03-07",
+   "name": "Going Bad (feat. Drake)",
+   "artists": "Meek Mill, Drake",
+   "album": "Championships",
+   "uri": "spotify:track:2IRZnDFmlqMuOrYOLnZZyc"
+  },
+  {
+   "added": "2023-03-07",
+   "name": "Wow Freestyle (feat. Kendrick Lamar)",
+   "artists": "Jay Rock, Kendrick Lamar",
+   "album": "Redemption",
+   "uri": "spotify:track:0gV5B7zmJkS1aaH9APokrH"
+  },
+  {
+   "added": "2023-03-07",
+   "name": "PRBLMS",
+   "artists": "6LACK",
+   "album": "FREE 6LACK",
+   "uri": "spotify:track:4AtZRwSR8BOTTQg5ihSggt"
+  },
+  {
+   "added": "2023-02-15",
+   "name": "You Don’t Want Me",
+   "artists": "Wesley Bright, Wesley Bright and the Honeytones, Leroi Conroy",
+   "album": "You Don't Want Me",
+   "uri": "spotify:track:6wzlFp6Xi5fo3iKZsBFI6V"
+  },
+  {
+   "added": "2023-02-11",
+   "name": "Be With You",
+   "artists": "Lukas Koch, Biljana Pais",
+   "album": "Be With You",
+   "uri": "spotify:track:0YzJfrnyd8xTSges7WVp5z"
+  },
+  {
+   "added": "2023-02-10",
+   "name": "Shadowboxin'",
+   "artists": "GZA, Method Man",
+   "album": "Liquid Swords",
+   "uri": "spotify:track:7bp5DfkdK1OAvNJ1U4HfDA"
+  },
+  {
+   "added": "2023-02-08",
+   "name": "Gotta Go",
+   "artists": "Monoplay",
+   "album": "Octopus",
+   "uri": "spotify:track:7elUsM9coBQughWdnzArkx"
+  },
+  {
+   "added": "2023-02-08",
+   "name": "Bulletproof",
+   "artists": "FARR",
+   "album": "Bulletproof",
+   "uri": "spotify:track:0X3Csp5UBxXNqfnzkngOvN"
+  },
+  {
+   "added": "2023-01-31",
+   "name": "Riot",
+   "artists": "XXXTENTACION",
+   "album": "Riot",
+   "uri": "spotify:track:4aOOExMBUyxKnEYb39SrTg"
+  },
+  {
+   "added": "2023-01-28",
+   "name": "03' Bonnie & Clyde",
+   "artists": "JAŸ-Z, Beyoncé",
+   "album": "The Blueprint 2: The Gift & The Curse",
+   "uri": "spotify:track:5ljCWsDlSyJ41kwqym2ORw"
+  },
+  {
+   "added": "2023-01-26",
+   "name": "3AM in New Orleans",
+   "artists": "A$AP ANT, Curren$y",
+   "album": "Lil Black Jean Jacket 3",
+   "uri": "spotify:track:18kOgPYJgcMCpurna8P23T"
+  },
+  {
+   "added": "2023-01-24",
+   "name": "By The Pound",
+   "artists": "Demrick, DJ Hoppa, JasonMartin",
+   "album": "Stoney Point 3",
+   "uri": "spotify:track:72G6gGoETkoNLzwfXG5dsq"
+  },
+  {
+   "added": "2023-01-14",
+   "name": "Famous",
+   "artists": "Kanye West",
+   "album": "The Life Of Pablo",
+   "uri": "spotify:track:19a3JfW8BQwqHWUMbcqSx8"
+  },
+  {
+   "added": "2023-01-13",
+   "name": "My Babe",
+   "artists": "Little Walter",
+   "album": "The Essential Little Walter",
+   "uri": "spotify:track:4KMXlzvtC8xjLseDqDjpeU"
+  },
+  {
+   "added": "2023-01-10",
+   "name": "Next Levels",
+   "artists": "King Geedorah, John Robinson, Stahhr, Stacy Epps, Invizible Handz",
+   "album": "Take Me To Your Leader",
+   "uri": "spotify:track:58MeeOMk6PMQxXWY9YCNPD"
+  },
+  {
+   "added": "2023-01-09",
+   "name": "Rich Flex",
+   "artists": "Drake, 21 Savage",
+   "album": "Her Loss",
+   "uri": "spotify:track:1bDbXMyjaUIooNwFE9wn0N"
+  },
+  {
+   "added": "2023-01-01",
+   "name": "Ball Drop",
+   "artists": "Fabolous, French Montana",
+   "album": "The Young OG Project",
+   "uri": "spotify:track:0NURTfgmv3sUw5r13TQsgg"
+  },
+  {
+   "added": "2022-12-29",
+   "name": "Can’t Take A Joke",
+   "artists": "Drake",
+   "album": "Scorpion",
+   "uri": "spotify:track:1dUHF4RyMmMTveJ0Rby6Xm"
+  },
+  {
+   "added": "2022-12-16",
+   "name": "The Foundation",
+   "artists": "Xzibit",
+   "album": "At The Speed Of Life",
+   "uri": "spotify:track:5aRgtLBY5fYQ0RwTDvEYX1"
+  },
+  {
+   "added": "2022-12-16",
+   "name": "Ready or Not",
+   "artists": "Fugees, Ms. Lauryn Hill, Wyclef Jean, Pras",
+   "album": "The Score (Expanded Edition)",
+   "uri": "spotify:track:3vZO25GdYuqFrR1kzZADnp"
+  },
+  {
+   "added": "2022-12-04",
+   "name": "The Bronx",
+   "artists": "Booker T. Jones, Lou Reed",
+   "album": "The Road From Memphis (Deluxe Edition)",
+   "uri": "spotify:track:1ENGe5j5pdmz1YKiW6NhK9"
+  },
+  {
+   "added": "2022-12-03",
+   "name": "Sexy Mama",
+   "artists": "Darondo",
+   "album": "Listen to My Song: The Music City Sessions",
+   "uri": "spotify:track:4vtUWoAqqmBdjH9FKj5kzx"
+  },
+  {
+   "added": "2022-12-03",
+   "name": "Celestial Blues",
+   "artists": "Gary Bartz Ntu Troop",
+   "album": "Harlem Bush Music - Uhuru",
+   "uri": "spotify:track:0YEZzOR61QvNc6w8SUFLcg"
+  },
+  {
+   "added": "2022-11-28",
+   "name": "a m a r i",
+   "artists": "J. Cole",
+   "album": "The Off-Season",
+   "uri": "spotify:track:2cnKST6T9qUo2i907lm8zX"
+  },
+  {
+   "added": "2022-11-26",
+   "name": "Bird's Eye View",
+   "artists": "Zion I",
+   "album": "True & Livin' (Bonus Track Version)",
+   "uri": "spotify:track:541IBGVpoM7HTzNnVV7csG"
+  },
+  {
+   "added": "2022-11-21",
+   "name": "Hungry - Remix",
+   "artists": "Niklas Ibach",
+   "album": "Hungry (Remix)",
+   "uri": "spotify:track:1ynanpsKuALvzjvS0BCJxk"
+  },
+  {
+   "added": "2022-11-19",
+   "name": "How Can You Say It",
+   "artists": "Gloria Ann Taylor",
+   "album": "Love is a Hurtin' Thing",
+   "uri": "spotify:track:0HlFUfeYx81U8LwaxanS82"
+  },
+  {
+   "added": "2022-11-13",
+   "name": "Middle of the Ocean",
+   "artists": "Drake",
+   "album": "Her Loss",
+   "uri": "spotify:track:410TZrK18uRjtsTunG14cl"
+  },
+  {
+   "added": "2022-11-12",
+   "name": "Behind Barz - Bonus",
+   "artists": "Drake",
+   "album": "Top Boy (A Selection of Music Inspired by the Series)",
+   "uri": "spotify:track:5r7WvQtyPfy1xch5zMgGRp"
+  },
+  {
+   "added": "2022-11-03",
+   "name": "No One's Gonna Love You",
+   "artists": "Nicole Willis, The Soul Investigators",
+   "album": "Keep Reachin' Up",
+   "uri": "spotify:track:13xd2zOI6QRq7NxmKTAR5f"
+  },
+  {
+   "added": "2022-11-02",
+   "name": "Right On For The Darkness",
+   "artists": "Willie Wright",
+   "album": "Telling The Truth",
+   "uri": "spotify:track:2pGJKEoSy3Kurg1w29tdHl"
+  },
+  {
+   "added": "2022-11-02",
+   "name": "Everybody Knows (The River Song)",
+   "artists": "O.V. Wright",
+   "album": "The Soul Of O.V. Wright",
+   "uri": "spotify:track:1EoQsWMhGojPMVnGx0JySy"
+  },
+  {
+   "added": "2022-10-28",
+   "name": "Do You Believe",
+   "artists": "Supreme Jubilees",
+   "album": "It'll All Be Over",
+   "uri": "spotify:track:2DIqPQY9scuv8IeJA1Ouep"
+  },
+  {
+   "added": "2022-10-21",
+   "name": "I Don't Know Why",
+   "artists": "O.V. Wright",
+   "album": "The Bottom Line",
+   "uri": "spotify:track:4ZUVx8uMEKJUYPbIsV8yGM"
+  },
+  {
+   "added": "2022-10-15",
+   "name": "Deep Shadows",
+   "artists": "Little Ann",
+   "album": "Dave Hamilton's Detroit Dancers",
+   "uri": "spotify:track:1AefndGARdj7ub6SqWxOOu"
+  },
+  {
+   "added": "2022-10-11",
+   "name": "All Falls Down",
+   "artists": "Kanye West, Syleena Johnson",
+   "album": "The College Dropout",
+   "uri": "spotify:track:5SkRLpaGtvYPhw02vZhQQ9"
+  },
+  {
+   "added": "2022-10-11",
+   "name": "Flashing Lights",
+   "artists": "Kanye West, Dwele",
+   "album": "Graduation",
+   "uri": "spotify:track:5TRPicyLGbAF2LGBFbHGvO"
+  },
+  {
+   "added": "2022-09-11",
+   "name": "LA Leakers Freestyle",
+   "artists": "Central Cee",
+   "album": "LA Leakers Freestyle",
+   "uri": "spotify:track:5gpyyqA9WZyWu24ESUzrkk"
+  }
+ ]
+}

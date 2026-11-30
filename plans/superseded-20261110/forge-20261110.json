@@ -1,0 +1,92 @@
+{
+ "lane": "Forge",
+ "playlist_id": "6IaBYtQyAkVh5VAsiyx6A9",
+ "rationale": "A 126-to-145 BPM arc, 12 tracks, no step over 2.5. Warm-up 126-134, work hold 134-142, finisher 142-145. Held four: Dubs 3 (137), Universe Of 90's Techno Parties (140), Femme Fatale (144) and I Saw The World Melt (145), because the pool has nothing above the 120k reach floor between 136 and 147 apart from Midnight Vigil, so those four hold the back half of the arc together. The first half is pool records chosen by reach in each tempo window (Star B, Diffraction, Are You There, Rother's When The Sun Goes Down and Bad To The Bone), not by release date. Two unscored bridges cover genuine gaps (130 and 142). Retired: Spur, Stock Exchange, Destination Mars, 1982, Father, Back Home, Eye C, Sphinx. Rother 2, Dax J 2, Randomer 2 (one as lead of a remix credit AIROD, so 1 lead), all others 1.",
+ "tracks": [
+  {
+   "id": "3IeCTI1sPQKF0fXUzMFGmH",
+   "bpm": 126.0,
+   "name": "I Feel For You - Star B Remix",
+   "artist": "Bob Sinclar, Riva Starr, Mark Broom, Star B",
+   "why": "180k, the only 126 above the floor; Chaka Khan hook is chopped into the groove, flagged in notes"
+  },
+  {
+   "id": "4MTgjBAaR9473LpDHJBLoL",
+   "bpm": 128.0,
+   "name": "Diffraction - Jonas Kopp Remix",
+   "artist": "Truncate",
+   "why": "168k hard-groove techno, top of the 128 window, clean pulse"
+  },
+  {
+   "id": "4Ov3X6U4cG7mLR4KaIE2xR",
+   "bpm": 130.0,
+   "name": "Darkstar - The Hacker Remix",
+   "artist": "Morphology, The Hacker",
+   "why": "BRIDGE (pop ?): nothing in the pool at 129-130.4 clears the floor, so this fills the 128-to-131.9 gap; The Hacker is a proven artist for him"
+  },
+  {
+   "id": "7CebZwTRKLsjqvnbsIAnhE",
+   "bpm": 131.9,
+   "name": "Are You There - 95 Remix",
+   "artist": "Josh Wink",
+   "why": "161k acid pulse, best-reached at 131.9"
+  },
+  {
+   "id": "3BhPcVp2yFGF7O5hrm31rc",
+   "bpm": 134.0,
+   "name": "When The Sun Goes Down",
+   "artist": "Anthony Rother",
+   "why": "123k, Rother is his most-played artist"
+  },
+  {
+   "id": "7AjZMA0nF1Hd5uJmPgZlNF",
+   "bpm": 135.0,
+   "name": "Bad To The Bone",
+   "artist": "Anthony Rother",
+   "why": "212k, highest-reached unplayed track at 135"
+  },
+  {
+   "id": "5AV4vIwIoJPLgXvibSohmX",
+   "bpm": 137.0,
+   "name": "Dubs 3",
+   "artist": "Ben Sims",
+   "why": "HELD: 122k, only record at 137 that clears the floor"
+  },
+  {
+   "id": "0ZLFcoaE0gtyeGfClVXWwd",
+   "bpm": 139.0,
+   "name": "Midnight Vigil",
+   "artist": "Dax J",
+   "why": "160k, the one pool record above the floor at 139, and Dax J is already in the lane"
+  },
+  {
+   "id": "5jOzCLCwDcc2rZfQbuxCvr",
+   "bpm": 140.0,
+   "name": "Universe Of 90's Techno Parties - Randomer Remix",
+   "artist": "AIROD, Randomer",
+   "why": "HELD: 131k, only 140 that clears the floor"
+  },
+  {
+   "id": "3KXpreN6Ur8Zg9iLx7RGdV",
+   "bpm": 142.0,
+   "name": "The Trip",
+   "artist": "Truncate",
+   "why": "BRIDGE (pop ?): scored 142s top out at 41k, so an unscored record bridges to Femme Fatale; Truncate is well represented in the pool"
+  },
+  {
+   "id": "7wpixkoYBCLX7Q1rIzqLIi",
+   "bpm": 144.0,
+   "name": "Femme Fatale",
+   "artist": "Dax J",
+   "why": "HELD: 173k, nothing at 143-144 in the pool touches that reach"
+  },
+  {
+   "id": "0GV5aOtmFsFvWmXBnHY6KA",
+   "bpm": 145.0,
+   "name": "I Saw The World Melt",
+   "artist": "Randomer",
+   "why": "HELD: 136k, closes the lane, pool at 145 tops out at 72k"
+  }
+ ],
+ "notes": "Pool has no scored track at or above the 120k floor between 140 and 147 other than the held ones, so the arc tops out at 145 not 147. Star B remix has a chopped Chaka Khan vocal hook; swap if it reads as diva."
+}

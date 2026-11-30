@@ -1,0 +1,86 @@
+{
+ "lane": "Deep",
+ "stage": "built",
+ "constraints": [
+  4.0,
+  3
+ ],
+ "chain": [
+  {
+   "id": "1u7HONURwvAf67LUAWIZkR",
+   "bpm": 122.0,
+   "cam": null,
+   "E": 0.455,
+   "V": 0.325,
+   "name": "THIRST",
+   "art": [
+    "Sames"
+   ],
+   "dur": 3.705033333333333
+  },
+  {
+   "id": "6eHm8kpxPwQfYhaZ6FbVvY",
+   "bpm": 124.0,
+   "cam": null,
+   "E": 0.663,
+   "V": 0.145,
+   "name": "Tell Me One More Time - Mona Yim Remix",
+   "art": [
+    "DJ Seinfeld",
+    "Mona Yim"
+   ],
+   "dur": 3.4698333333333333
+  },
+  {
+   "id": "1ldQZnqbGD1sidVaIySCOA",
+   "bpm": 125.0,
+   "cam": null,
+   "E": 0.841,
+   "V": 0.481,
+   "name": "Just Us",
+   "art": [
+    "CINTHIE"
+   ],
+   "dur": 6.7628
+  },
+  {
+   "id": "5yEycNTh0FVoLZDvqTRaTX",
+   "bpm": 126.0,
+   "cam": null,
+   "E": 0.686,
+   "V": 0.409,
+   "name": "She Wants It",
+   "art": [
+    "CINTHIE"
+   ],
+   "dur": 5.65265
+  },
+  {
+   "id": "09bwwB0fpgLQbWQmQ5Q5sm",
+   "bpm": 127.0,
+   "cam": null,
+   "E": 0.912,
+   "V": 0.84,
+   "name": "Good 4 U",
+   "art": [
+    "Luuk Van Dijk",
+    "Kolter"
+   ],
+   "dur": 3.473883333333333
+  },
+  {
+   "id": "67f07fNst1iq3wxhlAF4A9",
+   "bpm": 127.0,
+   "cam": null,
+   "E": 0.866,
+   "V": 0.289,
+   "name": "Da Fonk (feat. Joni) - Cinthie Remix",
+   "art": [
+    "Mochakk",
+    "CINTHIE",
+    "Joni"
+   ],
+   "dur": 7.087033333333333
+  }
+ ]
+}

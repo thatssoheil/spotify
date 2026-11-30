@@ -1,0 +1,11 @@
+{
+  "lane": "Peak",
+  "playlist_id": "14BX2DRNEXBYFt5GYKKrBW",
+  "rationale": "A tight three-step climb 122 -> 123 -> 124 that keeps moving into the 126 close with no dead spot. Angel 1 (Anyma, Innellea) opens as the thesis: dark, arpeggiated, driving melodic peak-time that announces the lane at once. I held Subterranean (Miss Monique, AVIRA, LUNA) from the current lane in the middle: it is the only current track that is euphoric and driving without being a lane-saturating Bodzin/Turmstrasse/Massano repeat, and the log gives no play evidence for any current track, so holding it costs nothing and keeps a known fit. Obnoxious Desire (Colyn, Innellea) closes at 124.0, a 2.0 step from the 126 joint, and keeps Innellea's sound running through the block. Every lead artist appears once in this block; Kollektiv Turmstrasse, Massano and Stephan Bodzin-led tracks were left alone because the lane already holds two, two and three of them. None of his rejected artists or tracks, and none of the six excluded artists, are used. Nothing is strip-club vocal or soft.",
+  "tracks": [
+    {"id": "2XmN4sUQdDwnAwCqTpScMw", "bpm": 122.0, "name": "Angel 1", "artist": "Anyma, Innellea", "why": "dark arpeggiated melodic-techno opener that states the lane in ten seconds"},
+    {"id": "1e21WWJUeqFhZhDuakGkdd", "bpm": 123.0, "name": "Subterranean", "artist": "Miss Monique, AVIRA, LUNA", "why": "held from the current lane: euphoric, driving, keeps momentum without repeating a saturated artist"},
+    {"id": "5uKwUXNoWgPONkdzuNuHpN", "bpm": 124.0, "name": "Obnoxious Desire", "artist": "Colyn, Innellea", "why": "hard-driving closer of the block at 124, 2.0 below the 126 joint, hands the room up"}
+  ],
+  "notes": "Joint: last track 124.0 >= 123.5, step to the 126.0 close is 2.0. Not Luna. Lead-artist counts: Anyma 1, Miss Monique 1 (playlist-wide 1), Colyn 1. Ties/ascent: 122 -> 123 -> 124, steps of 1.0."
+}

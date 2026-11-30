@@ -1,0 +1,108 @@
+{
+ "lane": "Forge",
+ "playlist_id": "6IaBYtQyAkVh5VAsiyx6A9",
+ "rationale": "The open climbs 126.8 -> 128.0 -> 129.0, steps of 1.2 and 1.0, inside the 126-131 window and well under the 2.5 cap. All three are instrumental, drum-machine-led techno/electro, so the pulse is findable in ten seconds and nothing leans on a vocal topline. I left out the Miss Kittin & The Hacker cuts because the sung, diva-leaning hooks break the lane rules. Hauff opens as the thesis with a hard electro/acid pulse and a clear build-and-release. Blawan adds bass weight and swing in the middle. Rother's machine-funk electro closes the block and hands off to the 130+ tracks. Three different lead artists, so there is no repeat risk. Caveat: the brief gave no play-log evidence to check against, so picks rest on my knowledge of the artists' sound and not on measured fit to his log. | Body 1 climbs 130.6 -> 133.0 -> 135.0 BPM, joining the opening block (129.0) with a 1.6 step and handing off to the next block (137.0) with a 2.0 step; every step is within 2.5. The rejected attempt opened at 132.0, a 3.0 jump, so the block now starts lower and uses the 130-131 pool. Track 1 is Truncate's Terminal 5, a driving techno pulse that should be findable in seconds. Dax J adds a heavier, bass-forward second stretch, and Rotorwerks by Assembler Code / Jensen Interceptor lifts into the 135 handoff with electro-leaning rhythm. Three different lead artists, all rhythm-forward and instrumental-leaning, with no diva toplines. Choices rest on the brief's lane description, the measured tempos and general knowledge of these artists; the brief held no play-log evidence, and I did not audition the audio. | Body 2 holds full work intensity from 137 to 141 BPM in steps of 1, 1 and 2 (no step above 2.5), staying inside the 132-142 hold zone and leaving 142+ for the closing block. All four are drum-forward hard-groove / driving techno with an immediate kick pulse, so none needs a beatless intro or carries a vocal topline, which fits the lane spec. Order goes from a rolling hardgroove remix (Body Control) into harder, tighter machine-funk (First Phase), then Blawan's bass-heavy 140 pulse, then Ben Sims's Firecracker mix as the peak that hands off to the finishing block. Four different lead artists, so the two-per-artist cap is never in play. The brief's pool lists no play-history data, so picks rest on lane fit from titles, artists and measured tempo, not on his log. | The close is one last wave over 21 minutes: two surges (Hacker at energy 0.98, Noise Theory at 0.95), one breath at Jommtones (0.72), then a short final burst on Home Invasion (0.96, valence 0.93, 3:18), so the session ends on a rise instead of fading out. I kept it on the electro and machine-funk side because his log shows that's where he goes: Broken is his best lane, he chased Radioactive Man twice, Gearbox (which he liked) carried Assembler Code at 146, and Jensen Interceptor's Boy U Nasty got looped twice. I left out the six Dax J tracks because they are the flat industrial pounding he skipped in Redline and Quell ('Celestial Dub' also risks his hookless-dub rejection), and Thistle because its Skrillex/MC topline breaks the no-headliner and no-shouty-vocal rules. The keys line up too: the body ends on Ben Sims at 141.0 in 9B, and the close runs 9B to 10B to 10B to 10A, with tempo steps of 1.9, 2.1, 2.0 and 1.0.",
+ "tracks": [
+  {
+   "id": "0smWCCXSYAs8E5Y2Yg7mda",
+   "bpm": 126.81,
+   "name": "Multiplying My Absurdities",
+   "artist": "Helena Hauff",
+   "why": "hard drum-machine electro/acid pulse that locks in within seconds and builds and releases with no vocal"
+  },
+  {
+   "id": "0n6WH06dJa8wOFGfYPTDJH",
+   "bpm": 128.01,
+   "name": "Careless",
+   "artist": "Blawan",
+   "why": "bass-forward, swung percussive groove that adds weight and a clear swell and release"
+  },
+  {
+   "id": "0sI829c7BjI69iQI4EjR0l",
+   "bpm": 128.99,
+   "name": "Destroy Him My Robots",
+   "artist": "Anthony Rother",
+   "why": "driving machine-electro sequence that raises the energy and hands off to the 130 BPM tracks"
+  },
+  {
+   "id": "3lfSe6EaHoABpfHc9vHQ5Z",
+   "bpm": 130.61,
+   "name": "Terminal 5 - Mixed",
+   "artist": "Truncate",
+   "why": "driving techno pulse that opens within 2.5 of 129 and announces the lane"
+  },
+  {
+   "id": "2s4tv8kqPdS0rgnGRQ6Gta",
+   "bpm": 132.99,
+   "name": "Protect The Prophecy",
+   "artist": "Dax J",
+   "why": "bass-forward, heavier work-stretch push at a 2.4 step"
+  },
+  {
+   "id": "3YwICGCRLBS5tluow0RmLI",
+   "bpm": 135.01,
+   "name": "Rotorwerks",
+   "artist": "Assembler Code, Jensen Interceptor",
+   "why": "electro-leaning rhythmic lift sitting 2.0 from the 137 handoff"
+  },
+  {
+   "id": "48vBcBduzHOvo7LQzIQkHj",
+   "bpm": 137.0,
+   "name": "Body Control - Truncate Remix",
+   "artist": "DJ Rush, Eric Sneo, Truncate",
+   "why": "Rush-lineage hardgroove rebuilt by Truncate, a rolling kick that sets the pulse at once."
+  },
+  {
+   "id": "2EC7yv4bfSNdCh6YWfhr8P",
+   "bpm": 138.01,
+   "name": "First Phase",
+   "artist": "Truncate",
+   "why": "Tight, percussive driver that tightens the intensity one notch without adding melody."
+  },
+  {
+   "id": "16i94QP7ZKmdtbW5tIsm28",
+   "bpm": 140.0,
+   "name": "Gi Mi Keys Back",
+   "artist": "Blawan",
+   "why": "Bass-forward, swung and stabby, giving the block its main swell-and-release."
+  },
+  {
+   "id": "5F6hdqwSWfYHk6RGFDEHSH",
+   "bpm": 140.98,
+   "name": "Light The Fuse - Firecracker Mix",
+   "artist": "Ben Sims",
+   "why": "Peak of the block, fuse-and-burst build that hands off cleanly to 142+ closers."
+  },
+  {
+   "id": "1S68zWyMoBRRdxNO8UdHGO",
+   "bpm": 142.91,
+   "name": "Hacker - Umwelt Remix",
+   "artist": "SALOME, Umwelt",
+   "why": "an Umwelt rave-electro remix at energy 0.98 in the same key as the body's last track (9B), so the tempo lift reads as the final push starting, not a new song"
+  },
+  {
+   "id": "5NKnHlUns65CCwBn3r60R8",
+   "bpm": 145.0,
+   "name": "Noise Theory",
+   "artist": "Assembler Code, Jensen Interceptor",
+   "why": "both artists are already proven in his log (Gearbox, Echoes loops); a hard electro surge that holds the energy and moves up one key to 10B"
+  },
+  {
+   "id": "1bIIFavSzeXl9kUFuubQuR",
+   "bpm": 147.0,
+   "name": "Two Perfect Machines",
+   "artist": [
+    "Randomer"
+   ],
+   "why": "reviewer replacement: keeps the final push at full energy without a 6-minute dip"
+  },
+  {
+   "id": "2vG511LTlQMvFUg2bObF0b",
+   "bpm": 148.0,
+   "name": "Home Invasion",
+   "artist": "Randomer",
+   "why": "the peak: top of the close's tempo band, energy 0.96, the brightest track in the pool (valence 0.93), and only 3:18, so the session ends hard and short"
+  }
+ ],
+ "notes": "stitched from 4 blocks: forge-open-20261103.json, forge-body1-20261103.json, forge-body2-20261103.json, forge-close-20261103.json | adversarial review 2026-11-03: cut Jommtones (6:08 at energy 0.72 inside the closing stretch), replaced with Two Perfect Machines."
+}

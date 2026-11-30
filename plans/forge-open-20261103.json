@@ -1,0 +1,11 @@
+{
+  "lane": "Forge",
+  "playlist_id": "6IaBYtQyAkVh5VAsiyx6A9",
+  "rationale": "The open climbs 126.8 -> 128.0 -> 129.0, steps of 1.2 and 1.0, inside the 126-131 window and well under the 2.5 cap. All three are instrumental, drum-machine-led techno/electro, so the pulse is findable in ten seconds and nothing leans on a vocal topline. I left out the Miss Kittin & The Hacker cuts because the sung, diva-leaning hooks break the lane rules. Hauff opens as the thesis with a hard electro/acid pulse and a clear build-and-release. Blawan adds bass weight and swing in the middle. Rother's machine-funk electro closes the block and hands off to the 130+ tracks. Three different lead artists, so there is no repeat risk. Caveat: the brief gave no play-log evidence to check against, so picks rest on my knowledge of the artists' sound and not on measured fit to his log.",
+  "tracks": [
+    {"id": "0smWCCXSYAs8E5Y2Yg7mda", "bpm": 126.8, "name": "Multiplying My Absurdities", "artist": "Helena Hauff", "why": "hard drum-machine electro/acid pulse that locks in within seconds and builds and releases with no vocal"},
+    {"id": "0n6WH06dJa8wOFGfYPTDJH", "bpm": 128.0, "name": "Careless", "artist": "Blawan", "why": "bass-forward, swung percussive groove that adds weight and a clear swell and release"},
+    {"id": "0sI829c7BjI69iQI4EjR0l", "bpm": 129.0, "name": "Destroy Him My Robots", "artist": "Anthony Rother", "why": "driving machine-electro sequence that raises the energy and hands off to the 130 BPM tracks"}
+  ],
+  "notes": "Picks were made from artist and track knowledge, not audio features; the executor may want to spot-check the first 10 seconds of track 1 for a beatless intro. Backups at similar tempo: Blawan 'Vented' 3b3m879PG1gDVNLTRqtQoE (129.0), Hardfloor 'Trancescript' 40MMVb0AoqqmrCYeF8Ku98 (128.0)."
+}

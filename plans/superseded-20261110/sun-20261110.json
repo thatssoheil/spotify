@@ -1,0 +1,92 @@
+{
+ "lane": "Sun",
+ "playlist_id": "67XUka6BK834WAu2LwWxMM",
+ "rationale": "A 112-to-130 BPM arc, 12 tracks, every step 2.5 or less. Kept 4 of 12: Nothing Gold (Terje remix, 113 opener companion to Discodrums), Balearic Incarnation (115 is the only slot where every pool record is under the 120k floor, so this hold keeps the arc connected), Forever Now (127 Jayda G lift, 345k) and Temptations (128.6, pool tops out at 188k there). The other 8 come from the pool by fit and reach, not release date; Esc (Prins Thomas) was played three times in the last day. Every pick is above the pop floor, no unscored bridges, max 2 per lead artist (Todd Terje 2, Peggy Gou 2). Starry Night was dropped in favor of the more-streamed Peggy Gou edit at 123.",
+ "tracks": [
+  {
+   "id": "0ojsnMMHG3ZUbDPOVBst9B",
+   "bpm": 112.0,
+   "name": "Discodrums",
+   "artist": "Talaboman, John Talabot, Axel Boman",
+   "why": "pool: cosmic-disco opener, 165k"
+  },
+  {
+   "id": "6r6szd5xKgvNI9ryuWV5dC",
+   "bpm": 113.0,
+   "name": "Nothing Gold - Todd Terje Remix",
+   "artist": "Joakim, Todd Terje",
+   "why": "HELD: Terje remix anchors the sunrise end, 295k"
+  },
+  {
+   "id": "3VKRnsK9P7A2XgNexK6lap",
+   "bpm": 115.0,
+   "name": "Balearic Incarnation (Todd Terjes Extra D\u00f8ll Mix)",
+   "artist": "D\u00f8lle J\u00f8lle, Todd Terje",
+   "why": "HELD: 190k, only record at 115 above the 120k floor"
+  },
+  {
+   "id": "1MPyU6qmpliPLcmQS6MY4c",
+   "bpm": 116.0,
+   "name": "Surrender",
+   "artist": "Curses",
+   "why": "pool: 274k, top of the 116 window"
+  },
+  {
+   "id": "3wsWRUS06lRAhSiZvfdooR",
+   "bpm": 118.0,
+   "name": "Snooze 4 Love",
+   "artist": "Todd Terje",
+   "why": "pool: Terje lane signature, 190k"
+  },
+  {
+   "id": "1NHd4UVxT5d5EGYzlDq17T",
+   "bpm": 120.0,
+   "name": "Inspector Norse",
+   "artist": "Todd Terje",
+   "why": "pool: 538k, cosmic-disco classic"
+  },
+  {
+   "id": "5Se07Pvjv6wy51S50HjEXV",
+   "bpm": 122.0,
+   "name": "Esc - Prins Thomas Diskomiks",
+   "artist": "Lauer, Prins Thomas",
+   "why": "pool: he played it 3x in the last day"
+  },
+  {
+   "id": "1SF8DK4wmqKcxehSfheLPS",
+   "bpm": 123.0,
+   "name": "Wo, man - Edit",
+   "artist": "Ayra Starr, Peggy Gou",
+   "why": "pool: 779k, top of the 123 window, midpoint"
+  },
+  {
+   "id": "3u1hU4L9HLGBjcj1nQekIv",
+   "bpm": 125.0,
+   "name": "Ya Just Need 2 Believe in Yaself",
+   "artist": "Folamour",
+   "why": "pool: 428k, top of 125 window"
+  },
+  {
+   "id": "09OPfu1Xy5fD0a9L93hhIh",
+   "bpm": 127.0,
+   "name": "Forever Now",
+   "artist": "Jayda G",
+   "why": "HELD: 345k, late-night lift"
+  },
+  {
+   "id": "46tEk7diFFBCaq7aqFRd68",
+   "bpm": 128.6,
+   "name": "Temptations",
+   "artist": "Kendall",
+   "why": "HELD: 359k, pool at 128-129 tops out at 188k"
+  },
+  {
+   "id": "5Hijdt7rmbj9fUJdXEs6Nz",
+   "bpm": 130.0,
+   "name": "(It Goes Like) Nanana",
+   "artist": "Peggy Gou",
+   "why": "pool: 826k closer"
+  }
+ ],
+ "notes": ""
+}

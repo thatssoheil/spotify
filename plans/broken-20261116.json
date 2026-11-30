@@ -1,0 +1,89 @@
+{
+ "lane": "Broken",
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "cycle": "20261116",
+ "rationale": "Rebuilt tail-first: the close is Still Flowing Water (118k, the pool's top reach) at 8, then Drexciya and Dopplereffekt, so a session ending at track 8 still reaches the best material. The opener is Colourful Language (94k, Radioactive Man, the strongest reaction on record) instead of Concave 1 (149k). James Shinra is gone, so no artist appears twice in adjacent slots, and Radioactive Man and Pangaea each appear twice, non-adjacent. Long 5-7 minute arrangements bring the run to about 61 minutes; no record exceeds 7 minutes, all are scored, all valence <=0.50, and the largest energy rise is +0.26. Median reach of the last 40% (91.7k) is 97% of the first 60% (94.4k).",
+ "tracks": [
+  {
+   "id": "3gh8xQh0cQjzNtpqbg5FRO",
+   "bpm": 130.0,
+   "pop": 94418,
+   "name": "Colourful Language",
+   "artist": "Radioactive Man",
+   "why": "Opens on his strongest-reaction artist: dry, minor (0.32 valence), 0.63 energy, 5.4 min, states the lane without spending the peak."
+  },
+  {
+   "id": "6gTYVyxZqpIQzUA2s8jMYb",
+   "bpm": 130.9,
+   "pop": 87552,
+   "name": "Traces - Oxia Remix",
+   "artist": "The Hacker, Mount Sims",
+   "why": "Spine artist from his rotation; long 6.6-min arrangement at the same 0.66 energy."
+  },
+  {
+   "id": "4jKudQqZgoQMhOvpGdcnYi",
+   "bpm": 133.0,
+   "pop": 102948,
+   "name": "Mothra",
+   "artist": "Leon Vynehall",
+   "why": "The 0.42-energy cool dip in the body, 5.7 min, 0.13 valence."
+  },
+  {
+   "id": "5e8gR11lSpBCc7v0aiuDhd",
+   "bpm": 135.0,
+   "pop": 62145,
+   "name": "Sonic Minds",
+   "artist": "Sansibar, Denzel",
+   "why": "Spine artist; rebuilds to 0.68 over a 7-min arrangement."
+  },
+  {
+   "id": "6AmAJi2iBH0KZxf5FbDAVY",
+   "bpm": 137.0,
+   "pop": 57421,
+   "name": "Ojo de las Grayas",
+   "artist": "Animistic Beliefs",
+   "why": "Sustains 0.72 energy at 0.19 valence for 6.8 min; no mid-set jump."
+  },
+  {
+   "id": "6CjcbAFeubiRKz5OHv9yGs",
+   "bpm": 138.0,
+   "pop": 108070,
+   "name": "You & I",
+   "artist": "Pangaea",
+   "why": "Cool 0.53 reset at 0.05 valence so the close lifts from a base."
+  },
+  {
+   "id": "44UwJOz8Ls8tw4bEF0V1dA",
+   "bpm": 140.0,
+   "pop": 68478,
+   "name": "Yew Got 2 B Yew",
+   "artist": "Radioactive Man",
+   "why": "Enters the 140 window at 0.75 energy with his strongest-reaction artist."
+  },
+  {
+   "id": "6mUcXOfpjOwlIeSZ7WXdkL",
+   "bpm": 140.0,
+   "pop": 118318,
+   "name": "Still Flowing Water",
+   "artist": "Pangaea",
+   "why": "Highest-reach record in the pool, placed at position 8; +0.24 lift, within the cap."
+  },
+  {
+   "id": "4A3XqEaU5LmlhuxHI9zcZG",
+   "bpm": 140.6,
+   "pop": 86279,
+   "name": "Aqua Worm Hole",
+   "artist": "Drexciya",
+   "why": "Core spine artist; 0.90 energy, a step down from the peak."
+  },
+  {
+   "id": "1YdYtR922ValZwjX6xYggI",
+   "bpm": 140.8,
+   "pop": 91654,
+   "name": "Time Modulation-Graviton Pulse",
+   "artist": "Dopplereffekt",
+   "why": "Closes on a spine artist at 0.91, no resolution."
+  }
+ ],
+ "notes": "No unscored picks; no record over 9 minutes (longest 7.0 min). Tracks 7 and 8 are both at 140.0 BPM."
+}

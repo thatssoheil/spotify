@@ -1,0 +1,121 @@
+{
+ "lane": "Drift",
+ "playlist_id": "54wT4k3eOBKOpH0gTRMEvY",
+ "rationale": "Drift already sat at a 203,000 median, so this is a repair, not a rebuild: the one structurally replaceable cheap cut at the 93 BPM seam becomes Alva Noto at 399,893. The three remaining sub-floor tracks are load-bearing — at 71.8, 81.1 and 95.0 BPM every popular alternative in the pool jumps more than 2.5 BPM and would break the chain.",
+ "tracks": [
+  {
+   "id": "1NhidkgDigx4Gz9sVlZb4h",
+   "bpm": 68.51,
+   "name": "Motorbåt - Biosphere Remix",
+   "artist": "Ævestaden, Biosphere",
+   "why": "held — already in the lane"
+  },
+  {
+   "id": "363mTP8zzRAr36wlbcdHRP",
+   "bpm": 69.9,
+   "name": "unother",
+   "artist": "Terekke",
+   "why": "held — already in the lane"
+  },
+  {
+   "id": "6KsGYqYZ20azENM3GSc7q7",
+   "bpm": 71.77,
+   "name": "Brushed Thoughts",
+   "artist": "Suso Saiz",
+   "why": "held — already in the lane"
+  },
+  {
+   "id": "0VhkCytrhq2EjntoAkbjvZ",
+   "bpm": 73.81,
+   "name": "Oto",
+   "artist": "Fennesz, Ryuichi Sakamoto",
+   "why": "held — already in the lane"
+  },
+  {
+   "id": "477naywDON3t1iAF4COlOV",
+   "bpm": 75.63,
+   "name": "Don't Bother They're Here",
+   "artist": "Stars Of The Lid",
+   "why": "held — already in the lane"
+  },
+  {
+   "id": "4iCjh6ybA5uiLSIAlcrFuV",
+   "bpm": 77.92,
+   "name": "Requiem for Dying Mothers, Pt. 1",
+   "artist": "Stars Of The Lid",
+   "why": "held — already in the lane"
+  },
+  {
+   "id": "1jiRyT554zRsBkbYxelXef",
+   "bpm": 157.7,
+   "name": "Towards The Dream - High Definition Remaster",
+   "artist": "Steve Roach",
+   "why": "held — already in the lane"
+  },
+  {
+   "id": "3VnaYz5d8HPGRzB8zaaWYb",
+   "bpm": 81.06,
+   "name": "Infinite Shore",
+   "artist": "Steve Roach",
+   "why": "held — already in the lane"
+  },
+  {
+   "id": "5m2Tets6QqS5IMuL0v8pf4",
+   "bpm": 166.46,
+   "name": "Gradual of Image",
+   "artist": "Sarah Davachi",
+   "why": "held — already in the lane"
+  },
+  {
+   "id": "2BqFBCxmlTAYLklSuyWi7y",
+   "bpm": 85.44,
+   "name": "Spectacle Of Ritual",
+   "artist": "Kali Malone",
+   "why": "held — already in the lane"
+  },
+  {
+   "id": "3lPvmFluPF0ckWEfZ9p0ws",
+   "bpm": 175.77,
+   "name": "Tuvalu",
+   "artist": "Gigi Masin, Tempelhof",
+   "why": "held — already in the lane"
+  },
+  {
+   "id": "1V5Dp4puHLcNQqwPjnldNE",
+   "bpm": 178.94,
+   "name": "Long Long Silk Bridge",
+   "artist": "Susumu Yokota",
+   "why": "held — already in the lane"
+  },
+  {
+   "id": "4LYwnQN8yP032iEZLHpN6g",
+   "bpm": 90.8,
+   "name": "I Saw You",
+   "artist": "Fred again.., Brian Eno",
+   "why": "held — already in the lane"
+  },
+  {
+   "id": "6Mk96t3t5qR5YJ8ftCW18V",
+   "bpm": 91.16,
+   "name": "Blue Sky And Yellow Sunflower",
+   "artist": "Susumu Yokota",
+   "why": "held — already in the lane"
+  },
+  {
+   "id": "6MB7zOLjSrtY06e5ykZVGw",
+   "bpm": 92.86,
+   "eff_bpm": 92.86,
+   "name": "A Forest",
+   "artist": "Alva Noto",
+   "why": "replaces a 6,910 album cut at the same seam — 399,893 and it belongs in this lane"
+  },
+  {
+   "id": "2TFFRyPHLMp9b5d6SPBHRG",
+   "bpm": 95.02,
+   "name": "Something blue",
+   "artist": "Hiroshi Yoshimura",
+   "why": "held — already in the lane"
+  }
+ ],
+ "notes": "Structural residue, stated plainly: \"Brushed Thoughts\" (11,541), \"Infinite Shore\" (56,231) and \"Something blue\" (111,444) stay because no replacement inside their tempo window clears the floor without a seam failure. Fixing them needs a slow-lane harvest, which Spotify search and album endpoints are both refusing today (429 QUOTA_EXCEEDED)."
+}

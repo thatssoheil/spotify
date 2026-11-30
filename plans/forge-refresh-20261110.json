@@ -1,0 +1,64 @@
+{
+ "lane": "Forge",
+ "playlist_id": "6IaBYtQyAkVh5VAsiyx6A9",
+ "rationale": "Full refresh, zero tracks kept. Only 6 pool records are both scored and >=120k; four are used (Hardfloor, Blawan, Mark Broom, Ben Sims), all rhythm/bass-led with no diva toplines. Mikron's 'Unleaded 98' came out after the batch gate found the same recording in the Broken lane, which keeps it as its home register; its same-tempo replacement is Ansome's 'Penny & Pound' at 128.0, unscored but the only record left in 126-130 that holds the spec - the scored alternatives there are already in the plan, under the 120k floor (The Way 108k, Retrovision 119k), or the seven-artist vocal 'Commander' at 127.1, which could only enter below the 128.0 thesis and break the ascending order. Three scored records sit at 128 - the pool's only scored window below 133 - so the opener is a flat four-track 128 block (three scored plus the unscored Ansome), then three unscored bridges (129.5, 130.6, 133.0) step to Dollar Bill at 133.4, the only scored record that can follow within 2.5 BPM. No scored 134-148 record clears the floor, so the lane stops at the start of the hold zone.",
+ "tracks": [
+  {
+   "id": "40MMVb0AoqqmrCYeF8Ku98",
+   "bpm": 128.0,
+   "name": "Trancescript",
+   "artist": "Hardfloor",
+   "why": "acid pulse locks in inside ten seconds; thesis"
+  },
+  {
+   "id": "5CBhw3JjAUhW0hXm2T0YbX",
+   "bpm": 128.0,
+   "name": "Penny & Pound - Original Mix",
+   "artist": "Ansome",
+   "why": "pounding industrial groove, no topline; unscored"
+  },
+  {
+   "id": "58NyJ6JJqJDi6BiACABuq9",
+   "bpm": 128.0,
+   "name": "What You Do with What You Have",
+   "artist": "Blawan",
+   "why": "bass-forward weight, pop 146k"
+  },
+  {
+   "id": "3gzYxnZQFztDqLW9WIv0oE",
+   "bpm": 128.0,
+   "name": "Break 97",
+   "artist": "Mark Broom",
+   "why": "hard-groove breaks, pop 143k"
+  },
+  {
+   "id": "2PZoBipuQNcrZEoUh949Su",
+   "bpm": 129.5,
+   "name": "Slammin' - Bassic Instinct EP Version",
+   "artist": "Bass Junkies",
+   "why": "unscored bridge 128->130: bass-first"
+  },
+  {
+   "id": "520Qon587cWTg1uHHNnFM3",
+   "bpm": 130.6,
+   "name": "Who Is It What Is It",
+   "artist": "Bass Junkie",
+   "why": "unscored bridge, keeps step under 2.5"
+  },
+  {
+   "id": "6ngx8xrBjBwThkl860vyYp",
+   "bpm": 133.0,
+   "name": "Ruff in tha Ghetto",
+   "artist": "The Dexorcist",
+   "why": "unscored bridge into the hold zone"
+  },
+  {
+   "id": "6wGsPNAntEpvvbNXOXQxA3",
+   "bpm": 133.4,
+   "name": "Dollar Bill Y'all - Vocal mix",
+   "artist": "Ben Sims",
+   "why": "chanted vocal as percussion, pop 128k; hold-zone entry"
+  }
+ ],
+ "notes": "8 tracks, 128.0 -> 133.4 BPM; target was 12. Shortfall: 1) only 6 scored >=120k in pool and one of those (Mikron) went to Broken as a cross-lane duplicate, so 4 scored remain; 2) uses 4 unscored records - three bridges plus the Ansome 128.0 slot that replaced Unleaded 98; with 2 bridges the ramp cannot reach Dollar Bill (128.0->133.4 needs two intermediate steps landing at >=130.9, only Ruff at 133.0 qualifies and no unscored track sits within 2.5 of both), the alternative is a 7-track lane ending at 130.6; 3) no hold (132-142) beyond 133 and no close 142-148 - scored material does not exist there; 4) opening four share a 128 window because nothing else scored exists below 133. Bass Junkies/Bass Junkie count as one act (2 tracks)."
+}

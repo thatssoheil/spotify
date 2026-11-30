@@ -1,0 +1,11 @@
+{
+  "lane": "Sun",
+  "playlist_id": "67XUka6BK834WAu2LwWxMM",
+  "rationale": "A three-step climb from 115 to 119 in steps of 2.1 and 1.9, landing within 2 BPM of the 121.0 opener of the block above. It opens on a Prins Thomas diskomix, the clearest cosmic-disco signal in the pool, and keeps the warm, horizontal feel for a rooftop morning. The middle track brings a spacey, shimmering feel. The last track, Modem Love, is a synthy Autarkic groove that sets up the 121 hand-off without getting frantic. No artist repeats and none is on the excluded list. None of his recorded rejections (Cinthie, Loidis, Lauer's Das Ende, Khotin, Luuk Van Dijk) are near the block. The recent-play evidence is mostly techno and house, so this block deliberately stays away from that sound. I picked 115 rather than 113-114 because the 113-114 tracks are unknown names that I could not defend next to the opener.",
+  "tracks": [
+    {"id": "4TgzNtYpHWpRxqhgeiitft", "bpm": 115.0, "name": "should sleep - Prins Thomas Diskomix, Mixed", "artist": "Moby, J.P. Bimeni, Prins Thomas", "why": "Prins Thomas diskomix announces cosmic disco within seconds, at the lowest tempo I can defend"},
+    {"id": "5fWR4R1V6U3N9TBSP7scis", "bpm": 117.1, "name": "Across the Universe - Mixed", "artist": "Biesmans, Shubostar", "why": "cosmic by name and feel, a gentle 2.1 step up that keeps the horizontal glide"},
+    {"id": "7krHoLqdS0j7mpCZvLjVC7", "bpm": 119.0, "name": "Modem Love", "artist": "Autarkic", "why": "synth-led warm groove at 119, 1.9 step up and 2.0 below the 121 joint"}
+  ],
+  "notes": "Joint check: last track 119.0 is at or above 118.5 and 2.0 under the 121.0 opener of the block above. Steps: 2.1 and 1.9. The tempos are measured values from the brief's candidate table. Audio character is judged from titles and artist reputation, not listened to. Beam Me Up (Prins Thomas, 118.0) was left out because it would fall below the 118.5 floor as the closer; it fits as a swap if the second track needs to change."
+}

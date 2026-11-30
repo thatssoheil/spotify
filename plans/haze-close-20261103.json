@@ -1,0 +1,29 @@
+{
+  "lane": "Haze",
+  "playlist_id": "5Da14GhMSe8MEtyzEUM9ul",
+  "rationale": "The close is a short, gentle rise from 127 to 129 rather than a push to 132: it ends on the most proven material in the window, not the fastest. Jeigo is the strongest evidence available. He sits in his recent rotation with two fresh plays ('We Are Not Nothing', 'I.Y.E.F.U'), so 'Pearl Leaf' closes the session on an artist he is actively chasing. 'String Game' is held because it already survived in the one lane he finishes at full length, and its string hook and Leyla's voice are the lane's thesis at 128. Tom VR's 'Soared Straight Through Me' opens the block one BPM above the body's 126 handoff with a floating vocal fragment over the fog. That keeps the block clear of the hookless dub he cut (Loidis x2, Khotin 'Loss Day') and of the rave-diva register of the Octo Octa and Eris Drew cuts.",
+  "tracks": [
+    {
+      "id": "5Yu7iUl3wd9o97Oy0URzBM",
+      "bpm": 127.0,
+      "name": "Soared Straight Through Me",
+      "artist": "Tom VR",
+      "why": "vocal fragment floating over hazy breaks, a +1 BPM handoff from the body's 126"
+    },
+    {
+      "id": "0J5Ug7LvA0yjInnuDaeAjN",
+      "bpm": 128.0,
+      "name": "String Game",
+      "artist": "Aleksandir, Leyla",
+      "why": "held: string hook plus voice, already proven in the lane he finishes"
+    },
+    {
+      "id": "7tHr0ZuignrPodrXZWhcJc",
+      "bpm": 129.0,
+      "name": "Pearl Leaf",
+      "artist": "Jeigo",
+      "why": "closer by the artist in his live rotation, a melodic hook that leaves him wanting the next session"
+    }
+  ],
+  "notes": "String Game (0J5Ug7LvA0yjInnuDaeAjN) is a HOLD from the current lane, so the body must not reuse it. Artist caps for the body: Jeigo is at 1 here, so the body may hold FS Melody (making 2) but must not add Chapel or any other Jeigo. Tom VR and Aleksandir are each at 1, so the body may add at most one more of each, and none if NOCTURNE is ever added. The block deliberately stops at 129: 132 (NOCTURNE, Late Night Love) is unreachable from Pearl Leaf (a +3.0 step), and closing on a 130 track by an artist unproven in his log was weaker than ending on Jeigo. No Regularfantasy, because the current lane already holds two. Tom VR is the only artist here with no plays in his log, so it is the pick to swap first if the tail review cuts anything."
+}

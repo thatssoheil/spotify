@@ -1,0 +1,92 @@
+{
+ "lane": "Trip",
+ "playlist_id": "None",
+ "rationale": "First build, so the lane starts at 130 with Wata Igarashi's Pronom, a psychedelic loop that states the thesis at once, then climbs by 0-2 BPM steps through Polar Inertia, Monolake, Mulero, Dozzy and Van Hoesen, all of them repetitive and with no rise-and-drop architecture. The close was designed first: Basic Channel's Lyot Remix at 139 is the lane's most hypnotic record, a chord-haze loop, and ends the set instead of any big-room finale. The loud 138-140 records (Fautzi, Yan Cook, Fadi Mohem, Bjarki) were passed over deliberately. Every pick is at or above the 80k floor (lowest is Rrose at 82.6k), with no bridges. Pops of 80-117k match the roster in the brief rather than going outside it.",
+ "tracks": [
+  {
+   "id": "3l7cKbfYaQlj9CR5JPJ6ld",
+   "bpm": 130.0,
+   "name": "Pronom",
+   "artist": "Wata Igarashi, Voiski, WAV",
+   "why": "psychedelic loop that announces the lane inside ten seconds"
+  },
+  {
+   "id": "29rSzUBVs2E3XToXk1iKf7",
+   "bpm": 130.0,
+   "name": "Shepherd's Brine",
+   "artist": "Rrose",
+   "why": "dense, ego-dissolving pulse, no hook"
+  },
+  {
+   "id": "0PkXSOvijMlRlyGuquzpqs",
+   "bpm": 131.0,
+   "name": "Black Sun - Abdulla Rashim Remix",
+   "artist": "Polar Inertia",
+   "why": "dark drone-lined repetition, steady build"
+  },
+  {
+   "id": "6jPipiK76LbtQAOx9WJTOG",
+   "bpm": 131.9,
+   "name": "Cubicle",
+   "artist": "Monolake",
+   "why": "expensive-sounding, precise, long line"
+  },
+  {
+   "id": "7izjMPFySQDc04m1bqhsJl",
+   "bpm": 132.0,
+   "name": "False Statement",
+   "artist": "Oscar Mulero",
+   "why": "tightening rhythm without a topline"
+  },
+  {
+   "id": "6bjaO2WQ9OtgzbfZqDlieo",
+   "bpm": 133.0,
+   "name": "Invisible",
+   "artist": "Monolake",
+   "why": "deep, spacious grooves carry the climb"
+  },
+  {
+   "id": "7v6SbnPu9gtYnwlh8REtPH",
+   "bpm": 134.1,
+   "name": "Astro",
+   "artist": "Donato Dozzy",
+   "why": "the lane's core psychedelic pulse, rolling"
+  },
+  {
+   "id": "79qFs3DVZl27HHPAcKDvwJ",
+   "bpm": 135.0,
+   "name": "Trim the Facts",
+   "artist": "Peter Van Hoesen",
+   "why": "hypnotic machine-funk, peak-hour without drops"
+  },
+  {
+   "id": "4OWEiDtdfYXUhwpW6raHN0",
+   "bpm": 136.0,
+   "name": "Unity Grain",
+   "artist": "efdemin",
+   "why": "granular, loop-based, trance-state momentum"
+  },
+  {
+   "id": "4upHvZYpCIPSRXqNUm1MXP",
+   "bpm": 138.0,
+   "name": "Wax and Wane",
+   "artist": "DJ Nobu",
+   "why": "top of the band, swirling and floating, not loud"
+  },
+  {
+   "id": "6B1zxkvK9aOhfWkUBQ4OMg",
+   "bpm": 138.0,
+   "name": "Drift",
+   "artist": "efdemin",
+   "why": "weightless line, force dissolving"
+  },
+  {
+   "id": "7LHfXGLdbxAaRJp6Jq0lAn",
+   "bpm": 139.0,
+   "name": "Lyot Remix - Edit",
+   "artist": "Basic Channel",
+   "why": "closer: endless dub-chord haze, the most hypnotic record, landing quiet"
+  }
+ ],
+ "notes": "Max 2 per artist (Monolake x2, efdemin x2); 11 distinct lead artists. Largest step is 2.0 (136 to 138). Runtime is an estimate of about 84 min (about 7 min per record), not measured."
+}

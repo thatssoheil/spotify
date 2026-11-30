@@ -1,0 +1,11 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "rationale": "The brief names Echonomist as proven in this lane, and the pool's only Echonomist material sits at 120-121, so the open is built on it: two Echonomist tracks (within the two-per-artist cap) at 120 and 121. The set then reaches 122 with Yotam Avni, a deep, non-vocal choice that stays clear of the diva/strip-club material he rejected (Cinthie 'Just Us', Luuk van Dijk 'Good 4 U'). Steps are 120 -> 121 -> 122, so no step exceeds 1 BPM and the last track lands exactly on the 122 start of the body block. I skipped the vocal-led and pop-edit candidates (Toni Braxton, Hall & Oates remix, Daddy Squad/Dita Von Teese) and did not pad past the three tracks I could defend. His recent plays (Cignol, Jeigo, efdemin) are darker techno-leaning, so this block stays on the warm melodic side of the lane, which the brief specifies.",
+  "tracks": [
+    {"id": "0QiofYKq68YJFnwB7PLl9G", "bpm": 120.0, "name": "A Different Frame", "artist": "Echonomist, Alexandros Miaris", "why": "proven lane artist, instrumental warm melodic opener that announces the lane early"},
+    {"id": "48U6cp1sssGQCsi6ElhqVs", "bpm": 121.0, "name": "Secret Places", "artist": "Echonomist, Avangart Tabldot, Alexandros Miaris", "why": "same proven artist, +1 BPM, keeps the melodic warmth without vocals"},
+    {"id": "5nPDwVCHIUxOAyiEkQqzk4", "bpm": 122.0, "name": "Beyond The Dance", "artist": "Yotam Avni", "why": "deep instrumental that lands on 122 to join the body block"}
+  ],
+  "notes": "Fewer-than-ideal evidence: no audio was auditioned, so instrumental status of Secret Places and Beyond The Dance is inferred from artist and title, not verified. 'A Different Frame' appears twice in the pool (0QiofYKq68YJFnwB7PLl9G and 0pk4GJ9REs9fRFlUweWVgs); I used the first and the other should not be added. Sames 'THIRST' (122, current in lane) was left for the body block."
+}

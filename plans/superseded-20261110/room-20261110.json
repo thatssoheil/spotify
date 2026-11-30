@@ -1,0 +1,78 @@
+{
+ "lane": "Room",
+ "playlist_id": "3lKNH019IV4mxpUsoGCEGP",
+ "rationale": "Ten tracks climbing 128 to 140 BPM, one artist each, no unscored bridges. Three current tracks are held because they have the top reach where the pool is thinnest: Rüyam (220k, 132) is the strongest record in a pool slot that tops out at 88k; Steady Pace (254k, 135) is the most-reached track in the whole lane; Sermon of the Light Tides (163k, 138) beats every pool option at 137-138 (max 118k). Seven come from the pool on fit and reach alone, with no release-date weighting. Dropped tracks are the sub-par or redundant ones: the 130/131 cluster, Page 4, Signal to Noise, Double Shot, Desert Races and Bad Boy, replaced by pool records of comparable weight spread across the span. Vocal-led pool tracks (Thom Yorke remix, Isabel Soto) were skipped to keep it instrumental and spacious.",
+ "tracks": [
+  {
+   "id": "6M39CVFHj8FTyMfaXrZIWn",
+   "bpm": 128.0,
+   "name": "Leather",
+   "artist": "Shifted",
+   "why": "Opener: top reach at 128 and sparse, dark Shifted floor tool that states the lane at once."
+  },
+  {
+   "id": "6iVmp7k60sV02mUtHyBbjw",
+   "bpm": 130.0,
+   "name": "Vaporware 07",
+   "artist": "Donato Dozzy",
+   "why": "227k reach, hypnotic and spacious, the best 130 candidate."
+  },
+  {
+   "id": "7v29WSP0MpsgbGt8b8OTok",
+   "bpm": 131.0,
+   "name": "Confused",
+   "artist": "DVS1",
+   "why": "187k, the top 131; DVS1 is already linked to the lane through Page 4."
+  },
+  {
+   "id": "3UM5TsxmNFzL7hSjzwxnlp",
+   "bpm": 132.0,
+   "name": "Rüyam",
+   "artist": "Vril, Verraco",
+   "why": "HELD: 220k, far above anything the pool has at 132."
+  },
+  {
+   "id": "5Ss1ronzPN7FIcjsathvs3",
+   "bpm": 133.4,
+   "name": "X-Tracks",
+   "artist": "Sterac",
+   "why": "135k, clears the 120k floor where the 133.0 cluster tops out at 111k."
+  },
+  {
+   "id": "42Nbp4cNwh3VbncOXjnEkM",
+   "bpm": 135.0,
+   "name": "Steady Pace",
+   "artist": "VTSS, Boys Noize",
+   "why": "HELD: 254k, the lane's most-reached record, midpoint anchor."
+  },
+  {
+   "id": "4tSLamDuHB9Smaape5vn3M",
+   "bpm": 136.0,
+   "name": "Raptor",
+   "artist": "Rene Wise",
+   "why": "126k, top of the 136 window; Rene Wise is in the current lane via 190205."
+  },
+  {
+   "id": "3YPZHSb9Q648r7a4OUBBD4",
+   "bpm": 138.0,
+   "name": "Sermon of the Light Tides",
+   "artist": "Planetary Assault Systems",
+   "why": "HELD: 163k, beats every pool option at 137-138."
+  },
+  {
+   "id": "4TqyZdFw9tttiL514wmdIF",
+   "bpm": 139.7,
+   "name": "La Real",
+   "artist": "Surgeon",
+   "why": "146k, only record at 139-140 that bridges Sermon to the close."
+  },
+  {
+   "id": "3gqnX4s1UGC61rcQiVfgbt",
+   "bpm": 140.0,
+   "name": "Good Winds",
+   "artist": "efdemin",
+   "why": "147k, top of 140; efdemin is already proven here via Signal to Noise."
+  }
+ ],
+ "notes": "Held: Rüyam, Steady Pace, Sermon of the Light Tides. 7 new. No '?' bridges. Span stops at 140: every pool record at 141-142 scores under the 120k floor (max 112k), so closing there would mean a sub-floor pick."
+}

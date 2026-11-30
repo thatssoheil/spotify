@@ -1,0 +1,494 @@
+{
+ "_note": "Broken high-reach candidates that trackify has no tempo for (2026-11-12). Ranked by Deezer reach, roster-affine, in no lane. They need a tempo from another source (Beatport through r.jina.ai, or the ddgs snippet harvest) before they can be designed in - do not re-run the trackify pass on them. Name-collision rows (Djodje/William Araujo/Yasmine 'Dynamo', SherellHodge, Stefficrown, Adult DVD) were pruned on 2026-11-12 - the roster token match let them through.",
+ "lane": "Broken",
+ "measured_at": "2026-11-12",
+ "count": 81,
+ "candidates": [
+  {
+   "id": "4d76PtcPoXhshgPGrMjG9X",
+   "name": "Father",
+   "artists": "Anthony Rother",
+   "pop": 376799
+  },
+  {
+   "id": "4cV3fhEqv5RV8idceDfnRF",
+   "name": "Sunlight - Remastered",
+   "artists": "Infiniti, Juan Atkins",
+   "pop": 355874
+  },
+  {
+   "id": "7y6rimU5l5yDGtGHcKoGJE",
+   "name": "NEED FOR SPEED",
+   "artists": "PRIVACY",
+   "pop": 339107
+  },
+  {
+   "id": "5xutZvPn0PVZRBtnGn6jyX",
+   "name": "Flash Flood - Remastered",
+   "artists": "Infiniti, Juan Atkins",
+   "pop": 312399
+  },
+  {
+   "id": "3KTyKtgAZT8Ltxw6z9Si6r",
+   "name": "Game One - Remastered",
+   "artists": "Infiniti, Juan Atkins",
+   "pop": 308389
+  },
+  {
+   "id": "1VwVBoAHTtKYAqv4Qw1sWN",
+   "name": "Peace of Mind (Electrosoul)",
+   "artists": "Claro Intelecto",
+   "pop": 305159
+  },
+  {
+   "id": "10ENtTHD65AKsyq1ioW5Vu",
+   "name": "Love Me A Little",
+   "artists": "K-Lone",
+   "pop": 292650
+  },
+  {
+   "id": "0jCMeYgDfKRHghOaE3jgh3",
+   "name": "Power Generator",
+   "artists": "The Hacker",
+   "pop": 259756
+  },
+  {
+   "id": "1AxSBapmkI9kqHgUtNWwAO",
+   "name": "Think Quick (Moritz von Oswald '94 Remodel) - Remastered",
+   "artists": "Infiniti, Juan Atkins, Moritz Von Oswald",
+   "pop": 258587
+  },
+  {
+   "id": "2gTPW5pqLAKMfPEyBdB59R",
+   "name": "The Last Human",
+   "artists": "Client_03, Lorn",
+   "pop": 256789
+  },
+  {
+   "id": "0k8tYBbSDMGK1XBMNP26Kp",
+   "name": "Back Home",
+   "artists": "Anthony Rother",
+   "pop": 234264
+  },
+  {
+   "id": "4DpgPdsES4Hxdz3eqOP3Ac",
+   "name": "Riod",
+   "artists": "Juan Atkins, Moritz Von Oswald, Borderland",
+   "pop": 233429
+  },
+  {
+   "id": "23IHYgHrIh4hkWmJ3YSKao",
+   "name": "Moon Beam - Remastered",
+   "artists": "Infiniti, Juan Atkins",
+   "pop": 232152
+  },
+  {
+   "id": "42RVUBxnVaA4LCZp7PnCDj",
+   "name": "Formenverwandler",
+   "artists": "Der Zyklus",
+   "pop": 231628
+  },
+  {
+   "id": "5nkIrqjnArO4a2GL8PDpjw",
+   "name": "Spaceship",
+   "artists": "Fasme",
+   "pop": 218849
+  },
+  {
+   "id": "5hSSwuBdfGW61TCI79wJsA",
+   "name": "Escape - Short Edit",
+   "artists": "Anthony Rother",
+   "pop": 218199
+  },
+  {
+   "id": "43a2QfozgRvIZ9BPdG5Pyy",
+   "name": "I Love You",
+   "artists": "Juan Atkins",
+   "pop": 205293
+  },
+  {
+   "id": "7fO5w805evrFZEiburxgVF",
+   "name": "Never Tempt Me - Remastered",
+   "artists": "Infiniti, Juan Atkins",
+   "pop": 194637
+  },
+  {
+   "id": "4t4XwZj8t1BEB7LJSxtAkR",
+   "name": "T66",
+   "artists": "Facta",
+   "pop": 188489
+  },
+  {
+   "id": "5IzMnmBFVltersiIAXPhA8",
+   "name": "K7 Museum",
+   "artists": "Squarepusher",
+   "pop": 180485
+  },
+  {
+   "id": "61djVS3bS25X4KarUrRvvP",
+   "name": "Cruel Love",
+   "artists": "Leon Vynehall, Beau Nox",
+   "pop": 176535
+  },
+  {
+   "id": "5u2dYMbbob8bAXHyEHjzp8",
+   "name": "Flip - Mixed",
+   "artists": "Skee Mask",
+   "pop": 172055
+  },
+  {
+   "id": "6ZjIwJFYf4rclzurErCW7E",
+   "name": "Carte sim",
+   "artists": "Fasme",
+   "pop": 170723
+  },
+  {
+   "id": "0AFUv5x0XaVWrGDi6mO5Pl",
+   "name": "Cigarette Lighter",
+   "artists": "Japanese Telecom",
+   "pop": 169615
+  },
+  {
+   "id": "4f7FbADJb1alTEJJxt7Doi",
+   "name": "The Trace",
+   "artists": "Anthony Rother",
+   "pop": 161842
+  },
+  {
+   "id": "1oZNVnNuwRBjq5sqp2ags9",
+   "name": "Relict",
+   "artists": "upsammy",
+   "pop": 161588
+  },
+  {
+   "id": "0EjX3IEQVqhuEHIERl7xQr",
+   "name": "Relict - Mixed",
+   "artists": "upsammy",
+   "pop": 161588
+  },
+  {
+   "id": "2xS9SoUrHh3dtXgpghSSc7",
+   "name": "What's a Girl to Do (Upsammy Remix)",
+   "artists": "Fatima Yamaha, upsammy",
+   "pop": 161354
+  },
+  {
+   "id": "6QI2ectisN8CVRplsXzPWH",
+   "name": "The Final Frontier (Nomadico Remix)",
+   "artists": "Underground Resistance, Nomadico",
+   "pop": 159280
+  },
+  {
+   "id": "3Rg2HyYkTVkAyxfL0XF03w",
+   "name": "Mille risposte - Dopplereffekt Isotopic Filter Re Structure",
+   "artists": "Dopplereffekt, Tarta Relena",
+   "pop": 154941
+  },
+  {
+   "id": "3JDDDU1lLw6kmg81WFhApn",
+   "name": "You Are Gods",
+   "artists": "James Holden, Wacław Zimpel",
+   "pop": 154693
+  },
+  {
+   "id": "5unq6vI0Rfgy6yiKq8yOjz",
+   "name": "Enchantress 1200",
+   "artists": "Legowelt",
+   "pop": 149665
+  },
+  {
+   "id": "4hUvK2Y5qtjcEiXSTaEtvK",
+   "name": "Home",
+   "artists": "Fasme",
+   "pop": 149297
+  },
+  {
+   "id": "3seui1GIXrrUalvyeMD4SQ",
+   "name": "K2 Central",
+   "artists": "Squarepusher",
+   "pop": 148318
+  },
+  {
+   "id": "4JtVCMLKJVYFMG8efyFGOZ",
+   "name": "What's a Girl to Do (Legowelt Remix)",
+   "artists": "Fatima Yamaha, Legowelt",
+   "pop": 147812
+  },
+  {
+   "id": "1ek4V48q8yQIhgocATPX3b",
+   "name": "Bad To The Bone",
+   "artists": "Anthony Rother",
+   "pop": 147218
+  },
+  {
+   "id": "6QYXmXSeREJXwe53cXLstY",
+   "name": "Skyline 4",
+   "artists": "Facta",
+   "pop": 146251
+  },
+  {
+   "id": "6eHw8zFXGSjqMAd7KfxGfV",
+   "name": "I-94 - Remastered",
+   "artists": "Infiniti, Juan Atkins",
+   "pop": 145701
+  },
+  {
+   "id": "4OdbJfP9dVhPf3uZny4NwK",
+   "name": "I-94 - Remastered",
+   "artists": "Infiniti, Juan Atkins",
+   "pop": 145701
+  },
+  {
+   "id": "1OtWnGjAK6rmv17Z3WuI31",
+   "name": "Robin Chasing Butterflies",
+   "artists": "Pearson Sound",
+   "pop": 142657
+  },
+  {
+   "id": "1xH9oTmCEPAu5G1lMTuJO2",
+   "name": "Orb Two",
+   "artists": "Anthony Naples",
+   "pop": 140350
+  },
+  {
+   "id": "3do0WHNcpSN8bPUk2r2vMd",
+   "name": "Moto Verse",
+   "artists": "Anthony Naples",
+   "pop": 140096
+  },
+  {
+   "id": "0mKDseLQlfaU3MvweQGdak",
+   "name": "Love Loop To Fade",
+   "artists": "Anthony Naples",
+   "pop": 139335
+  },
+  {
+   "id": "1GzMcuifCMSYlfYkGK3fYW",
+   "name": "Common Land",
+   "artists": "James Holden",
+   "pop": 130859
+  },
+  {
+   "id": "2IL0b1EHXHUZU8r5EFQ4wj",
+   "name": "Morph",
+   "artists": "Anthony Naples",
+   "pop": 129754
+  },
+  {
+   "id": "3mnTMyQOifNRVeDn7Abxjk",
+   "name": "Mirror's Edge",
+   "artists": "Leon Vynehall, POiSON ANNA",
+   "pop": 125843
+  },
+  {
+   "id": "3JA7tBnrwjRg3pQgY8wJ8M",
+   "name": "In Your Hand - The Exaltics Remix",
+   "artists": "dynArec, The Exaltics",
+   "pop": 124045
+  },
+  {
+   "id": "1JIM1Pg9Q4zlUO34DnQIB6",
+   "name": "365",
+   "artists": "Anthony Naples",
+   "pop": 122479
+  },
+  {
+   "id": "72AXxrYVGppqabiCGN63i7",
+   "name": "Explendor Nothingness",
+   "artists": "Legowelt",
+   "pop": 121809
+  },
+  {
+   "id": "6dWTJGSFG92F5GYjOUxpeZ",
+   "name": "Fuck Off - Mixed",
+   "artists": "Kush Jones",
+   "pop": 121602
+  },
+  {
+   "id": "2XsXJpCGusfI6vQMMmiiDG",
+   "name": "Flip",
+   "artists": "Skee Mask",
+   "pop": 120449
+  },
+  {
+   "id": "6YsIysPqoxyx5kuGsuBfIc",
+   "name": "Potential",
+   "artists": "DJ Stingray 313",
+   "pop": 119724
+  },
+  {
+   "id": "6f8zabmvmLCP4gxMAmXmPI",
+   "name": "Mama's Acid",
+   "artists": "Aloka",
+   "pop": 117124
+  },
+  {
+   "id": "2Nn0dJEyZWR88nBhztCEvn",
+   "name": "Fresh Air",
+   "artists": "Fasme",
+   "pop": 115888
+  },
+  {
+   "id": "3LEUMCLWLPzl3Wj5DgrT2u",
+   "name": "Big Boys",
+   "artists": "Anthony Rother",
+   "pop": 115408
+  },
+  {
+   "id": "5UdnvGGptVqdQRZutbHsht",
+   "name": "More Than Friends",
+   "artists": "Anthony Rother",
+   "pop": 113694
+  },
+  {
+   "id": "3BgszkSlmX3Rqbllj3WeVR",
+   "name": "Jazzy Fluids",
+   "artists": "Drexciya",
+   "pop": 111305
+  },
+  {
+   "id": "7i9ngB9123Gd564BWdmG1B",
+   "name": "Scanners",
+   "artists": "Anthony Naples",
+   "pop": 110827
+  },
+  {
+   "id": "0q8bfD09RwAZY9clcuRMoz",
+   "name": "Ça Groove",
+   "artists": "Fasme",
+   "pop": 109366
+  },
+  {
+   "id": "2Bp9FCWPsMpfl0NSxyFTmk",
+   "name": "A Glimpse From Inside The Vortex",
+   "artists": "Reptant",
+   "pop": 108246
+  },
+  {
+   "id": "2UJ5aBBSAcVxPUaeNkZCho",
+   "name": "Tectonic Lakes",
+   "artists": "Plant43",
+   "pop": 106720
+  },
+  {
+   "id": "1rloacX9UL7CDpJ9Kty7A7",
+   "name": "Breakneck Speed",
+   "artists": "Radioactive Man",
+   "pop": 105748
+  },
+  {
+   "id": "1bMKwWG6aeNqPUYR8Yfjgw",
+   "name": "I Am Ur",
+   "artists": "Underground Resistance",
+   "pop": 105692
+  },
+  {
+   "id": "2Vk9JfuMQuuTyxAJOo6fiJ",
+   "name": "Curtain Twitcher - Nina Kraviz Alice Was Here Remix",
+   "artists": "Special Request, Nina Kraviz",
+   "pop": 103199
+  },
+  {
+   "id": "1nkraPmEqK3lJ1OELl3STa",
+   "name": "Wreck III",
+   "artists": "Peverelist",
+   "pop": 102761
+  },
+  {
+   "id": "62DEOlFNBflyOx7UiH84h1",
+   "name": "Night",
+   "artists": "Anthony Naples",
+   "pop": 102296
+  },
+  {
+   "id": "2nZ3TNNJ77QapkhF8cel0e",
+   "name": "Thought Process",
+   "artists": "Infiniti, Juan Atkins",
+   "pop": 101729
+  },
+  {
+   "id": "7xgDVM5hc9CJMNPCUHzHOd",
+   "name": "BASTION",
+   "artists": "WĄŻ SFROMRIMINI, MIKRON",
+   "pop": 100000
+  },
+  {
+   "id": "6bfpVVG2X5TJLORoOZJkli",
+   "name": "Wake Up - Bolz Bolz Electroworld remix",
+   "artists": "Kitbuilders, Bolz Bolz",
+   "pop": 100000
+  },
+  {
+   "id": "6EcAFjsH1Na9UWipzsHC8X",
+   "name": "Exakt",
+   "artists": "Univac",
+   "pop": 100000
+  },
+  {
+   "id": "3itSqFFl1MV8buhHAH9J3e",
+   "name": "Outside Lines",
+   "artists": "Plant43",
+   "pop": 100000
+  },
+  {
+   "id": "3egU4JWzZfQMa08UbLU4p3",
+   "name": "Radioland 2",
+   "artists": "Univac",
+   "pop": 100000
+  },
+  {
+   "id": "3GZJAVdpMZIWWeikrFgq9P",
+   "name": "Broken Through",
+   "artists": "Plant43",
+   "pop": 100000
+  },
+  {
+   "id": "2noTwvXJQeKZ3gAk1s23UI",
+   "name": "Liar",
+   "artists": "Univac",
+   "pop": 100000
+  },
+  {
+   "id": "2nA8FseUhRUWAeNL2TSE6s",
+   "name": "Modern Medieval",
+   "artists": "Dataintrång, Luke Eargoggle",
+   "pop": 100000
+  },
+  {
+   "id": "2QCcsjG4DdZnqrhfnIpMco",
+   "name": "Moonwalker",
+   "artists": "Simulant",
+   "pop": 100000
+  },
+  {
+   "id": "2G19mAwgLBgBVdv7AoSlr6",
+   "name": "Tone Ring - Reptant Remix",
+   "artists": "Danny Daze, Reptant",
+   "pop": 100000
+  },
+  {
+   "id": "286lITxgKgsrna1deWNa00",
+   "name": "Waves of Light",
+   "artists": "Univac",
+   "pop": 100000
+  },
+  {
+   "id": "22EifRbMfRM8Z9KTIV1RGf",
+   "name": "Love The Game",
+   "artists": "Dataintrång, Luke Eargoggle",
+   "pop": 100000
+  },
+  {
+   "id": "1Mwdp04WcKPP0mOS2c7snO",
+   "name": "Take A Walk - Paul Daley's Drunken Bass Full Mix",
+   "artists": "Bolz Bolz, Paul Daley",
+   "pop": 100000
+  },
+  {
+   "id": "0DUaZI6f3SdgJhOivvHbQI",
+   "name": "Voices High Above",
+   "artists": "Plant43",
+   "pop": 100000
+  }
+ ]
+}

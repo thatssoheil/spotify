@@ -1,0 +1,89 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "cycle": "20261116",
+ "rationale": "Designed tail-first: the close is Body To Body (194k reach, 0.93 energy), Ornamentz and Levitize, with Cyclops as the body peak, so the last 40% has median reach ~131k against ~90k for the head. All ten are scored, instrumental, valence 0.03-0.31 (median ~0.12) with none in the 0.35-0.45 band. Marino Canal and Guy Mantzur/Khen anchor the opening as reference names; vocal-led pool records (Hide U, Soñando Contigo, Zampha, Children With No Name) were left out. Unfold (energy 0.23) was skipped because no scored record could follow it within the 0.28 energy-rise limit.",
+ "tracks": [
+  {
+   "id": "3KSQ7Qu7094gKAJayYciII",
+   "bpm": 120.0,
+   "pop": 88462,
+   "name": "My God, You Never Loved Me",
+   "artist": "Avangart Tabldot",
+   "why": "Low-energy 0.49 and valence 0.12 announce the lane as restraint at once."
+  },
+  {
+   "id": "2jcUY91lEoh1eYA2jDGJw4",
+   "bpm": 120.0,
+   "pop": 89212,
+   "name": "Reach",
+   "artist": "Marino Canal, David O'Dowda",
+   "why": "Marino Canal reference name at valence 0.03, the darkest record in the pool."
+  },
+  {
+   "id": "7hJdfNjNHfzXMEmO5PIObo",
+   "bpm": 120.0,
+   "pop": 114991,
+   "name": "Flores - Meera (NO) Remix",
+   "artist": "Emanuel Satie, Maga, meera",
+   "why": "Lifts energy to 0.79 without raising valence (0.09)."
+  },
+  {
+   "id": "7A9hbRAiHFC74aZLjZYIio",
+   "bpm": 122.0,
+   "pop": 90119,
+   "name": "Youth",
+   "artist": "Baril",
+   "why": "Drops energy back to 0.62 for a breather, valence 0.16."
+  },
+  {
+   "id": "26a6ECnX9wEaLgHoUFdfWe",
+   "bpm": 122.0,
+   "pop": 116203,
+   "name": "Nothing Lasts",
+   "artist": "Guy Mantzur, Khen",
+   "why": "Melancholic Mantzur/Khen build at 116k reach and valence 0.17."
+  },
+  {
+   "id": "5TzXZQrDCWsnDSfJYhqLTz",
+   "bpm": 123.0,
+   "pop": 81161,
+   "name": "Windspeak",
+   "artist": "Marino Canal",
+   "why": "Second Marino Canal, long and murmured, valence 0.12."
+  },
+  {
+   "id": "1KtsAL8BVJ29IN8CuSecxx",
+   "bpm": 123.0,
+   "pop": 149118,
+   "name": "Cyclops - Volen Sentir & Izhevski Remix",
+   "artist": "Mathew Jonson, Quenum, Izhevski, Volen Sentir",
+   "why": "Dark 149k-reach Jonson remix opens the strong back half, valence 0.29."
+  },
+  {
+   "id": "4zvvaeK1lKZ7m4iUE1E6i6",
+   "bpm": 125.0,
+   "pop": 102931,
+   "name": "Levitize",
+   "artist": "Dosem",
+   "why": "Rolling Dosem groove at 103k reach, valence 0.31 in slot 8."
+  },
+  {
+   "id": "7EfHVbCw8z7z1xCl2VQL6V",
+   "bpm": 126.0,
+   "pop": 114550,
+   "name": "Ornamentz (ABGT696) - Mixed",
+   "artist": "Dosem",
+   "why": "Long instrumental Dosem at 115k reach, valence 0.16."
+  },
+  {
+   "id": "4JS2cv7AXUUbHujLvN7YrC",
+   "bpm": 126.0,
+   "pop": 193885,
+   "name": "Body To Body",
+   "artist": "Maga, Emanuel Satie",
+   "why": "Closer: 194k reach, peak energy 0.93, valence 0.06."
+  }
+ ],
+ "notes": ""
+}

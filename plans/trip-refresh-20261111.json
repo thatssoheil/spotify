@@ -1,0 +1,104 @@
+{
+ "lane": "Trip",
+ "playlist_id": "6IaBYtQyAkVh5VAsiyx6A9",
+ "rationale": "Trip opens inside a room rather than at a drop: the first three tracks all sit at 130 and two of them are Polar Inertia at their darkest (valence 0.02 and 0.06, 8.7 and 8.6 minutes), which states the lane within ten seconds and gives the set somewhere to travel from. The arc is a long slow climb with the tempo doing the work and the energy deliberately out of step with it: 130 / 130 / 130 / 131.9 / 132 / 134 / 135.4 / 136 / 138 / 138 / 139 / 140, every step under 2.0 BPM, and it lands on Cyan, an eleven-minute Monolake piece at 140 with energy 0.38 after Redox at 0.92 — the pressure dissolves instead of resolving, which is the ego part of the brief. Picks were filtered on the measured vector, not on genre labels: the low-valence spine (Floating Away Fire 0.02, Hell Frozen Over 0.06, Fading Shadows 0.13, Radio Hood 0.14) is where the sorrow seasoning lives, and the longest records are placed at the joints (Submerge 10:39 at 136, Cyan 11:55 at the close) so the unfolding happens where a set would normally be in a hurry. Artist choice is exactly the names the brief calls for — Polar Inertia, Monolake, Robert Hood, Fadi Mohem, Lewis Fautzi, Answer Code Request, Aurora Halal — with no Ben Klock credits (Gateway and Prefix are both in the pool and both legal, and both are out by instruction) and nothing carrying a topline; the one reach-heavy outlier at 132 is a metal band's cover of a known pop song, which is the shape this lane must never take. Every one of the twelve clears the 120,000 reach floor on its own, so no bridges were needed to make the chain legal.",
+ "tracks": [
+  {
+   "id": "4NDOh3LZTIyvyhoaGpGBPF",
+   "bpm": 130.0,
+   "pop": 162982,
+   "name": "Floating Away Fire",
+   "artist": "Polar Inertia",
+   "why": "thesis: eight-forty of dark drone texture, valence 0.02, no lead and no announcement"
+  },
+  {
+   "id": "0cR0cmrYWBdaliVRZ8MBcY",
+   "bpm": 130.02,
+   "pop": 145626,
+   "name": "Hell Frozen Over",
+   "artist": "Polar Inertia",
+   "why": "holds the room at 130; same hand, colder, so the opener is a place rather than a track"
+  },
+  {
+   "id": "50r49UidENUN3NYaGBnvJ9",
+   "bpm": 130.02,
+   "pop": 144162,
+   "name": "Fading Shadows",
+   "artist": "Answer Code Request",
+   "why": "short, low-valence (0.13) pressure change that keeps the floor from turning into an ambient set"
+  },
+  {
+   "id": "6jPipiK76LbtQAOx9WJTOG",
+   "bpm": 131.95,
+   "pop": 143529,
+   "name": "Cubicle",
+   "artist": "Monolake",
+   "why": "first real step; dub space, nothing bright, energy 0.49 so the climb starts quiet"
+  },
+  {
+   "id": "2f3Wnm9x344wjLd9pcSi4U",
+   "bpm": 132.02,
+   "pop": 160333,
+   "name": "Radio Hood",
+   "artist": "Robert Hood, Radio Slave",
+   "why": "seven minutes of minimal-machine repetition, valence 0.14 — hypnosis, not a hook"
+  },
+  {
+   "id": "78ll8ok1QC3egKeaDanDyA",
+   "bpm": 133.99,
+   "pop": 307619,
+   "name": "Red Alert",
+   "artist": "Aurora Halal",
+   "why": "the most-loved record in the pool at this tempo and the one that earns the mid-set lift"
+  },
+  {
+   "id": "73F9EWwe4EpwJ6rkx4X8NR",
+   "bpm": 135.38,
+   "pop": 243962,
+   "name": "And Then We Planned Our Escape",
+   "artist": "Robert Hood",
+   "why": "patient Detroit repetition at 135.4; keeps 136 from arriving as a wall"
+  },
+  {
+   "id": "0unrINozckq0KVRvi6gRIN",
+   "bpm": 136.05,
+   "pop": 135857,
+   "name": "Submerge",
+   "artist": "Fadi Mohem",
+   "why": "ten-forty with energy 0.51 — the long, low-pressure centre the whole set is built around"
+  },
+  {
+   "id": "0wgoz076MvD5VQhpuIcvVm",
+   "bpm": 137.98,
+   "pop": 258104,
+   "name": "Beneath the Surface",
+   "artist": "Lewis Fautzi",
+   "why": "dub-techno roll; the reach jump at 138 without a big-room gesture"
+  },
+  {
+   "id": "1GQtUduJxAxMSBpAo6zIta",
+   "bpm": 138.03,
+   "pop": 189040,
+   "name": "Inner Mechanism",
+   "artist": "Lewis Fautzi",
+   "why": "same artist, same tempo, harder edge — a plateau the set can sit on rather than pass through"
+  },
+  {
+   "id": "3BZagTk04fzURkMWgbXIyY",
+   "bpm": 139.0,
+   "pop": 149495,
+   "name": "Redox",
+   "artist": "Fadi Mohem",
+   "why": "the only above-floor record at 139 and the last push; eight minutes so the crest is not rushed"
+  },
+  {
+   "id": "0w7CR3poTq1XGmWfbpeObK",
+   "bpm": 139.96,
+   "pop": 159512,
+   "name": "Cyan",
+   "artist": "Monolake",
+   "why": "lands at 140 with energy 0.38 and twelve minutes of room — the trip ends, nothing resolves"
+  }
+ ],
+ "notes": "Ceiling is the band's own 140, but the last track is not a peak: Cyan measures energy 0.38 and 11:55, so the set reaches top tempo and then lets the pressure go rather than closing on a drop — the occasion is a training day where he wants a trip in mind and body, not a finish line. Steps are 0.02 / 0.00 / +1.93 / +0.07 / +1.97 / +1.39 / +0.67 / +1.94 / +0.05 / +0.97 / +0.96 (all measured from features_cache.json, not rounded arithmetic); nothing approaches the 2.5 limit, which is the point of a patient lane. Twelve tracks at standard, and the pool can carry it honestly: 27 records in the 130-140 band clear the 120,000 floor (2.25x the slots), and after removing the three Ben Klock credits, a metal cover, a hardstyle edit, the duplicate second id of Rhythm of Vision and the bright Robert Hood cut (valence 0.97), about 20 remain legal for this brief — so 12 is 12 of a live 20, not a stretch, and I did not pad past it. Zero bridges — every track is reach-scored (lowest Submerge 135,857), so nothing is riding the exemption. Artist cap counted on every credit in the string: Polar Inertia 2, Monolake 2, Robert Hood 2, Fadi Mohem 2, Lewis Fautzi 2, plus Answer Code Request, Radio Slave, Aurora Halal at 1. Excluded by instruction: Fadi Mohem's two Ben Klock collaborations (Gateway, Prefix) and the Amotik remix that carries him, all present in the pool and all legal on tempo — they are the loud/functional end of the pool, not this lane. Runtime 90.3 min against lanes.json's 95-minute ceiling. Full refresh, no holds, no track outside the pool."
+}

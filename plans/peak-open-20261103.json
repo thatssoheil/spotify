@@ -1,0 +1,11 @@
+{
+  "lane": "Peak",
+  "playlist_id": "14BX2DRNEXBYFt5GYKKrBW",
+  "rationale": "The open sits at 120 BPM, the highest rung of the thin pool, because the 112/114/117 tracks cannot be chained: 114 to 117 and 117 to 120 are both steps of 3, over the 2.5 limit, and no pool track fills the gaps. Starting at 120 keeps the 119.5+ joint to the 122.0 block (step of 1.9 or less). No track in the current lane was held: the lane is the block above and is not mine to open. Kollektiv Turmstrasse (Ordinary, 121.0) was skipped because the lane already carries Stalker and IFEELU by them, and a third is a rejection. His recent log (Cignol, Jeigo, DVS1, efdemin) leans dark and driving, so I led with the most driving melodic-techno name (Echonomist/Miaris) and kept the Adana Twins to a single remix of one track. None of these artists appears in his log, so the picks are judged on lane fit and not on evidence of him playing them. None were auditioned.",
+  "tracks": [
+    {"id": "0pk4GJ9REs9fRFlUweWVgs", "bpm": 120.0, "name": "A Different Frame", "artist": "Echonomist, Alexandros Miaris", "why": "Melodic-techno lead that states the lane early and fits his darker, driving log."},
+    {"id": "7oGpDFkWJdq0l4rRG6fGiO", "bpm": 120.0, "name": "Strange - Acid Pauli & Nu Remix", "artist": "Adana Twins, Acid Pauli, Nu", "why": "Hypnotic rework that adds weight without leaving melodic territory; the only Adana Twins track used."},
+    {"id": "6Hzle86uYcpy3QkcCmMKgE", "bpm": 120.1, "name": "Dream, Ivory", "artist": "Dream, Ivory", "why": "At 120.1 it sets up the step to 122.0 and lifts the block's energy right before the hand-off."}
+  ],
+  "notes": "The pool has no usable path below 120. Last Day (112), Pepper on the Tongue (114) and Everything That Happens (117) are skipped because the gaps between them exceed 2.5 BPM. The block is therefore effectively a 120.0 to 120.1 plateau, not a ramp. The three picks were chosen from titles, artists and tempo only. If the executor can audition them, Dream, Ivory is the weakest and is the first to cut. Lead-artist counts are 1 each. Kollektiv Turmstrasse stays at 2 in the playlist."
+}

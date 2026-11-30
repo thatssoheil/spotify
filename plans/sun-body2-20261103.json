@@ -1,0 +1,11 @@
+{
+  "lane": "Sun",
+  "playlist_id": "67XUka6BK834WAu2LwWxMM",
+  "rationale": "Three tracks, 121 to 124, in steps of 1 and 2, so the block rises gently into the 126 close without a lurch. The opener is the lane's own held track, Dog Is Calling You, which Soheil played on 2026-11-02 and which already announces the lane. It is the lowest proven tempo here, and keeping it avoids retiring a played track for an unplayed one. Red Axes' extended Relax Shiva is the horizontal, psychedelic middle. Johnny and Mary closes at 124, which is 2.0 below the 126 joint and above the 123.5 floor. It is a warm, dawn-lit Todd Terje and Bryan Ferry piece. Everything stays away from the strip-club vocal and Loidis/CINTHIE territory he rejected.",
+  "tracks": [
+    {"id": "4GG9PKbEDWdxfUWcrGNAi8", "bpm": 121.0, "name": "Dog Is Calling You", "artist": "Moderna, Theus Mago", "why": "held lane opener, played 11-02, announces the lane at once"},
+    {"id": "0SXF8cUAN2BAoy8Xrf0I9A", "bpm": 122.0, "name": "Relax Shiva - Extended", "artist": "Red Axes", "why": "long, hazy, psychedelic Red Axes groove; same cosmic palette"},
+    {"id": "4DpDrLYI6CQIYw1VFeBR4o", "bpm": 124.0, "name": "Johnny and Mary", "artist": "Todd Terje, Bryan Ferry", "why": "warm, wistful morning-after closer at 124, 2.0 under the 126 joint"}
+  ],
+  "notes": "Joint: last track 124.0 is at or above 123.5 and 2.0 below the 126.0 close. Steps: +1.0, +2.0. Artists: one track each; none excluded. Dropped from the lane: 5ZldX9PXlXGb8A5uGIFSpX (Zombies In Miami, reserved by the close) and 3RJRG34MYmh028ba4zUf7g (12 Tsuki, 125.0 is too big a step from 122 and would leave a 3-step gap). A 3-track block is full length. Opener 121.0 is the lowest tempo that holds a proven track; the candidate pool offers 119 to 120 openers only as unplayed material."
+}

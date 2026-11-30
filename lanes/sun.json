@@ -1,0 +1,73 @@
+{
+ "lane": "Sun",
+ "stage": "built",
+ "constraints": [
+  4.0,
+  3
+ ],
+ "chain": [
+  {
+   "id": "4GG9PKbEDWdxfUWcrGNAi8",
+   "bpm": 121.0,
+   "cam": null,
+   "E": 0.525,
+   "V": 0.172,
+   "name": "Dog Is Calling You",
+   "art": [
+    "Moderna",
+    "Theus Mago"
+   ],
+   "dur": 7.1072
+  },
+  {
+   "id": "60R2C0PhXpQ1Ro0KZNqujp",
+   "bpm": 122.0,
+   "cam": null,
+   "E": 0.68,
+   "V": 0.723,
+   "name": "Make It Stay",
+   "art": [
+    "Lauer",
+    "Dena"
+   ],
+   "dur": 4.30035
+  },
+  {
+   "id": "0sHJ1wki1EQs70TB7aFWHI",
+   "bpm": 122.0,
+   "cam": null,
+   "E": 0.854,
+   "V": 0.241,
+   "name": "I'm Very Sorry (Acid)",
+   "art": [
+    "Roe Deers"
+   ],
+   "dur": 5.44635
+  },
+  {
+   "id": "5ZldX9PXlXGb8A5uGIFSpX",
+   "bpm": 123.0,
+   "cam": null,
+   "E": 0.816,
+   "V": 0.44,
+   "name": "Bring My Beat Back - Zombies in Miami Remix",
+   "art": [
+    "Zombies In Miami",
+    "Secret Echoes"
+   ],
+   "dur": 6.373983333333333
+  },
+  {
+   "id": "3RJRG34MYmh028ba4zUf7g",
+   "bpm": 125.0,
+   "cam": null,
+   "E": 0.943,
+   "V": 0.53,
+   "name": "12 Tsuki",
+   "art": [
+    "Bawrut"
+   ],
+   "dur": 5.504
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "lane": "Drift",
+  "playlist_id": "54wT4k3eOBKOpH0gTRMEvY",
+  "rationale": "Three tracks chosen on texture, with tempo following: a three-track block that must end at or above 76.3 cannot start below 71.3 (two steps of at most 2.5), so the open sits in the 73-78 band rather than at the bottom of the window. Oto (Fennesz with Ryuichi Sakamoto) opens as the thesis: soft, beatless, grainy piano and haze that asks nothing, and Sakamoto is the one artist already kept in the current lane (Bibo no Aozora), so it sits beside that without strain. Stars Of The Lid follows with two long drone pieces (Don't Bother They're Here, then Requiem for Dying Mothers Pt. 1), which is the patient, low-light texture the lane is for, and it is two tracks by one artist, within the limit. Steps are 1.8 and 2.3, and the last track lands at 77.9, 0.9 under the 78.8 joint. His log (2026-11-02/03) is all techno and house with no ambient evidence and no ambient plays, so no held current track had evidence to outrank these; none were kept or dropped by this block. Nothing here touches his rejections (Loidis, Khotin, CINTHIE, strip-club vocals) or the excluded artists.",
+  "tracks": [
+    {"id": "0VhkCytrhq2EjntoAkbjvZ", "bpm": 73.8, "name": "Oto", "artist": "Fennesz, Ryuichi Sakamoto", "why": "beatless, grainy piano and haze; announces the lane at once and shares Sakamoto with the kept Bibo no Aozora"},
+    {"id": "477naywDON3t1iAF4COlOV", "bpm": 75.6, "name": "Don't Bother They're Here", "artist": "Stars Of The Lid", "why": "slow-swelling drone, the patient texture that asks nothing"},
+    {"id": "4iCjh6ybA5uiLSIAlcrFuV", "bpm": 77.9, "name": "Requiem for Dying Mothers, Pt. 1", "artist": "Stars Of The Lid", "why": "warm string-drone close at 77.9, 0.9 below the 78.8 joint"}
+  ],
+  "notes": "Only 3 tracks, all from the pool; none of the current lane tracks were used. Lead-artist counts: Fennesz 1, Stars Of The Lid 2 (limit 2). Because a 3-track block must start at 71.3 or higher to reach 76.3, no sub-70 tracks were used; Suso Saiz (71.8-72.2) was the alternative opener. The brief's excluded list also names Sarah Davachi, so the twelve excluded artists were all checked; none appear."
+}

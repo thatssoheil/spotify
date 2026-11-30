@@ -1,0 +1,11 @@
+{
+  "lane": "Haze",
+  "playlist_id": "5Da14GhMSe8MEtyzEUM9ul",
+  "rationale": "The previous block now ends at 119.0, so the block opens at 121.0 (join 2.0), climbs 2.5 to 123.5, then 1.5 to 125.0, which is 2.0 under the 127.0 closing block. Every pick carries a voice or sung/sampled hook, which is the lane's winning trait. Loidis and Khotin lost him as hookless dub, so I excluded instrumental dub. Galcher Lustwerk's spoken-vocal haze opens, Eris Drew's vocal-led T4T mix sits in the middle, and Octo Octa's vocal-sample house closes. No artist appears twice in the block, and the block avoids Cinthie, Loidis, Khotin and every track listed as used elsewhere.",
+  "tracks": [
+    {"id": "7mkGyBb7Bhftg5St3Aka5K", "bpm": 121.0, "name": "Warming Up", "artist": "Galcher Lustwerk", "why": "murmured vocal over slow fog, announces the lane in the first bars, joins 119.0 at +2.0"},
+    {"id": "1igRDinuruKXDDLHFqOYvL", "bpm": 123.5, "name": "Hold Me - T4T Embrace Mix", "artist": "Eris Drew", "why": "vocal-led, warm and woozy, +2.5 step"},
+    {"id": "28vQdg4AnfUMNsPZDbM1at", "bpm": 125.0, "name": "I'm Trying", "artist": "Octo Octa", "why": "vocal-sample house hook, +1.5 step, hands off to 127.0 at +2.0"}
+  ],
+  "notes": "Joins: 119.0 -> 121.0 = 2.0; 125.0 -> 127.0 = 2.0. Steps: 2.5, 1.5. Hook content for Galcher and Octo Octa is from memory of the artists and was not checked against audio, so swap in Eris Drew 'Time to Move Close' (124.0) or Jeigo 'Lime Hawk' (125.0, Jeigo is in his recent rotation) if one fails. Eris Drew 'Hold Me - Synth-a-pella' (123.5) is an alternate for the middle slot."
+}

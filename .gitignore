@@ -1,0 +1,40 @@
+# ── derived / regenerable ────────────────────────────────────────────────────
+.state/
+features_cache.json
+features_cache.bak-*.json
+bpm_cache.json
+*.pyc
+__pycache__/
+
+# ── logs (append-only; the play record lives in data/plays.csv) ──────────────
+*.log
+logs/
+
+# ── dated local backups (git history is the backup now) ──────────────────────
+backups/
+dump-2026-10-25/
+
+# ── live sqlite (mutates every 30 min; exported to data/*.csv) ───────────────
+taste.db
+taste.db-journal
+taste.db-wal
+
+# ── transient ────────────────────────────────────────────────────────────────
+.tmp/
+*.tmp
+*.bak-*
+*.bak
+
+# ── cover drafts (lane finals are tracked) ───────────────────────────────────
+art/
+covers/_contact_sheet*.png
+covers/_family_row.png
+covers/_trip-preview.png
+covers/_trip-150.png
+covers/_trip-live.jpg
+covers/board.html
+covers/*-1400.png
+
+# ── secrets ──────────────────────────────────────────────────────────────────
+config/spotify.env
+.env

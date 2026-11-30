@@ -1,0 +1,78 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "rationale": "Satori’s hushed opener takes its cue from “Mori Shej” in the loved 11-18 set, and Soheil played the Sibold remix three times on 11-28. Purpurreiher and UUUU build pressure through repetition, then Cumulonimbus eases it without losing the low end. Ordinary is the back half’s longest and most patient record, with Never and More leaving enough space for the bass to carry into Streets of Gold. The revision keeps the emotional weight in the back half rather than saving an energy peak for slot nine.",
+  "tracks": [
+    {
+      "id": "45ueaBF3PKVpDI4h04r4yk",
+      "bpm": 118.005,
+      "name": "Pink & Orange Sky",
+      "artist": "Satori, Miou Amadée",
+      "why": "Miou Amadée’s hushed vocal sits inside Satori’s unhurried percussion and low-end sway."
+    },
+    {
+      "id": "4XyU0ejVdU766tdJ0EnIiP",
+      "bpm": 119.981,
+      "name": "No One Gets Left Behind - Konstantin Sibold Remix",
+      "artist": "DJ Yellow, Konstantin Sibold, Flowers and Sea Creatures",
+      "why": "Sibold’s deep-house remix keeps its ache in the space between the voice and the steady bass pulse."
+    },
+    {
+      "id": "3KSQ7Qu7094gKAJayYciII",
+      "bpm": 119.988,
+      "name": "My God, You Never Loved Me",
+      "artist": "Avangart Tabldot",
+      "why": "The spare, mournful house arrangement earns a reach exception on the strength of two plays of Avangart Tabldot’s “Secret Places”."
+    },
+    {
+      "id": "0aNEWht4v7T61S8uREhERE",
+      "bpm": 119.988,
+      "name": "Purpurreiher",
+      "artist": "Dominik Eulberg",
+      "why": "A dark synth figure earns the long run by building pressure over a steady pulse rather than rushing to a drop."
+    },
+    {
+      "id": "0rfLJGjPdvqHXgvDCTdGc6",
+      "bpm": 120.009,
+      "name": "UUUU - &ME Remix",
+      "artist": "WhoMadeWho, &ME, Rampa",
+      "why": "The &ME remix makes the voice part of the rolling bass groove rather than the payoff."
+    },
+    {
+      "id": "5sFx6SyVsHpumNO83hqDvX",
+      "bpm": 121.014,
+      "name": "Cumulonimbus",
+      "artist": "Nicolas Rada",
+      "why": "A patient progressive-house groove keeps its weight in the low end, with the reach exception backed by a logged play of Rada’s remix of “Menq” with Nick Warren."
+    },
+    {
+      "id": "4f6JENKUGM3V51OUFfwe5f",
+      "bpm": 123.022,
+      "name": "Ordinary - Live Version",
+      "artist": "Kollektiv Turmstrasse",
+      "why": "The live take earns its nine minutes by letting the mournful melody unfold over an unhurried floor pulse."
+    },
+    {
+      "id": "2LAgN5956cEbkUARGV4xaE",
+      "bpm": 123.976,
+      "name": "Never (Colyn Remix)",
+      "artist": "Joris Voorn, Colyn",
+      "why": "A steady arpeggiated bassline keeps the drifting strings and pads anchored."
+    },
+    {
+      "id": "7CuXB3Dr61IvDFEWfqG3sE",
+      "bpm": 124.027,
+      "name": "More",
+      "artist": "Jan Blomqvist, Elena Pitoulis",
+      "why": "Elena Pitoulis’s muted vocal sits over a spare minor-key pulse that leaves room for the bass."
+    },
+    {
+      "id": "6iYLrMiV3lIt3ONjH8waM8",
+      "bpm": 125.01,
+      "name": "Streets of Gold",
+      "artist": "Boris Brejcha, Ann Clue",
+      "why": "A minor-key bass loop and lean percussion keep the close moving without a big vocal or a last-minute peak."
+    }
+  ],
+  "notes": "I kept Ordinary over Relentless: the two would force a 0.188 energy drop, with no eligible bridge in their tempo gap. Both reach exceptions have logged artist plays. Only Purpurreiher and Ordinary exceed eight minutes. Seven tracks fall within the advisory 0.45–0.72 energy band; the Sibold remix and Purpurreiher miss it by 0.003 and 0.001. The valence median is below the advisory range. DJ Yellow, Joris Voorn and Boris Brejcha are the exact versions nominated in the revision; they are not printed in the original Deep pool table."
+}

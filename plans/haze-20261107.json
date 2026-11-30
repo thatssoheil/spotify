@@ -1,0 +1,92 @@
+{
+ "lane": "Haze",
+ "playlist_id": "5Da14GhMSe8MEtyzEUM9ul",
+ "rationale": "Full refresh with zero carry-over: all 12 picks are unserved pool tracks. Shaped as a 115-128 BPM climb from Maribou State's vocal-over-haze opener to Bicep, leaning on his liked canon (Ross from Friends, Bicep, Maribou State) and rotation (Marsh/Volen Sentir). Every pick has a voice or clear hook and pop >=143k, since hookless dub lost him (Loidis, Khotin). Popular artists were preferred over obscure ones because he finishes this lane at full length. Max two per lead artist.",
+ "tracks": [
+  {
+   "id": "6VNooTY5w9A9wg1YUsEbKB",
+   "bpm": 115.0,
+   "name": "Midas",
+   "artist": "Maribou State, Holly Walker",
+   "why": "vocal hook over haze, canon-adjacent Maribou State opener"
+  },
+  {
+   "id": "6ap5AekhAt3k6e0zAknDyV",
+   "bpm": 117.0,
+   "name": "Bunny",
+   "artist": "Tourist",
+   "why": "warm melodic woozy groove"
+  },
+  {
+   "id": "2lJ4d8MCT6ZlDRHKJ1br14",
+   "bpm": 119.0,
+   "name": "Cirrus",
+   "artist": "Bonobo",
+   "why": "big hook, melodic lift"
+  },
+  {
+   "id": "5Kc6PlCqX0arVgoku6lwtO",
+   "bpm": 120.0,
+   "name": "Blurry (feat. Sampa the Great)",
+   "artist": "Petite Noir, Sampa the Great",
+   "why": "sung hook with a guest vocal, hazy and melodic at the 120 step"
+  },
+  {
+   "id": "6QanbknK7HJMOaUqlNCxhz",
+   "bpm": 120.3,
+   "name": "A Brand New Start",
+   "artist": "Ross from Friends",
+   "why": "Ross from Friends, his liked canon"
+  },
+  {
+   "id": "7q8xVdmpBJHNOA6pZq1Hhw",
+   "bpm": 122.0,
+   "name": "Tell Me Are We",
+   "artist": "WhoMadeWho, Rampa",
+   "why": "sung melodic centrepiece, the most listened pick at 122"
+  },
+  {
+   "id": "2ukaVxEJ8PoNhb6Q6N0Ywm",
+   "bpm": 123.0,
+   "name": "Different",
+   "artist": "XIRA, Marsh, Volen Sentir",
+   "why": "Marsh/Volen Sentir are in his rotation"
+  },
+  {
+   "id": "5BXbxMsVG0q9cGs3OGSDeb",
+   "bpm": 124.0,
+   "name": "Next to Me - Adana Twins 'A Night At Revolver' Version",
+   "artist": "RÜFÜS DU SOL, Adana Twins",
+   "why": "sung hook over a hazy build into the Bicep stretch"
+  },
+  {
+   "id": "2infXICqVSUM3bbGSOgFOY",
+   "bpm": 125.1,
+   "name": "Air",
+   "artist": "Bicep, SOARR",
+   "why": "Bicep, canon, vocal fragment hook"
+  },
+  {
+   "id": "4Z4i631BesV0P6LTvfLAdL",
+   "bpm": 126.0,
+   "name": "Talk to Me You'll Understand",
+   "artist": "Ross from Friends",
+   "why": "Ross from Friends, vocal-sample hook"
+  },
+  {
+   "id": "3360fzHkXtFCGSnTpyBMRA",
+   "bpm": 127.0,
+   "name": "Howl",
+   "artist": "Elderbrook, Tourist",
+   "why": "sung hook"
+  },
+  {
+   "id": "0WfOuXw05LJq4ik1lVvTzi",
+   "bpm": 128.0,
+   "name": "Apricots",
+   "artist": "Bicep",
+   "why": "Bicep, melodic closer"
+  }
+ ],
+ "notes": ""
+}

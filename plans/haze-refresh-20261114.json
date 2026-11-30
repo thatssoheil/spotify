@@ -1,0 +1,105 @@
+{
+ "lane": "Haze",
+ "playlist_id": "5Da14GhMSe8MEtyzEUM9ul",
+ "cycle": "20261114",
+ "rationale": "Haze is rebuilt as a dub techno / dub house lane. The old roster was half festival house and that register is what read cheap. This is all space and delay: Basic Channel, Intrusion, Vainqueur, Deepchord, Substance, Monolake, Fluxion, Interstellar Funk, Steffi — one continuous 124-133 BPM room, no hooks, no drops, no toplines.",
+ "tracks": [
+  {
+   "id": "0dC0x8MaaASf0zenCVA4zc",
+   "bpm": 124.02,
+   "pop": 160921,
+   "name": "Quadrant Dub I",
+   "artist": "Basic Channel",
+   "why": ""
+  },
+  {
+   "id": "4OQWPJlhGP0IL8BdkM58f6",
+   "bpm": 125.01,
+   "pop": null,
+   "name": "Intrusion — hand-verified",
+   "artist": "Intrusion",
+   "why": ""
+  },
+  {
+   "id": "0eugKJixMtu4RxjfQawAzw",
+   "bpm": 126.0,
+   "pop": 68417,
+   "name": "Hypnotica Scale",
+   "artist": "Sandwell District",
+   "why": "dub techno with teeth — the one American counterweight to the Berlin echo"
+  },
+  {
+   "id": "0u5nuOLkr327RzPSdiN1j8",
+   "bpm": 126.6,
+   "pop": 107124,
+   "name": "Reverberate",
+   "artist": "Vainqueur, Substance",
+   "why": ""
+  },
+  {
+   "id": "39F069Cs96smeQwgNkTnry",
+   "bpm": 127.0,
+   "pop": null,
+   "name": "Deepchord — hand-verified",
+   "artist": "Deepchord",
+   "why": ""
+  },
+  {
+   "id": "3R9USrMiWMYQR7MVsoULQO",
+   "bpm": 127.41,
+   "pop": null,
+   "name": "Substance — hand-verified",
+   "artist": "Substance",
+   "why": ""
+  },
+  {
+   "id": "7vogd7HTeDyfR0cHxapn89",
+   "bpm": 128.02,
+   "pop": 91938,
+   "name": "Thru Stalactites",
+   "artist": "Monolake",
+   "why": ""
+  },
+  {
+   "id": "3iBrW5gWNcNhK2A8fNrWKy",
+   "bpm": 130.0,
+   "pop": 185174,
+   "name": "Reminiscence",
+   "artist": "Monolake",
+   "why": ""
+  },
+  {
+   "id": "4sQKEvSv8rKcllXQ6lBMRj",
+   "bpm": 130.01,
+   "pop": null,
+   "name": "Fluxion — hand-verified",
+   "artist": "Fluxion",
+   "why": ""
+  },
+  {
+   "id": "70xnrE1s4n9MiOAil1432q",
+   "bpm": 132.07,
+   "pop": 76568,
+   "name": "Inversion",
+   "artist": "Basic Channel",
+   "why": ""
+  },
+  {
+   "id": "7cKC6px09Iq0Im8XcvV2jV",
+   "bpm": 133.0,
+   "pop": 101138,
+   "name": "Caves of Steel - Convextion Remix",
+   "artist": "Interstellar Funk, Convextion",
+   "why": ""
+  },
+  {
+   "id": "4zBUHciGgQHJXWb9qJAFKM",
+   "bpm": 133.01,
+   "pop": 62642,
+   "name": "Irreversible Cessation",
+   "artist": "Steffi",
+   "why": "closes in the dark, unresolved — the note this lane should end on"
+  }
+ ],
+ "notes": "Reach data barely exists for this canon: Intrusion, Deepchord and Fluxion have no Deezer rank, so they are unscored rather than weak. Haze runs a 40k floor because of that."
+}

@@ -1,0 +1,64 @@
+{
+ "lane": "Broken",
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "rationale": "Broken was the cheapest lane in the set at a 67,806 median, with five of eight tracks under the floor. This rebuild doubles its reach to about 166,000 and every track clears 120,000: Dopplereffekt and Cignol carrying the electro spine, Plaid and Peverelist for the dub edge, Nite Fleit for the modern cut.",
+ "tracks": [
+  {
+   "id": "4I7ocWqAIdrn7zpNUBoP3P",
+   "bpm": 134.36,
+   "name": "Superior Race",
+   "artist": "Dopplereffekt",
+   "why": "244,873 — fit at this rung, above the floor"
+  },
+  {
+   "id": "7wzAVJyAy0wFVYEWsEcaYW",
+   "bpm": 135.0,
+   "name": "Managed Devices",
+   "artist": "Cignol",
+   "why": "303,594 — fit at this rung, above the floor"
+  },
+  {
+   "id": "7pIUtnk3nvmjEIG4uGoDZP",
+   "bpm": 135.29,
+   "name": "Technic 1200",
+   "artist": "Dopplereffekt",
+   "why": "164,828 — fit at this rung, above the floor"
+  },
+  {
+   "id": "2WGUCJpdJmA16xcEGp4g0V",
+   "bpm": 135.92,
+   "name": "CLOCK",
+   "artist": "Plaid",
+   "why": "226,076 — fit at this rung, above the floor"
+  },
+  {
+   "id": "3Zqb7PKdnTZ8vxKlOyUBfg",
+   "bpm": 136.01,
+   "name": "Parallax",
+   "artist": "Nite Fleit, False Persona",
+   "why": "127,373 — fit at this rung, above the floor"
+  },
+  {
+   "id": "1DxvkBAExfcsgq8H916RUL",
+   "bpm": 137.89,
+   "name": "Roll with the Punches",
+   "artist": "Peverelist",
+   "why": "168,888 — fit at this rung, above the floor"
+  },
+  {
+   "id": "7arHDHpGPly92y5OBw3TXo",
+   "bpm": 137.99,
+   "name": "Circling",
+   "artist": "Appleblim, Peverelist",
+   "why": "147,189 — fit at this rung, above the floor"
+  },
+  {
+   "id": "6uBCzd2nGmCJse2r9ookB6",
+   "bpm": 140.0,
+   "name": "Anatomy of the Senses",
+   "artist": "Nite Fleit, Mall Grab",
+   "why": "144,811 — fit at this rung, above the floor"
+  }
+ ],
+ "notes": "Eight tracks, not twelve, because the pool runs out: above 140 BPM the only two scored records are Aloka at 150 (a 10 BPM hole) and a spurious Bruce Springsteen match. Shortening beats thinning — the lane ends at 140 instead of its 150 ceiling."
+}

@@ -1,0 +1,133 @@
+{
+ "lane": "Drift",
+ "stage": "built",
+ "constraints": [
+  4.0,
+  3
+ ],
+ "chain": [
+  {
+   "id": "2wWBJrfkvZRrYD9ek8wU1W",
+   "bpm": 68.4,
+   "cam": null,
+   "E": 0.0127,
+   "V": 0.0381,
+   "name": "Bibo no Aozora",
+   "art": [
+    "Ryuichi Sakamoto"
+   ],
+   "dur": 6.1817166666666665
+  },
+  {
+   "id": "0aO0VzGOXaamluotV8aD3U",
+   "bpm": 71.0,
+   "cam": null,
+   "E": 0.35,
+   "V": 0.0654,
+   "name": "1 Room",
+   "art": [
+    "Perila"
+   ],
+   "dur": 3.8666666666666667
+  },
+  {
+   "id": "3aLGTrQERQAPvudtI1VEjZ",
+   "bpm": 73.1,
+   "cam": null,
+   "E": 0.457,
+   "V": 0.0362,
+   "name": "Dream Song Of The Woman",
+   "art": [
+    "Pendant"
+   ],
+   "dur": 11.175666666666666
+  },
+  {
+   "id": "2wQlywnCQG88drPNdEOuRO",
+   "bpm": 76.6,
+   "cam": null,
+   "E": 0.344,
+   "V": 0.192,
+   "name": "Petals",
+   "art": [
+    "Bibio"
+   ],
+   "dur": 2.6
+  },
+  {
+   "id": "7IUj3w9qbHVPXl1ApW19yi",
+   "bpm": 77.5,
+   "cam": null,
+   "E": 0.991,
+   "V": 0.0363,
+   "name": "The Idyllic Gate Between Realms",
+   "art": [
+    "Ebony Pendant"
+   ],
+   "dur": 4.60245
+  },
+  {
+   "id": "0AXfx8KBcjY3TlrHmApvNr",
+   "bpm": 78.0,
+   "cam": null,
+   "E": 0.0899,
+   "V": 0.0408,
+   "name": "Continuum 3",
+   "art": [
+    "Nala Sinephro"
+   ],
+   "dur": 4.125616666666667
+  },
+  {
+   "id": "0bMixpUhrbM5gLI1QBwBDm",
+   "bpm": 81.3,
+   "cam": null,
+   "E": 0.132,
+   "V": 0.0315,
+   "name": "Conversation 1",
+   "art": [
+    "Ryuichi Sakamoto",
+    "alva noto"
+   ],
+   "dur": 6.839883333333334
+  },
+  {
+   "id": "2424itFKDyceMRejjiQugg",
+   "bpm": 82.5,
+   "cam": null,
+   "E": 0.197,
+   "V": 0.0633,
+   "name": "XRAY",
+   "art": [
+    "Actress"
+   ],
+   "dur": 3.5194
+  },
+  {
+   "id": "292cAPI9bAJZseQb9ZsaTq",
+   "bpm": 84.9,
+   "cam": null,
+   "E": 0.326,
+   "V": 0.0705,
+   "name": "What Is It That Breaks - Oklou's Version",
+   "art": [
+    "Oklou",
+    "Malibu"
+   ],
+   "dur": 3.7378
+  },
+  {
+   "id": "2qMLbeUM1IunPifKpvzqDx",
+   "bpm": 85.7,
+   "cam": null,
+   "E": 0.208,
+   "V": 0.0759,
+   "name": "Enough",
+   "art": [
+    "Fred again..",
+    "Brian Eno"
+   ],
+   "dur": 5.374983333333334
+  }
+ ]
+}

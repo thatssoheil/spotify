@@ -1,0 +1,78 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "Built to settle, not climb: the last set died at slot 6 on a -6.2 dB, 0.66-0.83 run, so every record here sits between 0.40 and 0.64 energy and at or under -10.1 dB, and no step jumps more than 2.2 dB in level. The head keeps the three holds he actually played (Around One, Tarantism, Pachamama - the last twice) inside a low 0.40-0.55 open; After Dark and Menq were retired only because they master above the -10 dB ceiling. The close was chosen first from the strongest reach in the pool - At The End (421k), Lonely Raver (235k), In Spite Of Everything (321k) - and steps down in level -13.3 -> -12.8 -> -15.7 dB, ending on the quietest, piano-led master in the set. Valence median ~0.21, nothing above 0.35, no credited singer, 118 -> 124 BPM in steps of 2 or less, 64.7 min.",
+ "tracks": [
+  {
+   "id": "783kXN9tusrzVvfxK0rUjq",
+   "bpm": 118.0,
+   "name": "Walk Away",
+   "artist": "Bedouin",
+   "why": "thesis: 0.40 energy, -13.1 dB, slow-blooming 7.6 min Bedouin cut (not the loud vocal one he stopped at)"
+  },
+  {
+   "id": "4CkuYeUgX6NdJKe8j4327i",
+   "bpm": 120.0,
+   "name": "Around One",
+   "artist": "Petar Dundov",
+   "why": "hold: the long Dundov opener he played through last set, 0.40 / -12.9 dB"
+  },
+  {
+   "id": "1hchcXyOsDcLOM6AA0nFsx",
+   "bpm": 120.0,
+   "name": "Second Sun",
+   "artist": "Ben Böhmer, Nils Hoffmann",
+   "why": "341k reach, instrumental, 0.41 - keeps the open low"
+  },
+  {
+   "id": "58zYpJ1sE0nuSZgtwRjRTa",
+   "bpm": 120.0,
+   "name": "Tarantism",
+   "artist": "YokoO, Retza",
+   "why": "hold he played; first gentle lift to 0.52"
+  },
+  {
+   "id": "4A4Q7oe9jOpRdXM8dTqBxh",
+   "bpm": 120.0,
+   "name": "Rave Flute",
+   "artist": "Henry Saiz",
+   "why": "Henry Saiz instrumental, 0.55, valence 0.06"
+  },
+  {
+   "id": "6dQqBZrWOzrQtTENStfHrH",
+   "bpm": 121.0,
+   "name": "Pachamama",
+   "artist": "YokoO, Retza",
+   "why": "hold he played twice - the strongest evidence in the lane"
+  },
+  {
+   "id": "4Dl3Q7oz5wfIq0hdYT37LE",
+   "bpm": 121.0,
+   "name": "Kiczo",
+   "artist": "Recondite",
+   "why": "Recondite reference sound, 0.57, starts the walk down in level"
+  },
+  {
+   "id": "6Mx1BuRjrYZeKqEDkEG6wX",
+   "bpm": 122.0,
+   "name": "At The End",
+   "artist": "Viken Arman",
+   "why": "421k reach, the set ceiling at 0.64 and -13.3 dB"
+  },
+  {
+   "id": "7cmnxZinUFs7jyjdHh9vY8",
+   "bpm": 124.0,
+   "name": "Lonely Raver",
+   "artist": "Viken Arman",
+   "why": "235k, 7.2 min, eases to 0.56"
+  },
+  {
+   "id": "6pJ7aIum1zU5MsrC5GI0JK",
+   "bpm": 124.0,
+   "name": "In Spite Of Everything",
+   "artist": "Henrik Schwarz, Bugge Wesseltoft",
+   "why": "321k, piano-led and the quietest master in the set (-15.7 dB) - lands soft"
+  }
+ ],
+ "notes": "Peak energy is 0.64 at slot 8; the energy tail (0.57/0.64/0.56/0.63) is a plateau, not a climb, while loudness falls 5.3 dB from slot 7 to slot 10. Vocal status of Walk Away and Kiczo checked from credits only (no named vocalist); web verification was unavailable."
+}

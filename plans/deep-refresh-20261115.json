@@ -1,0 +1,97 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "cycle": "20261115",
+ "rationale": "Deep, rebuilt tail-first. The previous cycle broke at track 8, where three consecutive bright records (valence 0.52-0.63) took over a lane that had been running at 0.07-0.17 — and one of them, I Get Deep, was a vocal. This set holds valence at 0.31 or below from first track to last and never lifts energy by more than 0.27. The arc is deliberately short (120-127): the pool above 127 at this floor is peak-time only, so the ceiling was held rather than filled. Eleven records instead of twelve, because the twelfth would have been a Cloonee single.",
+ "tracks": [
+  {
+   "id": "5cqnF2ZnMMvlqnghj2LP0m",
+   "bpm": 119.99,
+   "pop": 113990,
+   "name": "The Artist",
+   "artist": "Fahlberg",
+   "why": "The Artist is the most expensive-sounding groove in the pool: dry, close, no release"
+  },
+  {
+   "id": "415Nm7jpf92f7sUm0xhUE8",
+   "bpm": 121.94,
+   "pop": 110793,
+   "name": "Epika",
+   "artist": "Guy Mantzur",
+   "why": "Epika is the pool's cleanest lift at 122: dark, melodic, and it never turns major"
+  },
+  {
+   "id": "3z0t1g7utTn732hVEBgOoT",
+   "bpm": 122.0,
+   "pop": 142152,
+   "name": "Dreamt of Tomorrow",
+   "artist": "Marino Canal",
+   "why": "Dreamt of Tomorrow lifts without brightening — melody carried in minor"
+  },
+  {
+   "id": "2uKOMeWN5Eiy2MdPl4hbNw",
+   "bpm": 122.0,
+   "pop": 197057,
+   "name": "Near - Far",
+   "artist": "Jesse Kendal",
+   "why": "Near - Far empties the room on purpose; the record a quiet-luxury set needs after its first lift"
+  },
+  {
+   "id": "1gvl8nI6ZxkKmXOPM3D4Kq",
+   "bpm": 122.01,
+   "pop": 102728,
+   "name": "Pronto Arpeggio",
+   "artist": "Bawrut",
+   "why": "Pronto Arpeggio is arpeggio hypnosis, no hook to latch onto"
+  },
+  {
+   "id": "4CEzuwFBhVZrsyN9dlXpbO",
+   "bpm": 123.0,
+   "pop": 103007,
+   "name": "Higher",
+   "artist": "Yulia Niko",
+   "why": "Higher holds the energy at arm's length — movement without release"
+  },
+  {
+   "id": "3u5Imfbf87QIaaNttacLpJ",
+   "bpm": 123.99,
+   "pop": 114848,
+   "name": "Where Is Home - Matthias Meyer remix",
+   "artist": "Guy Mantzur",
+   "why": "Where Is Home is the deepest thing here: the sorrow seasoning, twenty-five years of it"
+  },
+  {
+   "id": "3o2AbXkYExiWOkAawtsrrR",
+   "bpm": 124.01,
+   "pop": 90973,
+   "name": "Computer Controlled (this is s.e.x)",
+   "artist": "Avangart Tabldot",
+   "why": "Computer Controlled is machine-funk restraint — the one nod to the dancefloor that never winks"
+  },
+  {
+   "id": "01VCUpI3pgLJXDabXHUlyG",
+   "bpm": 126.01,
+   "pop": 112013,
+   "name": "Perspective",
+   "artist": "Harrison BDP",
+   "why": "Perspective turns the lights down at the exact point last cycle turned them up"
+  },
+  {
+   "id": "7bhp992MbLQU8QKxT4DXZy",
+   "bpm": 126.04,
+   "pop": 105774,
+   "name": "Midas Touch",
+   "artist": "Yotam Avni",
+   "why": "Midas Touch is the lane's centre of gravity: expensive, minor, unhurried"
+  },
+  {
+   "id": "5smcBVcUk7KKEnCqFPmhZd",
+   "bpm": 127.0,
+   "pop": 111263,
+   "name": "Sweet Dreams",
+   "artist": "Harrison BDP",
+   "why": "Sweet Dreams closes dark and moving at once — confidence without a hook"
+  }
+ ],
+ "notes": "Built by hand from the Deep pool at an 80k floor (the 120k floor left six legal records after this week's served list). No vocal-led records: vocalists and hook-forward names (Koletzki/Fran, Eli & Fur, Buika, Adriatique, Cloonee, Dennis Quin) excluded by name. Two each from Marino Canal and Harrison BDP. The last three tracks are the darkest. Reach (Marino Canal feat. David O'Dowda) was cut for carrying a vocal; Epika replaced it."
+}

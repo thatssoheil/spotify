@@ -1,0 +1,73 @@
+{
+ "lane": "Broken",
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "cycle": "20261116-quiet2",
+ "rationale": "Built close-first inside the only contiguous legal band, 132.0-135.7 BPM: the quiet floor (<= -10 dB), the 0.35-0.68 register and the 2.5-BPM step cut the pool to 13 records, and the 127.6-128.7 trio (The Other People Place, Concave 1, Der Zyklus) cannot join it because nothing legal sits at 129-131. The back half carries Drexciya's Star Chamber (120k, the strongest electro record left) and closes on Shifted Phases at 0.68 / -11.3 dB, replacing last night's 0.99/0.90/0.91 brickwall ending; every record sits between -11.0 and -21.5 dB. Energy runs 0.46-0.63-0.58-0.63-0.49-0.42-0.58-0.68: no fall over 0.14, no rise over 0.17, median 0.58. Six of eight are electro proper; the two Vynehall Mothras are there only because the 0.58 median needs five records at or under 0.58 and the electro pool holds three (Nosine, Star Chamber, Zwoelf) - the alternative was Pangaea's You & I, which is struck.",
+ "tracks": [
+  {
+   "id": "2MRJ7gYtVdginsB1Tv2ITi",
+   "bpm": 132.0,
+   "pop": 102166,
+   "name": "Nosine (2025 Rework)",
+   "artist": "James Shinra",
+   "why": "Thesis: dry, minor (0.11 valence) machine electro at -21.5 dB, the quietest master in the pool, announces cold-and-quiet from bar one."
+  },
+  {
+   "id": "6njp5m0fyIGQo5QRH3WtD6",
+   "bpm": 133.0,
+   "pop": 48669,
+   "name": "Monolith",
+   "artist": "Reptant",
+   "why": "Reptant, a rostered electro name, lifts the body to 0.63 at -12.2 dB without a cliff."
+  },
+  {
+   "id": "0PIaYuOTABJPMOb6GxrDEm",
+   "bpm": 133.0,
+   "pop": 76537,
+   "name": "Mothra - Edit",
+   "artist": "Leon Vynehall",
+   "why": "Off-lane fill (Vynehall, broken-beat not electro): the only way to land five records under the 0.58 median; 3.9-min edit, 0.20 valence."
+  },
+  {
+   "id": "5LetYRHnZK8T7SPgNAO2tz",
+   "bpm": 134.0,
+   "pop": 77267,
+   "name": "At the End of the World",
+   "artist": "James Shinra",
+   "why": "Second James Shinra, back to proper electro at 0.63 / -12.6 dB."
+  },
+  {
+   "id": "3WLCuV8rPYbYrjSsI31a4q",
+   "bpm": 133.8,
+   "pop": 120615,
+   "name": "Drexcyen Star Chamber",
+   "artist": "Drexciya",
+   "why": "Drexciya, the spine and the pool's top-reach electro record (120k), held for the back half at 0.49 / -13.9 dB."
+  },
+  {
+   "id": "4jKudQqZgoQMhOvpGdcnYi",
+   "bpm": 133.0,
+   "pop": 102948,
+   "name": "Mothra",
+   "artist": "Leon Vynehall",
+   "why": "Hold from the rejected set, off-lane (Vynehall); the 0.42 valley before the close, spaced three slots from its edit."
+  },
+  {
+   "id": "7veTVdeR71PUc3lomwKCsm",
+   "bpm": 135.0,
+   "pop": null,
+   "name": "Zwoelf - Arpanet Helium Shell Remodel",
+   "artist": "Arpanet, The Exaltics",
+   "why": "Arpanet on The Exaltics, quiet-widening Detroit electro at 0.58 / -13.5 dB; the one unscored bridge."
+  },
+  {
+   "id": "29bzZNPQndfXjNOXfQ04V5",
+   "bpm": 135.7,
+   "pop": 45307,
+   "name": "Scattering Pulsars",
+   "artist": "Shifted Phases",
+   "why": "Shifted Phases (Drexciya lineage) closes at 0.68 / -11.3 dB, 0.06 valence: a cold lift, not a brickwall."
+  }
+ ],
+ "notes": "Tempo is not strictly ascending: 134.0 -> 133.8 -> 133.0 at slots 4-6 (a 1.0 BPM dip inside a 3.7 BPM band) so the strongest records sit in the back half and the tail-reach check holds without an exemption. Off-lane: slots 3 and 6 (Leon Vynehall, Mothra edit and original - the same composition twice). One unscored record (Zwoelf). Run time 39.5 min. The brief's 'honest maximum ~8' counts windows only; under the register rules 8 is reachable only with two off-lane fills, and an all-electro set tops out at 5 records (~26 min)."
+}

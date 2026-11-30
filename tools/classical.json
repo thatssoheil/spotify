@@ -1,0 +1,116 @@
+{
+ "lane": "Classical",
+ "playlist_id": "0xt6DztfBP9lqyOOGgR4IB",
+ "mode": "curated-by-work",
+ "created": "2026-11-11",
+ "cycle_rule": "half survives each cycle (recordings rotate, works stay)",
+ "gates": "none — no bpm band, no reach floor, no artist cap",
+ "works": [
+  {
+   "work": "Goldberg Variations, BWV 988: Aria",
+   "composer": "J.S. Bach",
+   "performer": "Glenn Gould (1981)",
+   "id": "5bu9A6uphPWg39RC3ZKeku",
+   "minutes": "3:04"
+  },
+  {
+   "work": "Gymnopédie No. 1",
+   "composer": "Erik Satie",
+   "performer": "Philippe Entremont",
+   "id": "5OPT7l9b5SMwfTQgLPoNl7",
+   "minutes": "3:25"
+  },
+  {
+   "work": "Cantus in memoriam Benjamin Britten",
+   "composer": "Arvo Pärt",
+   "performer": "Paavo Järvi, Estonian National Symphony Orchestra",
+   "id": "6a48CvQ2ZktRhAmLUdJW70",
+   "minutes": "6:48"
+  },
+  {
+   "work": "Les tendres plaintes (Pièces de clavecin, Suite in D, RCT 3)",
+   "composer": "Jean-Philippe Rameau",
+   "performer": "Víkingur Ólafsson",
+   "id": "5ri67RAEZagRuHyRORNzlV",
+   "minutes": "2:36"
+  },
+  {
+   "work": "Les tendres plaintes (Pièces de clavecin, Suite in D, RCT 3)",
+   "composer": "Jean-Philippe Rameau",
+   "performer": "Jiwon Choi",
+   "id": "1Gc0X6VzNSzqieQFwmcjPa",
+   "minutes": "3:27"
+  },
+  {
+   "work": "Nunc dimittis",
+   "composer": "Arvo Pärt",
+   "performer": "Estonian Philharmonic Chamber Choir, Paul Hillier",
+   "id": "4yYRXposEvz7XSKLxBZipk",
+   "minutes": "6:55"
+  },
+  {
+   "work": "Pavana Lachrymae (after Dowland's 'Flow, my tears')",
+   "composer": "William Byrd",
+   "performer": "Shani Diluka",
+   "id": "17o3qG8pOJA5PMFPzKFjN4",
+   "minutes": "5:13"
+  },
+  {
+   "work": "Piano Sonata No. 32 in C minor, Op. 111: II. Arietta. Adagio molto semplice e cantabile",
+   "composer": "Ludwig van Beethoven",
+   "performer": "Stephen Kovacevich",
+   "id": "3IRRIXe5IA3HX6wpxbvYTp",
+   "minutes": "17:10"
+  },
+  {
+   "work": "Symphony No. 3, Op. 36: II. Lento e Largo",
+   "composer": "Henryk Górecki",
+   "performer": "Dawn Upshaw, David Zinman, London Sinfonietta",
+   "id": "4iCn374fZg5UbGD1xFNo1m",
+   "minutes": "9:27"
+  },
+  {
+   "work": "Pavane pour une infante défunte",
+   "composer": "Maurice Ravel",
+   "performer": "Herbert von Karajan, Berliner Philharmoniker",
+   "id": "1Iu2YNd9cPyEFhMVMUUEXz",
+   "minutes": "7:13"
+  },
+  {
+   "work": "Lonely Angel",
+   "composer": "Pēteris Vasks",
+   "performer": "Margaret Batjer, Los Angeles Chamber Orchestra, Jeffrey Kahane",
+   "id": "2wBh7YJa3BmeAGe4Vokzkw",
+   "minutes": "13:23"
+  },
+  {
+   "work": "Quatuor pour la fin du Temps: V. Louange à l'Éternité de Jésus",
+   "composer": "Olivier Messiaen",
+   "performer": "Yo-Yo Ma, Kathryn Stott",
+   "id": "1HMUl1cfGMbIdMUOCT42D6",
+   "minutes": "10:17"
+  }
+ ],
+ "survive_next_cycle": [
+  "Goldberg Variations, BWV 988: Aria",
+  "Gymnopédie No. 1",
+  "Cantus in memoriam Benjamin Britten",
+  "Symphony No. 3, Op. 36: II. Lento e Largo",
+  "Pavane pour une infante défunte",
+  "Lonely Angel"
+ ],
+ "next_cycle_adds": "NEXT CYCLE (written 2026-11-16, from this cycle's evidence): (1) Lonely Angel sat at slot 10 and has now been unreached twice — if it is still at 0 plays, rotate it out and do not re-schedule it above slot 8. (2) 6 of 12 slots are solo piano. Piano is the one sound he has never skipped here, but that share is lopsided: trade one piano slot for orchestra or voice next cycle. (3) The Mahler Adagietto was skipped in BOTH readings (Abbado 1 play, Boulez 2) — it is a skip, not an unreached tail. Do not schedule the Adagietto again without a third, different reading. (4) Verified but unused from the 2026-11-16 search (ids already checked, use the table in plans/classical-refresh-brief-20261116.md): Barber Adagio, Feldman 'Palais de Mari', Feldman 'For Bunita Marcus', Tallis 'Spem in alium', Vasks 'Musica dolorosa', Bruckner Symphony No.7 Adagio, Glass 'Opening', Dowland 'Flow my tears'. (5) Works that rotated out and may return in a new reading: Couperin 'Les Barricades mysterieuses' (0 plays — unreached, it sat at slot 3), Purcell's Dido lament (cello transcription, 1 play), Morales 'Parce mihi' (2 plays), Part 'Spiegel im Spiegel' (0 plays, unreached tail).",
+ "cover": {
+  "file": "art/classical-b.jpg",
+  "rendered_by": "tools/cover_art.py",
+  "design": "twelve descending hairlines (one per work) on ink, champagne title",
+  "variants": [
+   "art/classical-a.jpg",
+   "art/classical-c.jpg"
+  ],
+  "live_hash": "ab67706c0000da84e95c641ff1df79cbbd3f05ce",
+  "set": "2026-11-11"
+ },
+ "cycle": "2026-11-16",
+ "last_refresh": "2026-11-16"
+}

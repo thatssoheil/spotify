@@ -1,0 +1,29 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "rationale": "The close is a short lift and a soft landing that stays inside the lane's 112-128 band: Fantastic Man rolls in warm at 127, the KiNK remix of Bawrut gives the block its one arpeggiated, hardware-bright peak, and Baltra's wistful lo-fi house ends the session at 128. The evidence: the lane brief asks for warm, melodic and instrumental, and his two 'strip clubby' cuts (Cinthie 'Just Us', Luuk van Dijk / Kolter 'Good 4 U') plus Cinthie's 'U Gotta Believe' rule out hook-led vocal tech-house. That disqualifies most of the 128-130 pool: Luuk van Dijk x4, Kolter, Cloonee/Prospa (Sybil diva vocal), Jaden Thompson, Soulsearcher's 'Can't Get Enough!' sample, Ammo Avenue 'Triple X', and Kerri Chandler's vocal 'You Are In My System'. Fantastic Man and KiNK fit the machine-funk and cosmic side of his recent plays (Radioactive Man 'Sinkhole' x2 in Broken, Moderna in Sun), and Baltra fits the moody, pad-led warmth of the proven Deep holds (Sames 'THIRST', Biesmans 'Creme Brulee'). I left out Cinthie's 'Mellifluous' even though she is in rotation, because two of her tracks were cut and two cuts make a pattern. The block ends on a resolve instead of climbing to 129-130, because a peak there would read as a different lane.",
+  "tracks": [
+    {
+      "id": "5X0UooIdk6SnYmqYT4VARD",
+      "bpm": 127.0,
+      "name": "West Coast",
+      "artist": "Fantastic Man",
+      "why": "warm, melodic and instrumental, carrying the body's groove up to the top of the range"
+    },
+    {
+      "id": "0MKY1CRH1QkS05cERt3qUJ",
+      "bpm": 127.0,
+      "name": "Pronto Arpeggio - KiNK Remix",
+      "artist": "Bawrut, KiNK",
+      "why": "the block's one lift, with an arpeggiated hardware glow in place of a vocal hook"
+    },
+    {
+      "id": "19f9HfywJkfvFa9gaYg6XZ",
+      "bpm": 128.0,
+      "name": "Breathe Deep",
+      "artist": "Baltra",
+      "why": "a wistful, pad-led landing that leaves the session warm, not spent"
+    }
+  ],
+  "notes": "JUNCTION CONFLICT: the brief says the previous block ends at 124 and track 1 must be within 2.5 BPM of it, but the 127-130 window has nothing below 127, so 124 -> 127 is a 3.0 step. The body block must end at 124.5 or higher; the current holds Kilian (Rodriguez Jr., 125) or Creme Brulee (Biesmans, 126) bridge it cleanly. 'Next block starts at 999' is read as 'no next block'. TEMPO: I kept the block at 127-128 on purpose because the Deep band in lanes.json tops out at 128; the brief's 130 ceiling is room I did not need. ALTERNATES if the tail review cuts a pick: Harrison BDP 'Eternal Space' (5Zemvx9rfDrJG6FMyOIrKR, 128) or 'Parallax' (0K60r7QmZ0eHcVzGQxlcGz, 128) for Baltra; Fantastic Man 'Beyond Control' (3lfStsT7oIPpNC0oB7hM96, 129) only if a higher ending is wanted. That title has two ids in the pool (also 6WhTKGrJaMbTbEtQvU5yKR), so never use both. HOLD NOT USED: Da Fonk (Cinthie Remix, 127) is a valid hold that he played twice, but this block was restricted to pool ids. HEADROOM: roughly 8 of the 38 candidates are defensible for this lane, which is just above 2.5x three slots. Track character comes from artist and remixer profiles, not from listening; I did not audition them. Read back after adding in case a release shows up as a null item in the NG market."
+}

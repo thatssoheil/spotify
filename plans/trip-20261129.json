@@ -1,0 +1,145 @@
+{
+  "lane": "Trip",
+  "cycle": "2026-11-29",
+  "tracks": [
+    {
+      "id": "7yXoBxYhK4lQ6DG9x4pisC",
+      "name": "Say You Will",
+      "artists": ["Yellow House"],
+      "bpm": 91.928,
+      "energy": 0.297,
+      "valence": 0.0668,
+      "popularity": null,
+      "minutes": 3.26,
+      "rationale": "The close, hushed singing sets the hour while a soft drum-and-bass pulse gets the drive moving."
+    },
+    {
+      "id": "2ZqhjS3T4r3DLcQqI2sqf5",
+      "name": "The Wheel",
+      "artists": ["SOHN"],
+      "bpm": 180.051,
+      "energy": 0.431,
+      "valence": 0.26,
+      "popularity": null,
+      "minutes": 3.88,
+      "rationale": "A chopped vocal loop and clipped electronic beat make the sung refrain feel uneasy rather than weightless."
+    },
+    {
+      "id": "0sZLzafgqCzvnzhh8B97r2",
+      "name": "Weirdo",
+      "artists": ["Suki Waterhouse"],
+      "bpm": 137.713,
+      "energy": 0.456,
+      "valence": 0.288,
+      "popularity": null,
+      "minutes": 3.52,
+      "rationale": "The drums give Waterhouse's bruised vocal a slow sway instead of leaving it to float."
+    },
+    {
+      "id": "2fRKOGQ5C3YwR54gevNxxt",
+      "name": "Fool of Me (feat. Chet Faker)",
+      "artists": ["Say Lou Lou", "Chet Faker"],
+      "bpm": 112.029,
+      "energy": 0.521,
+      "valence": 0.168,
+      "popularity": null,
+      "minutes": 4.69,
+      "rationale": "The breathy duet turns betrayal into a slow, syncopated groove."
+    },
+    {
+      "id": "4KMAOy8vzCN1BDBVjLvytE",
+      "name": "Open Season - Une Autre Saison",
+      "artists": ["Josef Salvat"],
+      "bpm": 89.985,
+      "energy": 0.602,
+      "valence": 0.412,
+      "popularity": null,
+      "minutes": 4.08,
+      "rationale": "Salvat's close French phrasing keeps the bass-and-drum strut intimate as the hooks get bigger."
+    },
+    {
+      "id": "6T2TSk6rNtySifGzQCWztN",
+      "name": "OVERWHELMING FEAR",
+      "artists": ["Sofia and the Antoinettes"],
+      "bpm": 97.012,
+      "energy": 0.78,
+      "valence": 0.285,
+      "popularity": null,
+      "minutes": 4.17,
+      "rationale": "An urgent vocal and insistent drums turn the tension into motion; this is the last hard push before the crest."
+    },
+    {
+      "id": "1c8TlqlJnaTDsU8wIUNsbj",
+      "name": "Ocean",
+      "artists": ["Kid Wise"],
+      "bpm": 88.995,
+      "energy": 0.573,
+      "valence": 0.122,
+      "popularity": null,
+      "minutes": 7.07,
+      "rationale": "The vocal and repeating drum pulse sustain a long, dark build that puts real space between Sofia and DA TI."
+    },
+    {
+      "id": "5Xlm6r0hBIxe0OvtfUG9UX",
+      "name": "Take Me There",
+      "artists": ["DA TI"],
+      "bpm": null,
+      "energy": null,
+      "valence": null,
+      "popularity": null,
+      "minutes": 3.38,
+      "rationale": "Soheil's anchor takes the same nocturnal pull into a bigger, beat-led vocal hook; its brighter master is the release, not the baseline."
+    },
+    {
+      "id": "4go8e3GDxEIjqz7AkdxR2W",
+      "name": "Hold On",
+      "artists": ["HÆLOS"],
+      "bpm": 100.022,
+      "energy": 0.581,
+      "valence": 0.248,
+      "popularity": null,
+      "minutes": 3.97,
+      "rationale": "Shadowy layered voices and a rolling trip-hop beat bring the lights back down without cutting the pulse."
+    },
+    {
+      "id": "6gM1KiEYqupA848EmFX6bk",
+      "name": "Before the Dawn",
+      "artists": ["Talisco"],
+      "bpm": 126.039,
+      "energy": 0.524,
+      "valence": 0.0747,
+      "popularity": null,
+      "minutes": 4.05,
+      "rationale": "A low-slung beat under a tense vocal darkens the comedown without slowing its stride."
+    },
+    {
+      "id": "1RYfYJJFJiEWTQeyjXN9Up",
+      "name": "You're Mine - Original Mix",
+      "artists": ["Oscar and the Wolf", "Raving George"],
+      "bpm": 107.983,
+      "energy": 0.474,
+      "valence": 0.174,
+      "popularity": null,
+      "minutes": 5.52,
+      "rationale": "Oscar's possessive refrain stays in front of Raving George's low, steady four-on-the-floor pulse rather than building to a drop."
+    },
+    {
+      "id": "4lAZk6ODFiGxEz4NdaSBs8",
+      "name": "Hold On Tight",
+      "artists": ["Thomas Azier"],
+      "bpm": 106.964,
+      "energy": 0.33,
+      "valence": 0.231,
+      "popularity": null,
+      "minutes": 4.91,
+      "rationale": "Azier's close vocal over a restrained electronic pulse lets the drive settle without dissolving into ambience."
+    }
+  ],
+  "notes": [
+    "NIGHT DRIVE. The two owner-held seeds are Yellow House at #1 and DA TI at #8. Set the scene with the former; give the latter the main crest, with Ocean before it and Hold On after it, not another peak on either side.",
+    "Ocean (7.07 min) earns its extra four seconds: the vocal-led build keeps a beat under the reset between the two high-impact records. You're Mine is the original recording, not a remix or radio edit.",
+    "BPM fields preserve raw Trackify readings. The Wheel and Weirdo are paced here at half-time (about 90.026 and 68.857 BPM); their detector values exceed 130. At most nine non-held pool tracks can coexist under the raw BPM band, unique-credit rule and 0.90+ energy cap, even before judging style.",
+    "Take Me There has a locally corroborated duration of 202626 ms but no local Trackify tempo, energy, valence or dB value. The brief's -10 LUFS master figure is not a Trackify dB reading. Both adjacent energy gates pass if its energy is 0.323–0.831; those two edges remain unverified. Eleven tracks independently meet the combined energy/loudness register. Reach is unscored and the lane has no popularity floor.",
+    "Design for an owner-seeded expansion, not a full rotation. The two held IDs are the brief's live snapshot; the older local Trip lane table is stale. Do not apply through the standing full-rotation rule without reconciling that conflict."
+  ]
+}

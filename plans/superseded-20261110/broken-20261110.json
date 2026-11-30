@@ -1,0 +1,92 @@
+{
+ "lane": "Broken",
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "rationale": "Arc from 126.0 to 140.0 BPM. Held 4: Voice Modulation (Rother remix) opens at 126; No Yellow Lines (played twice 11-09) holds 130; Back Home (Anthony Rother, 267k, played 11-09) holds 135.0 — swapped in for Rocket Scientist (159k), the weaker record from the same lane; Back (James Shinra, played) holds the 140 end where the pool has nothing above the floor. The 8 new picks are all at or above the 120k floor except one: the swap removed the 136.9 step, but 137.3 -> 140.0 still needs a filler, and a scored pool track (Dogs In The Sun, 138.0, 245k) now does it in place of unscored Atom, so there are no bridges. Rother is at 2 (cap). Picks chosen by reach and fit, not release date. Radioactive Man material in the pool is below the floor, so it is left out.",
+ "tracks": [
+  {
+   "id": "5Jd2hlvxIL1G1HX8MPBdrl",
+   "bpm": 126.0,
+   "name": "Voice Modulation - Anthony Rother Remix",
+   "artist": "Aux 88, Anthony Rother",
+   "why": "HELD: opener, pop 123k, machine-electro with Rother (his top artist) in the first seconds"
+  },
+  {
+   "id": "4flxgPC0426CEeSrzQIic0",
+   "bpm": 127.0,
+   "name": "How We Do",
+   "artist": "Mount Sims",
+   "why": "pop 237k, vocal-electro, Mount Sims already proven here"
+  },
+  {
+   "id": "2fUbhe2JQFbKVVO0WiIxhF",
+   "bpm": 128.0,
+   "name": "Turborave",
+   "artist": "The Hacker",
+   "why": "pop 121k, The Hacker, proven in Miss Kittin pairing"
+  },
+  {
+   "id": "6n83wvge1cLedK7S2sCs9B",
+   "bpm": 130.0,
+   "name": "No Yellow Lines",
+   "artist": "Mount Sims",
+   "why": "HELD: played twice 11-09, pop 174k"
+  },
+  {
+   "id": "4vPhCsUh9MBgJwTm6vmDlZ",
+   "bpm": 131.5,
+   "name": "Elektronisches Zeitecho",
+   "artist": "Der Zyklus",
+   "why": "pop 157k, IDM/electro bridge"
+  },
+  {
+   "id": "1ZPpZvEWTeX1WT1rzMnHgf",
+   "bpm": 132.0,
+   "name": "Conspectus",
+   "artist": "Carl Finlow",
+   "why": "pop 164k, electro"
+  },
+  {
+   "id": "0sYVuKnsIBXThImQbMBh34",
+   "bpm": 133.8,
+   "name": "Ten Lifetimes",
+   "artist": "Ethan Hodges",
+   "why": "pop 287k, vocal lift"
+  },
+  {
+   "id": "6Sm7sewqz3nJH2MisoCjPI",
+   "bpm": 135.0,
+   "name": "OptimismOutputNode",
+   "artist": "Client_03",
+   "why": "pop 174k, IDM"
+  },
+  {
+   "id": "6FOcmnl7KXS6yA2iiFs4rU",
+   "bpm": 135.0,
+   "name": "Back Home",
+   "artist": "Anthony Rother",
+   "why": "HELD: pop 267k, played 11-09, in lane; replaces Rocket Scientist (pop 159k)"
+  },
+  {
+   "id": "66KlwTB1OsqTi85as0njNy",
+   "bpm": 137.3,
+   "name": "Cigarette Lighter",
+   "artist": "Japanese Telecom",
+   "why": "pop 207k, top reach near 137"
+  },
+  {
+   "id": "2yNPVORz5o6YYsmbkciwsu",
+   "bpm": 138.0,
+   "name": "Dogs In The Sun",
+   "artist": "Adult DVD",
+   "why": "pop 245k, scored; covers 137.3 -> 140.0 so no bridge needed"
+  },
+  {
+   "id": "7LMsaXfR5tKxVDv4hcUWq8",
+   "bpm": 140.0,
+   "name": "Back",
+   "artist": "James Shinra",
+   "why": "HELD: played 11-09, pop 120k, only record at the top end"
+  }
+ ],
+ "notes": "Rocket Scientist retired. 137.3 -> 140.0 (2.67) still needs a filler: Dogs In The Sun (scored, 245k) replaces unscored Atom, zero bridges."
+}

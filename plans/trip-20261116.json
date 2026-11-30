@@ -1,0 +1,172 @@
+{
+ "lane": "Trip",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "rationale": "Quiet-luxury refresh after 'too loud'. Designed end-first: the set closes in El Búho's dub (12) after Ela Minus's darkest record (11), and positions 8-10 carry the material the lane exists for — Oñate's farewell vallenato, Helenita Vargas and Alci Acosta's boleros — so a session that stops at 10 has already landed on the best voices. The front half moves coast to city at walking pace (La Muchacha's single voice, Sidestepper's gaitas, the Pacific son spent early, Los Visconti, Mabiland), and Quantic's instrumental at 6 is the breath before the songbook. El Búho and Los Visconti are split (4 and 12): an old duo beside a dub record is a cliff, not a seam. 9 of 12 are measured (all inside 0.15-0.60, all at or under -10 dB); 3 are preview-only, each 2.0-5.4 dB under the translated cut and each a steady-dynamics record whose 30 s clip is representative. Removed: all six rejected loud records, Andate/No Renunciaré/the unnamed id (unmeasured, read loud), and the bright cumbia/vallenato fill (Sondiramá 0.97, El Almirante Padilla 0.97, El Viejo Migue 0.95, La Palma de Chontaduro 0.97).",
+ "tracks": [
+  {
+   "id": "55ryhy3Wh7WWznTMbc2nI3",
+   "bpm": null,
+   "name": "La Serpiente",
+   "artist": "La Muchacha",
+   "source": "table B",
+   "energy": 0.286,
+   "loudness_db": -11.692,
+   "preview_lufs": null,
+   "minutes": 3.75,
+   "why": "Opener sets the register, not the peak: one close-miked voice and a nylon guitar, Spanish, 0.29 energy at -11.7 dB. A live-lane hold that passed the gate, so it is the one record he has already heard that survives."
+  },
+  {
+   "id": "6zarphghaqXEUFEOKRtMZC",
+   "bpm": null,
+   "name": "Deja",
+   "artist": "Sidestepper",
+   "source": "table A",
+   "energy": 0.361,
+   "loudness_db": -10.399,
+   "preview_lufs": null,
+   "minutes": 4.83,
+   "why": "Sidestepper's acoustic end — gaitas and hand drums with space around them, the coast entering without a dancefloor. 0.36 / -10.4."
+  },
+  {
+   "id": "7Idiao46y9ar7Yv2qz07Bi",
+   "bpm": null,
+   "name": "La Pluma",
+   "artist": "Peregoyo y su Combo Vacaná",
+   "source": "table A",
+   "energy": 0.487,
+   "loudness_db": -10.1,
+   "preview_lufs": null,
+   "minutes": 2.62,
+   "why": "Pacific son, short (2.6 min) and spent early: the set's one sunny record (valence 0.90) sits at 3 so the brightness is gone before the sorrow arrives. Chosen over La Palma de Chontaduro (0.54 energy, 0.97 valence, a sung duet credit)."
+  },
+  {
+   "id": "0Q2ea9FBngEnhmt0DihXYR",
+   "bpm": null,
+   "name": "Merceditas",
+   "artist": "Los Visconti",
+   "source": "table A",
+   "energy": 0.356,
+   "loudness_db": -10.996,
+   "preview_lufs": null,
+   "minutes": 2.7,
+   "why": "Los Visconti's two-voice duo at 0.36 / -11.0 — the measured Visconti, preferred over the preview-only Mis Delirios and over Yira Yira (a Gardel duet credit at -10.002, no margin). Kept away from El Búho (12): a 1950s duo next to a dub record is a register cliff, not a seam."
+  },
+  {
+   "id": "6MccctjUYdUgPPEbpqgRrw",
+   "bpm": null,
+   "name": "NIÑXS ROTXS",
+   "artist": "Mabiland",
+   "source": "table A",
+   "energy": 0.44,
+   "loudness_db": -11.424,
+   "preview_lufs": null,
+   "minutes": 2.73,
+   "why": "Mabiland brings the city in: low, unhurried voice over a sparse beat, valence 0.49, -11.4 dB. Modern Bogotá without a club in it."
+  },
+  {
+   "id": "3DT4lRPrWLNZDYBYyNNyap",
+   "bpm": null,
+   "name": "The 5th Exotic",
+   "artist": "Quantic",
+   "source": "table C",
+   "energy": null,
+   "loudness_db": null,
+   "preview_lufs": -16.3,
+   "minutes": 4.13,
+   "why": "Instrumental intermission between the city and the songbook: slow downtempo with space and low end, no topline. Preview-only (-16.3 LUFS, 2.0 dB under the cut) — trusted because it is a steady-state groove with no quiet intro to flatter the 30 s clip."
+  },
+  {
+   "id": "6kQD4SP6WJOdlJDqqpvPuL",
+   "bpm": null,
+   "name": "El Testamento",
+   "artist": "Rafael Escalona",
+   "source": "table A",
+   "energy": 0.586,
+   "loudness_db": -10.163,
+   "preview_lufs": null,
+   "minutes": 3.35,
+   "why": "The songbook opens with Escalona's walking paseo — the least bright of his three (valence 0.85 vs 0.95/0.97), a farewell song, and the measured energy ceiling of the set at 0.59."
+  },
+  {
+   "id": "4WSa3ijsCnLwArmglKGZt6",
+   "bpm": null,
+   "name": "Los Adioses De Mi Vida",
+   "artist": "Jorge Oñate, Álvaro López",
+   "source": "table B",
+   "energy": 0.38,
+   "loudness_db": -11.615,
+   "preview_lufs": null,
+   "minutes": 4.37,
+   "why": "Oñate's farewell vallenato, 0.38 / -11.6: the accordion walks instead of celebrating, and the title is the lane's thesis. A passing hold from the live set; follows Escalona so the two vallenatos read as one walk, not a block."
+  },
+  {
+   "id": "6xMaAK3QBoUTf38vU3E57M",
+   "bpm": null,
+   "name": "No Te Pido Más",
+   "artist": "Helenita Vargas",
+   "source": "table C",
+   "energy": null,
+   "loudness_db": null,
+   "preview_lufs": -19.7,
+   "minutes": 2.6,
+   "why": "The lane's reason for existing: Helenita's low, smoky contralto close on the mic, a bolero sung low, not belted. Preview-only but with the widest margin on the board (5.4 dB under the -14.3 cut); this id over the duplicate 0dPTQKxB0fNaI93uJFCdOF only because it is the one listed first at the same reading."
+  },
+  {
+   "id": "2YXVPNhf0XB6sz3qfG4PAL",
+   "bpm": null,
+   "name": "El Preso No. 9",
+   "artist": "Alci Acosta",
+   "source": "table C",
+   "energy": null,
+   "loudness_db": null,
+   "preview_lufs": -17.0,
+   "minutes": 3.1,
+   "why": "Alci Acosta, the Barranquilla bolero voice, on a condemned man's last confession — sorrow as the main course at position 10. Preview-only (2.7 dB margin), trusted because a vintage bolero master has flat dynamics: the 30 s clip is representative, unlike Bolero Falaz's quiet intro."
+  },
+  {
+   "id": "6KVV4lduMUwzUlcG1gwM1l",
+   "bpm": null,
+   "name": "What if the dead dream",
+   "artist": "Agoria, Ela Minus",
+   "source": "table A",
+   "energy": 0.539,
+   "loudness_db": -12.477,
+   "preview_lufs": null,
+   "minutes": 3.65,
+   "why": "Leaving the songbook for the night: Ela Minus's voice in Agoria's slow pulse, valence 0.06 — the darkest record measured — at -12.5 dB. Electronic, but not a rework of folk material."
+  },
+  {
+   "id": "2GmDHnAPi9FwVqkC1MYWi6",
+   "bpm": null,
+   "name": "Nevar",
+   "artist": "El Búho, Didacte",
+   "source": "table A",
+   "energy": 0.402,
+   "loudness_db": -13.347,
+   "preview_lufs": null,
+   "minutes": 6.68,
+   "why": "Close by dissolving: 6.7 minutes of Bogotá-adjacent dub at 0.40 / -13.3, valence 0.22, deep low end and echo — hypnosis over hooks, the set ends in space. Chosen over Medusa (a lighter 4-minute sketch) and Ynglingtal (0.49) as El Búho's single slot."
+  }
+ ],
+ "notes": {
+  "preview_only": [
+   "3DT4lRPrWLNZDYBYyNNyap",
+   "6xMaAK3QBoUTf38vU3E57M",
+   "2YXVPNhf0XB6sz3qfG4PAL"
+  ],
+  "holds": [
+   "55ryhy3Wh7WWznTMbc2nI3",
+   "4WSa3ijsCnLwArmglKGZt6"
+  ],
+  "minutes": 44.5,
+  "register": {
+   "measured": 9,
+   "in_band_0.15_0.60": 9,
+   "median_energy": 0.402,
+   "median_db": -11.424,
+   "live_median_energy": 0.636,
+   "live_median_db": -8.461
+  },
+  "next_cycle": "Measure the three preview-only records on the full master (ffmpeg ebur128 on the track, not the 30 s clip) before they are held; and widen the measured bolero pool — trackify measured no Helenita/Alci record, so the songbook core still rides on a proxy."
+ }
+}

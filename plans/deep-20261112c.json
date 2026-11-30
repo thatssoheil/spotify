@@ -1,0 +1,92 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "Final pass: only the five bright records change (A Different Frame, Seeing & Believing, O'Neal, Beyond Control, Stay); the other seven and the 120-130 ladder shape are kept. Replacements are measured valence <=0.43 and energy 0.72-0.93, all reach >=139k. No vocal-topline records added; CINTHIE's Mellifluous is judged alone, not the rejected Just Us/U Gotta Believe. Nothing is from the playlist's current contents.",
+ "tracks": [
+  {
+   "id": "12PI7eWdw4fQAOY1sHixL5",
+   "bpm": 120.0,
+   "name": "Moongazer",
+   "artist": "Guy Mantzur, Tamir Regev",
+   "why": "153k reach, V0.24 E0.79, long instrumental-leaning dark opener"
+  },
+  {
+   "id": "3g1jQEYJMHrJO9MWc6EBj9",
+   "bpm": 120.0,
+   "name": "Kala",
+   "artist": "Roy Rosenfeld",
+   "why": "long instrumental-leaning melodic build, 196k reach"
+  },
+  {
+   "id": "7HStZcjzsLpTX3U0uLdVzb",
+   "bpm": 122.0,
+   "name": "Neunivai",
+   "artist": "Volen Sentir",
+   "why": "Volen Sentir is proven in his log (Marsh collabs); slow dark-warm roll"
+  },
+  {
+   "id": "19pZBVcKIpZe6DqpzTEPCM",
+   "bpm": 123.0,
+   "name": "Accordia",
+   "artist": "Adriatique, Marino Canal",
+   "why": "deep melodic Adriatique cut, 178k reach"
+  },
+  {
+   "id": "5fyN2HN5aDGNmx5NIEo5di",
+   "bpm": 123.0,
+   "name": "Arrival",
+   "artist": "Volen Sentir",
+   "why": "long melodic builder, second and last Volen Sentir"
+  },
+  {
+   "id": "5dqEqouqA43TjFl9X5Y5hr",
+   "bpm": 124.0,
+   "name": "It's Foggy Outside",
+   "artist": "Harrison BDP",
+   "why": "245k reach, dark rolling hook"
+  },
+  {
+   "id": "0v5PIy22vY76r9qUEVCEMc",
+   "bpm": 125.0,
+   "name": "Destination Lost - Extended Mix",
+   "artist": "Jan Blomqvist, Rodriguez Jr.",
+   "why": "139k reach, V0.42 E0.72, brooding driving 125"
+  },
+  {
+   "id": "5sNURUpXbljEAEcbfeOPin",
+   "bpm": 127.0,
+   "name": "Mellifluous",
+   "artist": "CINTHIE",
+   "why": "251k reach, V0.29 E0.79; judged on its own, not the rejected strip-club vocal track"
+  },
+  {
+   "id": "63HUyJcLj9SCHAhHaPaYwD",
+   "bpm": 127.0,
+   "name": "Lifegame (Record Of The Week) [ABGT701] - Mixed",
+   "artist": "Dosem",
+   "why": "361k reach, melodic hook with drive"
+  },
+  {
+   "id": "4Sr1jjiOepncJ81CpRHdIC",
+   "bpm": 128.0,
+   "name": "Confusion Of Sound",
+   "artist": "Harrison BDP",
+   "why": "dark driving long cut, 175k reach"
+  },
+  {
+   "id": "5Pjzz6xQTDpKzj68jK9E4M",
+   "bpm": 128.0,
+   "name": "Midnight Train",
+   "artist": "Ferra Black, Warren Blake",
+   "why": "291k reach, V0.32 E0.93, dark driver replacing the unscored bridge"
+  },
+  {
+   "id": "4GyuhBBnmHH3GREQnbHCrs",
+   "bpm": 130.0,
+   "name": "BOY, WAS I WRONG",
+   "artist": "CHAIME",
+   "why": "169k reach, V0.43 E0.80, only >=120k dark record at 130"
+  }
+ ],
+ "notes": "Runtime 78.4 min from taste.db duration_ms. All 12 picks have a reach figure. Lead artists: Harrison BDP 2, Volen Sentir 2, others 1; 10 distinct. Ladder 120,120,122,123,123,124,125,127,127,128,128,130 (max step 2). Known residual brightness not in scope: Lifegame V0.51, It's Foggy Outside V0.53, Neunivai V0.50, Kala V0.46. No dark >=120k record exists at 129, so the 129 slot became 128 (Midnight Train). Unverified by ear: BOY, WAS I WRONG and Mellifluous could carry vocal fragments."
+}

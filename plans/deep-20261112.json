@@ -1,0 +1,20 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "rationale": "Full refresh: all 12 ids come from the pool, none from the current lane, all at pop >= 193k with no unscored bridges. Tempo is non-decreasing at 120-127 BPM with steps of 1 BPM or less, as rule 2 requires, so the arc is carried by character rather than BPM: open on a warm Keinemusik hook, lift through vocal-led melodic house (Marten Lou, Baltra, Rodriguez Jr. - the last two are in his liked canon), hold a plateau of the biggest hooks at 124-126 (Harrison BDP, Adriatique, Chris Stussy, Maga) in the first eight slots he reliably hears, then settle into the darker, rolling Harrison BDP and Maga cuts and close on the melodic Dosem record. Diva and shouty vocals (CINTHIE, Kolter, Luuk Van Dijk, Prunk toplines) were avoided given his two strip-club rejections. Ten distinct lead artists, none above two tracks.",
+  "tracks": [
+    {"id": "2GwsSbo6IbNDVvcm9rtmal", "bpm": 120.0, "name": "Say What", "artist": "Adam Port, Keinemusik, &ME, Rampa, chuala", "why": "most-streamed warm melodic house record in the pool; announces the lane in seconds"},
+    {"id": "5i3Rv4Y9kWVBX00zaZbuSE", "bpm": 120.0, "name": "Confusion", "artist": "&ME, Rampa, Adam Port, Ali Love", "why": "same warm Keinemusik register, restrained vocal hook"},
+    {"id": "4V5CI7i0zZJxXUgwzfjuDI", "bpm": 121.0, "name": "Hide U", "artist": "Marten Lou, Kosheen, Isidoros", "why": "Marten Lou is in his rotation; melodic and soulful, not shouty"},
+    {"id": "28OL1J1hQcsSk6vNGZGIuo", "bpm": 122.0, "name": "Boom", "artist": "Baltra", "why": "top-reach Baltra cut, groovy lift"},
+    {"id": "5pNQpkL9IkTIlXrdWKqsUz", "bpm": 123.0, "name": "Au Revoir Paris", "artist": "Rodriguez Jr., Liset Alea, RJLA", "why": "Rodriguez Jr. is in his liked canon; soft melodic hook"},
+    {"id": "5dqEqouqA43TjFl9X5Y5hr", "bpm": 124.0, "name": "It's Foggy Outside", "artist": "Harrison BDP", "why": "most-listened Harrison BDP at this tempo, warm and hooky"},
+    {"id": "1mhQoHvJl0BGS0P61alj5k", "bpm": 124.0, "name": "Home - Konstantin Sibold Remix", "artist": "Adriatique, Marino Canal, Delhia De France, Konstantin Sibold", "why": "Marino Canal melodic lane, 205k reach"},
+    {"id": "0Ew1FsLRoWy3RX677AEYim", "bpm": 125.0, "name": "Seeing & Believing", "artist": "Chris Stussy", "why": "323k reach, plateau peak with a warm groove"},
+    {"id": "29U2ADbo8pVNOjsLw0ClDJ", "bpm": 125.0, "name": "Hotline - Edit", "artist": "Maga, Sean Doron, Tim Engelhardt, Emanuel Satie", "why": "350k reach, melodic hook that holds the plateau"},
+    {"id": "2Bt82v1Dt14xoqz4Rt902F", "bpm": 126.0, "name": "Humma Kavula", "artist": "Harrison BDP", "why": "248k reach, deeper rolling groove past the two-thirds mark"},
+    {"id": "4JS2cv7AXUUbHujLvN7YrC", "bpm": 126.0, "name": "Body To Body", "artist": "Maga, Emanuel Satie", "why": "194k reach, melodic and understated"},
+    {"id": "63HUyJcLj9SCHAhHaPaYwD", "bpm": 127.0, "name": "Lifegame (Record Of The Week) [ABGT701] - Mixed", "artist": "Dosem", "why": "361k reach, melodic closer that resolves the arc"}
+  ],
+  "notes": "Rule 2 (ascending tempo) is a hard referee rule, so the open/lift/plateau/resolve arc is built from energy and vocal character within a non-decreasing tempo order. Lead-artist counts: Harrison BDP 2, Maga 2, all others 1. No bridges used."
+}

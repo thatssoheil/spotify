@@ -1,0 +1,12 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "rationale": "Rodriguez Jr. is proven in his log (2 plays, and Kilian already sits in this lane), so the instrumental cut of Au Revoir Paris opens the body at 123, one BPM off the 122 hand-off and with no vocal to risk the strip-clubby rejection. From there the block climbs 1 BPM per step through Yotam Avni's two instrumental tracks and one Harrison BDP track, all drawn from the pool's warm, melodic, instrumental material; the Cignol/Jeigo/efdemin plays show he is listening to instrumental, melodic-leaning house. Yotam Avni is capped at two, Echonomist and the other used artists are excluded, and every Cinthie/Kolter-style vocal-house pick (Just Us, Good 4 U neighbours) was skipped. Last track is 126, one BPM below the 127 close.",
+  "tracks": [
+    {"id": "20TlBGsyKHFUg9mSKrFrS5", "bpm": 123.0, "name": "Au Revoir Paris - Instrumental", "artist": "Rodriguez Jr., Liset Alea, RJLA", "why": "proven artist, instrumental version, announces the warm-melodic lane without a vocal hook"},
+    {"id": "2hn8ZeS4n8Ze8IbbtWOrwP", "bpm": 124.0, "name": "It Was What It Was", "artist": "Yotam Avni", "why": "vocal-free melodic house, steady +1 step"},
+    {"id": "6SWbKY7mrtDJnMq3yriudU", "bpm": 125.0, "name": "All That Remains", "artist": "Harrison BDP", "why": "melodic instrumental, adds a second voice to the block so it is not all Avni"},
+    {"id": "7bhp992MbLQU8QKxT4DXZy", "bpm": 126.0, "name": "Midas Touch", "artist": "Yotam Avni", "why": "instrumental, lifts toward the 127 close; second and last Avni"}
+  ],
+  "notes": "Artist counts: Rodriguez Jr. 1 (plus Kilian in the current lane = 2 if kept), Yotam Avni 2, Harrison BDP 1. No Echonomist, DJ Seinfeld, Bawrut, Baltra or Fantastic Man. Harrison BDP is unproven in his log; chosen on the pool's instrumental profile only, swap Perspective (01VCUpI3pgLJXDabXHUlyG, 126) is the same artist if preferred. Steps 1.0 each; first within 1 of 122, last within 1 of 127."
+}

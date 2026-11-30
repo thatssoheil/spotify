@@ -1,0 +1,64 @@
+{
+ "lane": "Peak",
+ "playlist_id": "14BX2DRNEXBYFt5GYKKrBW",
+ "rationale": "A hard open of two, because that is what the pool supports. The 112, 114 and 117 candidates cannot be chained: 117 to the first 119.5+ track is a 3.0 step, over the 2.5 limit, so everything below 120 is unreachable and a gentle ramp is not available. Both picks sit at 120-121 and land on the 122.0 joint (Stalker: Cold Love) with a 1.0 step. The Adana Twins tracks (four versions) are skipped as the weaker fit for a hard night; Ordinary and Last Day are skipped because Kollektiv Turmstrasse already holds two lane slots (Stalker, IFEELU). Ann Clue (Luna, 125, in lane) and Miss Monique (Subterranean, 123, in lane) each reach exactly two tracks across the playlist. No current lane track was dropped, and none is held that falls in this window. The log (DVS1, efdemin, Cignol, Jeigo) leans darker than either pick, so both were chosen as the most driving melodic options left, not as proven matches. | A tight three-step climb 122 -> 123 -> 124 that keeps moving into the 126 close with no dead spot. Angel 1 (Anyma, Innellea) opens as the thesis: dark, arpeggiated, driving melodic peak-time that announces the lane at once. I held Subterranean (Miss Monique, AVIRA, LUNA) from the current lane in the middle: it is the only current track that is euphoric and driving without being a lane-saturating Bodzin/Turmstrasse/Massano repeat, and the log gives no play evidence for any current track, so holding it costs nothing and keeps a known fit. Obnoxious Desire (Colyn, Innellea) closes at 124.0, a 2.0 step from the 126 joint, and keeps Innellea's sound running through the block. Every lead artist appears once in this block; Kollektiv Turmstrasse, Massano and Stephan Bodzin-led tracks were left alone because the lane already holds two, two and three of them. None of his rejected artists or tracks, and none of the six excluded artists, are used. Nothing is strip-club vocal or soft. | None of his logged plays touch this lane, so the only evidence for what Peak should be is the current lane: Afterlife/Kompakt-lineage melodic techno (Bodzin, Böhmer, Kollektiv Turmstrasse, Massano, Ann Clue, Miss Monique) at 122-125. The close continues that same character upward rather than switching register, so the ending still sounds like the beginning. Origin (ARTBAT with Shall Ocin and braev) carries the lane's declared big-room melodic energy into the window, Joy keeps Ann Clue, an artist already held in the lane via Luna, and Oneironaut in Lauren Mia's remix closes on Moritz Hofbauer, whose Dissensions remix is already held. No held track can sit in this block because every current track measures 122-125, below the 126 floor, so this block retires nothing. I left out the famous-name remixes (Chemical Brothers, Moby, Delerium) because they pull the lane toward a well-known-songs playlist, and the tech-house, acid and harder techno titles (Hot Sauce, Last Kiss On Acid, Haze, Red In The Desert) because I could not defend them as the same night as the opener.",
+ "tracks": [
+  {
+   "id": "053FOrIRjARWjqnsecCIve",
+   "bpm": 120.01,
+   "name": "Kindness - Ann Clue Remix",
+   "artist": "Giorgia Angiuli, Ann Clue",
+   "why": "melodic-driving remix by an artist already in the lane; arrives with intent at 120"
+  },
+  {
+   "id": "1tvYWv4r2XR2zDy3CfWGbZ",
+   "bpm": 121.0,
+   "name": "Don't Come Back (feat. JOSEFINA)",
+   "artist": "Miss Monique, Nahue Sintes, JOSEFINA",
+   "why": "peak-time melodic step up to 121, 1.0 from the 122 joint, same artist as lane's Subterranean so it reads as one family"
+  },
+  {
+   "id": "2XmN4sUQdDwnAwCqTpScMw",
+   "bpm": 122.01,
+   "name": "Angel 1",
+   "artist": "Anyma, Innellea",
+   "why": "dark arpeggiated melodic-techno opener that states the lane in ten seconds"
+  },
+  {
+   "id": "1e21WWJUeqFhZhDuakGkdd",
+   "bpm": 123.0,
+   "name": "Subterranean",
+   "artist": "Miss Monique, AVIRA, LUNA",
+   "why": "held from the current lane: euphoric, driving, keeps momentum without repeating a saturated artist"
+  },
+  {
+   "id": "5uKwUXNoWgPONkdzuNuHpN",
+   "bpm": 124.0,
+   "name": "Obnoxious Desire",
+   "artist": "Colyn, Innellea",
+   "why": "hard-driving closer of the block at 124, 2.0 below the 126 joint, hands the room up"
+  },
+  {
+   "id": "17yYSZdxIfNNlI0Brpfvk0",
+   "bpm": 126.0,
+   "name": "Joy",
+   "artist": "Ann Clue",
+   "why": "an artist already held in the lane (Luna), holding the plateau at the same tempo before the last step"
+  },
+  {
+   "id": "5MmDAFQa8SP9bA5J3f5vYc",
+   "bpm": 126.02,
+   "name": "Origin",
+   "artist": "ARTBAT, Shall Ocin, braev",
+   "why": "big-room melodic peak that lifts the lane over the 125 ceiling of the held tracks without changing its character"
+  },
+  {
+   "id": "0DQALJLSUMUDjk7G5c5X6b",
+   "bpm": 127.0,
+   "name": "Oneironaut - Lauren Mia Remix",
+   "artist": "Moritz Hofbauer, Lauren Mia",
+   "why": "closer: a dreamlike melodic release from Hofbauer, whose Dissensions remix is already held, so the night ends on the lane's own sound"
+  }
+ ],
+ "notes": "stitched from 3 blocks: peak-open2-20261103.json, peak-body2-20261103.json, peak-close-20261103.json"
+}

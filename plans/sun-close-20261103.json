@@ -1,0 +1,29 @@
+{
+  "lane": "Sun",
+  "playlist_id": "67XUka6BK834WAu2LwWxMM",
+  "rationale": "The close runs 126 -> 127 -> 128 in +1 steps. It lifts gently and then lands, so the morning ends with a slightly faster groove but no rush. The only Sun evidence in his log is Dog Is Calling You (Moderna, Theus Mago, 121 BPM, played 2026-11-02), a warm, mid-tempo, psychedelic track, so the close stays in that character and does not climb toward peak-time energy. His rejections set two boundaries. Das Ende (Lauer / Black Spuma / Fabrizio Mammarella) was cut, so every Lauer-family candidate (Giro D'Italia x2, Skettino, Trainmann) is left out. Just Us and Good 4 U were cut as strip-club vocals, so none of the three picks rides a sultry club topline. His recent rotation (Cignol, Jeigo, efdemin, DVS1, CINTHIE) is techno or rejected and none of it is in this pool, so no pick claims proof from his plays. They were chosen for fit with the lane. I stopped at 128 and did not use Caught (Autarkic Remix, 129), because I cannot vouch for its character and the brief says never frantic.",
+  "tracks": [
+    {
+      "id": "2DREL16YC2daipUCkfQy3s",
+      "bpm": 126.0,
+      "name": "City Living",
+      "artist": "Pacific Coliseum, Teen Daze, Ruf Dug",
+      "why": "Balearic indie-disco haze that sounds like a rooftop at sunrise, the lane's thesis restated at the top of the range"
+    },
+    {
+      "id": "333kgAXg5N78pL8pHnhLm7",
+      "bpm": 127.0,
+      "name": "Science of Ghosts",
+      "artist": "Khidja",
+      "why": "the psychedelic turn: a hypnotic cosmic slow-burn that keeps the arc horizontal while the tempo rises"
+    },
+    {
+      "id": "44hPNNRc4TtDkGBYxlfEVU",
+      "bpm": 128.0,
+      "name": "Remember The Days",
+      "artist": "Zombies In Miami",
+      "why": "closer: warm, nostalgic cosmic-italo groove from an artist already in the lane (the remix on Bring My Beat Back), so the ending shares a voice with the body"
+    }
+  ],
+  "notes": "Lead-artist count for this block: Pacific Coliseum 1, Khidja 1, Zombies In Miami 1. Reserve for the body/open briefs (--exclude or cap): Zombies In Miami (1 used here plus the remix credit on the held Bring My Beat Back, so at most one more ZIM-led track: GPI, Give Me Love and The Rhythm are all in the pool), Khidja (also credited on the Les Mystères de Lorient remix at 124), and Ruf Dug (credited on City Living, and the lead on Manctalo Banger and Make This Right x3). Science of Ghosts has two pool ids (333kgAXg5N78pL8pHnhLm7 and 6tQA6pV6wLAMON0eiTNw4F), almost certainly the same recording. The other id must not appear elsewhere in the lane. If the executor finds 6tQA6... is the standard release and 333kg... is an alternative or extended version, swapping ids is fine at the same tempo. Join for the body: the close starts at 126.0, so the body must end at 123.5 or higher. Assumptions to test, since I cannot hear audio: City Living carries a soft indie vocal, not a club topline, and Remember The Days is a mid-energy groove, not a peak-time banger. If the reviewer cuts either, shorten the block. Do not backfill with Caught (Autarkic Remix) or a second ZIM track."
+}

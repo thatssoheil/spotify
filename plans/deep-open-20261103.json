@@ -1,0 +1,11 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "rationale": "The next block starts at 120 and the last track must sit within 2.5 of it, so the closer has to be >=117.5; the only pool tracks that qualify are the 120s (the 117.1 Biesmans is 2.9 away, and the 115-117 tracks cannot step up to 120 legally). That rules out a climb from 115, so the open is a flat 120 block of instrumental, warm, melodic material rather than a ramp. Echonomist is the proven artist in his log (alongside Biesmans/Sames/Rodriguez Jr. in the lane), so A Different Frame opens; Guy Mantzur's Tremolo Man follows as a rolling, melodic, vocal-free deepener in the same Anjuna-adjacent register as the Cignol/Jeigo material he played on 11-02; Jimpster's remix of Bawrut closes with organic, played-in warmth and groove. No diva vocals anywhere, nothing near the Cinthie/Luuk van Dijk rejections, and three different lead artists.",
+  "tracks": [
+    {"id": "0QiofYKq68YJFnwB7PLl9G", "bpm": 120.0, "name": "A Different Frame", "artist": "Echonomist, Alexandros Miaris", "why": "proven Echonomist, warm melodic house that states the lane immediately"},
+    {"id": "5bOadGJ9qNGeeEReqtDfKH", "bpm": 120.0, "name": "Tremolo Man", "artist": "Guy Mantzur", "why": "instrumental rolling melodic deepener, no vocal hook"},
+    {"id": "2j1Q2bi7C9BWkO6y3GfSFJ", "bpm": 120.0, "name": "More Cowbell - Jimpster Remix", "artist": "Bawrut, Jimpster", "why": "organic, played-in groove with warmth and replay value"}
+  ],
+  "notes": "Brief says the previous block ends at 0 BPM, so the first track cannot be within 2.5 of it; treat that as a missing value, not a constraint I could satisfy. The 114-120 window could not be used below 120 because the closer must be within 2.5 of the next block's 120. Track order is non-decreasing (all 120.0); the pool lists duplicate ids for A Different Frame (0pk4GJ9REs9fRFlUweWVgs), unused. Pool held no 117.5-119.9 material, so the BPM span is flat by necessity, not by choice. Not picked as unproven or less defended: Adriatique/Mind Against (festival-leaning), Juno Love, Desire, Lauer remix (Dita Von Teese vocal)."
+}

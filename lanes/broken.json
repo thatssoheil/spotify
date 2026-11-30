@@ -1,0 +1,97 @@
+{
+ "lane": "Broken",
+ "stage": "built",
+ "constraints": [
+  1.5,
+  1
+ ],
+ "chain": [
+  {
+   "id": "2RfbLVeujUNMBB8t0C7vkY",
+   "bpm": 130.0,
+   "cam": null,
+   "E": 0.784,
+   "V": 0.707,
+   "name": "Future State",
+   "art": [
+    "Cignol"
+   ],
+   "dur": 5.061533333333333
+  },
+  {
+   "id": "0ofzNL3FhJTrg8w2p2YUlg",
+   "bpm": 130.0,
+   "cam": null,
+   "E": 0.731,
+   "V": 0.349,
+   "name": "Modularity",
+   "art": [
+    "Cignol"
+   ],
+   "dur": 7.585883333333333
+  },
+  {
+   "id": "0jLL3Ojz0JrljPHrmOJgh5",
+   "bpm": 130.0,
+   "cam": null,
+   "E": 0.908,
+   "V": 0.0784,
+   "name": "I.Y.E.F.U",
+   "art": [
+    "Jeigo"
+   ],
+   "dur": 6.5088333333333335
+  },
+  {
+   "id": "4t5YI7OEiTSFerOmNuG6TM",
+   "bpm": 130.0,
+   "cam": null,
+   "E": 0.78,
+   "V": 0.306,
+   "name": "Illumination",
+   "art": [
+    "Pugilist"
+   ],
+   "dur": 4.524233333333333
+  },
+  {
+   "id": "6LYJyKogD0HMh7VyRyRqAM",
+   "bpm": 131.0,
+   "cam": null,
+   "E": 0.89,
+   "V": 0.529,
+   "name": "We Are Not Nothing",
+   "art": [
+    "Jeigo"
+   ],
+   "dur": 4.058333333333334
+  },
+  {
+   "id": "3ynAAn3aZEnOKRUDfq1agC",
+   "bpm": 131.0,
+   "cam": null,
+   "E": 0.973,
+   "V": 0.551,
+   "name": "Porcupine",
+   "art": [
+    "Objekt"
+   ],
+   "dur": 5.313183333333333
+  },
+  {
+   "id": "04cEzo6rKcS8tITiRpayD1",
+   "bpm": 131.5,
+   "cam": null,
+   "E": 0.429,
+   "V": 0.438,
+   "name": "Sinkhole",
+   "art": [
+    "Ali Love",
+    "Radioactive Man",
+    "Chloé Raunet",
+    "Suade Bergemann"
+   ],
+   "dur": 5.5648333333333335
+  }
+ ]
+}

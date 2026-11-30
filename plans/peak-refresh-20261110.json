@@ -1,0 +1,92 @@
+{
+ "lane": "Peak",
+ "playlist_id": "14BX2DRNEXBYFt5GYKKrBW",
+ "rationale": "Full refresh: all 12 tracks are pool picks, none from the old lane. Melodic arc 120 to 128 BPM with steps of at most 1 BPM, building from Adana Twins warmth through Fideles/Bodzin/Brejcha melodic techno to Miss Monique/Space Motion peak-time closers. Every pick has pop >= 120k (most 230k-470k), no unscored bridges, max 2 per lead artist (Miss Monique x2, Boris Brejcha x1 as lead, others 1). Chosen on fit and reach regardless of release date; none are from his rejected list.",
+ "tracks": [
+  {
+   "id": "7A03KORUIbh0hPUBlgiO78",
+   "bpm": 120.0,
+   "name": "Everyday",
+   "artist": "Adana Twins",
+   "why": "warm melodic opener, states the lane at once"
+  },
+  {
+   "id": "1tvYWv4r2XR2zDy3CfWGbZ",
+   "bpm": 121.0,
+   "name": "Don't Come Back (feat. JOSEFINA)",
+   "artist": "Miss Monique",
+   "why": "vocal lift, 273k reach"
+  },
+  {
+   "id": "5FkHBxNOl2ajTrnAIUv8g7",
+   "bpm": 122.0,
+   "name": "Breathing - Boris Brejcha Remix",
+   "artist": "Ben Böhmer, Nils Hoffmann, Malou, Boris Brejcha",
+   "why": "Brejcha-flavoured build"
+  },
+  {
+   "id": "5BrwxI9AW4hnPBMshABftQ",
+   "bpm": 123.0,
+   "name": "Heartless - Fideles Remix",
+   "artist": "WhoMadeWho, Kölsch, Fideles",
+   "why": "Fideles remix, 264k"
+  },
+  {
+   "id": "1tRD1LXAAy2VPKwdVoHIMI",
+   "bpm": 124.0,
+   "name": "Healing",
+   "artist": "Jem Cooke, Stephan Bodzin, Massano",
+   "why": "Bodzin-style emotional peak, 263k"
+  },
+  {
+   "id": "2NCjGW8O00JQJykdc6v0Tb",
+   "bpm": 125.0,
+   "name": "16 Red Even",
+   "artist": "Boris Brejcha",
+   "why": "high-tech minimal, 467k"
+  },
+  {
+   "id": "2oWH91tkAwqagb43kimlVM",
+   "bpm": 125.0,
+   "name": "Earth",
+   "artist": "Stephan Bodzin",
+   "why": "driving arpeggio, 314k"
+  },
+  {
+   "id": "3pCnL6BOtSueW8XaF63gDN",
+   "bpm": 126.0,
+   "name": "Born Like That",
+   "artist": "Kevin de Vries, Jas/t",
+   "why": "darker push, 291k"
+  },
+  {
+   "id": "2DILDB3AW4KcxN1zyOVw3s",
+   "bpm": 127.0,
+   "name": "Go - Anfisa Letyago Remix",
+   "artist": "Moby, Anfisa Letyago",
+   "why": "hard-night edge, 142k"
+  },
+  {
+   "id": "2TfQdeD0hXYLV6Nco71GJm",
+   "bpm": 128.0,
+   "name": "Rajada",
+   "artist": "Miss Monique, Agents Of Time",
+   "why": "peak energy, 465k"
+  },
+  {
+   "id": "6ZANC8pf6BWj5riTyk2eYc",
+   "bpm": 128.0,
+   "name": "Woop Woop",
+   "artist": "Space Motion",
+   "why": "big-room melodic, 400k"
+  },
+  {
+   "id": "5NIh6RvA8hOV31OnQGdk4d",
+   "bpm": 128.0,
+   "name": "Meet Me",
+   "artist": "Mathame, Son Of Son, JONOS",
+   "why": "closer, 389k"
+  }
+ ],
+ "notes": "Pool has nothing scored >=120k above 128.1 BPM (130.0 Never Forget is 119,699) and 118 Lost In Fades is 106k, so span is 120-128 not 118-131."
+}

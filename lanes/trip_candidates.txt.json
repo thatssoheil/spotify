@@ -1,0 +1,505 @@
+[
+ {
+  "id": "1VSqQykTamK4ubyZV7p8Bp",
+  "name": "You're Mine",
+  "artists": [
+   "Oscar and the Wolf",
+   "Raving George"
+  ],
+  "pop": null,
+  "dur": 331240,
+  "seed": "Oscar and the Wolf"
+ },
+ {
+  "id": "1RYfYJJFJiEWTQeyjXN9Up",
+  "name": "You're Mine - Original Mix",
+  "artists": [
+   "Oscar and the Wolf",
+   "Raving George"
+  ],
+  "pop": null,
+  "dur": 331240,
+  "seed": "Oscar and the Wolf"
+ },
+ {
+  "id": "5bzDWaYC3FPQ4qjWh4GQOv",
+  "name": "Breathing",
+  "artists": [
+   "Oscar and the Wolf"
+  ],
+  "pop": null,
+  "dur": 230213,
+  "seed": "Oscar and the Wolf"
+ },
+ {
+  "id": "4dpI5ZCEC7HUyUqgVMMBVW",
+  "name": "Losing My Religion - Club Edit",
+  "artists": [
+   "Oscar and the Wolf"
+  ],
+  "pop": null,
+  "dur": 245679,
+  "seed": "Oscar and the Wolf"
+ },
+ {
+  "id": "117HarF3xqK0JxpcenZyv5",
+  "name": "Losing My Religion",
+  "artists": [
+   "Oscar and the Wolf"
+  ],
+  "pop": null,
+  "dur": 159333,
+  "seed": "Oscar and the Wolf"
+ },
+ {
+  "id": "6sT02QuhYL6Tow4WA19gEQ",
+  "name": "Red Eyes - Mike Luck Remix",
+  "artists": [
+   "Thomas Azier",
+   "Mike Luck"
+  ],
+  "pop": null,
+  "dur": 251040,
+  "seed": "Thomas Azier"
+ },
+ {
+  "id": "5EaAMtD7qCgQFzAzguxBc1",
+  "name": "Vertigo Interlude",
+  "artists": [
+   "Thomas Azier"
+  ],
+  "pop": null,
+  "dur": 102481,
+  "seed": "Thomas Azier"
+ },
+ {
+  "id": "4lAZk6ODFiGxEz4NdaSBs8",
+  "name": "Hold On Tight",
+  "artists": [
+   "Thomas Azier"
+  ],
+  "pop": null,
+  "dur": 294849,
+  "seed": "Thomas Azier"
+ },
+ {
+  "id": "2dnRb7VcEPd86emRs9CIrk",
+  "name": "Permuto",
+  "artists": [
+   "Thomas Azier"
+  ],
+  "pop": null,
+  "dur": 133343,
+  "seed": "Thomas Azier"
+ },
+ {
+  "id": "7vxJgirYSdpSyAXCNS8k0S",
+  "name": "The Dreamer In Her",
+  "artists": [
+   "Thomas Azier"
+  ],
+  "pop": null,
+  "dur": 151635,
+  "seed": "Thomas Azier"
+ },
+ {
+  "id": "7E73l0yJ9RfdOpA6f2WBMM",
+  "name": "Pelechian 2",
+  "artists": [
+   "Thomas Azier"
+  ],
+  "pop": null,
+  "dur": 307706,
+  "seed": "Thomas Azier"
+ },
+ {
+  "id": "1DcBU8x5d7BrCIcgTfIRzk",
+  "name": "Full Circle",
+  "artists": [
+   "HÆLOS"
+  ],
+  "pop": null,
+  "dur": 303780,
+  "seed": "HÆLOS"
+ },
+ {
+  "id": "7AHaKrKuhzpl4xK0r2Jd9g",
+  "name": "DUST",
+  "artists": [
+   "HÆLOS"
+  ],
+  "pop": null,
+  "dur": 278144,
+  "seed": "HÆLOS"
+ },
+ {
+  "id": "2r2qdAE52TxkdHhePTcsxA",
+  "name": "ORACLE",
+  "artists": [
+   "HÆLOS"
+  ],
+  "pop": null,
+  "dur": 327358,
+  "seed": "HÆLOS"
+ },
+ {
+  "id": "77V8QD2ofscKhbKvFFQByG",
+  "name": "Pray",
+  "artists": [
+   "HÆLOS"
+  ],
+  "pop": null,
+  "dur": 220745,
+  "seed": "HÆLOS"
+ },
+ {
+  "id": "4go8e3GDxEIjqz7AkdxR2W",
+  "name": "Hold On",
+  "artists": [
+   "HÆLOS"
+  ],
+  "pop": null,
+  "dur": 238250,
+  "seed": "HÆLOS"
+ },
+ {
+  "id": "0OA21c0lyBEV102c6hOcr0",
+  "name": "Cloud Nine",
+  "artists": [
+   "HÆLOS"
+  ],
+  "pop": null,
+  "dur": 339699,
+  "seed": "HÆLOS"
+ },
+ {
+  "id": "0YnzjsSielm8brTULR71Zp",
+  "name": "Julian",
+  "artists": [
+   "Say Lou Lou"
+  ],
+  "pop": null,
+  "dur": 222413,
+  "seed": "Say Lou Lou"
+ },
+ {
+  "id": "4viWwB7Fj4niGFWwR0Uex6",
+  "name": "Julian - Dubka Remix",
+  "artists": [
+   "Say Lou Lou",
+   "Dubka"
+  ],
+  "pop": null,
+  "dur": 365913,
+  "seed": "Say Lou Lou"
+ },
+ {
+  "id": "2fRKOGQ5C3YwR54gevNxxt",
+  "name": "Fool of Me (feat. Chet Faker)",
+  "artists": [
+   "Say Lou Lou",
+   "Chet Faker"
+  ],
+  "pop": null,
+  "dur": 281518,
+  "seed": "Say Lou Lou"
+ },
+ {
+  "id": "5v6eZ0jEqgmffx0qGha0yr",
+  "name": "Nightcrawler",
+  "artists": [
+   "Duke Dumont",
+   "Say Lou Lou"
+  ],
+  "pop": null,
+  "dur": 197288,
+  "seed": "Say Lou Lou"
+ },
+ {
+  "id": "36GiPNt9O2FhZkOEunKIGi",
+  "name": "Open Season",
+  "artists": [
+   "Josef Salvat"
+  ],
+  "pop": null,
+  "dur": 242480,
+  "seed": "Josef Salvat"
+ },
+ {
+  "id": "3Wn4GEzmJ8x363vnIfgWYi",
+  "name": "One More Night",
+  "artists": [
+   "Josef Salvat"
+  ],
+  "pop": null,
+  "dur": 271929,
+  "seed": "Josef Salvat"
+ },
+ {
+  "id": "4iZ3YEN89TU8Uwan4NwkB8",
+  "name": "Heading Home",
+  "artists": [
+   "Gryffin",
+   "Josef Salvat"
+  ],
+  "pop": null,
+  "dur": 271146,
+  "seed": "Josef Salvat"
+ },
+ {
+  "id": "4KMAOy8vzCN1BDBVjLvytE",
+  "name": "Open Season - Une Autre Saison",
+  "artists": [
+   "Josef Salvat"
+  ],
+  "pop": null,
+  "dur": 243640,
+  "seed": "Josef Salvat"
+ },
+ {
+  "id": "5XvNX0RDgDZ3OmMM6fbLxd",
+  "name": "Heading Home - Feki Remix",
+  "artists": [
+   "Gryffin",
+   "Josef Salvat",
+   "Feki"
+  ],
+  "pop": null,
+  "dur": 266453,
+  "seed": "Josef Salvat"
+ },
+ {
+  "id": "1c8TlqlJnaTDsU8wIUNsbj",
+  "name": "Ocean",
+  "artists": [
+   "Kid Wise"
+  ],
+  "pop": null,
+  "dur": 424213,
+  "seed": "Kid Wise"
+ },
+ {
+  "id": "1kjaDbJzIBjuKxF2hk6ACj",
+  "name": "Hope",
+  "artists": [
+   "Kid Wise"
+  ],
+  "pop": null,
+  "dur": 312586,
+  "seed": "Kid Wise"
+ },
+ {
+  "id": "5IFvohK7CDbnjUujd6eVbW",
+  "name": "ONSGANG DANCE",
+  "artists": [
+   "Mala & Waver",
+   "Kid Wise"
+  ],
+  "pop": null,
+  "dur": 170307,
+  "seed": "Kid Wise"
+ },
+ {
+  "id": "2BrDCRU9QwdqXQiBdl2eSy",
+  "name": "Your Wish",
+  "artists": [
+   "Talisco"
+  ],
+  "pop": null,
+  "dur": 237533,
+  "seed": "Talisco"
+ },
+ {
+  "id": "6bLsZ8CqJ51sfXEbivRzCy",
+  "name": "The Keys",
+  "artists": [
+   "Talisco"
+  ],
+  "pop": null,
+  "dur": 234908,
+  "seed": "Talisco"
+ },
+ {
+  "id": "1IesKcUWiQOO4yfZSwTerZ",
+  "name": "Love",
+  "artists": [
+   "Talisco"
+  ],
+  "pop": null,
+  "dur": 184080,
+  "seed": "Talisco"
+ },
+ {
+  "id": "6gM1KiEYqupA848EmFX6bk",
+  "name": "Before the Dawn",
+  "artists": [
+   "Talisco"
+  ],
+  "pop": null,
+  "dur": 242895,
+  "seed": "Talisco"
+ },
+ {
+  "id": "07KF1lMPEgIMfcLnqTjks2",
+  "name": "Sun",
+  "artists": [
+   "Talisco"
+  ],
+  "pop": null,
+  "dur": 192946,
+  "seed": "Talisco"
+ },
+ {
+  "id": "0gStxHdYgIltErKUq9sI6b",
+  "name": "Tremors",
+  "artists": [
+   "SOHN"
+  ],
+  "pop": null,
+  "dur": 209827,
+  "seed": "SOHN"
+ },
+ {
+  "id": "1tZMhhllqKYTMku8O2FTgS",
+  "name": "Turning Stones - Mind Against Remix",
+  "artists": [
+   "CAMELPHAT",
+   "SOHN",
+   "Mind Against"
+  ],
+  "pop": null,
+  "dur": 251727,
+  "seed": "SOHN"
+ },
+ {
+  "id": "2ZqhjS3T4r3DLcQqI2sqf5",
+  "name": "The Wheel",
+  "artists": [
+   "SOHN"
+  ],
+  "pop": null,
+  "dur": 233017,
+  "seed": "SOHN"
+ },
+ {
+  "id": "4YEH7HyAwVXUk42sVXJUYb",
+  "name": "Si Tu Quieres",
+  "artists": [
+   "Sohno"
+  ],
+  "pop": null,
+  "dur": 226229,
+  "seed": "SOHN"
+ },
+ {
+  "id": "7dHuoVLjhk2dqnbLGvfsh5",
+  "name": "Tura",
+  "artists": [
+   "Sohno"
+  ],
+  "pop": null,
+  "dur": 210500,
+  "seed": "SOHN"
+ },
+ {
+  "id": "0sZLzafgqCzvnzhh8B97r2",
+  "name": "Weirdo",
+  "artists": [
+   "Suki Waterhouse"
+  ],
+  "pop": null,
+  "dur": 211280,
+  "seed": "Suki Waterhouse"
+ },
+ {
+  "id": "026wpXkLAjImiWOzzcJBHj",
+  "name": "Good Looking",
+  "artists": [
+   "Suki Waterhouse"
+  ],
+  "pop": null,
+  "dur": 214800,
+  "seed": "Suki Waterhouse"
+ },
+ {
+  "id": "4pteEcX2rHSJXK8XSOtWP8",
+  "name": "To Love",
+  "artists": [
+   "Suki Waterhouse"
+  ],
+  "pop": null,
+  "dur": 236838,
+  "seed": "Suki Waterhouse"
+ },
+ {
+  "id": "4HrJu1oEafqA6vLMWDJUQn",
+  "name": "On This Love",
+  "artists": [
+   "Suki Waterhouse"
+  ],
+  "pop": null,
+  "dur": 169903,
+  "seed": "Suki Waterhouse"
+ },
+ {
+  "id": "1HDNcD0s6lqt7pVurm0neZ",
+  "name": "When I Get Drunk (I Want You Boy)",
+  "artists": [
+   "Suki Waterhouse"
+  ],
+  "pop": null,
+  "dur": 205720,
+  "seed": "Suki Waterhouse"
+ },
+ {
+  "id": "6T2TSk6rNtySifGzQCWztN",
+  "name": "OVERWHELMING FEAR",
+  "artists": [
+   "Sofia and the Antoinettes"
+  ],
+  "pop": null,
+  "dur": 250083,
+  "seed": "Sofia and the Antoinettes"
+ },
+ {
+  "id": "4AhOCTJYtVcCkftroo64VF",
+  "name": "Eden",
+  "artists": [
+   "Sofia and the Antoinettes"
+  ],
+  "pop": null,
+  "dur": 191851,
+  "seed": "Sofia and the Antoinettes"
+ },
+ {
+  "id": "6ET37KSyZN4tlJDFRbvKRO",
+  "name": "Shape Of America",
+  "artists": [
+   "Gotts Street Park",
+   "Sofia and the Antoinettes"
+  ],
+  "pop": null,
+  "dur": 209866,
+  "seed": "Sofia and the Antoinettes"
+ },
+ {
+  "id": "4HNn8txPba0KsEND4YWhhG",
+  "name": "SPIRALLING",
+  "artists": [
+   "Sofia and the Antoinettes"
+  ],
+  "pop": null,
+  "dur": 205556,
+  "seed": "Sofia and the Antoinettes"
+ },
+ {
+  "id": "5ZHRKtrosRwOzUHv7WmyGK",
+  "name": "Hi My Love",
+  "artists": [
+   "Sofia and the Antoinettes"
+  ],
+  "pop": null,
+  "dur": 176486,
+  "seed": "Sofia and the Antoinettes"
+ }
+]

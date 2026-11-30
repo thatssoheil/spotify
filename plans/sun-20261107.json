@@ -1,0 +1,92 @@
+{
+ "lane": "Sun",
+ "playlist_id": "67XUka6BK834WAu2LwWxMM",
+ "rationale": "Full refresh with zero carry-over: all 12 tracks come from the never-served pool. Ordered 113 to 128.6 BPM with steps of at most 2 and no more than 2 per lead artist. Every pick has pop 118k or more, mostly 250k+, taking the top of each tempo window. Todd Terje-remix opener sets the playful, shimmering tone. Proven-in-log Nico Morano/Mewhy and Red Axes are included; rejected artists and tracks avoided.",
+ "tracks": [
+  {
+   "id": "6r6szd5xKgvNI9ryuWV5dC",
+   "bpm": 113.0,
+   "name": "Nothing Gold - Todd Terje Remix",
+   "artist": "Joakim, Todd Terje",
+   "why": "Terje-remix shimmer and bounce announces the lane at once (pop 294818)"
+  },
+  {
+   "id": "3VKRnsK9P7A2XgNexK6lap",
+   "bpm": 115.0,
+   "name": "Balearic Incarnation (Todd Terjes Extra Døll Mix)",
+   "artist": "Dølle Jølle, Todd Terje",
+   "why": "playful Balearic bassline, Terje family (pop 189760)"
+  },
+  {
+   "id": "5kAwEqCAJ4yHdHmlAMSczs",
+   "bpm": 117.0,
+   "name": "These Are Just Places To Me Now",
+   "artist": "Folamour",
+   "why": "warm sunlit disco, pop 414025"
+  },
+  {
+   "id": "1OM3kCQ3VPXqL6gWAetDuo",
+   "bpm": 118.0,
+   "name": "Beam Me Up - Prins Thomas Diskomiks - Single Edit",
+   "artist": "Midnight Magic, Prins Thomas",
+   "why": "cosmic Prins Thomas arpeggios, pop 262797"
+  },
+  {
+   "id": "2siUiwi7N8paNehEMIz3WM",
+   "bpm": 120.0,
+   "name": "Flawless - Club Mix",
+   "artist": "Red Axes, ECHO",
+   "why": "Red Axes already lane-proven, pop 291234"
+  },
+  {
+   "id": "70ofkwt6aIb4bPQ51OQMQO",
+   "bpm": 122.0,
+   "name": "More Love - Rampa &ME Remix",
+   "artist": "Moderat, Keinemusik, &ME, Rampa",
+   "why": "Keinemusik lift, pop 595498"
+  },
+  {
+   "id": "46KG2wmw38sYm1GoRHIsOW",
+   "bpm": 123.0,
+   "name": "Starry Night",
+   "artist": "Peggy Gou",
+   "why": "bright, cosmic title, pop 618945"
+  },
+  {
+   "id": "4SpESjSScmJyuMamD9MKOL",
+   "bpm": 123.0,
+   "name": "Far Away Place - Rampa Remix",
+   "artist": "Xinobi, Rampa, Vaarwell",
+   "why": "shimmering Rampa-remix arpeggios, pop 425243"
+  },
+  {
+   "id": "7A2i8hTjReDm8WD6WqTaZm",
+   "bpm": 124.0,
+   "name": "Delorean Dynamite",
+   "artist": "Todd Terje",
+   "why": "playful Terje bassline, pop 364202"
+  },
+  {
+   "id": "1GZJu6ciZ55S8Kp1s8Z5ex",
+   "bpm": 125.0,
+   "name": "It Makes You Forget (Itgehane) - Edit",
+   "artist": "Peggy Gou",
+   "why": "peak-morning glow, pop 507001"
+  },
+  {
+   "id": "09OPfu1Xy5fD0a9L93hhIh",
+   "bpm": 127.0,
+   "name": "Forever Now",
+   "artist": "Jayda G",
+   "why": "late-night tail warmth, pop 344972"
+  },
+  {
+   "id": "46tEk7diFFBCaq7aqFRd68",
+   "bpm": 128.6,
+   "name": "Temptations",
+   "artist": "Kendall",
+   "why": "shimmering close, pop 358656"
+  }
+ ],
+ "notes": "12 of 12 filled; no '?' pops used."
+}

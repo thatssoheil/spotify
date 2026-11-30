@@ -1,0 +1,20 @@
+{
+  "lane": "Broken",
+  "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+  "rationale": "Full refresh: all 12 ids are pool picks, none carried over, every one at or above the 110k floor with zero unscored bridges. The close was designed first: the tail runs Disco Rout, The Seawolf, Neuflex, Flip and then Slip, so the last third stays Legowelt, UR, Two Lone Swordsmen, Skee Mask and Autechre rather than filler. Autechre's Slip (272k) is the highest-reach cold, spare IDM record that sits inside the tempo ceiling. The pool offers nothing at or above the floor between 140.1 and 145 that fits the lane, so the lane ends at 140.0. The body follows the evidence: he ran the Detroit/UR/Drexciya/Legowelt spine deep, and Miss Kittin & The Hacker have 12 plays. He kept Cignol and Client_03-adjacent IDM when editing. Each artist is capped at two tracks (Atkins twice), steps are 2.5 BPM or less (largest 1.9), and the lane avoids vocal-heavy and diva toplines and the rejected artists.",
+  "tracks": [
+    {"id": "5Evi9sWvmJtNd8GantHXUB", "bpm": 128.0, "name": "Transport", "artist": "Juan Atkins, Moritz Von Oswald", "why": "Most-listened pool record from his spine; dub-electro thesis stated in the first bars"},
+    {"id": "1sciKyB8QexFZTCnqHDE5z", "bpm": 128.4, "name": "Birth of New Life", "artist": "Drexciya", "why": "Highest-reach Drexciya cut under the floor-safe tempo; cold, spare electro"},
+    {"id": "1nVNSiJr0C51hoDv25L7bY", "bpm": 130.0, "name": "Retrovision", "artist": "Miss Kittin, The Hacker", "why": "His 12-play pairing; deadpan vocal electro, not a diva topline"},
+    {"id": "1UH0o6WpmrryEmV9mCJtp7", "bpm": 130.9, "name": "The Mission", "artist": "Juan Atkins", "why": "Second and last Atkins slot; 301k reach and core Detroit electro"},
+    {"id": "2m5IsJSy0FnmMtKE0680qB", "bpm": 132.0, "name": "Near Earth Objects", "artist": "Cignol", "why": "Cignol survived his hand edit of this lane"},
+    {"id": "0jJKq0P4nuqgG459AE13UM", "bpm": 133.0, "name": "The Caterpillar's Intervention", "artist": "James Holden", "why": "Restrained, spacious texture; strongest-reach Holden in the pool"},
+    {"id": "5biKpxRVQDKnEVabRMfXIN", "bpm": 134.9, "name": "Maximal Liberation Exercise", "artist": "Client_03", "why": "In-reach IDM-electro spine artist; the only Client_03 cut above the floor"},
+    {"id": "5kMS4D3tC1Vdw3u05CamaQ", "bpm": 135.9, "name": "Disco Rout - Original Mix", "artist": "Legowelt", "why": "Legowelt was a deep play for him; 170k reach, opens the final third"},
+    {"id": "09bXbLLy0fJDb4ggSDFdDs", "bpm": 136.2, "name": "The Seawolf", "artist": "Underground Resistance", "why": "UR was a deep play in his log; 123k reach and a cold, metallic feel"},
+    {"id": "48yYM8FtV1BmdXcO4MEZCp", "bpm": 138.1, "name": "Neuflex", "artist": "Two Lone Swordsmen", "why": "Dry, unimpressed IDM; the only above-floor cut that bridges 136.2 to 139.5 legally"},
+    {"id": "6D88ZSLo9KDMKagsKyovSQ", "bpm": 139.5, "name": "Flip", "artist": "Skee Mask", "why": "Spine artist; 120k reach and hushed, detailed breaks that set up the close"},
+    {"id": "33zDGjUK3BiqgFxoIpUWLy", "bpm": 140.0, "name": "Slip", "artist": "Autechre", "why": "Closer: 272k reach, the coldest and sparest record in the pool, nothing to telegraph an ending"}
+  ],
+  "notes": "12 tracks, 11 distinct lead artists, 0 bridges, lowest reach 111085 (Neuflex). Largest tempo step 1.9 BPM. Nothing is retained from the previous lane. Pull Up (Tim Reaper) was left out as a rave-leaning cut that does not fit the cold lane. Black Sea (107513) and You & I (108070) sit under the 110k floor."
+}

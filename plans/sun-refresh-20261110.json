@@ -1,0 +1,92 @@
+{
+ "lane": "Sun",
+ "playlist_id": "67XUka6BK834WAu2LwWxMM",
+ "rationale": "Full refresh: all 12 tracks come from the pool, none from the old lane. Arc runs 113 to 130 BPM in steps of 1-2, from a warm Folamour opener to a late-night Axel Boman close. Picks favour proven reach (most >=180k) regardless of release year, plus Prins Thomas/Terje/Peggy Gou lineage from his log. Two unscored bridges fill real gaps: no scored 114-115 track >=120k, and none scored at 129-131.",
+ "tracks": [
+  {
+   "id": "2caXYNcHBWqcWW7SFTqVIN",
+   "bpm": 113.0,
+   "name": "Just a Lonely Night Eating Sushis",
+   "artist": "Folamour",
+   "why": "sunrise-rooftop opener, warm Folamour disco"
+  },
+  {
+   "id": "4TgzNtYpHWpRxqhgeiitft",
+   "bpm": 115.0,
+   "name": "should sleep - Prins Thomas Diskomix, Mixed",
+   "artist": "Moby, J.P. Bimeni, Prins Thomas",
+   "why": "unscored bridge; Prins Thomas lineage he deep-played"
+  },
+  {
+   "id": "6LlmFHVYJR1bx4BiVY7rA9",
+   "bpm": 116.0,
+   "name": "Disconnected - Album Mix",
+   "artist": "Stereoclip",
+   "why": "cosmic indie-disco glide"
+  },
+  {
+   "id": "5JeUMF3pjySxBmhtTLC0r3",
+   "bpm": 118.0,
+   "name": "Bongos & Tambourines - Simple Symmetry Remix",
+   "artist": "Autarkic, Simple Symmetry",
+   "why": "percussive lift"
+  },
+  {
+   "id": "6mMhF0ubvWg3fWN5hsgVNj",
+   "bpm": 120.0,
+   "name": "Flawless",
+   "artist": "Red Axes, ECHO",
+   "why": "cosmic mid-set anchor"
+  },
+  {
+   "id": "7McdYczkJu76zhnphGgcWh",
+   "bpm": 122.0,
+   "name": "Hue",
+   "artist": "Red Axes, Music Acadamy Students",
+   "why": "second Red Axes, widening"
+  },
+  {
+   "id": "20uABzxxuEjNVbMYgHUPa6",
+   "bpm": 123.0,
+   "name": "All Day",
+   "artist": "Jayda G",
+   "why": "proven dancefloor warmth"
+  },
+  {
+   "id": "4DpDrLYI6CQIYw1VFeBR4o",
+   "bpm": 124.0,
+   "name": "Johnny and Mary",
+   "artist": "Todd Terje, Bryan Ferry",
+   "why": "Terje lineage, big record"
+  },
+  {
+   "id": "1Rnx52PUuhrLrj306hOZHb",
+   "bpm": 126.0,
+   "name": "Can't Get You out of My Head - Peggy Gou's Midnight Remix",
+   "artist": "Kylie Minogue, Peggy Gou",
+   "why": "Peggy Gou thread, late-night peak"
+  },
+  {
+   "id": "7Jur43jHDkU1cZMheGQfPi",
+   "bpm": 127.0,
+   "name": "Night Blooming",
+   "artist": "Axel Boman, pbeatgirl",
+   "why": "dawn-bound"
+  },
+  {
+   "id": "5zYNok9R2spTiNSKEekv5j",
+   "bpm": 128.0,
+   "name": "Harajuku Hammer",
+   "artist": "KETTAMA, Cody Currie",
+   "why": "last-hour drive"
+  },
+  {
+   "id": "1X5bAMGmKoHu2fYckEejRO",
+   "bpm": 130.0,
+   "name": "Make My Body Move Again - Axel Boman Edit",
+   "artist": "Axel Boman, MLF",
+   "why": "unscored bridge; pool has no scored 129-131 track"
+  }
+ ],
+ "notes": "Opener starts at 113, not 111: pool has nothing >=120k at 111-112 (Mighty Girl is 75k). Pool tops out at 130."
+}

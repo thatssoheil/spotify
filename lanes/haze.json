@@ -1,0 +1,146 @@
+{
+ "lane": "Haze",
+ "stage": "built",
+ "constraints": [
+  1.5,
+  1
+ ],
+ "chain": [
+  {
+   "id": "6o1BLNPAcJNiCLJVLRqGrN",
+   "bpm": 124.0,
+   "cam": null,
+   "E": 0.906,
+   "V": 0.717,
+   "name": "Everybody",
+   "art": [
+    "DJ Counselling"
+   ],
+   "dur": 4.446716666666667
+  },
+  {
+   "id": "5OVVWBjDB3TPhLyt44A37k",
+   "bpm": 124.0,
+   "cam": null,
+   "E": 0.582,
+   "V": 0.538,
+   "name": "FS Melody",
+   "art": [
+    "Jeigo"
+   ],
+   "dur": 3.8709666666666664
+  },
+  {
+   "id": "1VxVCIYbC1qA2GFLTqLks9",
+   "bpm": 125.0,
+   "cam": null,
+   "E": 0.936,
+   "V": 0.43,
+   "name": "consent",
+   "art": [
+    "Brainwaltzera"
+   ],
+   "dur": 5.1491
+  },
+  {
+   "id": "1mfN4vj2zOSpfx4TiPDT0X",
+   "bpm": 125.0,
+   "cam": null,
+   "E": 0.416,
+   "V": 0.0962,
+   "name": "Idle Away",
+   "art": [
+    "Tropics"
+   ],
+   "dur": 4.160666666666667
+  },
+  {
+   "id": "4YTXY7Ze4njWYH4nDutz4q",
+   "bpm": 126.0,
+   "cam": null,
+   "E": 0.843,
+   "V": 0.0866,
+   "name": "tracing Rays [reality glo]",
+   "art": [
+    "Brainwaltzera"
+   ],
+   "dur": 4.370666666666667
+  },
+  {
+   "id": "2dKZPlqXJ8Y4I1yfnDyCbY",
+   "bpm": 126.0,
+   "cam": null,
+   "E": 0.506,
+   "V": 0.47,
+   "name": "The Party that Never Ends",
+   "art": [
+    "Headache"
+   ],
+   "dur": 3.558333333333333
+  },
+  {
+   "id": "3CJfnTL1kDEYkR6tak2f5e",
+   "bpm": 126.0,
+   "cam": null,
+   "E": 0.795,
+   "V": 0.34,
+   "name": "A Fine Line",
+   "art": [
+    "Loidis"
+   ],
+   "dur": 9.9906
+  },
+  {
+   "id": "077abPPoTKZBORznkrmlna",
+   "bpm": 126.7,
+   "cam": null,
+   "E": 0.931,
+   "V": 0.87,
+   "name": "Towlift",
+   "art": [
+    "Loidis"
+   ],
+   "dur": 7.28955
+  },
+  {
+   "id": "0J5Ug7LvA0yjInnuDaeAjN",
+   "bpm": 128.0,
+   "cam": null,
+   "E": 0.632,
+   "V": 0.236,
+   "name": "String Game",
+   "art": [
+    "Aleksandir",
+    "Leyla"
+   ],
+   "dur": 5.1625
+  },
+  {
+   "id": "1bxrQjHanX4kKPCdkh9aGD",
+   "bpm": 128.0,
+   "cam": null,
+   "E": 0.41,
+   "V": 0.428,
+   "name": "Loss Day",
+   "art": [
+    "Khotin",
+    "Area 3"
+   ],
+   "dur": 6.396733333333334
+  },
+  {
+   "id": "5CNc6PhdEmUw46Bc01hCev",
+   "bpm": 128.0,
+   "cam": null,
+   "E": 0.726,
+   "V": 0.46,
+   "name": "Inhale, Exhale",
+   "art": [
+    "Roza Terenzi",
+    "D. Tiffany",
+    "Tapestry Of Sound"
+   ],
+   "dur": 5.525133333333334
+  }
+ ]
+}

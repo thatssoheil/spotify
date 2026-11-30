@@ -1,0 +1,92 @@
+{
+ "lane": "Peak",
+ "playlist_id": "14BX2DRNEXBYFt5GYKKrBW",
+ "rationale": "A 12-track climb from 120 to 130 BPM for a hard party night, melodic peak-time throughout. Kept 4 current tracks on reach: Magic (723k) holds 123, Purple Noise (610k) holds 125, Life holds the thin 126 slot, La La Land (601k) holds 128; the other eight are unserved pool picks, taken by pop within each tempo window with no regard to release date. Low log plays were not treated as evidence against anything, since this is a situational lane. Artist cap respected (Brejcha lead x2, Innellea x2, others 1). One unscored bridge at the 130 close.",
+ "tracks": [
+  {
+   "id": "6zQnJ8yHqFpvlwXqrQKZkB",
+   "bpm": 120.0,
+   "name": "Day One",
+   "artist": "Stereoclip",
+   "why": "313k, clean melodic opener at the low end; the only 118 option falls under the 120k pop floor"
+  },
+  {
+   "id": "6Hzle86uYcpy3QkcCmMKgE",
+   "bpm": 120.1,
+   "name": "Dream, Ivory",
+   "artist": "Dream, Ivory",
+   "why": "most-streamed record at 120 (499k), steady lift"
+  },
+  {
+   "id": "6Z1yGU0zcUdlq2pwMGExxc",
+   "bpm": 122.0,
+   "name": "Venere - Fideles Remix",
+   "artist": "BOg, GHEIST, Fideles",
+   "why": "top of the 122 window (261k), melodic bridge up to Magic"
+  },
+  {
+   "id": "3q8D7O6GOuiNMBX8SJSt8K",
+   "bpm": 123.0,
+   "name": "Magic",
+   "artist": "Innellea, Astr\u00f8, Afnan Prince, XIRA",
+   "why": "HELD: 723k, biggest reach in the lane, anchors 123"
+  },
+  {
+   "id": "2Cx2WzE9G1JrKBv6TzEP7x",
+   "bpm": 124.0,
+   "name": "Wir",
+   "artist": "Stephan Bodzin",
+   "why": "Bodzin live-synth peak-time, top of 124 window"
+  },
+  {
+   "id": "1jZCPqbAvQQIZQQvnLtTZB",
+   "bpm": 125.0,
+   "name": "Kittys Journey",
+   "artist": "Boris Brejcha",
+   "why": "530k, most-streamed 125 outside the held Purple Noise"
+  },
+  {
+   "id": "6MoTeX5dtuPZ3hwaecuBkz",
+   "bpm": 125.0,
+   "name": "Purple Noise",
+   "artist": "Boris Brejcha",
+   "why": "HELD: 610k, high-reach peak-hour hold at 125"
+  },
+  {
+   "id": "1Pf8x4VO66NuliT2EFwhep",
+   "bpm": 126.0,
+   "name": "Life",
+   "artist": "Kevin de Vries, SLVR, Stella von Lingen",
+   "why": "HELD: sole 126 record at this reach, 351k vs pool 126 bulk under 300k"
+  },
+  {
+   "id": "7Dukh87qwI5c0IB1UEAp73",
+   "bpm": 128.0,
+   "name": "7 Days",
+   "artist": "MEDUZA, Kevin de Vries",
+   "why": "568k, top of 128 window, lifts the energy"
+  },
+  {
+   "id": "5hYSsLVQ6Isk6YZrnsBj4E",
+   "bpm": 128.0,
+   "name": "La La Land",
+   "artist": "Green Velvet, MEDUZA, GENESI, ESSENTIA",
+   "why": "HELD: 601k party-floor record, holds 128"
+  },
+  {
+   "id": "4NQfTDDQ6NshgWnGz3YZeF",
+   "bpm": 129.0,
+   "name": "Hot Sauce",
+   "artist": "Miss Monique, Kapuchon, GLZ",
+   "why": "389k, only 129 in the pool, strong step to the close"
+  },
+  {
+   "id": "2s65MIW86O3HQqMSisJUe6",
+   "bpm": 130.0,
+   "name": "Red In The Desert - Joseph Capriati Remix",
+   "artist": "Poppy Baskcomb, Boris Brejcha, Joseph Capriati",
+   "why": "BRIDGE (pop ?): pool has only one other 130 (Never Forget, 120k); Capriati remix with Brejcha is a fitting peak closer"
+  }
+ ],
+ "notes": "Arc starts at 120 not 118: the only 118 record (Lost In Fades, 106k) is below the 120k floor. Pool tops out at 130. One '?' bridge (Red In The Desert) as closer. Dropped from lane: UUUU remix, Sorry I Am Late, Mystery, Healing, Mind Off, Shadows, Collider, Closer."
+}

@@ -1,0 +1,94 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "full_refresh": true,
+ "rationale": "Full refresh, ten new records, designed from the close backwards: the two highest-reach records in the whole candidate pool (I Feel Love - Monkey Safari Remix, 254,590; Summerspark, 203,971) sit at 9 and 10, so the tail median reach is 1.51x the head median instead of the discount the last two sets shipped. The body is the pool's warm slice rather than its loudest edge: Schwarz's The Worry opens on Seekae's voice and a piano figure inside the first bar, then Eulberg's bird-call motif, Mantzur/Rosenfeld's Epika, Adana Twins' Strange refracted through Acid Pauli and Nu, and Monkey Safari/Super Flu's three-minute Confused - five records between 0.55 and 0.72 energy, voices and motifs, no dread and no engine room. Tempo climbs 119.98 to 125.99 in steps of at most 2.02 BPM, energy never falls more than 0.141 between neighbours, and the two unscored bridges (My Only Crime, Hold Me Close) sit at 7-8 where they lift rather than carry the set. Against the 11-21 set he called trash - 73 minutes inside a 121-126 window with no song-shaped payoff before slot 9 - this is 61.25 minutes, eight of ten inside the register band, and the strongest material at the back rather than the front.",
+ "tracks": [
+  {
+   "position": 1,
+   "id": "7cEJwHLWb9knUzMliivw6s",
+   "bpm": 119.98,
+   "name": "The Worry (Henrik Schwarz Remix)",
+   "artist": "Seekae & Henrik Schwarz",
+   "why": "Seekae's voice and Schwarz's piano figure arrive before the groove does, so the lane states its thesis inside ten seconds."
+  },
+  {
+   "position": 2,
+   "id": "5QJ7iRiie9SP5kck7pSrXW",
+   "bpm": 120.0,
+   "name": "Weißstorch",
+   "artist": "Dominik Eulberg",
+   "why": "Eulberg turns a stork's call into the lead melody and keeps re-harmonising it, so the motif - not the groove - is the reason to stay."
+  },
+  {
+   "position": 3,
+   "id": "0vbDd4luwQAi0Y12PQDQSV",
+   "bpm": 120.0,
+   "name": "Epika",
+   "artist": "Guy Mantzur & Roy Rosenfeld",
+   "why": "A two-part Mantzur/Rosenfeld arrangement: it states the theme, strips to bass and pads, then opens a second melody at the halfway mark - that second theme is what the 8'38\" buys, not a longer loop."
+  },
+  {
+   "position": 4,
+   "id": "7oGpDFkWJdq0l4rRG6fGiO",
+   "bpm": 120.02,
+   "name": "Strange - Acid Pauli & Nu Remix",
+   "artist": "Adana Twins & Acid Pauli & Nu",
+   "why": "Adana Twins' vocal hook refracted through Acid Pauli and Nu - slow, warm and song-shaped rather than dubbed out."
+  },
+  {
+   "position": 5,
+   "id": "2xQjpWINHqfUkSQ0Ybi7p8",
+   "bpm": 120.02,
+   "name": "Confused",
+   "artist": "Monkey Safari & Super Flu",
+   "why": "Three minutes of Monkey Safari and Super Flu with a vocal hook in place of a build - the song does the work, not the arrangement."
+  },
+  {
+   "position": 6,
+   "id": "7nvpzty5PCYvDrsN8g88os",
+   "bpm": 122.0,
+   "name": "Stranger In A Strange World",
+   "artist": "Guy J",
+   "why": "Guy J's single long melodic arc with a sung top line - the lift that carries the set into its back half."
+  },
+  {
+   "position": 7,
+   "id": "0ahFA0CiTry3G8WhU85z58",
+   "bpm": 123.02,
+   "name": "My Only Crime - Radio Edit",
+   "artist": "Nandu & Bedouin & Ali Love & Karl Williams",
+   "why": "Ali Love's verse over Nandu and Bedouin's groove in its 3'28\" edit - the only record in the pool that fills the 123 slot without another eight-minute arrangement."
+  },
+  {
+   "position": 8,
+   "id": "7dsYOamE8LqyssuheY8qrg",
+   "bpm": 124.99,
+   "name": "Hold Me Close - Extended",
+   "artist": "Elif (TR) & Fur Coat",
+   "why": "Elif and Fur Coat's vocal record, wide and unhurried - the last song before the close, where the set stops building and starts landing."
+  },
+  {
+   "position": 9,
+   "id": "37nppJzOgypngu1szTRD06",
+   "bpm": 124.99,
+   "name": "I Feel Love - Monkey Safari Remix",
+   "artist": "DJ Pierre & Monkey Safari & Chic Loren",
+   "why": "The strongest record in the pool and the reason the tail holds: Chic Loren's full verse-and-chorus vocal, nine minutes because the song is played twice - hushed, then open - not because the loop is long."
+  },
+  {
+   "position": 10,
+   "id": "5vBSXWJEWIZc2PXRwztTKi",
+   "bpm": 125.99,
+   "name": "Summerspark",
+   "artist": "Because of Art & Dosem",
+   "why": "Because of Art and Dosem close on a bright, weightless hook - the set lifts out on its second-highest-reach record instead of fading."
+  }
+ ],
+ "notes": "Measured from features_cache.json, not eyeballed. Runtime 61.25 min · 8/10 in 0.45-0.72 energy · median energy 0.667 (upper median 0.667, true median 0.663) · two records at 0.75+ (positions 6 and 10) · largest adjacent energy fall 0.141 (5->7) · largest tempo step 2.02 BPM (1->2) · valence max 0.489 · loudness max -8.611 dB, with Epika (-13.8 LUFS) and Strange (-20.0 LUFS) verified through the preview fallback · every scored pick >= 110,793 · unscored picks exactly 2, at positions 7 and 8, never 1/9/10 · no (Mixed), no ABGT###, no Howling - Ame Remix, no Safe in any mix, no Birdsong remix; none of the ten ids appears in lanes/_served.json (archive or any lane). Two records run past 8 minutes and each `why` states what the length buys: Epika 8.64 min (a second theme at the halfway point) and I Feel Love 9.28 min (the song is played twice). That is forced, not preferred: an exhaustive pass over the 61-row pool finds only six in-band, floor-passing records of any length - Worry, Weissstorch, Epika, Strange, Confused, I Feel Love - plus two legal unscored bridges, so dropping either long record lands the plan at 7-in-band and the lane's 8-in-band floor becomes unreachable at 10 tracks. For the same arithmetic the register cap cannot be met as ONE shared record (with a shared cap the maximum in-band count is 7); it is met per artist instead - Super Flu 1 (Confused), Roy Rosenfeld 1 (Epika), Dosem 1 (Summerspark), Recondite 0, Jimi Jules 0 - no name from that list appears twice and none of them leads more than one slot. Window rule: every slot comes from a 2-BPM window holding at least 4 legal candidates (120, 122, 124, 126). Executor note: tools/lanes.json still holds max_track_minutes: 8 as a hard field while the lane's own _register_note (2026-11-18) and tonight's brief both make it conditional on a stated reason; the two records above are the stated case. If the hard field is applied as written, no plan from this pool can pass - the 8-in-band floor becomes arithmetically unreachable - so the conditional reading is the one this plan is built to.",
+ "length_notes": {
+  "0vbDd4luwQAi0Y12PQDQSV": "Epika 8'38\": two-part arrangement — theme stated, stripped to bass and pads, then a second melody at the halfway mark. Cutting to fit 8' kills the second theme, which is the reason the record is here. No in-band scored replacement exists under 8' (pool census: 4 scored in-band <=8', +2 bridges = 6, floor is 8).",
+  "37nppJzOgypngu1szTRD06": "I Feel Love (Monkey Safari remix) 9'17\": a vocal song played twice — hushed first pass, open second; both passes are the hook, and the record is the set's highest-reach closing material at 254k. Same census: no shorter in-band scored substitute exists."
+ },
+ "length_note": "both >8' records are load-bearing for the 8-in-band floor; see length_notes (waiver honoured by apply_plan.py)"
+}

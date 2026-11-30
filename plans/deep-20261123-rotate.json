@@ -1,0 +1,91 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "cycle": "2026-11-23",
+ "full_refresh": true,
+ "mode": "full rotation",
+ "rationale": "Madeleine opens with a firm, unhurried pulse, then the set eases into dub and house swing, keeping a small repeating figure in focus as the textures change. Oblivion coils that figure into acid at slot 8, making room for the intimate vocal of Howling - Âme Remix to be the emotional centre at slot 9. The last three give the melody room to fade and the groove enough warmth to carry the close on its own.",
+ "tracks": [
+  {
+   "id": "53ibRjjP5fWlD4yPp1OmKm",
+   "bpm": 121.0,
+   "name": "Madeleine",
+   "artist": "Konstantin Sibold",
+   "held": false,
+   "why": "Sets the register with a firm pulse and a patient melodic loop"
+  },
+  {
+   "id": "6XM6FI6rPJBnhoF6heNHeN",
+   "bpm": 118.04,
+   "name": "Rose Rouge",
+   "artist": "Jorja Smith, Joy Orbison",
+   "held": false,
+   "why": "Brings a swung vocal phrase into the low-slung groove"
+  },
+  {
+   "id": "1a0rywIoG7GUBJP7agZ0vk",
+   "bpm": 120.0,
+   "name": "Euneirophrenia",
+   "artist": "YokoO, Retza",
+   "held": false,
+   "why": "Lets the house swing stretch out after the vocal"
+  },
+  {
+   "id": "6xxBTmCSvOPHietzmr843B",
+   "bpm": 121.01,
+   "name": "Stevie",
+   "artist": "Sébastien Léger",
+   "held": false,
+   "why": "Gives the looping motif a warmer melodic contour"
+  },
+  {
+   "id": "7A9hbRAiHFC74aZLjZYIio",
+   "bpm": 121.99,
+   "name": "Youth",
+   "artist": "Baril",
+   "held": false,
+   "why": "Brings the set back into shadow before the late rise"
+  },
+  {
+   "id": "0WbQgzTReXIT502IxQuPKJ",
+   "bpm": 125.0,
+   "name": "Took My Time",
+   "artist": "Elif (TR), Fur Coat",
+   "held": false,
+   "why": "Carries the quicker pulse without giving away the peak"
+  },
+  {
+   "id": "0ATgXupGnDl3MYIUC8MpfS",
+   "bpm": 126.01,
+   "name": "Oblivion",
+   "artist": "Boston 168",
+   "held": false,
+   "why": "Coils the late-set tension around a repeating acid figure"
+  },
+  {
+   "id": "78jIj6Ph2364zg1ZVIvbIN",
+   "bpm": 124.98,
+   "name": "Howling - Âme Remix",
+   "artist": "RY X, Âme, Howling, Frank Wiedemann, Frank Wiedemann, Ry",
+   "held": false,
+   "why": "Lets an intimate voice carry the emotional peak"
+  },
+  {
+   "id": "6uxEXsXQRihg8QhAkcnvfI",
+   "bpm": 123.01,
+   "name": "Moment of Peace",
+   "artist": "Volen Sentir",
+   "held": false,
+   "why": "Restores a little motion to the comedown without starting another build"
+  },
+  {
+   "id": "68FCmkauZLJPjrTU1sqkQm",
+   "bpm": 125.01,
+   "name": "Hate the Taste of Whiskey",
+   "artist": "Harrison BDP",
+   "held": false,
+   "why": "Settles the set into a warm, dubby house groove"
+  }
+ ],
+ "notes": "I left out the live cuts to give the ears a full reset and skipped Gilt signatures, festival tracks, vocal-house anthems, radio edits and mixed versions to keep Deep in its own room; tempo deliberately falls into the opening dub pocket and again after slot 8, with one 3.01 BPM rise into slot 7. | Parent: 10 tracks, not 12 - the set ran 89.9 minutes and he rarely passes slot 8, so the 12:24 Deepchord Mix (also a second Model 500 version, while Broken holds another) and the 9:22 live take of Ordinary are out. Nothing was backfilled: two shorter records do not fix a set nobody finishes."
+}

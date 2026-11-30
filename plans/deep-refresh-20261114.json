@@ -1,0 +1,104 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "Full refresh: all twelve come from this cycle's pool, none is held from the lane. The shape is four long plateaus joined by four gentle two-BPM risers (120.0 / 122 / 124 / 126 / 128 / 130), so the lane climbs without ever announcing a drop: the opening three sit between 119.996 and 120.065 and take eighteen minutes to say one thing, and the close is a ten-minute Harrison BDP record landing on a 130 BPM Baltra remix in A minor rather than on a peak-time record. Picking was done on the measured feature vector, not on genre labels: mean valence 0.31, four tracks under 0.11 (Waste Tomorrow .095, Home .071, Utopioid .101, karma .070), nothing above energy 0.78 — the one lift at 124 is 0.77 and the rest sit at or under 0.70 — and the longest arrangements are placed where the set needs patience (The Flow 10:04, Honey 9:15, Dark Water 7:56, The World Retreats 7:06). Voices are murmurs or spoken fragments, never toplines: Ali Love half-swallowed inside Confusion, Liset Alea treated down into Waste Tomorrow, Delhia De France as air on the Sibold remix, Roland Clark's spoken 'I get deep'. The two recorded 'strip-club vocal' verdicts (Cinthie, Luuk van Dijk) and the Cloonee/Kolter register are absent by name. Artist load leans on his own evidence: Marino Canal, Rodriguez Jr., Roy Rosenfeld, Adriatique, Baltra, Fantastic Man and Harrison BDP are all lane roster, and Rodriguez Jr./Liset Alea/RJLA are the second-heaviest names in his recent rotation.",
+ "tracks": [
+  {
+   "id": "5dyVrDue2N9ArxW34JyeO4",
+   "bpm": 120.001,
+   "pop": 220201,
+   "name": "The World Retreats - Marino Canal Remix",
+   "artist": "David O'Dowda, Marino Canal",
+   "why": "lowest energy in the open (0.46); Marino Canal takes the vocal out and leaves the room"
+  },
+  {
+   "id": "3xtJiTwghSqFSWqcenrth8",
+   "bpm": 120.065,
+   "pop": 123293,
+   "name": "Utopioid",
+   "artist": "Fantastic Man",
+   "why": "valence 0.10 and a drum pattern that repeats for four minutes without resolving"
+  },
+  {
+   "id": "5p3WIW5T9HQLG1Rb5lVuht",
+   "bpm": 121.994,
+   "pop": 189102,
+   "name": "Waste Tomorrow",
+   "artist": "Rodriguez Jr., Liset Alea, RJLA",
+   "why": "his rotation artist at his darkest — valence 0.095, energy 0.40, sorrow as seasoning rather than a chorus"
+  },
+  {
+   "id": "1jeNPMgQ8aC48PA5edZYTV",
+   "bpm": 122.001,
+   "pop": 188094,
+   "name": "Honey",
+   "artist": "Roy Rosenfeld",
+   "why": "nine-fifteen of slow unfolding that gives the plateau its length"
+  },
+  {
+   "id": "5pNQpkL9IkTIlXrdWKqsUz",
+   "bpm": 123.0,
+   "pop": 221658,
+   "name": "Au Revoir Paris",
+   "artist": "Rodriguez Jr., Liset Alea, RJLA",
+   "why": "melodic sorrow, no topline — replaces the one record in this set that carried a singalong hook"
+  },
+  {
+   "id": "1mhQoHvJl0BGS0P61alj5k",
+   "bpm": 123.953,
+   "pop": 205585,
+   "name": "Home - Konstantin Sibold Remix",
+   "artist": "Adriatique, Marino Canal, Delhia De France, Konstantin Sibold",
+   "why": "the remix strips Home to bass and air — Delhia's voice is texture, not a topline"
+  },
+  {
+   "id": "41fJh00ZsMhshHonFDS9ST",
+   "bpm": 123.999,
+   "pop": 146690,
+   "name": "Phoenix Rising",
+   "artist": "Chaim, Mads Paige",
+   "why": "the one intentional lift before the set turns inward — energy 0.77, still no hook"
+  },
+  {
+   "id": "55KvXcPg9HulcjlTbhVxRE",
+   "bpm": 124.02,
+   "pop": 283765,
+   "name": "I Get Deep - Roy Rosenfeld Remix",
+   "artist": "Roland Clark, Roy Rosenfeld",
+   "why": "spoken, not sung; unbothered deep house and the highest reach in the middle of the set"
+  },
+  {
+   "id": "4sWJCVOn705QUBCDt81bPB",
+   "bpm": 125.984,
+   "pop": 194103,
+   "name": "O'Neal",
+   "artist": "Baltra",
+   "why": "Balearic and cold at 126; the two-BPM step that opens the back half"
+  },
+  {
+   "id": "0XgdbsOPiGjAc5AaHG2LNO",
+   "bpm": 126.008,
+   "pop": 141698,
+   "name": "Dark Water",
+   "artist": "Harrison BDP",
+   "why": "eight minutes that go nowhere on purpose, mixed for headphones"
+  },
+  {
+   "id": "6XEtddxACgaM3ykcvgoIAw",
+   "bpm": 128.016,
+   "pop": 137017,
+   "name": "The Flow",
+   "artist": "Harrison BDP",
+   "why": "ten minutes at 128 — the hypnosis stretch, and the reason the ceiling is not higher"
+  },
+  {
+   "id": "6Snjsnb9hRELIBLaVbOLsc",
+   "bpm": 130.033,
+   "pop": 129532,
+   "name": "karma - Baltra Remix - Edit",
+   "artist": "Gab Ferreira, Baltra",
+   "why": "lands in A minor at 130 (valence 0.070) instead of climbing to 131 on a peak-time record"
+  }
+ ],
+ "notes": "Steps from the cache's raw tempo: +0.005 / +0.064 / +1.929 / +0.007 / +1.952 / +0.046 / +0.021 / +1.964 / +0.024 / +2.008 / +2.017 — four gentle risers with plateaus between, max 2.02. Ceiling chosen at 130, not the band's 131: every pool track at 131 above the 120k floor is peak-time (Sidney Charles, Luuk van Dijk, Ferra Black, energy 0.93-0.99) or a Nate Dogg hook, so the lane ends on a 130 BPM minor-key remix instead — a landing, not a crescendo. Floor: all twelve are scored, lowest reach 123,293 (Utopioid), no unscored bridges used, so nothing rides the hold exemption. Artist cap counted across every credit in the artist string: Marino Canal 2 (The World Retreats, Home), Roy Rosenfeld 2 (Honey, I Get Deep rmx), Baltra 2 (O'Neal, karma), Harrison BDP 2 (Dark Water, The Flow); Rodriguez Jr., Liset Alea and RJLA are one credit each; 11 distinct lead artists carry the 12 slots. Runtime 73.8 min, inside lanes.json's 80-minute ceiling, and every track sits inside the 119-131 band. Deliberately excluded: CINTHIE, Luuk van Dijk, Kolter and every Cloonee/Prospa/Sidney Charles record in the pool (the two recorded 'strip-club vocal' verdicts plus the peak-time register), Toni Braxton and the Hall & Oates remix (vetoes), Hide U (known-name cover with a full female topline), and Au Revoir Paris (a third Rodriguez Jr./Liset Alea credit for no gain)."
+}

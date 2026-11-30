@@ -1,0 +1,85 @@
+{
+ "lane": "Peak",
+ "playlist_id": "14BX2DRNEXBYFt5GYKKrBW",
+ "rationale": "Opens on Angel 1 rather than a 120 BPM warm-up, because a peak-time lane has to announce itself in ten seconds. Keeps the three proven Peak tracks at 124 (Callisto, Boavista, Dissensions) instead of retiring them, and holds Subterranean. No credited toplines anywhere after the vocal on Don't Come Back was refused.",
+ "tracks": [
+  {
+   "id": "2XmN4sUQdDwnAwCqTpScMw",
+   "bpm": 122.0,
+   "name": "Angel 1",
+   "artist": "Anyma, Innellea",
+   "why": "dark arpeggiated melodic-techno opener that states the lane in ten seconds"
+  },
+  {
+   "id": "1e21WWJUeqFhZhDuakGkdd",
+   "bpm": 123.0,
+   "name": "Subterranean",
+   "artist": "Miss Monique, AVIRA, LUNA",
+   "why": "held from the current lane: euphoric, driving, keeps momentum without repeating a saturated artist"
+  },
+  {
+   "id": "5uKwUXNoWgPONkdzuNuHpN",
+   "bpm": 124.0,
+   "name": "Obnoxious Desire",
+   "artist": "Colyn, Innellea",
+   "why": "hard-driving closer of the block at 124, 2.0 below the 126 joint, hands the room up"
+  },
+  {
+   "id": "1LOgOYqtN79mzVCy7DADuF",
+   "bpm": 124.0,
+   "name": "Callisto - Ben Böhmer Remix (Live At The Roundhouse, London)",
+   "artist": "Ben Böhmer, Stephan Bodzin, Marc Romboy",
+   "why": "held: proven in the current lane; dropping it would retire it forever"
+  },
+  {
+   "id": "0h467C8iLWdgfW58aj0X0o",
+   "bpm": 124.0,
+   "name": "Boavista - Innellea's Arp Attachement",
+   "artist": "Innellea, Stephan Bodzin",
+   "why": "held: proven in the current lane; dropping it would retire it forever"
+  },
+  {
+   "id": "4TR9UtpelpQFR8sLUglYkB",
+   "bpm": 124.0,
+   "name": "Dissensions - Moritz Hofbauer Remix",
+   "artist": "Ben Böhmer, Moritz Hofbauer",
+   "why": "held: proven in the current lane; dropping it would retire it forever"
+  },
+  {
+   "id": "2maR9zs9UfgQpB1hr9UjpS",
+   "bpm": 125.0,
+   "name": "Rebirth",
+   "artist": "Stereo Express",
+   "why": "instrumental melodic opener that announces the lane without vocals"
+  },
+  {
+   "id": "2FvqtihuL3XkSvzfRRZ39B",
+   "bpm": 125.0,
+   "name": "Endurance",
+   "artist": "Einmusik, Stereo Express",
+   "why": "Einmusik co-credit keeps the melodic build going; no featured vocalist"
+  },
+  {
+   "id": "17yYSZdxIfNNlI0Brpfvk0",
+   "bpm": 126.0,
+   "name": "Joy",
+   "artist": "Ann Clue",
+   "why": "an artist already held in the lane (Luna), holding the plateau at the same tempo before the last step"
+  },
+  {
+   "id": "5MmDAFQa8SP9bA5J3f5vYc",
+   "bpm": 126.0,
+   "name": "Origin",
+   "artist": "ARTBAT, Shall Ocin, braev",
+   "why": "big-room melodic peak that lifts the lane over the 125 ceiling of the held tracks without changing its character"
+  },
+  {
+   "id": "0DQALJLSUMUDjk7G5c5X6b",
+   "bpm": 127.0,
+   "name": "Oneironaut - Lauren Mia Remix",
+   "artist": "Moritz Hofbauer, Lauren Mia",
+   "why": "closer: a dreamlike melodic release from Hofbauer, whose Dissensions remix is already held, so the night ends on the lane's own sound"
+  }
+ ],
+ "notes": "assembled 2026-11-03 after review: Kindness and Don't Come Back dropped (warm-up opener, unchecked vocal), Timelapse dropped (Boris Brejcha is a festival-scale name and this library stays underground). Held Callisto, Boavista, Dissensions and Subterranean."
+}

@@ -1,0 +1,93 @@
+{
+ "lane": "Broken",
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "rationale": "Full refresh, twelve tracks, 128.0 to 139.8 BPM, nothing held and nothing carried from the lane's current contents. The shape is the one this lane has earned from his log: it opens on Merkur, the pool's most expensive cold record by the lane's two Detroit dub names (264,940 reach, minor, valence .12), spends tracks 2-6 in dub-electro and machine-funk while the tempo creeps under a BPM a step, then plants a plateau at 135 and lets Atkins' Session 1 open out for eleven minutes before Skee Mask, Slingshot and Hyph Mngo land the close in minor without ever raising its voice. Eleven of the twelve picks carry measured reach from 126,430 to 383,098, median 176,535, and every one of them is a stranger to the lane - the worse-for-it casualties of the refresh are not smuggled back. The ceiling stays at 139.8 rather than 150 on purpose: above 140 the only reach-qualified material in the pool is jungle, hard techno and a Thai TV-series song, so a higher close would have cost four bridging tracks of music that is not this lane.",
+ "tracks": [
+  {
+   "id": "4tcxpKHh1UMabfUNfzPpAb",
+   "bpm": 128.0,
+   "name": "Merkur",
+   "artist": "Juan Atkins, Moritz Von Oswald",
+   "why": "thesis: Atkins and Von Oswald, 264,940 reach, minor, valence .12, energy .38 — dub space and a low end that arrives before any groove does"
+  },
+  {
+   "id": "6UzSvM2MsETALQ1gJUIzCu",
+   "bpm": 128.0,
+   "pop": 176018,
+   "name": "Disco Rout - Younger Rebinds Remix 2",
+   "artist": "Legowelt, Younger Rebinds",
+   "why": "electro instead of vocal bass — the lane had drifted toward toplines"
+  },
+  {
+   "id": "5vPd4IfJFMFwSXjj3Jx9jI",
+   "bpm": 129.1,
+   "name": "You Don't Know",
+   "artist": "Drexciya",
+   "why": "Drexciya at 5:54, 126,430 — the cold aquatic end of the lane, and the step that turns the dub intro into a pulse"
+  },
+  {
+   "id": "14qUFHww2aTlU2U3pv9w7k",
+   "bpm": 130.0,
+   "name": "Dance of the Droids",
+   "artist": "Sync24",
+   "why": "Sync24 at 6:39, 155,114, energy .53 valence .14 — machine-funk with nothing bright in it, the first real groove of the set"
+  },
+  {
+   "id": "5tMMwt4iwS2fVm7KmGjxH4",
+   "bpm": 132.0,
+   "name": "Installation",
+   "artist": "Pangaea",
+   "why": "Pangaea, 144,635, minor, energy .94 — clipped, precise and unbothered, the track that sets the body's temperature"
+  },
+  {
+   "id": "06qKv0Ur7npCPhyf5puka9",
+   "bpm": 133.5,
+   "name": "Running out of Space",
+   "artist": "Drexciya",
+   "why": "Drexciya again, 1:54, valence .10 — a short hard interjection rather than a hook, and the seam into the plateau"
+  },
+  {
+   "id": "0E2mzpd66x3PhyapflRNbI",
+   "bpm": 135.0,
+   "name": "Vicious Game",
+   "artist": "David Carretta",
+   "why": "Carretta, 201,425, 6:24 — French electro from the same axis as The Hacker, machine drums and no lift"
+  },
+  {
+   "id": "7KpkhiZE5WhcOJiNkGOpds",
+   "bpm": 135.0,
+   "name": "Elegant Death",
+   "artist": "Curses",
+   "why": "Curses at 298,429, minor, energy .73 — the plateau holds its tempo and drops its temperature instead of climbing"
+  },
+  {
+   "id": "0XnOw74cs2EEHDyuaMZl25",
+   "bpm": 136.1,
+   "name": "Session 1",
+   "artist": "Juan Atkins",
+   "why": "Atkins at 263,029 and 11:42 — hypnosis over hooks: the long unfolding the lane is built on, and the last word before the close"
+  },
+  {
+   "id": "5vn6SuYtShZP6leaOHff7Z",
+   "bpm": 138.0,
+   "name": "Clear Sky 909",
+   "artist": "Skee Mask",
+   "why": "bridge: Skee Mask, valence .07, 7:40 — nothing scored at or above 138k exists between 136 and 139 for this lane, and the brief names Skee Mask as spine, so the unscored slot is spent on the one record that carries the character"
+  },
+  {
+   "id": "4nOFtRNHL8H0vJ07RC3MP7",
+   "bpm": 139.0,
+   "name": "Slingshot",
+   "artist": "Pearson Sound",
+   "why": "Pearson Sound, 143,630, minor — 5:07 of dry percussion that keeps the peak flat rather than building to a drop"
+  },
+  {
+   "id": "2BTjb4H2FLh2e5zx3nI6Ul",
+   "bpm": 139.8,
+   "name": "Hyph Mngo",
+   "artist": "Joy Orbison",
+   "why": "close: 383,098, minor, valence .07, energy .55 — the pool's highest-reach dark record, landing low and unresolved instead of shouting at 148"
+  }
+ ],
+ "notes": "One unscored bridge: Clear Sky 909 (Skee Mask, 138.0) — no scored record >=120k exists between 136.1 and 139.0 in this lane's character, so it carries the 1.92 BPM seam; it is the only pick without a measured reach and the brief names Skee Mask as lane spine, not filler. Ceiling is 139.8, not 150: above 140 the reach-qualified pool is jungle (Pull Up), hard techno (Anetha, Anfisa Letyago, Paula Temple) and Basic Channel's 11:54 Phylyps Trak, and reaching any of them costs 3-4 bridging tracks of music that is not this lane — so the band's top is declined rather than marched to, per the rule that the ceiling is an option. Floor is the lane's 110,000 but every pick clears 120,000 anyway except the bridge; eleven scored picks run 126,430 to 383,098, median 176,535. Artist caps counted on every credit token: Juan Atkins 2 (Merkur, Session 1), Drexciya 2 (You Don't Know, Running out of Space), everything else once — 12 distinct names across 12 slots. Runtime 68.9 minutes against the lane's 75-minute cap; Session 1 at 11:42 and Clear Sky 909 at 7:40 account for the length. No holds: every id is pool-only and none is in the lane's current contents, so all twelve current tracks retire."
+}

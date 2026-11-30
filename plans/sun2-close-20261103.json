@@ -1,0 +1,29 @@
+{
+  "lane": "Sun",
+  "playlist_id": "67XUka6BK834WAu2LwWxMM",
+  "rationale": "The close takes the three most-listened tracks in the 124-130 window that still sound like a sunlit afternoon, climbing 124 -> 126 -> 128 in even 2.0 BPM steps. It opens on Todd Terje's Johnny and Mary (pop 516,737, top of the whole pool), whose unhurried croon and warm synths announce the lane in seconds, then lifts into Terje's cosmic re-rub of Don't Stop The Dance (213,945), the only 125-127 candidate above the 120k floor, and lands on Zombies In Miami's GPI (179,514), named lane material and above his 173,558 liked-songs 25th percentile. No held track is kept: none of the four current tracks in this window (12 Tsuki, City Living, Science of Ghosts, Remember The Days) shows a play in the evidence, while the three plays logged for this lane all sit at 110-113, below this block. Everything under 120k is left out (The Rhythm 116,045, Problem 103,832, Housekeys 99,507), and Catgroove (144,853) lost the closing slot to GPI on both popularity and fit, since it is jackier and more club than afternoon. The ending stays at 128 rather than pushing to 130, because nothing proven lives above it and the lane should land, not peak.",
+  "tracks": [
+    {
+      "id": "4DpDrLYI6CQIYw1VFeBR4o",
+      "bpm": 124.0,
+      "name": "Johnny and Mary",
+      "artist": "Todd Terje, Bryan Ferry",
+      "why": "pop 516,737, the most-listened track in the pool and pure Todd Terje: slow-burning, warm and wistful, the end of a good afternoon in one track"
+    },
+    {
+      "id": "1nzFHScRP5kTZNI2dboy7a",
+      "bpm": 126.0,
+      "name": "Don't Stop The Dance - Todd Terje Remix",
+      "artist": "Bryan Ferry, Todd Terje",
+      "why": "pop 213,945, the only 125-127 candidate over 120k; Terje's cosmic-disco rework with Ferry's breathy, un-shouty vocal lifts the groove without turning it into a club"
+    },
+    {
+      "id": "6uk7Wve5KXzU5LQ7eA6buv",
+      "bpm": 128.0,
+      "name": "GPI (Gracias Por Invitar)",
+      "artist": "Zombies In Miami",
+      "why": "pop 179,514, a named lane artist and the most-listened fit at 128; its psychedelic italo pulse ends the session on the lane's own sound"
+    }
+  ],
+  "notes": "Artist count: Todd Terje and Bryan Ferry are each credited on two tracks here (each leads one), so both are at the cap; body designers must exclude Todd Terje, Bryan Ferry and the Johnny & Mary 2023 Edit (0o6imkDx9MRKa9SYYJpGjC, the same song). Zombies In Miami leads 1 track here; Bring My Beat Back (123, Secret Echoes lead, ZiM remix) can be held in the body, but adding any further ZiM-led track would reach the cap. Retired by this block: 12 Tsuki, City Living, Science of Ghosts (lane id 333kgAXg5N78pL8pHnhLm7) and Remember The Days. None has a logged play, but the parent should confirm before applying, because dropping them is permanent. Risk for the tail reviewer: two Ferry-sung Terje productions sit back to back, and both are well-known covers. The middle slot has no other candidate over 120k between 125.5 and 126.5; the only alternative is holding City Living (126.0, popularity not given), which costs Don't Stop The Dance. The seam into the body is 123.0 -> 124.0. Tempos are copied from the brief, which has no raw cache floats, so the stitcher should re-check both 2.0 steps against features_cache.json."
+}

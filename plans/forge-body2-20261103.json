@@ -1,0 +1,12 @@
+{
+  "lane": "Forge",
+  "playlist_id": "6IaBYtQyAkVh5VAsiyx6A9",
+  "rationale": "Body 2 holds full work intensity from 137 to 141 BPM in steps of 1, 1 and 2 (no step above 2.5), staying inside the 132-142 hold zone and leaving 142+ for the closing block. All four are drum-forward hard-groove / driving techno with an immediate kick pulse, so none needs a beatless intro or carries a vocal topline, which fits the lane spec. Order goes from a rolling hardgroove remix (Body Control) into harder, tighter machine-funk (First Phase), then Blawan's bass-heavy 140 pulse, then Ben Sims's Firecracker mix as the peak that hands off to the finishing block. Four different lead artists, so the two-per-artist cap is never in play. The brief's pool lists no play-history data, so picks rest on lane fit from titles, artists and measured tempo, not on his log.",
+  "tracks": [
+    {"id": "48vBcBduzHOvo7LQzIQkHj", "bpm": 137.0, "name": "Body Control - Truncate Remix", "artist": "DJ Rush, Eric Sneo, Truncate", "why": "Rush-lineage hardgroove rebuilt by Truncate, a rolling kick that sets the pulse at once."},
+    {"id": "2EC7yv4bfSNdCh6YWfhr8P", "bpm": 138.0, "name": "First Phase", "artist": "Truncate", "why": "Tight, percussive driver that tightens the intensity one notch without adding melody."},
+    {"id": "16i94QP7ZKmdtbW5tIsm28", "bpm": 140.0, "name": "Gi Mi Keys Back", "artist": "Blawan", "why": "Bass-forward, swung and stabby, giving the block its main swell-and-release."},
+    {"id": "5F6hdqwSWfYHk6RGFDEHSH", "bpm": 141.0, "name": "Light The Fuse - Firecracker Mix", "artist": "Ben Sims", "why": "Peak of the block, fuse-and-burst build that hands off cleanly to 142+ closers."}
+  ],
+  "notes": "Nothing was auditioned; the picks come from the brief's pool metadata and artist/title knowledge. Build-and-release shape and the absence of vocals/intros are expected, not confirmed per track. Strong runners-up if the executor must swap: Matter of Time (DJ Hyperactive, Truncate, 138.0) for First Phase; Real Bad (Mark Broom, 141.0) for Light The Fuse. Block ends at 141.0, so the next block can open at 142-143.5."
+}

@@ -1,0 +1,12 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "rationale": "Echonomist is excluded entirely (he already holds two opening-block slots), as are DJ Seinfeld, Bawrut and Baltra. The block climbs 123 -> 124 -> 125 -> 126 in 1 BPM steps, landing 1 BPM below the 127 close and 1 above the 122 opener. The thesis track is the Rodriguez Jr. instrumental, since Rodriguez Jr. is in his log (2 plays) and Kilian is already held in the lane. Yotam Avni (two tracks) and Harrison BDP are instrumental, warm-melodic techno-tinged house artists, chosen because the log leans instrumental and he rejected the vocal-hook records (Cinthie 'Just Us', Luuk van Dijk 'Good 4 U'). All Cinthie, Kolter and Roland Clark-style vocal house in the pool was skipped for the same reason. Only one Rodriguez Jr. track is used so the artist stays at two across the playlist when counting Kilian.",
+  "tracks": [
+    {"id": "20TlBGsyKHFUg9mSKrFrS5", "bpm": 123.0, "name": "Au Revoir Paris - Instrumental", "artist": "Rodriguez Jr., Liset Alea, RJLA", "why": "proven artist, instrumental cut avoids the vocal; announces the warm-melodic lane immediately"},
+    {"id": "2hn8ZeS4n8Ze8IbbtWOrwP", "bpm": 124.0, "name": "It Was What It Was", "artist": "Yotam Avni", "why": "vocal-free, rolling melodic groove that holds the settle"},
+    {"id": "6SWbKY7mrtDJnMq3yriudU", "bpm": 125.0, "name": "All That Remains", "artist": "Harrison BDP", "why": "instrumental, mid-set depth with a melodic top line"},
+    {"id": "7bhp992MbLQU8QKxT4DXZy", "bpm": 126.0, "name": "Midas Touch", "artist": "Yotam Avni", "why": "instrumental lift to the 127 close, 1 BPM from the handoff"}
+  ],
+  "notes": "Picks are judged from artist/title and the brief's data only; no audio was auditioned, so vocal content of Avni and Harrison BDP tracks is assumed instrumental. Rodriguez Jr. appears here once; Kilian (current lane) makes two total. Reserve if one fails: Jorniel (Yotam Avni, 126.0), Perspective (Harrison BDP, 126.0)."
+}

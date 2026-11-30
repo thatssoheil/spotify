@@ -1,0 +1,11 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "rationale": "Popularity leads: all three picks are the most-listened fits in their tempo slots and all sit above his liked-songs median of 309,000 or close to it (319,353 / 480,413 / 275,964, none near the 173,558 25th percentile). Destination Lost (Jan Blomqvist & Rodriguez Jr., pop 319,353) opens as the thesis: warm, melodic, male-vocal hook, with Rodriguez Jr. from his liked canon. Closer (ARTBAT & WhoMadeWho, pop 480,413, the highest in the whole pool) is the WhoMadeWho canon pick and the strongest hook in the window. DJ Seinfeld's These Things Will Come To Be (pop 275,964) lands at 126.0, clearing the 125.5 joint into the 128 block with a 2.0 step. I held no current-lane tracks in this block: the three in the 123-127 range are either Harrison BDP (excluded), already played and covered elsewhere, or sit in neighbouring blocks. Steps are 0.1 and 1.0 BPM, one track per artist, and none of the three has a diva or shouty topline.",
+  "tracks": [
+    {"id": "2YpD9Go9kzxCc325pgJTjM", "bpm": 124.9, "name": "Destination Lost", "artist": "Jan Blomqvist, Rodriguez Jr.", "why": "pop 319,353 (above his 309k median); warm melodic hook with Rodriguez Jr. from his liked canon; announces the lane in seconds"},
+    {"id": "1rGnpPG0QHfqjDgM8cIf4A", "bpm": 125.0, "name": "Closer", "artist": "ARTBAT, WhoMadeWho", "why": "pop 480,413, the most-listened track in the pool; WhoMadeWho is in his liked canon; melodic, not a diva topline"},
+    {"id": "27cgqh0VRhVeM61ugTnorD", "bpm": 126.0, "name": "These Things Will Come To Be", "artist": "DJ Seinfeld", "why": "pop 275,964, best-known record at 126; warm instrumental that clears the 125.5 joint into the 128.0 block"}
+  ],
+  "notes": "Alternate if Destination Lost is unwanted: Maya (Nico Morano, Mewhy) 7caycKUiLznuxYK1C9Wxd6 at 123.0, pop 236,392, both artists in his liked canon. Do not pair it before Closer, since the 2.0 step is fine but it would push the block to 123/125/126. Jaden Thompson Closer (127.0, pop 264,581) is the fallback finisher but has a more tech-house, vocal feel. Left out: Lost In Mind (251k, Ben Böhmer/Malou) as the female vocal is a strip-clubby risk."
+}

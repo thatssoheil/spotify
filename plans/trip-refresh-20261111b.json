@@ -1,0 +1,104 @@
+{
+  "lane": "Trip",
+  "playlist_id": "6IaBYtQyAkVh5VAsiyx6A9",
+  "rationale": "This lane's canon lives at 80-150k reach, so at the 80,000 floor the pool finally holds the records the lane is for: Wata Igarashi, Rrose, Polar Inertia, Claudio PRC, Monolake, Dozzy, Van Hoesen, Efdemin, DJ Nobu, Basic Channel and Primal Code, one track each, twelve distinct artists and no artist twice. The shape is patient: three tracks sit on 130 to establish the room before anything moves, the middle spends four minutes per BPM step so the build is felt rather than announced, and the only sub-two-minute-of-arc movements are deliberate plateaus, not fillers. The one fast jump (2.12 BPM into Astro) is where the set turns from immersion to drive; after it the emotional peak is Robert Hood's 'And Then We Planned Our Escape' at 243k rather than anything louder, because sorrow is the seasoning this lane wants, not force. It closes on two of the canon's dub-est records, so the last few minutes are the mind letting go rather than a finale.",
+  "tracks": [
+    {
+      "id": "3l7cKbfYaQlj9CR5JPJ6ld",
+      "bpm": 130.0,
+      "pop": 109844,
+      "name": "Pronom",
+      "artist": "Wata Igarashi, Voiski, WAV",
+      "why": "thesis: three-way Japanese/French psychedelic techno, patient pulse, no hook to grab"
+    },
+    {
+      "id": "29rSzUBVs2E3XToXk1iKf7",
+      "bpm": 130.0,
+      "pop": 82588,
+      "name": "Shepherd's Brine",
+      "artist": "Rrose",
+      "why": "submerged dub pressure at the same tempo, so the open deepens instead of accelerating"
+    },
+    {
+      "id": "0cR0cmrYWBdaliVRZ8MBcY",
+      "bpm": 130.02,
+      "pop": 145626,
+      "name": "Hell Frozen Over",
+      "artist": "Polar Inertia",
+      "why": "eight and a half minutes of cold cavernous hypnosis, the trip's first long room"
+    },
+    {
+      "id": "6vYDEIjmFP04wZT6i02HXe",
+      "bpm": 131.0,
+      "pop": 102301,
+      "name": "Receptor (Claudio PRC Remix)",
+      "artist": "Takaaki Itoh, Claudio PRC",
+      "why": "lowest-energy cut so far; the groove starts to roll without any lift in the top end"
+    },
+    {
+      "id": "6jPipiK76LbtQAOx9WJTOG",
+      "bpm": 131.95,
+      "pop": 143529,
+      "name": "Cubicle",
+      "artist": "Monolake",
+      "why": "dub-techno architecture, expensive and empty, holds the plateau while the bass does the work"
+    },
+    {
+      "id": "7v6SbnPu9gtYnwlh8REtPH",
+      "bpm": 134.07,
+      "pop": 92307,
+      "name": "Astro",
+      "artist": "Donato Dozzy",
+      "why": "the turn: Dozzy's endless repetition lifts the pulse without a single anthem gesture"
+    },
+    {
+      "id": "79qFs3DVZl27HHPAcKDvwJ",
+      "bpm": 135.0,
+      "pop": 92180,
+      "name": "Trim the Facts",
+      "artist": "Peter Van Hoesen",
+      "why": "austere Belgian drive, the hardest texture in the set, and still no lead line"
+    },
+    {
+      "id": "73F9EWwe4EpwJ6rkx4X8NR",
+      "bpm": 135.38,
+      "pop": 243962,
+      "name": "And Then We Planned Our Escape",
+      "artist": "Robert Hood",
+      "why": "the emotional peak: Hood's minor-key melancholy instead of a harder track"
+    },
+    {
+      "id": "4OWEiDtdfYXUhwpW6raHN0",
+      "bpm": 136.0,
+      "pop": 100717,
+      "name": "Unity Grain",
+      "artist": "Efdemin",
+      "why": "Berghain patience — one figure repeated until it stops being a figure"
+    },
+    {
+      "id": "4upHvZYpCIPSRXqNUm1MXP",
+      "bpm": 137.99,
+      "pop": 104816,
+      "name": "Wax and Wane",
+      "artist": "DJ Nobu",
+      "why": "tribal-adjacent momentum built from texture, the set's only real surge"
+    },
+    {
+      "id": "7LHfXGLdbxAaRJp6Jq0lAn",
+      "bpm": 138.95,
+      "pop": 108291,
+      "name": "Lyot Remix - Edit",
+      "artist": "Basic Channel",
+      "why": "the floor falls away: an original dub-chord record, sparse in the highs, huge underneath"
+    },
+    {
+      "id": "3frAFXJipuX378k9Ib3NYV",
+      "bpm": 139.99,
+      "pop": 117300,
+      "name": "Magellano",
+      "artist": "Primal Code",
+      "why": "closer: a dark minor tunnel rather than a peak, so the set ends spent and quiet-minded"
+    }
+  ],
+  "notes": "Ceiling set at 140, the band's top, because the occasion is a training session and the last twenty minutes still need to move the body — but the top is reached with a tunnel record (Primal Code, energy 0.50) rather than a peak-time one, and the two dub records before it are where the trip actually resolves. Runtime 80.2 min against the lane's 95 max. One pick (Polar Inertia — Hell Frozen Over) also appeared in the superseded draft; it is unserved, it is the strongest cold-trip statement in the 130 window, and no artist repeats, so the concentration failure of that draft is not repeated. The Basic Channel edit is deliberately hollow in the top end at position 11 (6:28, detector energy 0.19) — it is a dub dropout, not a lull: the kick and bass are the loudest things in the set there. If audition says it reads as a dip, cut it and land directly from Wax and Wane to Magellano (137.99 to 139.99, a legal 2.0 step). Every tempo and reach figure was re-read from features_cache.json; no bridge is unscored."
+}

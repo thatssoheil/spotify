@@ -1,0 +1,11 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "rationale": "Body 1 is a gentle 120 -> 122 climb built only from artists he has actually played and kept: Sames (2 plays, THIRST already in the lane) and Echonomist (named proven in the brief). All three are instrumental or near-instrumental, so there is no diva hook of the Cinthie 'Just Us' / Luuk van Dijk 'Good 4 U' kind. Chaleur Pt. 2 opens as the lowest-tempo proven-artist option, Secret Places adds Echonomist's warmer melodic lift, and THIRST (held, not re-served) lands the block at 122, within 2 BPM of the next block's 124. I deliberately left out the 123 Cinthie tracks (Together, Trust), since Cinthie is the artist whose vocal material he just rejected, and the unknown-name 120 tracks I could not defend.",
+  "tracks": [
+    {"id": "5iFW2iWkRnjwfGtJlCB8P5", "bpm": 120.0, "name": "Chaleur, Pt. 2", "artist": "Sames", "why": "proven artist (2 plays), lowest-tempo proven-artist option, instrumental opener that settles the groove"},
+    {"id": "48U6cp1sssGQCsi6ElhqVs", "bpm": 121.0, "name": "Secret Places", "artist": "Echonomist, Avangart Tabldot, Alexandros Miaris", "why": "Echonomist is named proven in the brief; warm melodic lift, no belted vocal"},
+    {"id": "1u7HONURwvAf67LUAWIZkR", "bpm": 122.0, "name": "THIRST", "artist": "Sames", "why": "held from the current lane, proven artist, hands over to the 124 BPM block with a 2 BPM step"}
+  ],
+  "notes": "Join conflict: the brief says track 1 must be within 2.5 of the previous block's 114 BPM (i.e. <=116.5), but the pool and current lane contain nothing below 120, so that rule cannot be met by any selection. I chose the lowest-tempo 120 BPM opener (a 6 BPM jump from 114) rather than fill with off-lane material; the previous block or a transition track at ~117-118 needs to bridge it. The end join is fine (122 -> 124 = 2.0). Sames appears twice (allowed, max 2). Dropping the other current-lane tracks (Mona Yim remix, Kilian, She Wants It, Crème Brûlée, Da Fonk) is outside this block's BPM window, not a judgment on them."
+}

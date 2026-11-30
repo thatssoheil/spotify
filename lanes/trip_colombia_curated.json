@@ -1,0 +1,522 @@
+[
+ {
+  "id": "0RGST5XWJhxHAsUnbbsq3p",
+  "name": "La Copa Rota",
+  "artists": "Alci Acosta",
+  "album": "30 Mejores: Alci Acosta",
+  "year": "2004",
+  "dur": 177,
+  "reach": 317164,
+  "family": "roots"
+ },
+ {
+  "id": "0M0xxzoWiqufhQy7gmatEV",
+  "name": "No Renunciaré",
+  "artists": "Alci Acosta",
+  "album": "Como Siempre",
+  "year": "1995",
+  "dur": 189,
+  "reach": 341492,
+  "family": "roots"
+ },
+ {
+  "id": "5TUuJJ9MrQ4Op0ahkwPanq",
+  "name": "Yo Vi Llorar A Dios",
+  "artists": "Helenita Vargas",
+  "album": "La Enamorada Vol. II",
+  "year": "1984",
+  "dur": 143,
+  "reach": 100000,
+  "family": "roots"
+ },
+ {
+  "id": "29REIknawTE015LA59wuzT",
+  "name": "Si Fueras Libre",
+  "artists": "Helenita Vargas, Alci Acosta",
+  "album": "La Ronca Entre Amigos",
+  "year": "2000",
+  "dur": 150,
+  "reach": 100000,
+  "family": "roots"
+ },
+ {
+  "id": "4E8SUnxv1UUB44iQzC7Ae0",
+  "name": "Odiame Alma Mía",
+  "artists": "Los Visconti",
+  "album": "Para el Mundo",
+  "year": "1987",
+  "dur": 237,
+  "reach": 202025,
+  "family": "roots"
+ },
+ {
+  "id": "5hL60hYXAxORFwxVzTYnwI",
+  "name": "Andate",
+  "artists": "Los Visconti",
+  "album": "Para el Mundo",
+  "year": "1987",
+  "dur": 170,
+  "reach": 252099,
+  "family": "roots"
+ },
+ {
+  "id": "5yMXpZhVnUAFT154F3MQ8G",
+  "name": "Bolero Falaz",
+  "artists": "Aterciopelados",
+  "album": "Originales - 20 Exitos",
+  "year": "1995",
+  "dur": 225,
+  "reach": 492481,
+  "family": "contemporary"
+ },
+ {
+  "id": "5B2c3ZFcFSdWoodPxueNPI",
+  "name": "Déjala Llorar",
+  "artists": "Etelvina Maldonado",
+  "album": "Etelvina Maldonado",
+  "year": "2006",
+  "dur": 314,
+  "reach": 123611,
+  "family": "roots"
+ },
+ {
+  "id": "6JOzfwVljrGuLdN7umkXQF",
+  "name": "La Vida Vale la Pena",
+  "artists": "Petrona Martinez",
+  "album": "Bonito que Canta",
+  "year": "2002",
+  "dur": 259,
+  "reach": 211629,
+  "family": "roots"
+ },
+ {
+  "id": "5STDVTFO7ziu4LDaaRCx2n",
+  "name": "El Pescador",
+  "artists": "Totó La Momposina",
+  "album": "La Candela Viva",
+  "year": "1993",
+  "dur": 247,
+  "reach": 376571,
+  "family": "contemporary"
+ },
+ {
+  "id": "6OIvXRQYGEhmvLjcYNcV4n",
+  "name": "Sin Medir Distancias",
+  "artists": "Diomedes Diaz, El Cocha Molina",
+  "album": "Brindo Con El Alma",
+  "year": "1986",
+  "dur": 301,
+  "reach": 418864,
+  "family": "roots"
+ },
+ {
+  "id": "105sSrcdsoN7Pj5NhIDUXx",
+  "name": "Amarte Mas No Pude",
+  "artists": "Diomedes Diaz, Juancho Rois",
+  "album": "Orgullosa",
+  "year": "2021",
+  "dur": 289,
+  "reach": 399478,
+  "family": "roots"
+ },
+ {
+  "id": "6Y2AYucRSlMUEEfMFIVMbo",
+  "name": "No Comprendi Tu Amor",
+  "artists": "Jorge Oñate",
+  "album": "30 Exitos Jorge Oñate",
+  "year": "1999",
+  "dur": 284,
+  "reach": 326377,
+  "family": "contemporary"
+ },
+ {
+  "id": "4WSa3ijsCnLwArmglKGZt6",
+  "name": "Los Adioses De Mi Vida",
+  "artists": "Jorge Oñate, Álvaro López",
+  "album": "Mi Mejor Momento",
+  "year": "1992",
+  "dur": 262,
+  "reach": 313831,
+  "family": "contemporary"
+ },
+ {
+  "id": "6f9wNWLVMRX9QbsStbaI4Q",
+  "name": "Si Tu Amor No Vuelve",
+  "artists": "Binomio de Oro de América",
+  "album": "…Que viva el vallenato!",
+  "year": "2003",
+  "dur": 295,
+  "reach": 449253,
+  "family": "roots"
+ },
+ {
+  "id": "5uFmiw2BfcTPmjXyLzkmRk",
+  "name": "Realízame mis sueños",
+  "artists": "Binomio de Oro de América",
+  "album": "Más Cerca De Ti",
+  "year": "1999",
+  "dur": 280,
+  "reach": 443193,
+  "family": "roots"
+ },
+ {
+  "id": "0vjtghCiVMBOZZAWnB7vQC",
+  "name": "La Sangre Llama",
+  "artists": "Los Hermanos Zuleta",
+  "album": "La Sangre Llama",
+  "year": "2001",
+  "dur": 284,
+  "reach": 194866,
+  "family": "roots"
+ },
+ {
+  "id": "0WkSkuHCOF5sIRfhmYGs0J",
+  "name": "Anhelos",
+  "artists": "Alfredo Gutierrez, Calixto Ochoa",
+  "album": "Los Dos Inseparables",
+  "year": "1972",
+  "dur": 177,
+  "reach": 290352,
+  "family": "roots"
+ },
+ {
+  "id": "6OZu06Kj4N4InIkw71PMPw",
+  "name": "El Solitario / El Diario de un Borracho",
+  "artists": "Alfredo Gutierrez",
+  "album": "Felicidad",
+  "year": "1990",
+  "dur": 215,
+  "reach": 278133,
+  "family": "roots"
+ },
+ {
+  "id": "6Dskic2YCmIr0fifDNmDB6",
+  "name": "La Casa en el Aire",
+  "artists": "Rafael Escalona",
+  "album": "Homenaje a Los Grandes Compositores de la Música Tropical Colombiana Volume 3",
+  "year": "2011",
+  "dur": 184,
+  "reach": 165134,
+  "family": "roots"
+ },
+ {
+  "id": "2vEQ1JgGw8AifS0WIn9CX3",
+  "name": "Trago Gorriao - Paseo",
+  "artists": "Alejo Duran",
+  "album": "Vallenatos Colombianos",
+  "year": "2013",
+  "dur": 150,
+  "reach": 112422,
+  "family": "roots"
+ },
+ {
+  "id": "6ktObb5d31xpNDXHKpgq9s",
+  "name": "Que Nadie Sepa Mi Sufrir",
+  "artists": "La Sonora Dinamita, Margarita",
+  "album": "La Tropicalísima",
+  "year": "1989",
+  "dur": 247,
+  "reach": 393858,
+  "family": "roots"
+ },
+ {
+  "id": "4ubwzNjqHGaZZ5k06PDx1H",
+  "name": "Sin Sentimientos",
+  "artists": "Grupo Niche",
+  "album": "The Best",
+  "year": "1988",
+  "dur": 294,
+  "reach": 572666,
+  "family": "roots"
+ },
+ {
+  "id": "2tcv4KCa1jPl0DuOm5pkJv",
+  "name": "Fantasía Nocturna",
+  "artists": "Los Hispanos, Gustavo Quintero",
+  "album": "De Película",
+  "year": "1967",
+  "dur": 177,
+  "reach": 416837,
+  "family": "roots"
+ },
+ {
+  "id": "3YQQ0jdUrju5MBFdvtMLjh",
+  "name": "Danza Negra",
+  "artists": "Lucho Bermúdez",
+  "album": "San Fernando y Otros Éxitos Inolvidables de Lucho Bermúdez y Matilde Diaz",
+  "year": "1954",
+  "dur": 148,
+  "reach": 151527,
+  "family": "roots"
+ },
+ {
+  "id": "4ULlKVH2tE34eyQIyu94Hi",
+  "name": "Colombia",
+  "artists": "Pacho Galan Y Su Orquesta, Julio Erazo",
+  "album": "Magdalena",
+  "year": "2015",
+  "dur": 187,
+  "reach": 100000,
+  "family": "roots"
+ },
+ {
+  "id": "3aF5mHzXj2bxtv2fpHbgTj",
+  "name": "Hong Kong",
+  "artists": "Michi Sarmiento y su Combo Bravo",
+  "album": "Cum Cumbelé",
+  "year": "1972",
+  "dur": 234,
+  "reach": 135601,
+  "family": "roots"
+ },
+ {
+  "id": "1PHV3ok6lSkOBuh3gwnQWJ",
+  "name": "Cumbiamba",
+  "artists": "El Sexteto Miramar",
+  "album": "En la Manigua",
+  "year": "1970",
+  "dur": 152,
+  "reach": 132054,
+  "family": "roots"
+ },
+ {
+  "id": "2fXTLkIWbrURfydCkw755r",
+  "name": "Mi Buenaventura",
+  "artists": "Peregoyo y su Combo Vacaná",
+  "album": "Mi Buenaventura",
+  "year": "2015",
+  "dur": 187,
+  "reach": 26437,
+  "family": "roots"
+ },
+ {
+  "id": "4wA0D7Fl3DZPW7nb49HlRb",
+  "name": "Cumbia Africana",
+  "artists": "Son Palenque",
+  "album": "Afro-Colombian Sound Modernizers",
+  "year": "1986",
+  "dur": 206,
+  "reach": 177805,
+  "family": "roots"
+ },
+ {
+  "id": "2TxnEs340MH5MVyOSMl0Tf",
+  "name": "Yoro",
+  "artists": "Wganda Kenya, Luis Carlos, M. Papari \"Sepulveda\"",
+  "album": "Wganda Kenya",
+  "year": "1976",
+  "dur": 217,
+  "reach": 106315,
+  "family": "roots"
+ },
+ {
+  "id": "1Fp4njyRHJYyMTKP899c0q",
+  "name": "El Preso",
+  "artists": "Fruko Y Sus Tesos, Wilson \"Saoko\" Manyoma",
+  "album": "Fruko el Grande",
+  "year": "1975",
+  "dur": 294,
+  "reach": 472936,
+  "family": "roots"
+ },
+ {
+  "id": "6zarphghaqXEUFEOKRtMZC",
+  "name": "Deja",
+  "artists": "Sidestepper",
+  "album": "3 AM (In Beats We Trust)",
+  "year": "2003",
+  "dur": 290,
+  "reach": 158669,
+  "family": "contemporary"
+ },
+ {
+  "id": "183Ud2s8UgPlHCju0ep3bS",
+  "name": "Aunque Me Duela La Vida",
+  "artists": "Sidestepper",
+  "album": "3 AM (In Beats We Trust)",
+  "year": "2003",
+  "dur": 305,
+  "reach": 90942,
+  "family": "contemporary"
+ },
+ {
+  "id": "4TobIFLwvzPSraqUQBEZUI",
+  "name": "Cumbia Sobre el Mar - El Búho Remix",
+  "artists": "El Búho, Quantic",
+  "album": "Tributaries: A Remix Album (El Búho Remixes)",
+  "year": "2018",
+  "dur": 313,
+  "reach": 308761,
+  "family": "contemporary"
+ },
+ {
+  "id": "1AOShCRZ94iOzltQ8be37K",
+  "name": "Muévelo Negro",
+  "artists": "Quantic, Nidia Góngora",
+  "album": "Muévelo Negro / Ñanguita",
+  "year": "2013",
+  "dur": 420,
+  "reach": 0,
+  "family": "contemporary"
+ },
+ {
+  "id": "3R6NUSYplnrM7yqbYLvXtx",
+  "name": "Amor en Francia",
+  "artists": "Quantic, Nidia Góngora",
+  "album": "Curao",
+  "year": "2017",
+  "dur": 270,
+  "reach": 18784,
+  "family": "contemporary"
+ },
+ {
+  "id": "36573bwqNlXfYksha3cVRP",
+  "name": "Cumbia Espacial",
+  "artists": "Ondatrópica",
+  "album": "Ondatrópica",
+  "year": "2012",
+  "dur": 245,
+  "reach": 426718,
+  "family": "contemporary"
+ },
+ {
+  "id": "1CYuo0OfQLSoqkaM8Hrrxt",
+  "name": "Noche de Amor",
+  "artists": "Ondatrópica, Juancho Vargas",
+  "album": "Noche de Amor",
+  "year": "2020",
+  "dur": 444,
+  "reach": 305536,
+  "family": "contemporary"
+ },
+ {
+  "id": "08p72zHGG4lSMXlljziGxx",
+  "name": "Pitchito",
+  "artists": "Frente Cumbiero",
+  "album": "Pitchito / Ananas Tornillo",
+  "year": "2009",
+  "dur": 246,
+  "reach": 191653,
+  "family": "contemporary"
+ },
+ {
+  "id": "4LIdFQO5kSKc8eD8MCLsH6",
+  "name": "Cumbietiope",
+  "artists": "Frente Cumbiero, Mad Professor",
+  "album": "Frente Cumbiero Meets Mad Professor",
+  "year": "2010",
+  "dur": 245,
+  "reach": 265989,
+  "family": "contemporary"
+ },
+ {
+  "id": "5xhjbrEpgebEPZU6zLd3cG",
+  "name": "Idilio",
+  "artists": "Meridian Brothers",
+  "album": "Los Suicidas",
+  "year": "2015",
+  "dur": 210,
+  "reach": 106427,
+  "family": "contemporary"
+ },
+ {
+  "id": "1yTD2sqFUnRvD1Z1WwrAjL",
+  "name": "Mirando El Fuego",
+  "artists": "El Búho, Joaquín Cornejo, Minuk",
+  "album": "Camino de Flores",
+  "year": "2018",
+  "dur": 342,
+  "reach": 418133,
+  "family": "contemporary"
+ },
+ {
+  "id": "2GmDHnAPi9FwVqkC1MYWi6",
+  "name": "Nevar",
+  "artists": "El Búho, Didacte",
+  "album": "Ramas",
+  "year": "2020",
+  "dur": 401,
+  "reach": 243894,
+  "family": "contemporary"
+ },
+ {
+  "id": "1t4gqrKnZ8TYjUAuyskN4Q",
+  "name": "Cuando Canto Grito",
+  "artists": "Cerrero, Lucía Pulido",
+  "album": "Cuando Canto Grito",
+  "year": "2018",
+  "dur": 341,
+  "reach": 168168,
+  "family": "contemporary"
+ },
+ {
+  "id": "57LjA8Nq2X6gut8TRpfhZZ",
+  "name": "Tierra Mojá - Cerrero Dub Mix",
+  "artists": "Los Gaiteros de Ovejas, Cerrero",
+  "album": "Tierra Mojá (Dub Mix)",
+  "year": "2018",
+  "dur": 307,
+  "reach": 90352,
+  "family": "contemporary"
+ },
+ {
+  "id": "3niofqU7cWwBtf4BkiylMr",
+  "name": "el cielo no es de nadie - Edit",
+  "artists": "Ela Minus",
+  "album": "acts of rebellion",
+  "year": "2020",
+  "dur": 222,
+  "reach": 229978,
+  "family": "contemporary"
+ },
+ {
+  "id": "55ryhy3Wh7WWznTMbc2nI3",
+  "name": "La Serpiente",
+  "artists": "La Muchacha",
+  "album": "Polen",
+  "year": "2018",
+  "dur": 225,
+  "reach": 263254,
+  "family": "contemporary"
+ },
+ {
+  "id": "1qXJYOV58FvKxlAPxPJskw",
+  "name": "Nada Personal",
+  "artists": "Juan Pablo Vega, Catalina García",
+  "album": "Nada Personal",
+  "year": "2013",
+  "dur": 282,
+  "reach": 423391,
+  "family": "contemporary"
+ },
+ {
+  "id": "1HP551QE86o7zA5T7Bp0Pb",
+  "name": "Quiero Que Me Salves",
+  "artists": "Lido Pimienta, Sexteto Tabala",
+  "album": "Miss Colombia",
+  "year": "2020",
+  "dur": 372,
+  "reach": 180742,
+  "family": "contemporary"
+ },
+ {
+  "id": "2jG2P21A1c45YU0Z1euaNB",
+  "name": "Me Duele",
+  "artists": "Bomba Estéreo, Manu Chao",
+  "album": "Me Duele",
+  "year": "2022",
+  "dur": 197,
+  "reach": 583146,
+  "family": "contemporary"
+ },
+ {
+  "id": "0TS5b5bVfUtGi2VOimdjIH",
+  "name": "Todos tenemos hogar",
+  "artists": "Los Pirañas",
+  "album": "Historia natural",
+  "year": "2019",
+  "dur": 223,
+  "reach": 164518,
+  "family": "contemporary"
+ }
+]

@@ -1,0 +1,103 @@
+{
+ "lane": "Drift",
+ "playlist_id": "54wT4k3eOBKOpH0gTRMEvY",
+ "rationale": "Designed end-first: the close (Sounding A Void → Requiem for Dying Mothers Pt. 2 → dlp 1.1.1) was fixed before anything else from the most certain funeral-paced canon in the pool, and the peak (Steep Hills of Vicodin Tears, Alien Observer, Sounding A Void — 335k/425k/377k) sits at 8-10 so a session that stops at half still lands on the best material. The body was built backwards from there: Budd/Cocteau piano at 7 leads into the strings, Mogard/Irisarri and Kali Malone's brass chorale carry the weather and the horns through the middle. The open is Jon Hassell's Amsterdam Blue, a live cortège for Chet Baker — late-night trumpet that announces noir immediately, then Biosphere and Loscil set the cold. Polite or bright pool material was left out on purpose (Sea, Swallow Me val 0.83, SHEEP 0.76, Corner Song remix, Yoshimura environmental pieces, Snooze/Different Sorts as off-lane collisions). Tail median reach 335k against a head median of 231k; every track clears the 120k floor and no lead artist or credited token appears more than twice.",
+ "tracks": [
+  {
+   "id": "718TYrpVu69StJUaZZs3j3",
+   "bpm": 71.1,
+   "name": "Amsterdam Blue",
+   "artist": "Jon Hassell, Jamie Muhoberac, Peter Freeman, Gregg Arreguin",
+   "pop": 152064,
+   "why": "thesis: a live trumpet cortège for Chet Baker — late-night horn over city hum, noir in the first bars"
+  },
+  {
+   "id": "2IB1P4oT2EHRFJA5O7eRnC",
+   "bpm": 74.6,
+   "name": "Dissolving Clouds",
+   "artist": "Biosphere",
+   "pop": 231943,
+   "why": "the weather arrives: Substrata cold, no pulse to follow"
+  },
+  {
+   "id": "6lgDvkxcWNnCefaT2qeJPf",
+   "bpm": 67.7,
+   "name": "Angle of List",
+   "artist": "Loscil",
+   "pop": 231045,
+   "why": "submerged Loscil drift, lowers the room further"
+  },
+  {
+   "id": "5jG6heD4NDRpvtK9ieYNKX",
+   "bpm": 96.7,
+   "name": "Conversation 6",
+   "artist": "Ryuichi Sakamoto, alva noto",
+   "pop": 178769,
+   "why": "sparse piano against static — the empty-street hour"
+  },
+  {
+   "id": "537mVBuMmwMGk29mXYnYlD",
+   "bpm": 73.8,
+   "name": "No Sun To Burn (for brass)",
+   "artist": "Kali Malone",
+   "pop": 256159,
+   "why": "brass chorale at funeral pace: the horns come back as a procession"
+  },
+  {
+   "id": "4pgv2SAaz2v5l61lWeD7Zu",
+   "bpm": 89.0,
+   "name": "Over the Domes",
+   "artist": "Abul Mogard, Rafael Anton Irisarri",
+   "pop": 213189,
+   "why": "long Mogard/Irisarri swell — the body's deepest weather"
+  },
+  {
+   "id": "6mnDez8mWJqlTyp6GjCKKR",
+   "bpm": 74.0,
+   "name": "Why Do You Love Me?",
+   "artist": "Cocteau Twins, Harold Budd",
+   "pop": 361368,
+   "why": "Budd's piano under Guthrie's guitar, sorrow as seasoning before the peak"
+  },
+  {
+   "id": "0w63OgyF5w5TByQRLySBBs",
+   "name": "Steep Hills of Vicodin Tears",
+   "artist": "A Winged Victory for the Sullen, Adam Wiltzie, Dustin O'Halloran",
+   "pop": 335569,
+   "why": "peak opens: bowed strings, the lane's emotional crest"
+  },
+  {
+   "id": "35VfLKymw2iZKWnLTvm8Xv",
+   "bpm": 76.0,
+   "name": "Alien Observer",
+   "artist": "Grouper",
+   "pop": 425253,
+   "why": "the pool's strongest record: a voice in tape fog, the human moment at 9"
+  },
+  {
+   "id": "4AfknbFS9CCIZyUm9lIPcq",
+   "bpm": 75.6,
+   "name": "Sounding A Void",
+   "artist": "Kali Malone",
+   "pop": 377243,
+   "why": "close begins: organ drone, the heaviest stillness in the set"
+  },
+  {
+   "id": "7m2iqOIBuCT0XvMkv4wYNv",
+   "bpm": 75.0,
+   "name": "Requiem for Dying Mothers, Pt. 2",
+   "artist": "Stars Of The Lid",
+   "pop": 212107,
+   "why": "bowed requiem lowers the weight toward silence"
+  },
+  {
+   "id": "77gj5XEd5AdpCnIgGtYBqh",
+   "bpm": 81.6,
+   "name": "dlp 1.1.1",
+   "artist": "William Basinski",
+   "pop": 228412,
+   "why": "last word: the loop disintegrating — tape hiss into nothing"
+  }
+ ],
+ "notes": "Full refresh: 12 pool tracks, none from the current lane, ~68.8 min (cap 105). Steep Hills of Vicodin Tears has no measured tempo (allow_untempoed lane) so it carries no bpm. Kali Malone appears twice (5, 10) and Harold Budd only once as a co-credit; Jon Hassell once. Dissolving Clouds, No Sun To Burn, Sounding A Void and Requiem Pt. 2 are already claimed for Drift in _claimed_ids.json — no cross-lane collision with the deep/broken 20261115 plans."
+}

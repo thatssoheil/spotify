@@ -1,0 +1,83 @@
+{
+ "lane": "Broken",
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "cycle": "2026-11-23",
+ "full_refresh": true,
+ "mode": "full rotation",
+ "rationale": "Opens in ambient machinery (Autechre's Foil), turns electro at 125 (Model 500, Radioactive Man), picks up the UK/Basic Channel thread (Two Lone Swordsmen, Plant43), and states the canon in the last third: Kenny Larkin's Amethyst, Drexciya's R.E.S.T. Principle as the heart, Monolake's Occam as the close.",
+ "tracks": [
+  {
+   "id": "7uXRhVsCHwKVV8gYeA5CXS",
+   "bpm": 124.07,
+   "name": "Foil",
+   "artist": "Autechre",
+   "held": false,
+   "why": "Sets the low, uneasy register with a heavy pulse and room around it."
+  },
+  {
+   "id": "6O0gkgGJUsT5uX4w8agNOO",
+   "bpm": 124.75,
+   "name": "Ocean To Ocean - Instrumental",
+   "artist": "Model 500",
+   "held": false,
+   "why": "Gives the groove more weight while letting the synths carry the tune."
+  },
+  {
+   "id": "0tB3mGQGEbxIFU61m141id",
+   "bpm": 125.02,
+   "name": "Uranium",
+   "artist": "Radioactive Man",
+   "held": false,
+   "why": "Brings the electro swing into focus without brightening the room."
+  },
+  {
+   "id": "7q1h3Tbzvl9rAQmpG0HZRA",
+   "bpm": 128.02,
+   "name": "Light the Last Flare",
+   "artist": "Two Lone Swordsmen",
+   "held": false,
+   "why": "Pulls the groove back into shadow after Model 500’s lift."
+  },
+  {
+   "id": "779wXJe2DeJioiMouHl2rI",
+   "bpm": 131.02,
+   "name": "Acid Train",
+   "artist": "Anetha",
+   "held": false,
+   "why": "Uses a steady acid pulse to gather pressure through the middle."
+  },
+  {
+   "id": "45W194l5TYyersZ0VGJney",
+   "bpm": 132.96,
+   "name": "Cavernous Bones",
+   "artist": "Plant43",
+   "held": false,
+   "why": "Brings the broken beat back with more space around the melody."
+  },
+  {
+   "id": "2K5FrgpQyJFvamY3GwiyUS",
+   "bpm": 134.04,
+   "name": "Amethyst",
+   "artist": "Kenny Larkin",
+   "held": false,
+   "why": "Lets the last melody linger instead of asking the beat for a final peak."
+  },
+  {
+   "id": "1dSgzCVfBieddmwBN8PIml",
+   "bpm": 135.17,
+   "name": "Drexcyen R.E.S.T. Principle",
+   "artist": "Drexciya",
+   "held": false,
+   "why": "Puts the melancholy right up against the machine rhythm at the center of the set."
+  },
+  {
+   "id": "01uhNrw9VBZMbAiolACMwA",
+   "bpm": 139.05,
+   "name": "Occam",
+   "artist": "Monolake",
+   "held": false,
+   "why": "Carries the momentum past Drexciya with a cooler, more spacious feel."
+  }
+ ],
+ "notes": "Anetha, Monolake and D.I.E. are outside the hand-kept artist list. Programming runs above the working window at 143.56 BPM but feels lighter than Occam; the 9.52 BPM drop into Amethyst is a reset, not a beatmatch. A few steps exceed 2.5 BPM. Measured energy runs 0.36–0.70 (median 0.585), with the biggest drop into Programming (0.23); valence runs 0.11–0.46. Cavernous Bones and Amethyst are below the advisory reach floor, Ocean To Ocean is unscored, and the scored tail median is about 78% of the opening six’s. I left out Andreaen Sand Dunes because the brief only offers the Mixed rendering, and I skipped alternate versions of Starlight and Reprise to keep the rotation fresh. | Parent: 9 tracks, not 10 - D.I.E. 'Programming' at 143.56 BPM was the only record outside the lane's 124-139.7 window and it forced a 9.5 BPM drop into the closer, so it is out and Monolake's Occam closes the set. Order is non-descending end to end."
+}

@@ -1,0 +1,130 @@
+{
+ "lane": "Classical",
+ "mode": "refresh",
+ "playlist_id": "0xt6DztfBP9lqyOOGgR4IB",
+ "cycle": "2026-11-12",
+ "total_minutes": 92,
+ "tracks": [
+  {
+   "position": 0,
+   "id": "5bu9A6uphPWg39RC3ZKeku",
+   "work": "Goldberg Variations, BWV 988: Aria",
+   "composer": "J.S. Bach",
+   "performer": "Glenn Gould (1981)",
+   "minutes": "3:04",
+   "status": "survive",
+   "why": "The theme that opens the Goldbergs opens the session: Gould's 1981 reading is the slow, inward one, it drew 3 plays from mid-lane without opener help, and the verified table holds no rival reading of the Aria."
+  },
+  {
+   "position": 1,
+   "id": "5OPT7l9b5SMwfTQgLPoNl7",
+   "work": "Gymnopédie No. 1",
+   "composer": "Erik Satie",
+   "performer": "Philippe Entremont",
+   "minutes": "3:25",
+   "status": "survive",
+   "why": "7 plays, three more than its slot gives by default, so it is a real replay; Entremont keeps the pulse plain and unpedalled, and no rival recording of it is in the verified table."
+  },
+  {
+   "position": 2,
+   "id": "6a48CvQ2ZktRhAmLUdJW70",
+   "work": "Cantus in memoriam Benjamin Britten",
+   "composer": "Arvo Pärt",
+   "performer": "Paavo Järvi, Estonian National Symphony Orchestra",
+   "minutes": "6:48",
+   "status": "re_recording",
+   "why": "His most replayed work (9 plays), now heard from Pärt's own countrymen: Kremer's Stuttgart reading fell through the descending canons in five minutes, and this one takes almost two minutes longer, so the bell and the last held chord have room. It is the clearest lesson in what a performer changes."
+  },
+  {
+   "position": 3,
+   "id": "1Iu2YNd9cPyEFhMVMUUEXz",
+   "work": "Pavane pour une infante défunte",
+   "composer": "Maurice Ravel",
+   "performer": "Herbert von Karajan, Berliner Philharmoniker",
+   "minutes": "7:13",
+   "status": "survive",
+   "why": "5 plays from slot 3, the strongest result past the default openers, so it keeps that exact slot; the table holds no rival Pavane, and Karajan's horn-led BPO sound is the expensive, unhurried mourning the brief asks for."
+  },
+  {
+   "position": 4,
+   "id": "027tpuxpj1ZfP90POLrlDD",
+   "work": "Bagatelles I-XIII: Bagatelle I",
+   "composer": "Valentin Silvestrov",
+   "performer": "Hélène Grimaud",
+   "minutes": "3:20",
+   "status": "new",
+   "why": "Silvestrov writes music that sounds like it is half remembered, with soft pedal and fragments of an old waltz, so after the Pavane's grandeur it brings the room back to one piano and a private sorrow."
+  },
+  {
+   "position": 5,
+   "id": "4TNKFQpoacm5hnHvqV1Fvd",
+   "work": "Salvation Is Created, Op. 25 No. 5",
+   "composer": "Pavel Chesnokov",
+   "performer": "PaTRAM Institute Male Choir",
+   "minutes": "4:17",
+   "status": "new",
+   "why": "The Russian sacred addition the lane file asked for: an Orthodox communion hymn sung by low male voices with true basso profundo, a mourning swell without any soloist on display."
+  },
+  {
+   "position": 6,
+   "id": "6S6YXsQdreUE6yAmryhW0F",
+   "work": "Cello Suite No. 1, BWV 1007: IV. Sarabande",
+   "composer": "J.S. Bach",
+   "performer": "Anja Lechner",
+   "minutes": "3:15",
+   "status": "new",
+   "why": "After the choir, one unaccompanied cello line, the grave slow dance at the centre of the first suite; this is the Baroque addition the lane file asked for, played with restraint rather than projection."
+  },
+  {
+   "position": 7,
+   "id": "3RP1hNjiVVanR6PXVHPwc2",
+   "work": "Música callada IV: No. 28, Lento",
+   "composer": "Federico Mompou",
+   "performer": "Herbert Henck",
+   "minutes": "4:11",
+   "status": "new",
+   "why": "Mompou's 'silent music' is the Spanish addition: the closing Lento of the cycle is barely more than resonance, and it clears the air before the long mourning pieces begin."
+  },
+  {
+   "position": 8,
+   "id": "4iCn374fZg5UbGD1xFNo1m",
+   "work": "Symphony No. 3, Op. 36: II. Lento e Largo",
+   "composer": "Henryk Górecki",
+   "performer": "Dawn Upshaw, David Zinman, London Sinfonietta",
+   "minutes": "9:27",
+   "status": "survive",
+   "why": "4 plays from slot 6, well past the default openers, so it is a chosen work; Upshaw sings the prisoner's prayer plainly with no operatic gloss, and no rival reading is in the verified table, so it opens the last third unchanged."
+  },
+  {
+   "position": 9,
+   "id": "7jwTDrbtWg8E9Io6xLG5AV",
+   "work": "The Protecting Veil: I. The Protecting Veil",
+   "composer": "John Tavener",
+   "performer": "Steven Isserlis, London Symphony Orchestra",
+   "minutes": "8:47",
+   "status": "new",
+   "why": "An Orthodox icon in sound: the cello sings a long line over a held string halo and nothing develops or climbs, so the Górecki's grief turns into stillness rather than being resolved."
+  },
+  {
+   "position": 10,
+   "id": "4wudbbceOZKjRlhTtbHvAs",
+   "work": "Spiegel im Spiegel",
+   "composer": "Arvo Pärt",
+   "performer": "Vladimir Spivakov, Sergei Bezrodny",
+   "minutes": "10:36",
+   "status": "survive",
+   "why": "Penultimate. It has only two voices, a rising and falling violin scale over piano triads that never change their pulse, the most hypnotic thing the lane holds (3 plays from mid-lane). The table holds no rival reading, and Spivakov's long, unhurried version is the one that lets the run fall still."
+  },
+  {
+   "position": 11,
+   "id": "6vmICru1qkPqeKkGZX52aA",
+   "work": "Palais de Mari",
+   "composer": "Morton Feldman",
+   "performer": "Markus Hinterhäuser",
+   "minutes": "27:20",
+   "status": "new",
+   "why": "The closer, one of Feldman's last piano works: soft chords repeated and shifted slightly until time seems to stop. It makes no gesture and has no climax, and it thins into the silence the session should end in."
+  }
+ ],
+ "notes": "CLOSE FIRST. Last two: Pärt's Spiegel im Spiegel (Spivakov/Bezrodny), then Feldman's Palais de Mari (Hinterhäuser). Spiegel lowers the pulse to a single unchanging pattern of piano triads under a slow violin scale, and Palais de Mari then removes the pulse altogether, leaving soft chords, long decays and nothing to follow. That is the landing: after an hour of work the lane ends in near-silence instead of a crescendo. The last third (8–11) is Górecki, then Tavener, then Spiegel, then Feldman, four long works that each carry less weight than the one before, from grief, to icon-like stillness, to a mirror, to silence. Nothing short or bright sits in the final three. SHAPE. The front three are heard on every run, so they hold works he chose: the Goldberg Aria as a literal opening, the Gymnopédie (7 plays), and Cantus at slot 2 (9 plays, his top work) in a new recording, so the performer change is heard rather than buried. The Pavane keeps slot 3, where it outperformed its position. Slots 4–7 are four short rooms that alternate textures: solo piano (Silvestrov), male choir (Chesnokov), solo cello (Bach), and almost-silent piano (Mompou). After that the long works begin. The voice count is 2 (Chesnokov, Górecki), well under the cap of 3, and both are sacred or mourning voices. No composer appears more than twice (Pärt 2, Bach 2). There are 12 distinct works, and the once-per-cycle second recording is not used: the Cantus re-recording does that job. Survivors: 6 of 12, ranked by replay weight net of position (Cantus 9, Satie 7, Pavane 5, Górecki 4, then Goldberg and Spiegel at 3 each from mid-lane). Only Cantus has a rival reading in the verified table, so it is the only re-recording. The other five keep their recordings for that reason, not by preference. LEFT OUT. Clair de lune (Kissin, live) drew 3 plays from slot 2, below what that default position alone delivers, and it is the most display-forward reading the lane held. The Shostakovich Allegro molto is the lane's one violent, fast movement and breaks the restraint. Kancheli, Vasks' Fruit of Silence, the Nunc dimittis transcription and the Mahler Adagietto each got one play from the tail. That is not a rejection, but it is not evidence either, and they can rotate back next cycle. These were the lane file's own picks for Kancheli and Mahler, overruled because the brief ranks by replay, not by plan. From the candidates: Barber's Adagio is a build to a fortissimo climax and a greatest-hits staple, the opposite of a landing. Rachmaninoff's Vocalise is a soaring melodic showpiece. Couperin's Barricades is a bright miniature (Buniatishvili, Armstrong). The Purcell lament is an operatic soprano aria. Vasks' Lonely Angel is held for the next rotation, because a second long violin meditation would crowd Spiegel. The other two Palais de Mari readings (Liebner, Takahashi) are kept as the recordings to rotate to next cycle."
+}

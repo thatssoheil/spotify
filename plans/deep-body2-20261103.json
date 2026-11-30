@@ -1,0 +1,11 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "rationale": "The previous block ends at 120 BPM, so the opener must be at or below 122.5, but the candidate pool starts at 124.0. The only legal opener is THIRST by Sames, a track already in the lane (held, not a repeat), and Sames is proven in his log with 2 plays. I climbed 122 -> 124 -> 126, so each step is 2.0 and the last track sits 1.0 below the next block's 127. The middle pick is the melodic, airy Ben Böhmer 'Lost In Mind' (Volen Sentir Vision), which is warm and rolling and has no belted hook. The closer is DJ Seinfeld 'These Things Will Come To Be', an instrumental-leaning warm track by an artist already in the lane. I dropped the 125 and 126 vocal-house and Cinthie options because he rejected Cinthie 'Just Us' and Luuk van Dijk 'Good 4 U' as strip-clubby. I chose three tracks, not more, because a wider block would need a 4+ BPM jump from 120 or would repeat lane tracks.",
+  "tracks": [
+    {"id": "1u7HONURwvAf67LUAWIZkR", "bpm": 122.0, "name": "THIRST", "artist": "Sames", "why": "only opener within 2.5 of 120; Sames proven in his log, held from the current lane"},
+    {"id": "75iPqrBdyUSziSBEXfSoPe", "bpm": 124.0, "name": "Lost In Mind - Volen Sentir Vision", "artist": "Ben Böhmer, Malou, Volen Sentir", "why": "warm melodic progressive-house bridge with a soft, airy vocal rather than a diva hook"},
+    {"id": "27cgqh0VRhVeM61ugTnorD", "bpm": 126.0, "name": "These Things Will Come To Be", "artist": "DJ Seinfeld", "why": "warm, rolling and instrumental-leaning; hands over to the 127 block; DJ Seinfeld already in the lane"}
+  ],
+  "notes": "Block spans 122-126, below the nominal 124-127 window, because the 120 BPM join forces a 122 opener and the pool has nothing between 120 and 124. The opener is a hold of a current lane track. Risk: Lost In Mind has a soft female vocal; if he balks, swap for 'Wake Me - Bawrut Remix' (58R1XQRTU1DlBdcsuAdkvx, 124.0). Block is deliberately 3 tracks; no fillers."
+}

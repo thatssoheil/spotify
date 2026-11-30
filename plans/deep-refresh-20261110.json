@@ -1,0 +1,92 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "Full refresh: all 12 tracks come from the pool, none from the old lane. One-BPM ladder from 120 to 131 so the lane climbs steadily. Built on his liked canon (WhoMadeWho, Stereoclip, Nico Morano/Mewhy, Rodriguez Jr., Fahlberg, Chris Stussy) plus popular warm records (Marten Lou, Jaden Thompson, Ferra Black). Avoided Cinthie, Luuk Van Dijk and Kolter vocal-clubby material after his strip-clubby rejections. Release date was ignored. Every pick has pop >= 120k except the closing bridge.",
+ "tracks": [
+  {
+   "id": "7i04EIGhl9IUhHyUnJIMpJ",
+   "bpm": 120.0,
+   "name": "Never Alone",
+   "artist": "WhoMadeWho",
+   "why": "liked-canon warm opener"
+  },
+  {
+   "id": "1C8JLFbJ59YxIqK6A5W6gI",
+   "bpm": 121.0,
+   "name": "Oze",
+   "artist": "Stereoclip, DIM KELLY",
+   "why": "canon artist, melodic"
+  },
+  {
+   "id": "1Oj4UgoSBQWUPaUVakr8sc",
+   "bpm": 122.0,
+   "name": "My Love for You (Yebba's Heartbreak)",
+   "artist": "Marten Lou",
+   "why": "popular warm hook"
+  },
+  {
+   "id": "7caycKUiLznuxYK1C9Wxd6",
+   "bpm": 123.0,
+   "name": "Maya",
+   "artist": "Nico Morano, Mewhy",
+   "why": "10 recent plays of the pair"
+  },
+  {
+   "id": "3mJSYWBMTMkeKhc3dztimX",
+   "bpm": 124.0,
+   "name": "Heal Me",
+   "artist": "Rodriguez Jr.",
+   "why": "liked canon"
+  },
+  {
+   "id": "7zybSU9tFO9HNlwmGF7stc",
+   "bpm": 125.0,
+   "name": "Sunset Drive",
+   "artist": "Stereoclip",
+   "why": "canon, popular"
+  },
+  {
+   "id": "6PitxWTqmMuEAHVJI6REky",
+   "bpm": 126.0,
+   "name": "Closure",
+   "artist": "Colyn, Fahlberg",
+   "why": "Fahlberg canon"
+  },
+  {
+   "id": "2vLfpC66OKHOZMJyCwURIv",
+   "bpm": 127.0,
+   "name": "Closer",
+   "artist": "Jaden Thompson",
+   "why": "popular, melodic lift"
+  },
+  {
+   "id": "2gDrHDbGKwrParcsSa8uWl",
+   "bpm": 128.0,
+   "name": "Go",
+   "artist": "Chris Stussy, Moby",
+   "why": "Stussy canon"
+  },
+  {
+   "id": "1jT4glGFI0KxKDrxteGEo7",
+   "bpm": 129.0,
+   "name": "All Night Long",
+   "artist": "Ferra Black, Chico Rose (NL)",
+   "why": "popular, warm"
+  },
+  {
+   "id": "2uzecHW1Iep8WPWOUrHY12",
+   "bpm": 130.0,
+   "name": "All On You",
+   "artist": "Ammo Avenue",
+   "why": "pop 215k, groove"
+  },
+  {
+   "id": "53gmGNC4ntumOGXN5pq5DO",
+   "bpm": 131.0,
+   "name": "Gondwana Dance",
+   "artist": "Fantastic Man",
+   "why": "unscored bridge, no pool option at 131"
+  }
+ ],
+ "notes": "Final slot is an unscored bridge: the only pool tracks at 131 are unscored or Nate Dogg's Liquor Store (wrong register)."
+}

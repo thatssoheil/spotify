@@ -1,0 +1,92 @@
+{
+ "lane": "Drift",
+ "playlist_id": "54wT4k3eOBKOpH0gTRMEvY",
+ "rationale": "Arc from 67.2 to 86.0 BPM, steps of 2.5 or less, drumless and patient. Held 4: Stars Of The Lid (opener, 338k), Hagoromo (71.1, the pool has nothing above the 120k floor between 69 and 73), Grieving Figure (72.1, 416k, same reason) and Sphere Of No-Form (80.4, pool alternatives there are under 120k). GREEN (403k) was dropped only because the tempo chain could not hold it alongside those. The other 8 are pool picks chosen by pop inside their window, with no regard to release date. No unscored bridges, lead artists at most twice, and no half-time correction needed.",
+ "tracks": [
+  {
+   "id": "4TrCvd1PrqI14lZb7tEtYo",
+   "bpm": 67.2,
+   "name": "A Meaningful Moment Through a Meaning(less) Process",
+   "artist": "Stars Of The Lid",
+   "why": "HELD: opener, announces drone-lane in seconds; 338k"
+  },
+  {
+   "id": "1ifw7nn9UrkIDrig7GJlIB",
+   "bpm": 68.6,
+   "name": "Levi's Synth",
+   "artist": "Khotin",
+   "why": "pool: 366k, soft synth wash, fills the 68-71 gap"
+  },
+  {
+   "id": "7cgpn5IRAcVVVNOfOMlkPI",
+   "bpm": 71.1,
+   "name": "Hagoromo",
+   "artist": "Susumu Yokota",
+   "why": "HELD: bridges 68.6 to 73.6 where only low-pop pool tracks sit"
+  },
+  {
+   "id": "0Ja17Ff1J2RBcP83OUrIzq",
+   "bpm": 72.1,
+   "name": "Grieving Figure",
+   "artist": "Kali Malone",
+   "why": "HELD: 416k, the only credible 72 BPM slot (pool there is under 120k)"
+  },
+  {
+   "id": "5lmSY7B8nAcdGvZrhmiWeT",
+   "bpm": 73.6,
+   "name": "Heavy With Fruit",
+   "artist": "Kali Malone",
+   "why": "pool: 350k, organ drone"
+  },
+  {
+   "id": "5f7IfqWOcW3MY9q2i3yuNZ",
+   "bpm": 75.3,
+   "name": "ambien",
+   "artist": "Terekke",
+   "why": "pool: 288k, artist already in lane"
+  },
+  {
+   "id": "6MJoR1XeX60nObwi8gniQb",
+   "bpm": 76.4,
+   "name": "Carrying Glass",
+   "artist": "Ryuichi Sakamoto, Alva Noto",
+   "why": "pool: 227k, quiet piano and electronics"
+  },
+  {
+   "id": "38V2t1E84HuZt9YO3GJszU",
+   "bpm": 78.9,
+   "name": "Xerrox Monophaser 2",
+   "artist": "Alva Noto",
+   "why": "pool: 268k, only strong record in 77-80 slot"
+  },
+  {
+   "id": "2Px24p2YvxnJt2nF4VShyO",
+   "bpm": 80.4,
+   "name": "Sphere Of No-Form - Alternative Version",
+   "artist": "Biosphere",
+   "why": "HELD: the 80 slot has only 49k pool options"
+  },
+  {
+   "id": "3nyh5bHX5ZaOI0IOi9hAtF",
+   "bpm": 82.3,
+   "name": "Lichen Trip",
+   "artist": "Bibio",
+   "why": "pool: 363k, warm and slow"
+  },
+  {
+   "id": "1Ctb0GZJFcbwGXbv6ePfs0",
+   "bpm": 83.7,
+   "name": "Shame",
+   "artist": "Bibio",
+   "why": "pool: 289k, second Bibio"
+  },
+  {
+   "id": "14ZxFBrX8ICK2W0ffsdTJB",
+   "bpm": 86.0,
+   "name": "I Don't Know What It Is",
+   "artist": "Kaitlyn Aurelia Smith",
+   "why": "pool: 226k, 83.7 to 86.0 is a 2.3 step"
+  }
+ ],
+ "notes": "Pop floor 120k enforced by apply_plan. No pool track sits below 65.7 so the opener is 67.2; the pool above 86 is all under 120k so the arc ends at 86.0."
+}

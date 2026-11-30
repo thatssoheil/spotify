@@ -1,0 +1,99 @@
+{
+ "lane": "Sun",
+ "playlist_id": "67XUka6BK834WAu2LwWxMM",
+ "rationale": "The open sits at 110-113 BPM, leaving the 107-109 tracks unused so the lane doesn't start sluggish after a long night, and it climbs 110 -> 112 -> 113 to hand off to the 115 block with a 2-BPM step. Track 1 is the Gigi Masin / Tempelhof remix because that pairing is the warmest, most horizontal cosmic-balearic signature in the pool. Space Patrol and Aerobica keep the psychedelic, sunrise-synth colour without adding drive. None of the three artists are in his recent log or rejection list, and none overlap with the reserved artists, so there are no repeats or near-misses with the rejected CINTHIE/Loidis/Khotin/Luuk Van Dijk material. Selection is by artist and style knowledge only; the pool carries no audio features beyond tempo. | A three-step climb from 115 to 119 in steps of 2.1 and 1.9, landing within 2 BPM of the 121.0 opener of the block above. It opens on a Prins Thomas diskomix, the clearest cosmic-disco signal in the pool, and keeps the warm, horizontal feel for a rooftop morning. The middle track brings a spacey, shimmering feel. The last track, Modem Love, is a synthy Autarkic groove that sets up the 121 hand-off without getting frantic. No artist repeats and none is on the excluded list. None of his recorded rejections (Cinthie, Loidis, Lauer's Das Ende, Khotin, Luuk Van Dijk) are near the block. The recent-play evidence is mostly techno and house, so this block deliberately stays away from that sound. I picked 115 rather than 113-114 because the 113-114 tracks are unknown names that I could not defend next to the opener. | Three tracks, 121 to 124, in steps of 1 and 2, so the block rises gently into the 126 close without a lurch. The opener is the lane's own held track, Dog Is Calling You, which Soheil played on 2026-11-02 and which already announces the lane. It is the lowest proven tempo here, and keeping it avoids retiring a played track for an unplayed one. Red Axes' extended Relax Shiva is the horizontal, psychedelic middle. Johnny and Mary closes at 124, which is 2.0 below the 126 joint and above the 123.5 floor. It is a warm, dawn-lit Todd Terje and Bryan Ferry piece. Everything stays away from the strip-club vocal and Loidis/CINTHIE territory he rejected. | The close runs 126 -> 127 -> 128 in +1 steps. It lifts gently and then lands, so the morning ends with a slightly faster groove but no rush. The only Sun evidence in his log is Dog Is Calling You (Moderna, Theus Mago, 121 BPM, played 2026-11-02), a warm, mid-tempo, psychedelic track, so the close stays in that character and does not climb toward peak-time energy. His rejections set two boundaries. Das Ende (Lauer / Black Spuma / Fabrizio Mammarella) was cut, so every Lauer-family candidate (Giro D'Italia x2, Skettino, Trainmann) is left out. Just Us and Good 4 U were cut as strip-club vocals, so none of the three picks rides a sultry club topline. His recent rotation (Cignol, Jeigo, efdemin, DVS1, CINTHIE) is techno or rejected and none of it is in this pool, so no pick claims proof from his plays. They were chosen for fit with the lane. I stopped at 128 and did not use Caught (Autarkic Remix, 129), because I cannot vouch for its character and the brief says never frantic.",
+ "tracks": [
+  {
+   "id": "2bnmZbitKm2k03jaJowQPD",
+   "bpm": 110.0,
+   "name": "Red Venus - Reverso 68 Remix",
+   "artist": "Reverso 68, Gigi Masin, Tempelhof",
+   "why": "Gigi Masin's warmth under a Reverso 68 disco pulse: the lane's thesis, unhurried and sun-lit."
+  },
+  {
+   "id": "2GwlhKZJnapEyw8nb4q6Bn",
+   "bpm": 112.01,
+   "name": "Space Patrol - Oceanvs Orientalis Remix",
+   "artist": "Ichisan, Oceanvs Orientalis",
+   "why": "Cosmic-disco lift in a 2-BPM step, still floating rather than driving."
+  },
+  {
+   "id": "1wdqzVUNwslEZt36OzI4Bd",
+   "bpm": 113.01,
+   "name": "Aerobica",
+   "artist": "Roe Deers",
+   "why": "Roe Deers' indie-disco groove clears the 112.5 joint and hands off to 115 with a 2-BPM step."
+  },
+  {
+   "id": "2WnhFqLF4xDG0f2Axejaet",
+   "bpm": 115.0,
+   "name": "Dévoué",
+   "artist": "Moscoman",
+   "why": "reviewer: removes a Moby-branded soul vocal at the lane seam"
+  },
+  {
+   "id": "5fWR4R1V6U3N9TBSP7scis",
+   "bpm": 117.07,
+   "name": "Across the Universe - Mixed",
+   "artist": "Biesmans, Shubostar",
+   "why": "cosmic by name and feel, a gentle 2.1 step up that keeps the horizontal glide"
+  },
+  {
+   "id": "7krHoLqdS0j7mpCZvLjVC7",
+   "bpm": 119.0,
+   "name": "Modem Love",
+   "artist": "Autarkic",
+   "why": "synth-led warm groove at 119, 1.9 step up and 2.0 below the 121 joint"
+  },
+  {
+   "id": "4GG9PKbEDWdxfUWcrGNAi8",
+   "bpm": 121.0,
+   "name": "Dog Is Calling You",
+   "artist": "Moderna, Theus Mago",
+   "why": "held lane opener, played 11-02, announces the lane at once"
+  },
+  {
+   "id": "0SXF8cUAN2BAoy8Xrf0I9A",
+   "bpm": 121.97,
+   "name": "Relax Shiva - Extended",
+   "artist": "Red Axes",
+   "why": "long, hazy, psychedelic Red Axes groove; same cosmic palette"
+  },
+  {
+   "id": "5ZldX9PXlXGb8A5uGIFSpX",
+   "bpm": 123.0,
+   "name": "Bring My Beat Back - Zombies in Miami Remix",
+   "artist": "Zombies In Miami, Secret Echoes",
+   "why": "reviewer: keeps the lane's own held material instead of a famous cover"
+  },
+  {
+   "id": "3RJRG34MYmh028ba4zUf7g",
+   "bpm": 125.0,
+   "name": "12 Tsuki",
+   "artist": "Bawrut",
+   "why": "reviewer: keeps the lane's own held material instead of a famous cover"
+  },
+  {
+   "id": "2DREL16YC2daipUCkfQy3s",
+   "bpm": 125.95,
+   "name": "City Living",
+   "artist": "Pacific Coliseum, Teen Daze, Ruf Dug",
+   "why": "Balearic indie-disco haze that sounds like a rooftop at sunrise, the lane's thesis restated at the top of the range"
+  },
+  {
+   "id": "333kgAXg5N78pL8pHnhLm7",
+   "bpm": 126.98,
+   "name": "Science of Ghosts",
+   "artist": "Khidja",
+   "why": "the psychedelic turn: a hypnotic cosmic slow-burn that keeps the arc horizontal while the tempo rises"
+  },
+  {
+   "id": "44hPNNRc4TtDkGBYxlfEVU",
+   "bpm": 127.99,
+   "name": "Remember The Days",
+   "artist": "Zombies In Miami",
+   "why": "closer: warm, nostalgic cosmic-italo groove from an artist already in the lane (the remix on Bring My Beat Back), so the ending shares a voice with the body"
+  }
+ ],
+ "notes": "stitched from 4 blocks: sun-open-20261103.json, sun-body1-20261103.json, sun-body2-20261103.json, sun-close-20261103.json | adversarial review 2026-11-03: cut Moby/Prins Thomas (known-name soul vocal, second Mixed tag at the seam) for Devoue/Moscoman; cut Johnny and Mary (famous cover) and restored the lane's own held Zombies In Miami remix and 12 Tsuki."
+}

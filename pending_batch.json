@@ -1,0 +1,128 @@
+{
+ "name_options": [
+  "Clockwork",
+  "Maskwork",
+  "Automata"
+ ],
+ "description": "the mask's orbit, one ring out — 121→127, every step ≤2 BPM. cold synths, warm blood; built to mix.",
+ "tracks": [
+  {
+   "pos": 1,
+   "artist": "Ron Flatter",
+   "title": "Dea Dia",
+   "bpm": 121,
+   "uri": "spotify:track:3Leam9heF8QlhoRd8u3i3s"
+  },
+  {
+   "pos": 2,
+   "artist": "Moritz Hofbauer",
+   "title": "Arctic Fox",
+   "bpm": 122,
+   "uri": "spotify:track:0aW3Dry2ua6131cv9SR61y"
+  },
+  {
+   "pos": 3,
+   "artist": "CIOZ",
+   "title": "Lucky Shot",
+   "bpm": 122,
+   "uri": "spotify:track:4WzCUwon1irpVukCJGzSCh"
+  },
+  {
+   "pos": 4,
+   "artist": "Moritz Hofbauer",
+   "title": "Black Ice",
+   "bpm": 123,
+   "uri": "spotify:track:5KqPPGQikjJHRTT17E8XdS"
+  },
+  {
+   "pos": 5,
+   "artist": "CIOZ",
+   "title": "Cosmic Noise",
+   "bpm": 123,
+   "uri": "spotify:track:3BpLvi63Sk9u1Aa1zfqZHV"
+  },
+  {
+   "pos": 6,
+   "artist": "Marc DePulse",
+   "title": "Motor",
+   "bpm": 123,
+   "uri": "spotify:track:3f94JYLo7rAGBl3T4hpdxo"
+  },
+  {
+   "pos": 7,
+   "artist": "Ann Clue",
+   "title": "Ethereal",
+   "bpm": 124,
+   "uri": "spotify:track:7a06iek1YXGn6cd4i2heAU"
+  },
+  {
+   "pos": 8,
+   "artist": "Ron Flatter",
+   "title": "We Think Is Cool",
+   "bpm": 124,
+   "uri": "spotify:track:70iy95rQXfwnikRR5TePsI"
+  },
+  {
+   "pos": 9,
+   "artist": "Marc DePulse",
+   "title": "A.I.",
+   "bpm": 124,
+   "uri": "spotify:track:01QVtiZBKGQo5mIdXCSDVO"
+  },
+  {
+   "pos": 10,
+   "artist": "Ann Clue",
+   "title": "Trust",
+   "bpm": 125,
+   "uri": "spotify:track:3iFMV4VhTXINenfrLNWAiy"
+  },
+  {
+   "pos": 11,
+   "artist": "Theydream",
+   "title": "Revolt",
+   "bpm": 125,
+   "uri": "spotify:track:7lQW1w8vXCPrkXrQvyuA2R"
+  },
+  {
+   "pos": 12,
+   "artist": "Theydream",
+   "title": "Avalon",
+   "bpm": 126,
+   "uri": "spotify:track:2gExUhy2b4KYPjkgZnCm0q"
+  },
+  {
+   "pos": 13,
+   "artist": "Hozho",
+   "title": "Honey Trap",
+   "bpm": 127,
+   "uri": "spotify:track:4Cadk17BZse20uegkkIXFR"
+  },
+  {
+   "pos": 14,
+   "artist": "Frieder & Jakob",
+   "title": "Catch 22",
+   "bpm": 127,
+   "uri": "spotify:track:3aAmVM60JnbaeaI5qXsSBW"
+  }
+ ],
+ "alternates": {
+  "125": [
+   "Frieder & Jakob — Pick Your Poison",
+   "Moritz Hofbauer — Planet F",
+   "Theydream — Replicant"
+  ],
+  "123": [
+   "Ann Clue — Fräulein Smilla"
+  ],
+  "127": [
+   "Frieder & Jakob — Certified Original",
+   "Hozho — Troubles in Paradise"
+  ],
+  "122": [
+   "Dole & Kom — Sweet Sorrow (Club Version)"
+  ]
+ },
+ "filled": true,
+ "playlist_name": "Clockwork",
+ "playlist_id": "4HWKvrIcx263FU6QFseWUh"
+}

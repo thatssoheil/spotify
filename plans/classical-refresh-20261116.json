@@ -1,0 +1,138 @@
+{
+ "lane": "Classical",
+ "mode": "refresh",
+ "playlist_id": "0xt6DztfBP9lqyOOGgR4IB",
+ "cycle": "2026-11-16",
+ "total_minutes": 89.0,
+ "tracks": [
+  {
+   "position": 0,
+   "id": "5bu9A6uphPWg39RC3ZKeku",
+   "work": "Goldberg Variations, BWV 988: Aria",
+   "composer": "J.S. Bach",
+   "performer": "Glenn Gould (1981)",
+   "minutes": "3:04",
+   "status": "survive",
+   "why": "The thesis: a plain theme played once, before anything is done to it, and this set is built on themes and what readings do to them. Gould's 1981 Aria is over a minute slower than his own 1955 one, an inward statement rather than an overture. It drew 6 plays, one per session, so it was never skipped. No rival Aria is in any verified table, so this recording stays."
+  },
+  {
+   "position": 1,
+   "id": "5OPT7l9b5SMwfTQgLPoNl7",
+   "work": "Gymnopédie No. 1",
+   "composer": "Erik Satie",
+   "performer": "Philippe Entremont",
+   "minutes": "3:25",
+   "status": "survive",
+   "why": "9 plays against 6 sessions makes it the only track in the lane he replays, so it is the strongest evidence here. It stays at slot 1, where every session reaches it. Entremont keeps the pulse plain and lets the melody sit on it without rubato, and the table holds no rival Gymnopédie."
+  },
+  {
+   "position": 2,
+   "id": "6a48CvQ2ZktRhAmLUdJW70",
+   "work": "Cantus in memoriam Benjamin Britten",
+   "composer": "Arvo Pärt",
+   "performer": "Paavo Järvi, Estonian National Symphony Orchestra",
+   "minutes": "6:48",
+   "status": "survive",
+   "why": "5 plays from slot 2. At 6:48, against Kremer/Stuttgart's 5:00, Järvi's Estonian reading gives the descending canons and the bell room to sound. Its canons pile up to a full-string climax that cuts off, the set's one moment to brace for, so it stays in the head and far from the landing."
+  },
+  {
+   "position": 3,
+   "id": "5ri67RAEZagRuHyRORNzlV",
+   "work": "Les tendres plaintes (Pièces de clavecin, Suite in D, RCT 3)",
+   "composer": "Jean-Philippe Rameau",
+   "performer": "Víkingur Ólafsson",
+   "minutes": "2:36",
+   "status": "new",
+   "why": "This replaces the Couperin, the Baroque miniature on harpsichord and lute, which got 0 plays at slot 3 and so was passed over in every session that went on to reach Górecki and the Pavane. Ólafsson plays Rameau's rondeau on a modern piano, the instrument of the lane's two most-played tracks, and at 2:36, the quickest reading in the table, it is a song more than a lament. This tests whether he skipped the plucked sound or the miniature itself."
+  },
+  {
+   "position": 4,
+   "id": "1Gc0X6VzNSzqieQFwmcjPa",
+   "work": "Les tendres plaintes (Pièces de clavecin, Suite in D, RCT 3)",
+   "composer": "Jean-Philippe Rameau",
+   "performer": "Jiwon Choi",
+   "minutes": "3:27",
+   "status": "new",
+   "why": "This is the brief's required second recording, placed directly after the first so that the comparison is the work. It is the same rondeau on the same instrument, but 51 seconds slower (3:27 against 2:36), so the only thing that changes is the performer's tempo and how much weight the refrain carries each time it returns. Last cycle's Adagietto pair spent 20 minutes to show the same thing, and both halves were skipped (1 and 2 plays). This pairing shows it in 3½ minutes."
+  },
+  {
+   "position": 5,
+   "id": "4yYRXposEvz7XSKLxBZipk",
+   "work": "Nunc dimittis",
+   "composer": "Arvo Pärt",
+   "performer": "Estonian Philharmonic Chamber Choir, Paul Hillier",
+   "minutes": "6:55",
+   "status": "new",
+   "why": "A work comes back in a new recording, as the lane file directed: Nunc dimittis got one play in the first lane's tail, sung there by the Latvian Radio Choir. This is the original 2006 Da pacem release, not the later duplicate id. Hillier, who is also Pärt's biographer, conducts the Estonian choir most closely tied to Pärt, unaccompanied. His 6:55 lies between Vox Clamantis' 6:12 and Polyphony's 7:40, so the single 'lumen' blaze opens and recedes without being pushed. It is one of the two voiced tracks in the set."
+  },
+  {
+   "position": 6,
+   "id": "17o3qG8pOJA5PMFPzKFjN4",
+   "work": "Pavana Lachrymae (after Dowland's 'Flow, my tears')",
+   "composer": "William Byrd",
+   "performer": "Shani Diluka",
+   "minutes": "5:13",
+   "status": "new",
+   "why": "Byrd takes Dowland's falling-tear pavan and plays each strain plain, then varied, so it is theme and variation in five minutes and prepares the Arietta that follows. On a modern piano rather than a virginal, Diluka's sustain lets the descending tear motif ring over the bar instead of decaying. This id is from her album Renaissance, not the 'Soft Classical for Studying' compilation copy."
+  },
+  {
+   "position": 7,
+   "id": "3IRRIXe5IA3HX6wpxbvYTp",
+   "work": "Piano Sonata No. 32 in C minor, Op. 111: II. Arietta. Adagio molto semplice e cantabile",
+   "composer": "Ludwig van Beethoven",
+   "performer": "Stephen Kovacevich",
+   "minutes": "17:10",
+   "status": "new",
+   "why": "The set's longest stretch, and the answer to slot 0. Beethoven's last sonata states a theme as simply as the Bach Aria does, then dissolves it into trills and stillness. Kovacevich's 17:10 sits between Gieseking's hurried 13:47 and Pogorelich's 19:44. That keeps the Arietta a song, where Pogorelich's tempo turns it into a hymn, and it is never rushed. It goes at slot 7 rather than in the final four because Variation 3 is the set's one forte, syncopated stretch. From Variation 4 on it is the quietest music in the table, and that hands straight into Górecki."
+  },
+  {
+   "position": 8,
+   "id": "4iCn374fZg5UbGD1xFNo1m",
+   "work": "Symphony No. 3, Op. 36: II. Lento e Largo",
+   "composer": "Henryk Górecki",
+   "performer": "Dawn Upshaw, David Zinman, London Sinfonietta",
+   "minutes": "9:27",
+   "status": "survive",
+   "why": "5 plays from slot 8, past the halfway point, so it is a certain work and it opens the certain block, starting at 48:38. Last cycle it started at 47:05, so its clock position is unchanged. Upshaw sings the prisoner's prayer plainly, never operatically, over Zinman's tranquillissimo strings, and the table holds no rival reading."
+  },
+  {
+   "position": 9,
+   "id": "1Iu2YNd9cPyEFhMVMUUEXz",
+   "work": "Pavane pour une infante défunte",
+   "composer": "Maurice Ravel",
+   "performer": "Herbert von Karajan, Berliner Philharmoniker",
+   "minutes": "7:13",
+   "status": "survive",
+   "why": "6 plays from slot 9: every session reached it and kept it, the strongest past-halfway result in the lane. It starts at 58:05, against 56:32 last cycle, so it stays inside the reach the plays show. Karajan's 7:13 is a slow processional led by the horn, with no climax. The voice leaves after Górecki and only the orchestra remains. The table holds no rival Pavane."
+  },
+  {
+   "position": 10,
+   "id": "2wBh7YJa3BmeAGe4Vokzkw",
+   "work": "Lonely Angel",
+   "composer": "Pēteris Vasks",
+   "performer": "Margaret Batjer, Los Angeles Chamber Orchestra, Jeffrey Kahane",
+   "minutes": "13:23",
+   "status": "survive",
+   "why": "0 plays, but at slot 11, 72 minutes in and past where every session ended, so it was never reached rather than rejected. It moves up one slot so a full session reaches it at 65:18. Batjer plays the version for violin and string orchestra, so the halo under the solo line is held by bowed strings, not by the piano of Trio Palladio's 15:13 piano-trio version. Its one swell is a slow string crescendo, not an attack."
+  },
+  {
+   "position": 11,
+   "id": "1HMUl1cfGMbIdMUOCT42D6",
+   "work": "Quatuor pour la fin du Temps: V. Louange à l'Éternité de Jésus",
+   "composer": "Olivier Messiaen",
+   "performer": "Yo-Yo Ma, Kathryn Stott",
+   "minutes": "10:17",
+   "status": "new",
+   "why": "The landing. Messiaen marks this movement 'infiniment lent, extatique', and Ma and Stott take it at its word: at 10:17 it is the slowest of the three verified readings (Debargue/Thedéen 8:48, Shaw/Yee 8:06). The cello's single line lasts almost two minutes longer over the piano's soft pulsing chords before it climbs to its last held high note and fades. The forces are only two players, fewer than the Angel's violin and strings, so the lane ends in near-silence."
+  }
+ ],
+ "survive_next_cycle": [
+  "Goldberg Variations, BWV 988: Aria",
+  "Gymnopédie No. 1",
+  "Cantus in memoriam Benjamin Britten",
+  "Symphony No. 3, Op. 36: II. Lento e Largo",
+  "Pavane pour une infante défunte",
+  "Lonely Angel"
+ ],
+ "notes": "READING THE PLAYS. Six sessions, judged by the Aria's 6 plays at slot 0. Each session ran from the top and reached Górecki (5) and the Pavane (6) at slots 8–9, then stopped around 64 minutes in, so the 0 plays for Spiegel and Lonely Angel at slots 10–11 mean the tail was never reached. The middle is different. Couperin (0), the Abbado Adagietto (1), the Purcell on the cello (1), Morales with the Hilliard Ensemble (2) and the Boulez Adagietto (2) sit before tracks that were played 5 or 6 times, so they were skipped, and that is the real negative signal. The only repeats are the Gymnopédie's (9 plays against 6 sessions), and the lane's two most-played tracks are solo piano. SURVIVORS (a deliberate departure from the brief's ★ list). Kept: Aria, Gymnopédie, Cantus, Górecki, Pavane and Lonely Angel, all as the same recording. The brief starred the Adagietto, but its two readings were skipped in 4–5 of the 6 sessions that went on to reach slot 9, and no third reading is in any verified table, so the work rotates out with its recordings. The Aria takes its place: it has 6 of 6 plays and is the lane's thesis. The Angel stays unheard rather than rejected, and it moves forward one slot. ROTATED OUT: Couperin, Mahler/Abbado, Purcell/Thomas, Morales/Hilliard, Mahler/Boulez and Spiegel im Spiegel (unreached, but the lane file had already scheduled it to rotate out, and with the Nunc dimittis it would be a third Pärt track). CLOSE FIRST. The final four are Górecki (voice and orchestra), the Pavane (orchestra only), Lonely Angel (solo violin over held strings) and then Messiaen's Louange (cello and piano). Each carries less than the one before, none builds to anything to brace for, and the set ends on the cello's last held note fading out. Slots 8–9 are the two certain works, at the same clock positions where the plays show sessions reaching them (48:38 and 58:05, against 47:05 and 56:32 last cycle). Slots 9–11 hold the strongest evidence (the Pavane) plus the second- and third-longest pieces. The single longest, the 17:10 Arietta, sits at slot 7 rather than in the final four because its Variation 3 is the set's one forte, syncopated stretch. SHAPE. The set is a study in theme and variation, which is the lane's own charter of the same notes in a new reading. The Aria (a theme before its variations) opens it, followed by the Gymnopédie and Cantus, the set's only climax. Next comes Rameau's rondeau twice back to back, the second recording the brief requires, then Nunc dimittis, Byrd's varied pavan on Dowland's tune, and Beethoven's Arietta, which dissolves a theme like the Aria into stillness. COUNTS. 88:58 in total. Two voiced tracks (Upshaw, and the Estonian Philharmonic Chamber Choir). Composers with two tracks: Pärt (Cantus, Nunc dimittis) and Rameau (one work in two readings). 6 tracks carry over, 6 are new. Forces: solo piano 6 (Aria, Gymnopédie, Rameau ×2, Byrd, Arietta), chamber duo 1 (Messiaen), orchestral 3 (Cantus, Pavane, Angel), voice and orchestra 1 (Górecki), unaccompanied choir 1 (Nunc dimittis). The solo piano share is deliberate, because the piano is the one timbre he has never skipped here. The runtime is 85–90 minutes, which meets both the brief and referee floor of 85 and the cap of 90 in the parent brief. LEFT OUT. Palais de Mari: the lane file asked for it in two readings, which is 53 minutes or more and cannot fit, and a single 26–29 minute reading would sit wholly beyond the reach the plays show. The readings are held for a cycle that drops a survivor to make room. Barber's Adagio is American against a European charter, overexposed, and has a fortissimo climax. Musica dolorosa has an anguished climax, and Viatore would put a second long Vasks string meditation beside the Angel. Bruckner 7's Adagio (23–24 min) has a brass climax. Spem in alium and the King's Singers versions build to full-choir tutti. The Rameau harpsichord reading (Richman) was not used, because the Couperin's 0 plays argue against plucked keyboards. The Tharaud Rameau id is a different piece from the Suite in G. The 'For Bunita Marcus' ids are fragments of one work, the Glass 'Opening' readings are American and pulse-driven, and the rest of the table is not classical. NEXT. Re-rank the survivors by this cycle's plays. If Lonely Angel is still at 0 from slot 10, it has been unreached twice and should rotate out. If the Rameau pair and the Arietta draw plays in the middle, the middle-skip problem was about timbre rather than position."
+}

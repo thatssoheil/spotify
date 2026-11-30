@@ -1,0 +1,11 @@
+{
+  "lane": "Room",
+  "playlist_id": "3lKNH019IV4mxpUsoGCEGP",
+  "rationale": "The Room lane is dark, spacious techno he left after six tracks, so the open is three patient steps (128, 129, 130) rather than a long climb. All three artists are already in the lane's current list (Dasha Rush: El Kinky; Len Faki: ZERA; Wata Igarashi: Cross Passage), which follows the brief's rule to prefer artists he has already accepted. Nothing here is on his rejection list, and I avoided the CINTHIE/Loidis/vocal-leaning territory he removed. Dasha Rush's Ocean Shy opens at the bottom of the range as a roomy, unhurried start. Mekong Delta keeps the pulse at 129 and New Dawn closes at 130.0, which is 1.0 under the 131 joint and well inside the 2.5 limit. Each artist appears once. Tempos are the measured values from the pool; I could not audition the tracks, so the character claims are inferred from artist and lane history.",
+  "tracks": [
+    {"id": "7M628y3rWsaLhBWGNlAjxU", "bpm": 128.0, "name": "Ocean Shy", "artist": "Dasha Rush", "why": "Dasha Rush is already in the lane; the lowest tempo in the window gives the open a patient, cavernous start."},
+    {"id": "1143UxyQsRlGCWxadpAQKn", "bpm": 129.0, "name": "Mekong Delta", "artist": "Len Faki", "why": "Len Faki is already in the lane (ZERA); holds the dark pulse with a 1 BPM step."},
+    {"id": "7x9ZlNr3Fi9hpHM7G7NSB9", "bpm": 130.0, "name": "New Dawn", "artist": "Wata Igarashi", "why": "Wata Igarashi is already in the lane (Cross Passage); 130.0 hands off to the 131 block with a 1.0 step."}
+  ],
+  "notes": "Tempos unverified by ear. If the executor needs a swap, Ocean Shy alternatives at 128: 258B (Voices from The Lake), Eternal Blue Wata Igarashi Crossing Remix. Avoid the 'Shifted' tracks: the name is too close to the reserved Shifted Phases."
+}

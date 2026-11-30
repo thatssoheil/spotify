@@ -1,0 +1,92 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "Second-pass full refresh, all 12 ids from the pool, none from the current lane. Tempo now runs 120 to 130 BPM in steps of 2 or less, so the lane leaves its old 120-127 shape and finishes a full 3 BPM higher. Hide U is cut and no recognisable vocal cover is used; the lane is instrumental or fragment-vocal, with no topline-led records picked. Only Harrison BDP and Volen Sentir appear twice, and Keinemusik is out entirely rather than capped. Runtime is lifted by choosing long melodic builds (Kala, Neunivai, Arrival, Foggy, Confusion Of Sound) to about 75 minutes against the 80 ceiling. Evidence: Echonomist, Volen Sentir and Baltra are in his proven log; reach is 120k+ on all but one unscored bridge.",
+ "tracks": [
+  {
+   "id": "0pk4GJ9REs9fRFlUweWVgs",
+   "bpm": 120.0,
+   "name": "A Different Frame",
+   "artist": "Echonomist, Alexandros Miaris",
+   "why": "Echonomist is in his liked canon; warm melodic opener, 184k reach"
+  },
+  {
+   "id": "3g1jQEYJMHrJO9MWc6EBj9",
+   "bpm": 120.0,
+   "name": "Kala",
+   "artist": "Roy Rosenfeld",
+   "why": "long instrumental-leaning melodic build, 196k reach"
+  },
+  {
+   "id": "7HStZcjzsLpTX3U0uLdVzb",
+   "bpm": 122.0,
+   "name": "Neunivai",
+   "artist": "Volen Sentir",
+   "why": "Volen Sentir is proven in his log (Marsh collabs); slow dark-warm roll"
+  },
+  {
+   "id": "19pZBVcKIpZe6DqpzTEPCM",
+   "bpm": 123.0,
+   "name": "Accordia",
+   "artist": "Adriatique, Marino Canal",
+   "why": "deep melodic Adriatique cut, 178k reach"
+  },
+  {
+   "id": "5fyN2HN5aDGNmx5NIEo5di",
+   "bpm": 123.0,
+   "name": "Arrival",
+   "artist": "Volen Sentir",
+   "why": "long melodic builder, second and last Volen Sentir"
+  },
+  {
+   "id": "5dqEqouqA43TjFl9X5Y5hr",
+   "bpm": 124.0,
+   "name": "It's Foggy Outside",
+   "artist": "Harrison BDP",
+   "why": "245k reach, dark rolling hook"
+  },
+  {
+   "id": "0Ew1FsLRoWy3RX677AEYim",
+   "bpm": 125.0,
+   "name": "Seeing & Believing",
+   "artist": "Chris Stussy",
+   "why": "323k reach, warm driving groove"
+  },
+  {
+   "id": "4sWJCVOn705QUBCDt81bPB",
+   "bpm": 126.0,
+   "name": "O'Neal",
+   "artist": "Baltra",
+   "why": "Baltra is a known quantity for him, 194k reach"
+  },
+  {
+   "id": "63HUyJcLj9SCHAhHaPaYwD",
+   "bpm": 127.0,
+   "name": "Lifegame (Record Of The Week) [ABGT701] - Mixed",
+   "artist": "Dosem",
+   "why": "361k reach, melodic hook with drive"
+  },
+  {
+   "id": "4Sr1jjiOepncJ81CpRHdIC",
+   "bpm": 128.0,
+   "name": "Confusion Of Sound",
+   "artist": "Harrison BDP",
+   "why": "dark driving long cut, 175k reach"
+  },
+  {
+   "id": "3lfStsT7oIPpNC0oB7hM96",
+   "bpm": 129.0,
+   "name": "Beyond Control",
+   "artist": "Fantastic Man",
+   "why": "unscored but dark, driving 129 bridge"
+  },
+  {
+   "id": "338TIKCI7nyNsARr0bxSVX",
+   "bpm": 130.0,
+   "name": "Stay",
+   "artist": "Prunk",
+   "why": "145k reach, tight peak-end closer"
+  }
+ ],
+ "notes": "Runtime 73.9 min from taste.db duration_ms. One pick has no reach figure (Beyond Control, 129 BPM). Lead-artist counts: Harrison BDP 2, Volen Sentir 2, others 1; 10 distinct. Unverified by ear: Stay (Prunk) and Kala could carry vocal fragments."
+}

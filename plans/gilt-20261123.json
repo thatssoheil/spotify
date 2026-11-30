@@ -1,0 +1,88 @@
+{
+  "lane": "Gilt",
+  "playlist_id": "338FfSywmKSb1FBov53ali",
+  "rationale": "Last three built first, as the brief asks. The dip-and-peak is Carl Craig's Late Island mix of Prospect - the voice half-submerged, the weight in the low end - then Agents Of Time's Deeper For You carries the peak on a synth motif with no topline, then In Your Arms lands it. Colossal and The Space In Between hold the opening thesis (two and three plays); Futura holds the first instrumental stretch; What Else Is There holds the turn toward darker vocals and stays unproven rather than rejected after the pause. Vera supplies Adriatique's melodic weight, Where We At puts the voice to work inside the groove, and Where Do We Go gives Peggy Gou's swing the lane's one flash of brightness before the new close. Two designer picks were replaced on the lane's own hard negatives: Time (Tale Of Us x Pete Tong x Jules Buckley) is an orchestral cover of a club record, and Wait So Long (Swedish House Mafia, Agents Of Time remix) carries a festival-EDM brand into a lane created to exclude exactly that.",
+  "tracks": [
+    {
+      "id": "3so70hAlmiYsFhAcbLjIfc",
+      "bpm": 121.02,
+      "name": "Colossal",
+      "artist": "Mind Against, Sideral",
+      "why": "The clipped synth figure gives the rolling low end an immediate identity.",
+      "held": true
+    },
+    {
+      "id": "6QcU4iwfLjjsrW7zsqyc1D",
+      "bpm": 122.01,
+      "name": "The Space In Between - Ben Böhmer Remix",
+      "artist": "Jan Blomqvist, Ben Böhmer",
+      "why": "Blomqvist’s close-miked vocal hangs over a steady bass pulse.",
+      "held": true
+    },
+    {
+      "id": "7qIKh1DjIxP5WLFAFIqqyj",
+      "bpm": 123.01,
+      "name": "Futura",
+      "artist": "Undercatt",
+      "why": "A repeating synth figure keeps gathering tension against the kick.",
+      "held": true
+    },
+    {
+      "id": "4XAvYkbflV8cmZdqynMM60",
+      "bpm": 124.01,
+      "name": "Vera",
+      "artist": "Adriatique, Undercatt",
+      "why": "The suspended synth line leaves room for the low pulse to carry the tension.",
+      "held": false
+    },
+    {
+      "id": "1t8Mp9MJiqZNnFuOncaVCM",
+      "bpm": 124.02,
+      "name": "What Else Is There? - DJ Tennis Remix",
+      "artist": "Röyksopp, Fever Ray, DJ Tennis",
+      "why": "Fever Ray’s eerie phrasing cuts across the springy bassline.",
+      "held": true
+    },
+    {
+      "id": "15KUg83wL4TzfJUl75O4YI",
+      "bpm": 124.06,
+      "name": "Where We At - Version 1",
+      "artist": "Âme, Henrik Schwarz, Dixon, Derrick Carter",
+      "why": "Derrick Carter’s spoken cadence locks into the percussion like another drum part.",
+      "held": false
+    },
+    {
+      "id": "7icTQjIbMxfkOU71InqarB",
+      "bpm": 125.98,
+      "name": "Where Do We Go - Peggy Gou Remix",
+      "artist": "Ayra Starr, Peggy Gou",
+      "why": "Peggy Gou’s syncopated bassline gives Ayra Starr’s vocal a house strut.",
+      "held": true
+    },
+    {
+      "id": "6qqXoXGuO9TYvLUkNyC4yw",
+      "bpm": 126.99,
+      "name": "Prospect (feat. ÄTNA) (Carl Craig Late Island Mix)",
+      "artist": "Solomun, Carl Craig, ÄTNA",
+      "held": false,
+      "why": "the dip before the close: Carl Craig's Late Island pass leaves the vocal half-submerged and moves the weight to the low end - seven and a half minutes of restraint where the previous plan put an orchestral cover"
+    },
+    {
+      "id": "36i2NckUKCHdpJzrvgukx6",
+      "bpm": 127.01,
+      "name": "Deeper For You",
+      "artist": "Agents Of Time",
+      "held": false,
+      "why": "the peak: Agents Of Time's synth motif does the work a drop would, at 0.85 energy with no topline"
+    },
+    {
+      "id": "7lLuAZCes4jKORs3ak8xZP",
+      "bpm": 128.0,
+      "name": "In Your Arms",
+      "artist": "ARTBAT, Another Life",
+      "why": "A circling minor-key synth figure keeps the groove moving underneath the vocal.",
+      "held": false
+    }
+  ],
+  "notes": "10 tracks, 55.2 min - a touch over the old 55-minute cap, which is advisory under discovery mode. Undercatt is at the 2-credit cap (Futura, Vera). Nothing at or above 0.85 except the deliberate peak at #9."
+}
