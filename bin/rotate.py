@@ -54,6 +54,15 @@ def pool_size(lane):
         return int(m.group(1)), 'measured'
     # Lanes with their own hand-curated pool and referee (Trip, Classical): pool_windows
     # cannot measure them, so the pool file itself is the honest number.
+    # A no-tempo lane keeps a candidate list instead of a tempo grid: count what is on it and
+    # still free of its rest window. The curated canon files are older readings of the lane.
+    import served as _served
+    cand = os.path.join(ROOT, 'lanes', f'{lane.lower()}_candidates.txt')
+    if os.path.exists(cand):
+        ids = [x.strip() for x in open(cand) if x.strip()]
+        resting = _served.banned(cfg=LANES.get(lane) or {})
+        free = [i for i in ids if i not in resting]
+        return len(free), f'candidates ({len(ids)} on the list)'
     for name in (f'{lane.lower()}_colombia_curated.json', f'{lane.lower()}_curated.json'):
         path = os.path.join(ROOT, 'lanes', name)
         if os.path.exists(path):
