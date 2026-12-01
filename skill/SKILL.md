@@ -54,7 +54,16 @@ every day.
 | 14:00 | `spotify-daily-backup` | snapshot `data/`, commit, push (`bin/nightly.sh`); it never touches a playlist |
 
 `tools/rotation.json` is the authority on which lanes run themselves. Every other lane is manual:
-the job measures it and reports it, and must never write to it. A lane is a candidate only when
+the job measures it and reports it, and must never write to it.
+
+**Daily, all three (Soheil, 2026-12-01).** Deep, Broken and Trip rotate every day; the rest window
+is what makes that possible and it is set per lane to match each pool: Deep `repeat_days: 10`
+(122 legal, 10 per set), Broken `5` (49 legal, 8 per set), Trip `4` (52 curated, 12 per set). Each
+window is size ÷ legal, rounded down, so a lane's whole pool is free again the day it needs to
+repeat. A month-long rest is only possible on a lane that rotates every few days; with a daily
+rotation and these pools the same records come back roughly every 10 / 5 / 4 days. Raising a
+cadence back to weekly is a `rotate_days` change; widening the recycle instead means harvesting
+more records into the lane, never serving from outside its pool. A lane is a candidate only when
 `bin/rotate.py` says DUE and its pool is not short — the same script refuses a lane whose honest
 maximum is below its current set size, because the answer to a thin pool is widening it, never
 padding the set. Deep and Broken rotate through `tools/build_lane.py` (mechanical: pool -> tempo
