@@ -20,7 +20,13 @@ import json, os, re, sys, time, datetime
 sys.path.insert(0, SKILL_SCRIPTS)
 from refresh_likes import execute
 LANES = json.load(open(os.path.join(ROOT, 'tools', 'lanes.json')))
-POOL = json.load(open(os.path.join(ROOT, 'lanes', 'trip_colombia_curated.json')))
+# The pool is the lane's current candidate table, not a name baked into the applier: Trip was
+# re-identified on 2026-11-29 from Colombian songbook to the night-drive dark-pop pool, and the
+# applier must follow the lane rather than the identity it was written for.
+POOL_PATH = os.path.join(ROOT, 'lanes', 'trip_candidates.txt.json')
+if '--pool' in sys.argv:
+    POOL_PATH = sys.argv[sys.argv.index('--pool') + 1]
+POOL = json.load(open(POOL_PATH))
 SERVED_PATH = os.path.join(ROOT, 'lanes', '_served.json')
 
 
@@ -91,7 +97,10 @@ def main():
         if key in titles:
             fail(f'track {i} repeats the song {nm}')
         titles.add(key)
-        total_ms += pool_ids[tid]['dur'] * 1000
+        # pools do not agree on units: the Colombian table stores seconds, the night-drive table
+        # stores duration_ms. Anything above 10,000 is milliseconds.
+        _d = pool_ids[tid]['dur']
+        total_ms += (_d if _d > 10000 else _d * 1000)
 
     if total_ms / 60000 > cfg.get('max_minutes', 65):
         fail(f'plan runs {total_ms/60000:.1f} min, lane caps at {cfg["max_minutes"]}')
@@ -116,7 +125,8 @@ def main():
     print(f'plan OK — {len(tracks)} tracks, {total_ms/60000:.1f} min, {len(artists)} distinct artists')
     for i, t in enumerate(tracks):
         c = pool_ids[t['id']]
-        print(f'  {i:>2}. {c["name"]} — {c["artists"]} ({c["dur"]//60}:{c["dur"]%60:02d})')
+        _s = c['dur'] // 1000 if c['dur'] > 10000 else c['dur']
+        print(f'  {i:>2}. {c["name"]} — {c["artists"]} ({_s//60}:{_s%60:02d})')
     if dry:
         print('DRY — nothing written')
         return

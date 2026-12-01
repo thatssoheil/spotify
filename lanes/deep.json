@@ -7,167 +7,220 @@
  ],
  "chain": [
   {
-   "id": "1KhiXD8SDMXTdjaFZpYj6x",
-   "bpm": 118.0,
-   "cam": "10B",
-   "E": 0.544,
-   "V": 0.162,
-   "name": "Hologram",
+   "id": "42dFL1w9kTKqzPriRwv0dd",
+   "bpm": 120.0,
+   "cam": "6A",
+   "E": 0.742,
+   "V": 0.0376,
+   "name": "Home - Mind Against Remix",
    "art": [
-    "Bedouin"
+    "Adriatique",
+    "Marino Canal",
+    "Delhia De France",
+    "Mind Against"
    ],
-   "dur": 8.146883333333333
+   "dur": 7.294116666666667
   },
   {
-   "id": "2I1ZR01zrrdviinp5z9aHp",
-   "bpm": 118.0,
+   "id": "32fdWZrgtAX2VRqCGkIuaF",
+   "bpm": 120.0,
+   "cam": "7B",
+   "E": 0.569,
+   "V": 0.0693,
+   "name": "9 Days",
+   "art": [
+    "Julia Church",
+    "Nils Hoffmann"
+   ],
+   "dur": 3.96175
+  },
+  {
+   "id": "5JIC3AqDuyFtva4oExpNcx",
+   "bpm": 120.0,
+   "cam": "7A",
+   "E": 0.887,
+   "V": 0.235,
+   "name": "Believe",
+   "art": [
+    "Super Flu"
+   ],
+   "dur": 3.8333333333333335
+  },
+  {
+   "id": "1ieouFxB2A3JjKEt1OoEiB",
+   "bpm": 120.0,
+   "cam": "8A",
+   "E": 0.563,
+   "V": 0.364,
+   "name": "Spanish Guitar",
+   "art": [
+    "Toni Braxton"
+   ],
+   "dur": 4.816666666666666
+  },
+  {
+   "id": "3gviotIG0pkbYqBC7l1ZGf",
+   "bpm": 120.0,
+   "cam": "8A",
+   "E": 0.855,
+   "V": 0.346,
+   "name": "Those Words",
+   "art": [
+    "Xinobi",
+    "Adana Twins",
+    "FRISO"
+   ],
+   "dur": 3.1374166666666667
+  },
+  {
+   "id": "0eTCzX1GD26oRixREZSz96",
+   "bpm": 121.0,
    "cam": null,
    "E": 0.693,
-   "V": 0.685,
-   "name": "Future Romanze",
+   "V": 0.258,
+   "name": "Secret Places - Club Version",
    "art": [
-    "Fiorious",
-    "Dumar",
-    "Bawrut"
+    "Echonomist",
+    "Avangart Tabldot",
+    "Alexandros Miaris"
    ],
-   "dur": 2.7523333333333335
+   "dur": 6.95755
   },
   {
-   "id": "6xP9DPvBHvyNGlARsRs0Vg",
-   "bpm": 118.0,
-   "cam": "9B",
-   "E": 0.585,
-   "V": 0.0404,
-   "name": "Mori Shej",
+   "id": "4PKp0KbO2W70oAXc43O3RG",
+   "bpm": 121.0,
+   "cam": "3B",
+   "E": 0.748,
+   "V": 0.376,
+   "name": "Safe",
    "art": [
-    "Peia",
-    "Satori"
+    "Monkey Safari"
    ],
-   "dur": 4.571016666666667
+   "dur": 4.826716666666667
   },
   {
-   "id": "0dEltPN4zAHEKiARt0gdMC",
-   "bpm": 118.0,
-   "cam": "9A",
-   "E": 0.524,
-   "V": 0.401,
-   "name": "The Akashic Records",
+   "id": "18jBaFUwyhKymDDDVHX6l6",
+   "bpm": 121.0,
+   "cam": "3B",
+   "E": 0.445,
+   "V": 0.108,
+   "name": "Felicity",
    "art": [
-    "YokoO",
-    "Retza"
+    "Recondite"
    ],
-   "dur": 6.84745
+   "dur": 5.65
   },
   {
-   "id": "4bHF9OLrhq26zhCjQfQkqG",
-   "bpm": 119.0,
-   "cam": "8A",
-   "E": 0.521,
-   "V": 0.837,
-   "name": "Der Tanz Der Gluehwuermchen",
+   "id": "0Yq1ytP1gWashCLP5bLgyH",
+   "bpm": 122.0,
+   "cam": "3B",
+   "E": 0.846,
+   "V": 0.277,
+   "name": "Free You - Super Flu Remix",
    "art": [
-    "Dominik Eulberg"
+    "Stereo MC's",
+    "Super Flu",
+    "Moscoman",
+    "Kadosh (IL)"
    ],
-   "dur": 6.321633333333334
+   "dur": 7.377033333333333
   },
   {
-   "id": "4naKJYQsRnQcBvYcgAGivQ",
-   "bpm": 119.0,
-   "cam": "8A",
-   "E": 0.691,
-   "V": 0.937,
-   "name": "My City's On Fire",
+   "id": "4VEzfo8GKXvW1f5oviqM1c",
+   "bpm": 122.0,
+   "cam": "4B",
+   "E": 0.891,
+   "V": 0.195,
+   "name": "Human Rights",
    "art": [
     "Jimi Jules"
    ],
-   "dur": 3.1182666666666665
+   "dur": 4.9006
   },
   {
-   "id": "1clTJy6A3bjlCsdy1FxkfP",
-   "bpm": 120.0,
-   "cam": "8B",
-   "E": 0.935,
-   "V": 0.489,
-   "name": "Nimbus",
+   "id": "0OHEgl26njhrxDYsy9AM4C",
+   "bpm": 122.0,
+   "cam": "4A",
+   "E": 0.743,
+   "V": 0.215,
+   "name": "Work - Super Flu Remix",
    "art": [
-    "Adana Twins"
+    "Kevin McKay",
+    "Pupa Nas T",
+    "Denise Belfon",
+    "Super Flu"
    ],
-   "dur": 6.5381
+   "dur": 3.459016666666667
   },
   {
-   "id": "3KSQ7Qu7094gKAJayYciII",
-   "bpm": 120.0,
-   "cam": "9B",
-   "E": 0.493,
-   "V": 0.116,
-   "name": "My God, You Never Loved Me",
-   "art": [
-    "Avangart Tabldot"
-   ],
-   "dur": 5.238883333333333
-  },
-  {
-   "id": "4qoOy1JM2jsd6l1vs8DRuq",
-   "bpm": 120.0,
+   "id": "0LpPhbUeBxuPlw02CLh0k0",
+   "bpm": 122.0,
    "cam": null,
-   "E": 0.913,
-   "V": 0.477,
-   "name": "Clapa",
+   "E": 0.7,
+   "V": 0.306,
+   "name": "Stalker: Cold Love",
    "art": [
-    "Bawrut"
+    "Kollektiv Turmstrasse"
    ],
-   "dur": 6.980666666666667
+   "dur": 4.3562
   },
   {
-   "id": "1hchcXyOsDcLOM6AA0nFsx",
-   "bpm": 120.0,
-   "cam": "10B",
-   "E": 0.409,
-   "V": 0.181,
-   "name": "Second Sun",
-   "art": [
-    "Ben Böhmer",
-    "Nils Hoffmann"
-   ],
-   "dur": 3.7388666666666666
-  },
-  {
-   "id": "31zTeINz22W9ttYsWqnng1",
-   "bpm": 120.0,
-   "cam": "11B",
-   "E": 0.783,
-   "V": 0.363,
-   "name": "The Trip",
-   "art": [
-    "Eagles & Butterflies"
-   ],
-   "dur": 7.477333333333333
-  },
-  {
-   "id": "7hJdfNjNHfzXMEmO5PIObo",
-   "bpm": 120.0,
-   "cam": "10B",
-   "E": 0.794,
-   "V": 0.0943,
-   "name": "Flores - Meera (NO) Remix",
-   "art": [
-    "Emanuel Satie",
-    "Maga",
-    "meera"
-   ],
-   "dur": 8.266683333333333
-  },
-  {
-   "id": "5cqnF2ZnMMvlqnghj2LP0m",
-   "bpm": 120.0,
+   "id": "4hi6JgetyXJ8HJ6DdQ2NO4",
+   "bpm": 122.0,
    "cam": "9B",
-   "E": 0.602,
-   "V": 0.257,
-   "name": "The Artist",
+   "E": 0.986,
+   "V": 0.47,
+   "name": "Last Rhythm Vs. Galaxis - Nick Warren & Nicolas Rada Radio Edit",
    "art": [
-    "Fahlberg"
+    "Last Rhythm",
+    "Nick Warren",
+    "Nicolas Rada",
+    "Martin Brodin"
    ],
-   "dur": 8.133333333333333
+   "dur": 3.3114666666666666
+  },
+  {
+   "id": "70ofkwt6aIb4bPQ51OQMQO",
+   "bpm": 122.0,
+   "cam": "9A",
+   "E": 0.779,
+   "V": 0.127,
+   "name": "More Love - Rampa &ME Remix",
+   "art": [
+    "Moderat",
+    "Keinemusik",
+    "&ME",
+    "Rampa"
+   ],
+   "dur": 6.198283333333333
+  },
+  {
+   "id": "7wnbkWjnVfmJe6vuDvJ1HR",
+   "bpm": 122.0,
+   "cam": "10A",
+   "E": 0.896,
+   "V": 0.0976,
+   "name": "Train to Toronto - Nick Warren & Nicolas Rada Remix",
+   "art": [
+    "Nick Warren",
+    "Nicolas Rada",
+    "Modd"
+   ],
+   "dur": 3.7459
+  },
+  {
+   "id": "5p3WIW5T9HQLG1Rb5lVuht",
+   "bpm": 122.0,
+   "cam": "10B",
+   "E": 0.402,
+   "V": 0.0948,
+   "name": "Waste Tomorrow",
+   "art": [
+    "Rodriguez Jr.",
+    "Liset Alea",
+    "RJLA"
+   ],
+   "dur": 5.79095
   }
  ]
 }

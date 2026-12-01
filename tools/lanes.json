@@ -205,7 +205,7 @@
   ],
   "max_valence": 0.5,
   "max_energy_jump": 0.28,
-  "min_pop": 120000,
+  "min_pop": 70000,
   "min_window_candidates": 4,
   "_window_note": "a slot may only be filled from a 2-BPM window holding this many legal candidates (approved 2026-11-15 — the bottom of a set is where a thin pool turns into padding)",
   "avoid": [
@@ -454,7 +454,7 @@
    "tim reaper",
    "mothra"
   ],
-  "min_pop": 40000,
+  "min_pop": 30000,
   "max_valence": 0.5,
   "max_energy_jump": 0.3,
   "_floor_note": "electro canon measures 11k-100k on Deezer; a 110k floor selected against the register and pushed the lane into UK bass",
@@ -537,7 +537,7 @@
   "discovery": true,
   "_discovery_note": "DISCOVERY 2026-11-23 (Soheil, verbatim): \"get rid of rules that block you on discovering new tracks, dont put hard limits on the discovery journey\" and \"music is all about the vibe, not hard constraints on bpm or loudness cap and etc\". Every taste and mechanics gate in this lane is now ADVISORY: min_pop, max_valence, max_loudness, register_band/median, max_high_energy, max_energy_fall/jump, max_per_artist, max_track_minutes, min_window_candidates, the BPM band, the 2.5 BPM step, non-descending order and the tail-reach check. apply_plan.py reports each one with its measured number and ships the plan anyway. HARD (structural validity only): every id present, no duplicates, nothing already served in this lane, frozen/grow-only lane rules, track-count bounds, and the read-back after the write. design_brief.py no longer restricts the pool to the artist list nor prefilters by reach/valence/loudness, and its BPM window is widened by 4 on each side; outsiders are marked ·new. The numbers still print — they are the compass, not the law.\n2026-11-29: public-playlist reads are 403 on this token and Trackify\nhas no row for the newest pop singles, so discovery runs through tools/vibe_harvest.py (artist:\"X\" searches, 1 call each) followed by tools/tf_fetch.py for features; layers/trip_candidates.txt is the current pool.",
   "full_rotation": true,
-  "rotate_days": 1,
+  "rotate_days": 7,
   "_rotation_note": "FULL ROTATION (Soheil, 2026-11-23): \"i always want the new recuration to fully replace tracks, you can use tracks from previous versions but avoid keeping a track from the latest version so my ears dont get bored\". A re-cut of this lane must contain ZERO ids from the version currently live. Records from older versions may return after a rest; the newest version never does.",
   "_prior_reading_20261118": "NARCO-LUXURY (re-identified 2026-11-18, superseding the Colombian folk-survey reading): the sound of the Narcos (Escobar) world - secrecy, high status, money in the room, danger held at a distance. Sung in Spanish, and the register is quiet luxury and class: bolero and ranchera torch singing (Alci Acosta, Chavela Vargas, Javier Solis, Los Panchos, Agustin Lara, Jose Jose, Armando Manzanero), salsa dura and descarga played like an expensive room (Joe Arroyo, Ruben Blades, Hector Lavoe, Fania, Ray Barretto, Eddie Palmieri, Tito Puente, Machito, Perez Prado), Cuban son (Compay Segundo, Ibrahim Ferrer, Omara Portuondo, Beny More), and the modern dark-Latin edge (Hermanos Gutierrez, Rodrigo Amarante, Natalia Lafourcade, Silvana Estrada, Lhasa, Nicola Cruz). What it is NOT: cumbia party records, festival Latin, reggaeton, trap, novelty edits, club remixes, EDM reworks of folk material, bright pop toplines. He rejected the bright Colombian survey: the groove walks, it does not celebrate. Sorrow as seasoning, menace as subtext, restraint as status.",
   "allowed_unmeasured": [

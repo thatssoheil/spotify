@@ -36,7 +36,10 @@ FAILED=0
 for L in "${LANES[@]}"; do
   L="$(echo "$L" | xargs)"
   [ -z "$L" ] && continue
-  if /usr/bin/python3 -c "import json,sys; sys.exit(0 if json.load(open('tools/lanes.json')).get('$L',{}).get('bpm') else 1)"; then
+  # A tempo grid, not merely a declared band: a no-tempo lane (allow_untempoed) carries a band only
+  # so the tempo tools can read one, and a sorter must never choose its records. Trip went through
+  # this branch on 2026-12-01 and came out a four-track stub with a 4 BPM seam.
+  if /usr/bin/python3 -c "import json,sys; c=json.load(open('tools/lanes.json')).get('$L',{}); sys.exit(0 if (c.get('bpm') and not c.get('allow_untempoed')) else 1)"; then
     echo "== $L: mechanical build =="
     /usr/bin/python3 tools/build_lane.py "$L" $DRY || { echo "!! $L build failed"; FAILED=1; }
   else

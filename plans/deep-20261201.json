@@ -1,0 +1,146 @@
+{
+ "lane": "Deep",
+ "cycle": "2026-12-01",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "tracks": [
+  {
+   "id": "783kXN9tusrzVvfxK0rUjq",
+   "name": "Walk Away",
+   "artists": [
+    "Bedouin"
+   ],
+   "bpm": 118.008,
+   "energy": 0.403,
+   "valence": 0.284,
+   "popularity": 197331,
+   "minutes": 7.61,
+   "why": "opens at the floor of the band: Bedouin, seven and a half minutes, low end first and the voice woven in rather than on top"
+  },
+  {
+   "id": "32fdWZrgtAX2VRqCGkIuaF",
+   "name": "9 Days",
+   "artists": [
+    "Julia Church",
+    "Nils Hoffmann"
+   ],
+   "bpm": 120.006,
+   "energy": 0.569,
+   "valence": 0.0693,
+   "popularity": 352780,
+   "minutes": 3.96,
+   "why": "Nils Hoffmann at 0.57 energy \u2014 a vocal fragment, not a topline; it carries the lift from the opener without brightening"
+  },
+  {
+   "id": "2GPMiGUblJN7TV9ZIkLBJN",
+   "name": "Luxor",
+   "artists": [
+    "Marino Canal"
+   ],
+   "bpm": 120.041,
+   "energy": 0.698,
+   "valence": 0.2,
+   "popularity": 365377,
+   "minutes": 4.84,
+   "why": "Marino Canal at 365k: the expensive side of melodic house, patient, nothing that performs"
+  },
+  {
+   "id": "5x65WhmiFDbY6ix6fm1u5H",
+   "name": "Replicants - Edu Imbernon & Coyu Remix",
+   "artists": [
+    "Dosem"
+   ],
+   "bpm": 121.995,
+   "energy": 0.654,
+   "valence": 0.201,
+   "popularity": 236042,
+   "minutes": 7.67,
+   "why": "Dosem stretched to 7.7 minutes: the body of the set, bass-forward and hypnotic rather than melodic"
+  },
+  {
+   "id": "6Mx1BuRjrYZeKqEDkEG6wX",
+   "name": "At The End",
+   "artists": [
+    "Viken Arman"
+   ],
+   "bpm": 122.021,
+   "energy": 0.64,
+   "valence": 0.196,
+   "popularity": 420532,
+   "minutes": 4.57,
+   "why": "the strongest record in the pool (421k) as the plateau \u2014 Viken Arman, minor, unbothered"
+  },
+  {
+   "id": "6pJ7aIum1zU5MsrC5GI0JK",
+   "name": "In Spite Of Everything",
+   "artists": [
+    "Henrik Schwarz",
+    "Bugge Wesseltoft"
+   ],
+   "bpm": 123.951,
+   "energy": 0.627,
+   "valence": 0.119,
+   "popularity": 320640,
+   "minutes": 5.54,
+   "why": "Henrik Schwarz and Bugge Wesseltoft: jazz voicings, restraint, the one record here that sounds like it cost money"
+  },
+  {
+   "id": "7cmnxZinUFs7jyjdHh9vY8",
+   "name": "Lonely Raver",
+   "artists": [
+    "Viken Arman"
+   ],
+   "bpm": 123.997,
+   "energy": 0.558,
+   "valence": 0.215,
+   "popularity": 235457,
+   "minutes": 7.17,
+   "why": "Viken Arman again where the set needs its second peak \u2014 7 minutes so it breathes instead of dropping"
+  },
+  {
+   "id": "3mJSYWBMTMkeKhc3dztimX",
+   "name": "Heal Me",
+   "artists": [
+    "Rodriguez Jr."
+   ],
+   "bpm": 124.017,
+   "energy": 0.553,
+   "valence": 0.0899,
+   "popularity": 211681,
+   "minutes": 6.24,
+   "why": "Rodriguez Jr., 6 minutes of space under the close; low energy, still walking"
+  },
+  {
+   "id": "24VEUvUO29kl6DgdmgvFNs",
+   "name": "Lost in Brussels",
+   "artists": [
+    "Stereoclip"
+   ],
+   "bpm": 124.981,
+   "energy": 0.614,
+   "valence": 0.344,
+   "popularity": 408274,
+   "minutes": 5.98,
+   "why": "Stereoclip and 408k hold the plateau into the close so the tail does not thin out"
+  },
+  {
+   "id": "6PitxWTqmMuEAHVJI6REky",
+   "name": "Closure",
+   "artists": [
+    "Colyn",
+    "Fahlberg"
+   ],
+   "bpm": 125.994,
+   "energy": 0.67,
+   "valence": 0.0864,
+   "popularity": 204116,
+   "minutes": 4.22,
+   "why": "Colyn and Fahlberg end low and resolved at 126 \u2014 no crescendo, the room left quiet"
+  }
+ ],
+ "tail_exemption": "the close is deliberately the quietest and darkest pair (Heal Me 212k, Closure 204k, valence .09) \u2014 the lane resolves rather than peaks; both still sit above his p25 reach (173k)",
+ "notes": [
+  "hand-built after the mechanical builder ran without the 120k floor: 13 records, 8 under it, 2 BPM span",
+  "reach: median 341k, minimum 197k, every pick above the lane floor and inside a suppliable window",
+  "arc: 118 patient open, plateau 122-124, resolve at 126; energy 0.40-0.70, valence never above 0.34"
+ ]
+}

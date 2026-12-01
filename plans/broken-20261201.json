@@ -1,0 +1,134 @@
+{
+ "lane": "Broken",
+ "cycle": "2026-12-01",
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "tracks": [
+  {
+   "id": "6NCxXrSTFtupZRDuA5JeYw",
+   "name": "Aquarazorda",
+   "artists": [
+    "Drexciya"
+   ],
+   "bpm": 126.294,
+   "energy": 0.918,
+   "valence": 0.149,
+   "popularity": 55811,
+   "minutes": 5.88,
+   "why": "Drexciya opens at full pressure \u2014 the underwater-electro spine of this lane, 0.92 from the first bar"
+  },
+  {
+   "id": "6O0nWhkuhOtFgFIiPN0YFE",
+   "name": "Fundamental Superstition",
+   "artists": [
+    "Legowelt"
+   ],
+   "bpm": 127.001,
+   "energy": 0.868,
+   "valence": 0.397,
+   "popularity": 64952,
+   "minutes": 4.57,
+   "why": "Legowelt, acid-leaning, holds the ceiling while the set moves a BPM"
+  },
+  {
+   "id": "0oIv4XQplNr7fqVfkMwWhP",
+   "name": "Polymono Plexusgel",
+   "artists": [
+    "Drexciya"
+   ],
+   "bpm": 127.601,
+   "energy": 0.907,
+   "valence": 0.252,
+   "popularity": 96484,
+   "minutes": 3.17,
+   "why": "the second Drexciya of the set: clipped, dry, a plateau rather than a lift"
+  },
+  {
+   "id": "1R10YWIc3qGjBNlsqAYo5k",
+   "name": "Hot Bot",
+   "artists": [
+    "Nite Fleit"
+   ],
+   "bpm": 128.0,
+   "energy": 0.881,
+   "valence": 0.273,
+   "popularity": 96755,
+   "minutes": 4.81,
+   "why": "Nite Fleit keeps it unimpressed \u2014 drum machine first, no melody to lean on"
+  },
+  {
+   "id": "0sI829c7BjI69iQI4EjR0l",
+   "name": "Destroy Him My Robots",
+   "artists": [
+    "Anthony Rother"
+   ],
+   "bpm": 128.987,
+   "energy": 0.948,
+   "valence": 0.25,
+   "popularity": 149047,
+   "minutes": 4.99,
+   "why": "Anthony Rother at 149k: the hardest record here and the natural crest"
+  },
+  {
+   "id": "6f4zwq7D2pBcqqu19c5mnV",
+   "name": "End Point - Stenny & Andrea Remix",
+   "artists": [
+    "Peverelist",
+    "Kowton",
+    "Stenny",
+    "Andrea"
+   ],
+   "bpm": 129.99,
+   "energy": 0.932,
+   "valence": 0.163,
+   "popularity": 84597,
+   "minutes": 6.48,
+   "why": "Peverelist through Stenny and Andrea, one more cold lift at 0.93 rather than a euphoric one"
+  },
+  {
+   "id": "35GVPGcBR7pcBXOHpQz4Wh",
+   "name": "IN AIR",
+   "artists": [
+    "Binary Digit"
+   ],
+   "bpm": 130.006,
+   "energy": 0.762,
+   "valence": 0.412,
+   "popularity": 210270,
+   "minutes": 6.16,
+   "why": "Binary Digit pulls 0.17 of energy out so the close has somewhere to land"
+  },
+  {
+   "id": "10NDK7nxUJzG4Csso2zxJM",
+   "name": "Cruel Love",
+   "artists": [
+    "Leon Vynehall",
+    "Beau Nox"
+   ],
+   "bpm": 130.408,
+   "energy": 0.586,
+   "valence": 0.0616,
+   "popularity": 176535,
+   "minutes": 4.65,
+   "why": "Leon Vynehall and Beau Nox at 177k: the dark turn, valence 0.06"
+  },
+  {
+   "id": "5naPQFvHKRHo2iNgUOgMX1",
+   "name": "1982",
+   "artists": [
+    "Miss Kittin",
+    "The Hacker"
+   ],
+   "bpm": 131.892,
+   "energy": 0.677,
+   "valence": 0.0474,
+   "popularity": 309215,
+   "minutes": 5.32,
+   "why": "Miss Kittin and The Hacker end it at 309k reach \u2014 cold, minor, the lights off"
+  }
+ ],
+ "notes": [
+  "hand-built: the mechanical build went out with four records under the 40k floor (9,485 lowest) and six above the valence ceiling",
+  "the band above 132 is closed today \u2014 the 132-133 window holds two unserved candidates, so a lawful chain cannot cross it; the set stays 126-132 and the pool needs widening",
+  "energy 0.59-0.95, every climb <=0.19; reach 56k-309k, median 123k"
+ ]
+}

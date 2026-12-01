@@ -45,6 +45,12 @@ def kdist(a, b):
 
 def build_pool(lane, cfg):
     arts = [a.lower() for a in cfg['artists']]
+    # The lane's own floor and mood ceilings. build_lane shipped Deep on 2026-12-01 with eight of
+    # thirteen records under the 120k floor and a 2 BPM span, because it read neither: the referee
+    # was never in this path. A candidate the lane's config would refuse is not a candidate.
+    floor = int(cfg.get('min_pop', 120000))
+    vmax = cfg.get('max_valence')
+    tmax = cfg.get('max_track_minutes')
     # a record rests for the lane's repeat window, then it may return (tools/served.py)
     banned = served.banned(cfg=cfg)
     pool = []
@@ -62,6 +68,14 @@ def build_pool(lane, cfg):
         if any(x in nm for x in ('dj mix', 'mixed', 'continuous mix')):
             continue
         if (r.get('duration_ms') or 0) < 150000:
+            continue
+        if tmax and (r.get('duration_ms') or 0) / 60000 > tmax:
+            continue
+        pop = r.get('pop')
+        if isinstance(pop, int) and pop < floor:
+            continue
+        val = r.get('valence')
+        if isinstance(val, (int, float)) and isinstance(vmax, (int, float)) and val > vmax:
             continue
         t = float(r['tempo'])
         if t > cfg.get('halve_above', 400):

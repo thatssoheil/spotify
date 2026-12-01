@@ -1,0 +1,60 @@
+{
+ "lane": "Trip",
+ "stage": "built",
+ "constraints": [
+  4.0,
+  3
+ ],
+ "chain": [
+  {
+   "id": "5ZHRKtrosRwOzUHv7WmyGK",
+   "bpm": 116.0,
+   "cam": "4B",
+   "E": 0.562,
+   "V": 0.202,
+   "name": "Hi My Love",
+   "art": [
+    "Sofia and the Antoinettes"
+   ],
+   "dur": 2.9414333333333333
+  },
+  {
+   "id": "4viWwB7Fj4niGFWwR0Uex6",
+   "bpm": 118.0,
+   "cam": "4A",
+   "E": 0.231,
+   "V": 0.314,
+   "name": "Julian - Dubka Remix",
+   "art": [
+    "Say Lou Lou"
+   ],
+   "dur": 6.09855
+  },
+  {
+   "id": "4YEH7HyAwVXUk42sVXJUYb",
+   "bpm": 122.0,
+   "cam": "7A",
+   "E": 0.96,
+   "V": 0.103,
+   "name": "Si Tu Quieres",
+   "art": [
+    "Sohno"
+   ],
+   "dur": 3.7704833333333334
+  },
+  {
+   "id": "1tZMhhllqKYTMku8O2FTgS",
+   "bpm": 124.0,
+   "cam": "9B",
+   "E": 0.903,
+   "V": 0.0383,
+   "name": "Turning Stones - Mind Against Remix",
+   "art": [
+    "CamelPhat",
+    "SOHN",
+    "Mind Against"
+   ],
+   "dur": 4.19545
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "lane": "Trip",
+ "cycle": "2026-12-01",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "tracks": [
+  {
+   "id": "7vxJgirYSdpSyAXCNS8k0S",
+   "name": "The Dreamer In Her",
+   "artists": "Thomas Azier",
+   "bpm": 156.156,
+   "energy": 0.614,
+   "valence": 0.047,
+   "minutes": 2.53,
+   "why": "opens intimate and minor (valence 0.05) — close voice, the hum of the car rather than the road"
+  },
+  {
+   "id": "36GiPNt9O2FhZkOEunKIGi",
+   "name": "Open Season",
+   "artists": "Josef Salvat",
+   "bpm": null,
+   "energy": null,
+   "valence": null,
+   "minutes": 4.04,
+   "why": "Salvat keeps the opening sung and restrained; the beat arrives under the voice instead of announcing itself"
+  },
+  {
+   "id": "0YnzjsSielm8brTULR71Zp",
+   "name": "Julian",
+   "artists": "Say Lou Lou",
+   "bpm": 125.931,
+   "energy": 0.56,
+   "valence": 0.457,
+   "minutes": 3.71,
+   "why": "Say Lou Lou: the first real groove of the drive, still bruised rather than bright"
+  },
+  {
+   "id": "0gStxHdYgIltErKUq9sI6b",
+   "name": "Tremors",
+   "artists": "SOHN",
+   "bpm": 160.065,
+   "energy": 0.498,
+   "valence": 0.488,
+   "minutes": 3.5,
+   "why": "SOHN holds the middle — clipped beat, a vocal that never settles into a hook"
+  },
+  {
+   "id": "026wpXkLAjImiWOzzcJBHj",
+   "name": "Good Looking",
+   "artists": "Suki Waterhouse",
+   "bpm": null,
+   "energy": null,
+   "valence": null,
+   "minutes": 3.58,
+   "why": "Suki Waterhouse and a slow sway; the most pop thing here, kept because it is sad rather than shiny"
+  },
+  {
+   "id": "4HNn8txPba0KsEND4YWhhG",
+   "name": "SPIRALLING",
+   "artists": "Sofia and the Antoinettes",
+   "bpm": 170.03,
+   "energy": 0.392,
+   "valence": 0.158,
+   "minutes": 3.43,
+   "why": "Sofia and the Antoinettes pull it back toward menace — 0.39 energy, spoken close"
+  },
+  {
+   "id": "6bLsZ8CqJ51sfXEbivRzCy",
+   "name": "The Keys",
+   "artists": "Talisco",
+   "bpm": 149.083,
+   "energy": 0.689,
+   "valence": 0.228,
+   "minutes": 3.92,
+   "why": "Talisco lifts it back — the keys, the strut, still minor"
+  },
+  {
+   "id": "4dpI5ZCEC7HUyUqgVMMBVW",
+   "name": "Losing My Religion - Club Edit",
+   "artists": "Oscar and the Wolf",
+   "bpm": 139.845,
+   "energy": 0.738,
+   "valence": 0.162,
+   "minutes": 4.09,
+   "why": "Oscar and the Wolf at 0.74: the crest, and dark (valence 0.16); a cover, kept for the beat under the voice"
+  },
+  {
+   "id": "5IFvohK7CDbnjUujd6eVbW",
+   "name": "ONSGANG DANCE",
+   "artists": "Mala & Waver, Kid Wise",
+   "bpm": null,
+   "energy": null,
+   "valence": null,
+   "minutes": 2.84,
+   "why": "Mala & Waver close it short and strange, leaving the room before the set does"
+  },
+  {
+   "id": "1kjaDbJzIBjuKxF2hk6ACj",
+   "name": "Hope",
+   "artists": "Kid Wise",
+   "bpm": 133.917,
+   "energy": 0.918,
+   "valence": 0.376,
+   "minutes": 5.21,
+   "why": "Kid Wise is the hard edge of the set — the one record that hits rather than broods"
+  },
+  {
+   "id": "7dHuoVLjhk2dqnbLGvfsh5",
+   "name": "Tura",
+   "artists": "Sohno",
+   "bpm": 119.986,
+   "energy": 0.986,
+   "valence": 0.333,
+   "minutes": 3.51,
+   "why": "Sohno at full weight, brief and loud, the last push before the lights"
+  },
+  {
+   "id": "7AHaKrKuhzpl4xK0r2Jd9g",
+   "name": "DUST",
+   "artists": "HÆLOS",
+   "bpm": 99.998,
+   "energy": 0.521,
+   "valence": 0.423,
+   "minutes": 4.64,
+   "why": "HÆLOS: vowelly and unresolved, three and a half minutes of the drive under sodium light"
+  }
+ ],
+ "notes": [
+  "NIGHT DRIVE: late-night dark pop, sung, a beat under it, brightness excluded",
+  "built from lanes/trip_candidates.txt (the pool the 11-29 cycle used), one record per lead artist",
+  "the four records the mechanical build wrote this morning are the live version and are excluded",
+  "Gotts Street Park Shape Of America was dropped to keep one credit per artist (it shares Sofia and the Antoinettes with SPIRALLING)"
+ ]
+}
