@@ -112,6 +112,51 @@ def longest_chain(rows, maxdb, maxkey):
             best, path = l, p
     return [rows[i] for i in path]
 
+def span_chain(rows, n, cfg):
+    """Pick n records spread across the lane's band, not the densest contiguous run.
+
+    `longest_chain` returns the longest BPM-contiguous run, which is by construction the
+    densest cluster — Deep came out as thirteen records between 118 and 120 BPM twice, and a
+    set that never leaves two BPM is not a set, it is one record repeated. Sets open low and
+    climb, so the selection seeds the band's two ends and then takes whatever is farthest from
+    everything already chosen: the step between neighbours ends up at band/(n-1), which is
+    inside every lane's transition limit.
+    """
+    if not rows:
+        return []
+    cap = cfg.get('max_per_artist', 2)
+    counts, titles, chosen = {}, set(), []
+
+    def allowed(r):
+        a = str(r['art']).split(',')[0].strip().lower()
+        return counts.get(a, 0) < cap and _title_key(r['name']) not in titles
+
+    def take(r):
+        a = str(r['art']).split(',')[0].strip().lower()
+        counts[a] = counts.get(a, 0) + 1
+        titles.add(_title_key(r['name']))
+        chosen.append(r)
+
+    rows = sorted(rows, key=lambda r: r['bpm'])
+    take(rows[0])
+    if n > 1:
+        for r in reversed(rows):
+            if allowed(r):
+                take(r); break
+    while len(chosen) < n:
+        best, bestd = None, -1.0
+        for r in rows:
+            if any(r is c for c in chosen) or not allowed(r):
+                continue
+            d = min(abs(r['bpm'] - c['bpm']) for c in chosen)
+            if d > bestd:
+                best, bestd = r, d
+        if best is None:
+            break
+        take(best)
+    return sorted(chosen, key=lambda r: r['bpm'])
+
+
 def _title_key(name):
     # "Bang The Beat - Vocal" and "Bang The Beat - Instrumental" are one record, not two:
     # a set never carries both. Version markers and parentheticals are stripped before
@@ -179,21 +224,20 @@ def main():
         print(f'[{lane}] {len(chain)} tracks / {sum(t["dur"] for t in chain):.1f} min / worst step {max(gaps) if gaps else 0:.1f}')
         write_out(lane, cfg, chain, used, dry); return
 
-    chain, used = [], None
-    for maxdb, maxkey in ((1.5, 1), (2.0, 1), (2.5, 2), (3.0, 2), (4.0, 3)):
-        chain = longest_chain(pool, maxdb, maxkey)
-        if len(chain) >= cfg.get('min_len', 10):
-            used = (maxdb, maxkey); break
+    target = int(sys.argv[sys.argv.index("--tracks")+1]) if "--tracks" in sys.argv else cfg.get('min_len', 10)
+    chain = span_chain(pool, target, cfg)
     if not chain:
-        print('no chain — the pool is exhausted for this lane; harvest more artists'); sys.exit(1)
-    used = used or (4.0, 3)
-    chain = trim(chain, used, cfg, max_tracks=int(sys.argv[sys.argv.index("--tracks")+1]) if "--tracks" in sys.argv else None)
+        print('no candidates — the pool is exhausted for this lane; harvest more artists'); sys.exit(1)
+    used = (0, 0)
+    chain = trim(chain, used, cfg, max_tracks=target)
     json.dump({'lane': lane, 'stage': 'built', 'constraints': list(used), 'chain': chain},
               open(stack_path, 'w'), ensure_ascii=False, indent=1)
     gaps = [abs(chain[i+1]['bpm'] - chain[i]['bpm']) for i in range(len(chain) - 1)]
-    print(f'[{lane}] {len(chain)} tracks / {sum(t["dur"] for t in chain):.1f} min / '
-          f'worst step {max(gaps) if gaps else 0:.1f} BPM / {len({str(t["art"]).split(",")[0].strip() for t in chain})} artists '
-          f'/ constraints d<={used[0]} key<={used[1]}')
+    span = chain[-1]['bpm'] - chain[0]['bpm'] if len(chain) > 1 else 0
+    print(f'[{lane}] {len(chain)} tracks / {sum(t["dur"] for t in chain):.1f} min / span '
+          f'{chain[0]["bpm"]:.0f}-{chain[-1]["bpm"]:.0f} ({span:.0f} BPM) / '
+          f'worst step {max(gaps) if gaps else 0:.1f} BPM / '
+          f'{len({str(t["art"]).split(",")[0].strip() for t in chain})} artists')
     write_out(lane, cfg, chain, used, dry)
     if True:
         return

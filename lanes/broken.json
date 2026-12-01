@@ -2,8 +2,8 @@
  "lane": "Broken",
  "stage": "built",
  "constraints": [
-  1.5,
-  1
+  0,
+  0
  ],
  "chain": [
   {
@@ -19,142 +19,89 @@
    "dur": 4.735766666666667
   },
   {
-   "id": "001BhZ1srI6lKs8SxI255R",
-   "bpm": 126.0,
+   "id": "0yploXpGrjABP1my5oyV8O",
+   "bpm": 128.0,
+   "cam": "6A",
+   "E": 0.806,
+   "V": 0.0673,
+   "name": "Nostalgia System Cache Dump",
+   "art": [
+    "Client_03"
+   ],
+   "dur": 3.9376166666666665
+  },
+  {
+   "id": "6r9w4SQ3FpsYlUsUZi2ouM",
+   "bpm": 130.0,
+   "cam": "10A",
+   "E": 0.867,
+   "V": 0.274,
+   "name": "Red Light District",
+   "art": [
+    "Anthony Rother"
+   ],
+   "dur": 6.904883333333333
+  },
+  {
+   "id": "6pV7JO7Fx7dF1M826nVu7l",
+   "bpm": 132.0,
+   "cam": "11A",
+   "E": 0.967,
+   "V": 0.323,
+   "name": "Lab 8",
+   "art": [
+    "Cignol"
+   ],
+   "dur": 5.0
+  },
+  {
+   "id": "3BhPcVp2yFGF7O5hrm31rc",
+   "bpm": 134.0,
+   "cam": "9B",
+   "E": 0.722,
+   "V": 0.0914,
+   "name": "When The Sun Goes Down",
+   "art": [
+    "Anthony Rother"
+   ],
+   "dur": 8.740083333333333
+  },
+  {
+   "id": "3K6ms1vFgFiT8jJiRxNoB7",
+   "bpm": 136.0,
    "cam": "10B",
-   "E": 0.828,
-   "V": 0.242,
-   "name": "Institute of The Overmind - Photonz Remix",
+   "E": 0.91,
+   "V": 0.0389,
+   "name": "Convex",
    "art": [
-    "Legowelt",
-    "Photonz"
+    "Aloka"
    ],
-   "dur": 4.102133333333334
+   "dur": 5.445533333333334
   },
   {
-   "id": "6nuMagDC2BNpAWzUg1GYOY",
-   "bpm": 126.0,
+   "id": "2qA6PwbkqRPk3rNTp0MHqQ",
+   "bpm": 138.0,
    "cam": null,
-   "E": 0.723,
-   "V": 0.05,
-   "name": "Wildfire",
+   "E": 0.889,
+   "V": 0.0756,
+   "name": "Mind Wash",
    "art": [
-    "Placid Angles",
-    "John Beltran",
-    "Yushh"
+    "Aloka"
    ],
-   "dur": 5.843133333333333
+   "dur": 5.833333333333333
   },
   {
-   "id": "3bI2DKFTv8WN67yh5wvA2y",
-   "bpm": 126.0,
-   "cam": "4B",
-   "E": 0.84,
-   "V": 0.841,
-   "name": "No Way Back",
+   "id": "3UFnBcMSsdnyDFr1xpXnQq",
+   "bpm": 142.0,
+   "cam": "11B",
+   "E": 0.79,
+   "V": 0.444,
+   "name": "Futuros",
    "art": [
-    "Privacy"
+    "The Exaltics",
+    "Helena Hauff"
    ],
-   "dur": 4.625233333333333
-  },
-  {
-   "id": "7K6WzDY9JbSbwLQgKhumc8",
-   "bpm": 126.5,
-   "cam": "3B",
-   "E": 0.961,
-   "V": 0.618,
-   "name": "Bang The Beat - Vocal",
-   "art": [
-    "Model 500"
-   ],
-   "dur": 6.258333333333334
-  },
-  {
-   "id": "44xKWbVTwelhifKeKJJba9",
-   "bpm": 126.8,
-   "cam": "3A",
-   "E": 0.418,
-   "V": 0.701,
-   "name": "10101",
-   "art": [
-    "James Holden"
-   ],
-   "dur": 6.088433333333334
-  },
-  {
-   "id": "5enCsdYPxxQ3cGLNPTsiK0",
-   "bpm": 127.0,
-   "cam": "3B",
-   "E": 0.837,
-   "V": 0.625,
-   "name": "Renewed",
-   "art": [
-    "Carl Finlow"
-   ],
-   "dur": 6.354266666666667
-  },
-  {
-   "id": "4ZRp27MqMiwUaDxVByZeNC",
-   "bpm": 127.0,
-   "cam": "3B",
-   "E": 0.325,
-   "V": 0.51,
-   "name": "Zeolites",
-   "art": [
-    "Juan Atkins",
-    "Moritz Von Oswald",
-    "Borderland"
-   ],
-   "dur": 10.508416666666667
-  },
-  {
-   "id": "0B89DCPbdzW16sHKrPP5x5",
-   "bpm": 127.0,
-   "cam": "2B",
-   "E": 0.84,
-   "V": 0.691,
-   "name": "Experiential Awakening",
-   "art": [
-    "Legowelt"
-   ],
-   "dur": 8.13835
-  },
-  {
-   "id": "4rMcAhlbsgeRIHE111L6cS",
-   "bpm": 127.0,
-   "cam": "3B",
-   "E": 0.709,
-   "V": 0.903,
-   "name": "Disco GBG",
-   "art": [
-    "Luke Eargoggle",
-    "Liston"
-   ],
-   "dur": 4.583333333333333
-  },
-  {
-   "id": "7Bsr9qeX4fsVkfDTr6iMah",
-   "bpm": 127.0,
-   "cam": "3B",
-   "E": 0.667,
-   "V": 0.508,
-   "name": "Abscence of Matter - Hardfloor Remix",
-   "art": [
-    "Morphology"
-   ],
-   "dur": 7.4089833333333335
-  },
-  {
-   "id": "2HrEXKUSICBr1Iha05Qd54",
-   "bpm": 127.0,
-   "cam": "2B",
-   "E": 0.982,
-   "V": 0.562,
-   "name": "Liquid Acrobatics",
-   "art": [
-    "Reptant"
-   ],
-   "dur": 5.141816666666666
+   "dur": 4.150166666666666
   }
  ]
 }
