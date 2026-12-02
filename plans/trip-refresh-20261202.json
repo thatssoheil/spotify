@@ -1,0 +1,138 @@
+{
+ "lane": "Trip",
+ "cycle": "2026-12-02",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "tracks": [
+  {
+   "id": "7ItDu4wyEXgAlmNKR1p9EH",
+   "name": "Sweet Like Brandy",
+   "artists": "Kwamie Liv",
+   "bpm": 84.542,
+   "energy": 0.404,
+   "valence": 0.186,
+   "minutes": 4.23,
+   "why": "opens on a smoky voice over a slow pulse — the car idling before the road"
+  },
+  {
+   "id": "3Wn4GEzmJ8x363vnIfgWYi",
+   "name": "One More Night",
+   "artists": "Josef Salvat",
+   "bpm": 118.072,
+   "energy": 0.52,
+   "valence": 0.0864,
+   "minutes": 4.52,
+   "why": "Salvat keeps it close and unresolved (valence 0.09); the beat is there but never announces itself"
+  },
+  {
+   "id": "1VSqQykTamK4ubyZV7p8Bp",
+   "name": "You're Mine",
+   "artists": "Oscar and the Wolf, Raving George",
+   "bpm": 107.983,
+   "energy": 0.474,
+   "valence": 0.174,
+   "minutes": 5.52,
+   "why": "minor and unhurried, the first real groove of the drive"
+  },
+  {
+   "id": "4viWwB7Fj4niGFWwR0Uex6",
+   "name": "Julian - Dubka Remix",
+   "artists": "Say Lou Lou, Dubka",
+   "bpm": 118.007,
+   "energy": 0.231,
+   "valence": 0.314,
+   "minutes": 6.08,
+   "why": "six minutes of bruised synth-pop that lets the night stretch out"
+  },
+  {
+   "id": "2dnRb7VcEPd86emRs9CIrk",
+   "name": "Permuto",
+   "artists": "Thomas Azier",
+   "bpm": 126.98,
+   "energy": 0.397,
+   "valence": 0.368,
+   "minutes": 2.22,
+   "why": "a short, cold gear change — Azier's voice clipped and dry"
+  },
+  {
+   "id": "4pteEcX2rHSJXK8XSOtWP8",
+   "name": "To Love",
+   "artists": "Suki Waterhouse",
+   "bpm": null,
+   "energy": null,
+   "valence": null,
+   "minutes": 3.93,
+   "why": "Suki Waterhouse, close and unhappy; the most pop thing here and it still broods"
+  },
+  {
+   "id": "5ZHRKtrosRwOzUHv7WmyGK",
+   "name": "Hi My Love",
+   "artists": "Sofia and the Antoinettes",
+   "bpm": 116.039,
+   "energy": 0.562,
+   "valence": 0.202,
+   "minutes": 2.93,
+   "why": "spare and strange, a short breath between heavier records"
+  },
+  {
+   "id": "7xRVZoPci3TuweODPMkw3K",
+   "name": "Fault Lines",
+   "artists": "Fyfe",
+   "bpm": 119.973,
+   "energy": 0.26,
+   "valence": 0.0886,
+   "minutes": 4.22,
+   "why": "Fyfe pulls it down again — low, dry, almost spoken"
+  },
+  {
+   "id": "54w8ErgPhntvWQoBMfV7FC",
+   "name": "Dancing Waters",
+   "artists": "BLOW",
+   "bpm": 129.944,
+   "energy": 0.591,
+   "valence": 0.352,
+   "minutes": 4.47,
+   "why": "the lift — BLOW pushes the tempo without turning shiny"
+  },
+  {
+   "id": "2r2qdAE52TxkdHhePTcsxA",
+   "name": "ORACLE",
+   "artists": "HÆLOS",
+   "bpm": 119.978,
+   "energy": 0.709,
+   "valence": 0.035,
+   "minutes": 5.45,
+   "why": "the crest, and the darkest thing here (valence 0.04); widescreen and cold"
+  },
+  {
+   "id": "07KF1lMPEgIMfcLnqTjks2",
+   "name": "Sun",
+   "artists": "Talisco",
+   "bpm": 149.846,
+   "energy": 0.629,
+   "valence": 0.0607,
+   "minutes": 3.2,
+   "why": "Talisco at speed — minor, propulsive, the last stretch before the lights"
+  },
+  {
+   "id": "1HZwNULxWRpjqeW3GdURFp",
+   "name": "Feel Fine",
+   "artists": "Emilie Nicolas",
+   "bpm": 60.093,
+   "energy": 0.138,
+   "valence": 0.0444,
+   "minutes": 5.97,
+   "why": "the landing: almost no beat, a voice in a room, quieter than the set began"
+  }
+ ],
+ "sleeve_note": "headlights on a wet road, a voice close enough to be a secret, a beat that never asks you to dance. it ends with the engine off and the windows still down.",
+ "notes": [
+  "NIGHT DRIVE: late-night dark pop, sung, a beat under it, brightness excluded",
+  "full rotation — zero ids from the version live today (12 tracks designed 2026-12-01)",
+  "pool widened this morning: 8 roster artists not yet harvested (BLOW, Fyfe, Emilie Nicolas, Kwamie Liv, Låpsley, Zinadelphia, Rachel Chinouriri, Gotts Street Park) -> 48 new ids, 45 measured",
+  "rejected on brightness: Rachel Chinouriri (valence 0.69-0.92), Zinadelphia (0.40-0.82), Kwamie Liv 'New Boo' (0.83), Oscar 'Breathing' (0.60)",
+  "rejected on weight: Sohno 'Si Tu Quieres' (energy 0.96) and the Camelphat/SOHN remix (0.90) — too hard for a lane that closes at 0.14",
+  "dropped Highasakite 'Pornography' and ARY 'Hurt You': both credit Emilie Nicolas, who already closes the set — three appearances by one voice defeats twelve voices",
+  "Kwamie Liv 'Coming Down' has no trackify row; 'Sweet Like Brandy' is measured (0.40/0.19) and carries the same smoky register",
+  "close designed first: Emilie Nicolas 'Feel Fine' (energy 0.14, valence 0.04) ends lower than the set began"
+ ]
+}

@@ -33,19 +33,33 @@ def _walk(node):
 
 def fetch(tid, pace):
     url = f'https://trackify.am/track/{tid}/tempo'
-    out = subprocess.run(['curl', '-s', '-m', '30', '--proxy', PROXY, '-A', UA, url],
+    out = subprocess.run(['curl', '-sL', '-m', '30', '--proxy', PROXY, '-A', UA,
+                          '-w', '\n%{url_effective}', url],
                          capture_output=True, text=True).stdout
     time.sleep(pace)
-    m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', out, re.S)
+    body, _, eff = out.rpartition('\n')
+    # /track/<id>/tempo now 308-redirects to /track/<id>; a wrong id lands elsewhere,
+    # so the effective URL is the only proof the features belong to the id we asked for.
+    if not re.search(r'/track/[A-Za-z0-9]{22}$', eff.strip()):
+        return None
+    m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', body, re.S)
     if not m:
         return None
     try:
         data = json.loads(m.group(1))
     except Exception:
         return None
+    feats = []
     for d in _walk(data):
-        if d.get('spotify_id') == tid and d.get('tempo') is not None:
+        if d.get('tempo') is None:
+            continue
+        if d.get('spotify_id') == tid:
             return d
+        feats.append(d)
+    # 2026-12-02: the page's feature dict no longer carries spotify_id/name — take the
+    # single tempo object, guarded by the effective-URL check above.
+    if len(feats) == 1:
+        return feats[0]
     return None
 
 

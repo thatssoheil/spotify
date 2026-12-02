@@ -112,7 +112,12 @@ def main():
         try:
             got = execute('SPOTIFY_GET_TRACK', {'id': t['id']})
         except Exception as e:
-            fail(f'{t["name"]} ({t["id"]}) did not resolve: {str(e)[:120]}')
+            # a dropped connection is not an unavailable track; one retry, then fail.
+            time.sleep(1.5)
+            try:
+                got = execute('SPOTIFY_GET_TRACK', {'id': t['id']})
+            except Exception as e2:
+                fail(f'{t["name"]} ({t["id"]}) did not resolve: {str(e2)[:120]}')
         if got and got.get('id'):
             names[got['id']] = got
     for t in tracks:

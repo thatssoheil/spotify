@@ -122,8 +122,8 @@ def save(reg):
 
 def record(lane, ids, when=None, reg=None):
     """Stamp ids as served today and keep them in the lane's historical list."""
-    reg = load() if reg is None else reg
     want = save if reg is None else None
+    reg = load() if reg is None else reg
     day = (when or dt.date.today()).isoformat()
     dates = reg.setdefault('dates', {})
     for tid in ids:
