@@ -7,101 +7,104 @@
  ],
  "chain": [
   {
-   "id": "73dvJeU6RwHP4ECdj903Zm",
+   "id": "001BhZ1srI6lKs8SxI255R",
    "bpm": 126.0,
-   "cam": "11B",
-   "E": 0.595,
-   "V": 0.0619,
-   "name": "IntrospectionDecimator",
-   "art": [
-    "Client_03"
-   ],
-   "dur": 4.735766666666667
-  },
-  {
-   "id": "0yploXpGrjABP1my5oyV8O",
-   "bpm": 128.0,
-   "cam": "6A",
-   "E": 0.806,
-   "V": 0.0673,
-   "name": "Nostalgia System Cache Dump",
-   "art": [
-    "Client_03"
-   ],
-   "dur": 3.9376166666666665
-  },
-  {
-   "id": "6r9w4SQ3FpsYlUsUZi2ouM",
-   "bpm": 130.0,
-   "cam": "10A",
-   "E": 0.867,
-   "V": 0.274,
-   "name": "Red Light District",
-   "art": [
-    "Anthony Rother"
-   ],
-   "dur": 6.904883333333333
-  },
-  {
-   "id": "6pV7JO7Fx7dF1M826nVu7l",
-   "bpm": 132.0,
-   "cam": "11A",
-   "E": 0.967,
-   "V": 0.323,
-   "name": "Lab 8",
-   "art": [
-    "Cignol"
-   ],
-   "dur": 5.0
-  },
-  {
-   "id": "3BhPcVp2yFGF7O5hrm31rc",
-   "bpm": 134.0,
-   "cam": "9B",
-   "E": 0.722,
-   "V": 0.0914,
-   "name": "When The Sun Goes Down",
-   "art": [
-    "Anthony Rother"
-   ],
-   "dur": 8.740083333333333
-  },
-  {
-   "id": "3K6ms1vFgFiT8jJiRxNoB7",
-   "bpm": 136.0,
    "cam": "10B",
-   "E": 0.91,
-   "V": 0.0389,
-   "name": "Convex",
+   "E": 0.828,
+   "V": 0.242,
+   "name": "Institute of The Overmind - Photonz Remix",
    "art": [
-    "Aloka"
+    "Legowelt",
+    "Photonz"
    ],
-   "dur": 5.445533333333334
+   "dur": 4.102133333333334
   },
   {
-   "id": "2qA6PwbkqRPk3rNTp0MHqQ",
+   "id": "1R10YWIc3qGjBNlsqAYo5k",
+   "bpm": 128.0,
+   "cam": "3A",
+   "E": 0.881,
+   "V": 0.273,
+   "name": "Hot Bot",
+   "art": [
+    "Nite Fleit"
+   ],
+   "dur": 4.8125
+  },
+  {
+   "id": "35GVPGcBR7pcBXOHpQz4Wh",
+   "bpm": 130.0,
+   "cam": "8B",
+   "E": 0.762,
+   "V": 0.412,
+   "name": "IN AIR",
+   "art": [
+    "Binary Digit"
+   ],
+   "dur": 6.161533333333334
+  },
+  {
+   "id": "79GwxbEyNYTEzlsXQZv5WR",
+   "bpm": 132.0,
+   "cam": "4B",
+   "E": 0.841,
+   "V": 0.431,
+   "name": "Telescope Array",
+   "art": [
+    "Dopplereffekt",
+    "K-1"
+   ],
+   "dur": 7.943766666666667
+  },
+  {
+   "id": "2tn6Dw6kCg4wyl4E39feNt",
+   "bpm": 134.0,
+   "cam": "1B",
+   "E": 0.724,
+   "V": 0.123,
+   "name": "Hichi Nist",
+   "art": [
+    "Cnjim",
+    "Erph",
+    "Ellora"
+   ],
+   "dur": 2.8059666666666665
+  },
+  {
+   "id": "1DGJVIfaCJYiWNi8eOdPDR",
+   "bpm": 136.0,
+   "cam": "9B",
+   "E": 0.879,
+   "V": 0.146,
+   "name": "Simulant",
+   "art": [
+    "Assembler Code"
+   ],
+   "dur": 5.55475
+  },
+  {
+   "id": "09hMhn3g1zJd8LBxcmjQp5",
    "bpm": 138.0,
    "cam": null,
-   "E": 0.889,
-   "V": 0.0756,
-   "name": "Mind Wash",
+   "E": 0.707,
+   "V": 0.0882,
+   "name": "Strange Forms",
    "art": [
     "Aloka"
    ],
-   "dur": 5.833333333333333
+   "dur": 3.8260833333333335
   },
   {
-   "id": "3UFnBcMSsdnyDFr1xpXnQq",
+   "id": "5gEEWc3VWt4PoNhj0tE8Ek",
    "bpm": 142.0,
-   "cam": "11B",
-   "E": 0.79,
-   "V": 0.444,
-   "name": "Futuros",
+   "cam": "7A",
+   "E": 0.815,
+   "V": 0.375,
+   "name": "Transcendents from the Outer Sphere",
    "art": [
-    "The Exaltics",
-    "Helena Hauff"
+    "Reptant"
    ],
-   "dur": 4.150166666666666
+   "dur": 8.914566666666667
   }
  ]
 }

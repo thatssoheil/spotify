@@ -1,0 +1,140 @@
+{
+ "lane": "Trip",
+ "cycle": "2026-12-03",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "tracks": [
+  {
+   "id": "7hajpxF9ecBbWO5Z7P7OCt",
+   "name": "Coming Down",
+   "artists": "Kwamie Liv",
+   "bpm": 74.0,
+   "energy": 0.231,
+   "valence": 0.139,
+   "minutes": 3.58,
+   "why": "opens on bare voice and space, the register he asked the lane to start in (La Serpiente shape): 0.23 energy, 0.14 valence, a half-time pulse you feel rather than hear"
+  },
+  {
+   "id": "4AhOCTJYtVcCkftroo64VF",
+   "name": "Eden",
+   "artists": "Sofia and the Antoinettes",
+   "bpm": 110.0,
+   "energy": 0.585,
+   "valence": 0.363,
+   "minutes": 3.2,
+   "why": "the voice he seeded this lane with (OVERWHELMING FEAR) on a different record; a real beat arrives under it instead of announcing itself"
+  },
+  {
+   "id": "1WaiCFnNlnpy6NFf3Ga00R",
+   "name": "Woman",
+   "artists": "Barry Can't Swim, Låpsley",
+   "bpm": 107.0,
+   "energy": 0.666,
+   "valence": 0.0567,
+   "minutes": 3.87,
+   "why": "Lapsley's vocal over a slow deep-house pocket; 0.06 valence keeps the drive dark while the low end carries the weight"
+  },
+  {
+   "id": "7c0oKEgUPN6nQ5dwhzzs3m",
+   "name": "Pretty girls",
+   "artists": "Rachel Chinouriri",
+   "bpm": 119.0,
+   "energy": 0.683,
+   "valence": 0.288,
+   "minutes": 3.6,
+   "why": "sung, sour-sweet and unbothered at 119; the guitar line is the only bright thing in the first half and it is played like a shrug"
+  },
+  {
+   "id": "5v6eZ0jEqgmffx0qGha0yr",
+   "name": "Nightcrawler",
+   "artists": "Duke Dumont, Say Lou Lou",
+   "bpm": 118.0,
+   "energy": 0.699,
+   "valence": 0.508,
+   "minutes": 3.29,
+   "why": "Say Lou Lou over a night-disco bassline: the one body-mover of the set, and its heat is in the bass, not in a topline"
+  },
+  {
+   "id": "1DcBU8x5d7BrCIcgTfIRzk",
+   "name": "Full Circle",
+   "artists": "HÆLOS",
+   "bpm": 91.0,
+   "energy": 0.714,
+   "valence": 0.135,
+   "minutes": 5.06,
+   "why": "the peak and the most sinister record here, 91 BPM trip-hop under close double-tracked voices; designed as the ceiling so the tail is a descent"
+  },
+  {
+   "id": "18CZTu8ZQkyWHvRD3dJGhY",
+   "name": "ALBION. N1.23",
+   "artists": "BLOW",
+   "bpm": 144.0,
+   "energy": 0.582,
+   "valence": 0.473,
+   "minutes": 4.17,
+   "why": "keeps the drive moving without brightening; the vocal sits back in the mix and the groove is colder than the record before it"
+  },
+  {
+   "id": "3WYYCy17XlR8BXpwdU2Qd8",
+   "name": "Pornography",
+   "artists": "Highasakite, Emilie Nicolas",
+   "bpm": 90.1,
+   "energy": 0.518,
+   "valence": 0.36,
+   "minutes": 3.78,
+   "why": "the first step down: a dark art-pop ballad, 0.52 energy, voice forward, the beat thinning under it"
+  },
+  {
+   "id": "5pddbeherx0XwwsDxLohyL",
+   "name": "Cold Air",
+   "artists": "Fyfe",
+   "bpm": 124.0,
+   "energy": 0.375,
+   "valence": 0.0732,
+   "minutes": 2.94,
+   "why": "0.37 energy, 0.07 valence, a slow 124 pulse; the set leaves the road here and the headlights come down"
+  },
+  {
+   "id": "7AvuIMRKdo5RvS6YIzXjsj",
+   "name": "Tell Me Why",
+   "artists": "Gotts Street Park, Olive Jones",
+   "bpm": 129.3,
+   "energy": 0.266,
+   "valence": 0.359,
+   "minutes": 3.86,
+   "why": "Olive Jones in a live-room soul cut; drums count time rather than drive, the last thing with a backbeat in the set"
+  },
+  {
+   "id": "7E73l0yJ9RfdOpA6f2WBMM",
+   "name": "Pelechian 2",
+   "artists": "Thomas Azier",
+   "bpm": 106.6,
+   "energy": 0.0995,
+   "valence": 0.05,
+   "minutes": 5.13,
+   "why": "near-silence at 0.10 energy / -17.4 dB, voice and room only; the breath before the last voice"
+  },
+  {
+   "id": "76oWruR7pYy8Fjvgn4KBUA",
+   "name": "Both Sides Of The Moon",
+   "artists": "Celeste, Gotts Street Park",
+   "bpm": 58.4,
+   "energy": 0.133,
+   "valence": 0.227,
+   "minutes": 4.29,
+   "why": "close designed first: the quietest room in the set (0.13 energy, 58 BPM, Gotts Street Park playing it), ends lower than it began and leaves the car parked"
+  }
+ ],
+ "notes": [
+  "NIGHT DRIVE: late-night dark pop, sung, a real beat under it, intimate and a little sinister",
+  "full rotation - zero ids from the 12-track set live since 2026-12-02 (read back from Spotify this morning, not from the plan file)",
+  "close designed first: Celeste 'Both Sides Of The Moon' (0.13 energy, 58 BPM, quietest master in the set at -12.9 dB) ends lower than the 0.23 energy opener; arc opens on bare voice -> one lift to HAELOS 0.71 -> four-track descent -> voice and room",
+  "pool not refreshed: 97 curated candidates, 12 distinct lead artists free once the registry and the live set were subtracted; a harvest would have added names outside the night-drive register, not depth inside it",
+  "one record per lead artist, no duplicate songs; 46.8 min against the 65 cap",
+  "rejected on brightness: Rachel 'All I Ever Asked' (0.92 valence), Zinadelphia 'Postcard'/'Love Language' (0.82/0.72), BLOW 'The Devil Remembers Me' (0.62), Talisco 'Your Wish'/'Love' (0.57/0.60), Oscar 'Breathing' (0.60)",
+  "rejected on weight: Sohno 'Si Tu Quieres' (0.96 energy), CAMELPHAT/SOHN 'Turning Stones' (0.90), HAELOS 'Pray' (0.86), ODESZA 'Equal' (0.84), KC Lights 'Better Times' (0.87)",
+  "rejected as repeats of one voice: ARY 'Hurt You' carries Emilie Nicolas and was dropped so the set keeps twelve voices; Gotts Street Park 'Easy' dropped because Celeste sings it and Celeste closes the set - 'Tell Me Why' (Olive Jones) took the slot",
+  "rejected as a known-name cover: Oscar and the Wolf 'Losing My Religion' - a cover of a famously recognisable song pulls the lane toward a well-known-songs playlist",
+  "unmeasured caveat: 'Pelechian 2' has no usable tempo reading and is assumed sung and sparse on the strength of Azier's catalogue and a -17.4 dB master; if it turns out to be instrumental it is the first record to swap",
+  "Trip has had zero plays on the 2026-12-02 set (poll run at 08:04 today, no plays since it went live) - this is a second consecutive daily rebuild of a lane he has not opened"
+ ]
+}

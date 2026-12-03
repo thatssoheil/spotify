@@ -7,141 +7,134 @@
  ],
  "chain": [
   {
-   "id": "783kXN9tusrzVvfxK0rUjq",
+   "id": "6xP9DPvBHvyNGlARsRs0Vg",
    "bpm": 118.0,
-   "cam": "3B",
-   "E": 0.403,
-   "V": 0.284,
-   "name": "Walk Away",
+   "cam": "9B",
+   "E": 0.585,
+   "V": 0.0404,
+   "name": "Mori Shej",
    "art": [
-    "Bedouin"
+    "Peia",
+    "Satori"
    ],
-   "dur": 7.614166666666667
+   "dur": 4.571016666666667
   },
   {
-   "id": "1p12NpCtqLKHZYhD4iXC3E",
-   "bpm": 119.0,
-   "cam": "12A",
-   "E": 0.81,
-   "V": 0.193,
-   "name": "Birdsong - Eagles & Butterflies Remix",
-   "art": [
-    "Claptone",
-    "Zola Blood",
-    "Eagles & Butterflies"
-   ],
-   "dur": 4.579816666666667
-  },
-  {
-   "id": "5dyVrDue2N9ArxW34JyeO4",
+   "id": "7A03KORUIbh0hPUBlgiO78",
    "bpm": 120.0,
-   "cam": "10A",
-   "E": 0.462,
-   "V": 0.168,
-   "name": "The World Retreats - Marino Canal Remix",
+   "cam": "4A",
+   "E": 0.438,
+   "V": 0.407,
+   "name": "Everyday",
    "art": [
-    "David O'Dowda",
-    "Marino Canal"
+    "Adana Twins"
    ],
-   "dur": 7.1
+   "dur": 6.874983333333334
   },
   {
-   "id": "48U6cp1sssGQCsi6ElhqVs",
+   "id": "0eTCzX1GD26oRixREZSz96",
    "bpm": 121.0,
-   "cam": "11B",
-   "E": 0.754,
-   "V": 0.383,
-   "name": "Secret Places",
+   "cam": null,
+   "E": 0.693,
+   "V": 0.258,
+   "name": "Secret Places - Club Version",
    "art": [
     "Echonomist",
     "Avangart Tabldot",
     "Alexandros Miaris"
    ],
-   "dur": 3.2773333333333334
+   "dur": 6.95755
   },
   {
-   "id": "0Yq1ytP1gWashCLP5bLgyH",
+   "id": "38CcKXqgvCECLdfpbyHOHW",
    "bpm": 122.0,
-   "cam": "3B",
-   "E": 0.846,
-   "V": 0.277,
-   "name": "Free You - Super Flu Remix",
+   "cam": "12B",
+   "E": 0.628,
+   "V": 0.217,
+   "name": "I'll Take That Back",
    "art": [
-    "Stereo MC's",
-    "Super Flu",
-    "Moscoman",
-    "Kadosh (IL)"
+    "Avangart Tabldot",
+    "Yet More"
    ],
-   "dur": 7.377033333333333
+   "dur": 6.0
   },
   {
-   "id": "3Hxf0dKJNKVArzOhaByqbJ",
+   "id": "2x6LKi1fNxcccIBpJqyqx6",
    "bpm": 123.0,
-   "cam": "4B",
-   "E": 0.701,
-   "V": 0.439,
-   "name": "Relentless (feat. Jeppe Kjellberg) - Original Mix",
+   "cam": "5A",
+   "E": 0.794,
+   "V": 0.468,
+   "name": "Relentless - Radio Edit",
    "art": [
     "Adana Twins",
     "Jeppe Kjellberg"
    ],
-   "dur": 7.935816666666667
+   "dur": 4.29075
   },
   {
-   "id": "1mhQoHvJl0BGS0P61alj5k",
+   "id": "3o2AbXkYExiWOkAawtsrrR",
    "bpm": 124.0,
-   "cam": "3A",
-   "E": 0.658,
-   "V": 0.0713,
-   "name": "Home - Konstantin Sibold Remix",
+   "cam": "9B",
+   "E": 0.721,
+   "V": 0.164,
+   "name": "Computer Controlled (this is s.e.x)",
    "art": [
-    "Adriatique",
-    "Marino Canal",
-    "Delhia De France",
-    "Konstantin Sibold"
+    "Avangart Tabldot"
    ],
-   "dur": 5.613
+   "dur": 5.193416666666667
   },
   {
-   "id": "2YpD9Go9kzxCc325pgJTjM",
-   "bpm": 124.9,
+   "id": "3FdqgbNEw2MUGesetge7L5",
+   "bpm": 125.0,
    "cam": "4A",
-   "E": 0.802,
-   "V": 0.232,
-   "name": "Destination Lost",
+   "E": 0.686,
+   "V": 0.404,
+   "name": "Go Gangsta",
    "art": [
-    "Jan Blomqvist",
-    "Rodriguez Jr."
+    "Ale De Tuglie",
+    "VARX",
+    "DAYRO"
    ],
-   "dur": 3.6502833333333333
+   "dur": 6.166666666666667
   },
   {
-   "id": "2G2xPagxfid41ngZD9ySi2",
-   "bpm": 125.9,
-   "cam": "11A",
-   "E": 0.519,
-   "V": 0.23,
-   "name": "Howling - Âme Remix",
+   "id": "7oDiMDVGDBPc05gOxMUn1D",
+   "bpm": 125.5,
+   "cam": "3B",
+   "E": 0.868,
+   "V": 0.0335,
+   "name": "Tide",
    "art": [
-    "RY X",
-    "Âme",
-    "Frank Wiedemann"
+    "Recondite"
    ],
-   "dur": 3.4232833333333335
+   "dur": 6.088
   },
   {
-   "id": "67f07fNst1iq3wxhlAF4A9",
+   "id": "6jdTPxT1szOGXm3TQn6lLZ",
+   "bpm": 126.0,
+   "cam": "8B",
+   "E": 0.658,
+   "V": 0.352,
+   "name": "I Need You",
+   "art": [
+    "Baril"
+   ],
+   "dur": 3.495833333333333
+  },
+  {
+   "id": "7HHt5IAH7bl725WpYzafRm",
    "bpm": 127.0,
-   "cam": null,
-   "E": 0.866,
-   "V": 0.289,
-   "name": "Da Fonk (feat. Joni) - Cinthie Remix",
+   "cam": "4A",
+   "E": 0.932,
+   "V": 0.364,
+   "name": "SUPA FLY - Jaden Thompson Remix",
    "art": [
-    "Mochakk",
-    "CINTHIE",
-    "Joni"
+    "Jaden Thompson",
+    "Elliot Schooling",
+    "Trainer RED",
+    "Matteo Celenza"
    ],
-   "dur": 7.087033333333333
+   "dur": 3.4566833333333333
   }
  ]
 }
