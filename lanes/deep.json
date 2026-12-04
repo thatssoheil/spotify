@@ -7,134 +7,135 @@
  ],
  "chain": [
   {
-   "id": "6xP9DPvBHvyNGlARsRs0Vg",
+   "id": "45ueaBF3PKVpDI4h04r4yk",
    "bpm": 118.0,
-   "cam": "9B",
-   "E": 0.585,
-   "V": 0.0404,
-   "name": "Mori Shej",
+   "cam": "4A",
+   "E": 0.421,
+   "V": 0.236,
+   "name": "Pink & Orange Sky",
    "art": [
-    "Peia",
-    "Satori"
+    "Satori",
+    "Miou Amadée"
    ],
-   "dur": 4.571016666666667
+   "dur": 6.152433333333334
   },
   {
-   "id": "7A03KORUIbh0hPUBlgiO78",
+   "id": "42dFL1w9kTKqzPriRwv0dd",
    "bpm": 120.0,
-   "cam": "4A",
-   "E": 0.438,
-   "V": 0.407,
-   "name": "Everyday",
+   "cam": "6A",
+   "E": 0.742,
+   "V": 0.0376,
+   "name": "Home - Mind Against Remix",
    "art": [
-    "Adana Twins"
+    "Adriatique",
+    "Marino Canal",
+    "Delhia De France",
+    "Mind Against"
    ],
-   "dur": 6.874983333333334
+   "dur": 7.294116666666667
   },
   {
-   "id": "0eTCzX1GD26oRixREZSz96",
+   "id": "6qB3U3IsEQvYiRCA6klIKr",
    "bpm": 121.0,
-   "cam": null,
-   "E": 0.693,
-   "V": 0.258,
-   "name": "Secret Places - Club Version",
+   "cam": "9A",
+   "E": 0.374,
+   "V": 0.264,
+   "name": "Fill Me Up",
    "art": [
-    "Echonomist",
-    "Avangart Tabldot",
-    "Alexandros Miaris"
+    "Henry Saiz",
+    "Cornelia"
    ],
-   "dur": 6.95755
+   "dur": 4.739033333333333
   },
   {
-   "id": "38CcKXqgvCECLdfpbyHOHW",
+   "id": "2hM018N10PBVAfWKOnKY6K",
+   "bpm": 121.3,
+   "cam": "8B",
+   "E": 0.4,
+   "V": 0.381,
+   "name": "Oblivion",
+   "art": [
+    "Mano Le Tough",
+    "WhoMadeWho"
+   ],
+   "dur": 6.9953666666666665
+  },
+  {
+   "id": "2IxPD80hhWrq9mwYYW8ge7",
    "bpm": 122.0,
-   "cam": "12B",
-   "E": 0.628,
-   "V": 0.217,
-   "name": "I'll Take That Back",
+   "cam": "10B",
+   "E": 0.716,
+   "V": 0.0876,
+   "name": "Never Let Go (Of Me)",
    "art": [
-    "Avangart Tabldot",
-    "Yet More"
+    "Baltra"
    ],
-   "dur": 6.0
+   "dur": 6.909833333333333
   },
   {
-   "id": "2x6LKi1fNxcccIBpJqyqx6",
+   "id": "19pZBVcKIpZe6DqpzTEPCM",
    "bpm": 123.0,
-   "cam": "5A",
-   "E": 0.794,
-   "V": 0.468,
-   "name": "Relentless - Radio Edit",
-   "art": [
-    "Adana Twins",
-    "Jeppe Kjellberg"
-   ],
-   "dur": 4.29075
-  },
-  {
-   "id": "3o2AbXkYExiWOkAawtsrrR",
-   "bpm": 124.0,
-   "cam": "9B",
-   "E": 0.721,
-   "V": 0.164,
-   "name": "Computer Controlled (this is s.e.x)",
-   "art": [
-    "Avangart Tabldot"
-   ],
-   "dur": 5.193416666666667
-  },
-  {
-   "id": "3FdqgbNEw2MUGesetge7L5",
-   "bpm": 125.0,
    "cam": "4A",
-   "E": 0.686,
-   "V": 0.404,
-   "name": "Go Gangsta",
+   "E": 0.602,
+   "V": 0.277,
+   "name": "Accordia",
    "art": [
-    "Ale De Tuglie",
-    "VARX",
-    "DAYRO"
+    "Adriatique",
+    "Marino Canal"
    ],
-   "dur": 6.166666666666667
+   "dur": 6.139766666666667
   },
   {
-   "id": "7oDiMDVGDBPc05gOxMUn1D",
-   "bpm": 125.5,
-   "cam": "3B",
-   "E": 0.868,
-   "V": 0.0335,
-   "name": "Tide",
+   "id": "75iPqrBdyUSziSBEXfSoPe",
+   "bpm": 124.0,
+   "cam": "3A",
+   "E": 0.736,
+   "V": 0.409,
+   "name": "Lost In Mind - Volen Sentir Vision",
    "art": [
-    "Recondite"
+    "Ben Böhmer",
+    "Malou",
+    "Volen Sentir"
    ],
-   "dur": 6.088
+   "dur": 4.43145
   },
   {
-   "id": "6jdTPxT1szOGXm3TQn6lLZ",
+   "id": "1rGnpPG0QHfqjDgM8cIf4A",
+   "bpm": 125.0,
+   "cam": null,
+   "E": 0.592,
+   "V": 0.19,
+   "name": "Closer",
+   "art": [
+    "ARTBAT",
+    "WhoMadeWho"
+   ],
+   "dur": 7.68
+  },
+  {
+   "id": "63G26wyRVzWcfCIUa8WUUM",
    "bpm": 126.0,
    "cam": "8B",
-   "E": 0.658,
-   "V": 0.352,
-   "name": "I Need You",
+   "E": 0.728,
+   "V": 0.268,
+   "name": "No Worries - Dennis Quin Remix",
    "art": [
-    "Baril"
+    "Butch",
+    "Dennis Quin"
    ],
-   "dur": 3.495833333333333
+   "dur": 3.55555
   },
   {
-   "id": "7HHt5IAH7bl725WpYzafRm",
+   "id": "1IPrjsTNfq2sMuMrDuiGBP",
    "bpm": 127.0,
-   "cam": "4A",
-   "E": 0.932,
-   "V": 0.364,
-   "name": "SUPA FLY - Jaden Thompson Remix",
+   "cam": "8A",
+   "E": 0.923,
+   "V": 0.295,
+   "name": "Give It All",
    "art": [
-    "Jaden Thompson",
-    "Elliot Schooling",
-    "Trainer RED",
-    "Matteo Celenza"
+    "Emanuel Satie"
    ],
-   "dur": 3.4566833333333333
+   "dur": 2.9921166666666665
   }
  ]
 }

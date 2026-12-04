@@ -1,0 +1,135 @@
+{
+ "lane": "Trip",
+ "cycle": "2026-12-04",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "tracks": [
+  {
+   "id": "117HarF3xqK0JxpcenZyv5",
+   "name": "Losing My Religion",
+   "artists": "Oscar and the Wolf",
+   "bpm": 132.032,
+   "energy": 0.249,
+   "valence": 0.215,
+   "minutes": 2.66,
+   "why": "opens on the lowest energy in the set (0.25) — a bare, minor reading of a familiar song, close voice before any beat. The one cover risk in the plan: it is his own recent artist, but the topline is recognisable"
+  },
+  {
+   "id": "1HDNcD0s6lqt7pVurm0neZ",
+   "name": "When I Get Drunk (I Want You Boy)",
+   "artists": "Suki Waterhouse",
+   "bpm": 139.87,
+   "energy": 0.424,
+   "valence": 0.492,
+   "minutes": 3.43,
+   "why": "Suki keeps it intimate and a little unhinged; 0.42 energy, still under the beat that arrives at 5"
+  },
+  {
+   "id": "5Zjr140cKPiatKEne93WKk",
+   "name": "Look at What I've Done",
+   "artists": "Kwamie Liv",
+   "bpm": 173.887,
+   "energy": 0.404,
+   "valence": 0.0391,
+   "minutes": 3.55,
+   "why": "Kwamie Liv at 0.04 valence — the first genuinely sinister record of the drive, and the first real drum"
+  },
+  {
+   "id": "41rJSVQmgttOp1q9Av2tEb",
+   "name": "Hurt You",
+   "artists": "ARY, Emilie Nicolas",
+   "bpm": 110.85,
+   "energy": 0.595,
+   "valence": 0.248,
+   "minutes": 4.16,
+   "why": "ARY with Emilie Nicolas: 0.60 energy, minor, a harder edge entering without brightness"
+  },
+  {
+   "id": "2L9M3x9RTHoJ313ajYr0dg",
+   "name": "Like I Used To",
+   "artists": "Steven Weston, Låpsley",
+   "bpm": 119.967,
+   "energy": 0.68,
+   "valence": 0.13,
+   "minutes": 4.93,
+   "why": "Låpsley over Steven Weston — the beat settles in properly here, 0.68 / 0.13 valence, still dark"
+  },
+  {
+   "id": "77V8QD2ofscKhbKvFFQByG",
+   "name": "Pray",
+   "artists": "HÆLOS",
+   "bpm": 107.015,
+   "energy": 0.855,
+   "valence": 0.0641,
+   "minutes": 3.68,
+   "why": "first peak: 0.86 energy at 0.06 valence. HÆLOS is the loudest *dark* thing in the pool, not a bright one"
+  },
+  {
+   "id": "6cKVaI8It47U1pSHnVQHKX",
+   "name": "The Devil Remembers Me",
+   "artists": "BLOW",
+   "bpm": 89.051,
+   "energy": 0.758,
+   "valence": 0.617,
+   "minutes": 3.71,
+   "why": "BLOW holds the peak without climbing — 89 BPM, heavy, the title is the register"
+  },
+  {
+   "id": "6sT02QuhYL6Tow4WA19gEQ",
+   "name": "Red Eyes - Mike Luck Remix",
+   "artists": "Thomas Azier, Mike Luck",
+   "bpm": 99.994,
+   "energy": 0.875,
+   "valence": 0.19,
+   "minutes": 4.18,
+   "why": "second and highest peak (0.88 / 0.19): Azier's cold remix, measured today rather than assumed"
+  },
+  {
+   "id": "0FQroAJHjN85mvXb9Wu56D",
+   "name": "Love Over Glory",
+   "artists": "Zinadelphia",
+   "bpm": 109.984,
+   "energy": 0.573,
+   "valence": 0.402,
+   "minutes": 4.65,
+   "why": "the pull-back after the peak — 0.57 energy, the one indie-pop cut, kept because its valence (0.40) is the dark end of that catalogue"
+  },
+  {
+   "id": "5XvNX0RDgDZ3OmMM6fbLxd",
+   "name": "Heading Home - Feki Remix",
+   "artists": "Gryffin, Josef Salvat, Feki",
+   "bpm": 118.062,
+   "energy": 0.672,
+   "valence": 0.164,
+   "minutes": 4.44,
+   "why": "'Heading Home' in the literal slot: 0.67 / 0.16, the last track with real drive under it"
+  },
+  {
+   "id": "79imkSsDKnqmJmfeipEZnz",
+   "name": "Purpose - Beatless Mix",
+   "artists": "Fyfe, Iskra Strings, Ghostpoet",
+   "bpm": 73.428,
+   "energy": 0.472,
+   "valence": 0.0389,
+   "minutes": 3.24,
+   "why": "beat removed for the landing (beatless mix, 0.47 / 0.04) — Ghostpoet speaking over strings, the car slowing"
+  },
+  {
+   "id": "4gt2DKBHZr43un4qtlHx5u",
+   "name": "Easy",
+   "artists": "Gotts Street Park, Celeste",
+   "bpm": 121.325,
+   "energy": 0.227,
+   "valence": 0.215,
+   "minutes": 4.75,
+   "why": "closes quieter than it opened: 0.23 energy, close voice and space, Gotts Street Park with Celeste"
+  }
+ ],
+ "notes": [
+  "NIGHT DRIVE: full rotation — zero ids from the version live since 2026-12-03, nothing from the last four days in the registry",
+  "built from lanes/trip_candidates.txt (49 free ids after the served registry and title/lead dedupe), one record per lead artist, 12/12 measured today or in cache",
+  "close designed first: Purpose (beatless) then Easy at 0.23, quieter than the 0.25 opener; the peak sits at 6-8, not at the end",
+  "the peak zone is HÆLOS Pray (0.86) into BLOW then Azier's Red Eyes remix (0.88) — the loudest records are also the darkest two; nothing above 0.90 energy was needed",
+  "risk named: the opener is a cover of a well-known song (Oscar and the Wolf, 2:39) — if a recognisable topline is the wrong kind of familiar, that is the slot to swap",
+  "Emilie Nicolas appears once, as a featured credit on Hurt You; she was considered as a lead (Oh Love) and dropped so no voice sings twice"
+ ]
+}

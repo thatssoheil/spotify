@@ -7,104 +7,102 @@
  ],
  "chain": [
   {
-   "id": "001BhZ1srI6lKs8SxI255R",
+   "id": "2tYKnmwiOrpbgtMNelF4vA",
    "bpm": 126.0,
-   "cam": "10B",
-   "E": 0.828,
-   "V": 0.242,
-   "name": "Institute of The Overmind - Photonz Remix",
+   "cam": "3B",
+   "E": 0.496,
+   "V": 0.0369,
+   "name": "At Les - Christian Smith's Hypnotica Remix",
    "art": [
-    "Legowelt",
-    "Photonz"
+    "Carl Craig",
+    "Christian Smith"
    ],
-   "dur": 4.102133333333334
+   "dur": 9.233333333333333
   },
   {
-   "id": "1R10YWIc3qGjBNlsqAYo5k",
+   "id": "4E5ROmvLQIT8PkNNaQhLEl",
    "bpm": 128.0,
-   "cam": "3A",
-   "E": 0.881,
-   "V": 0.273,
-   "name": "Hot Bot",
+   "cam": null,
+   "E": 0.539,
+   "V": 0.13,
+   "name": "Botnet",
    "art": [
-    "Nite Fleit"
+    "Cignol"
    ],
-   "dur": 4.8125
+   "dur": 4.0511
   },
   {
-   "id": "35GVPGcBR7pcBXOHpQz4Wh",
+   "id": "4uRXAyNL5T4KY7iawdfJBZ",
    "bpm": 130.0,
-   "cam": "8B",
-   "E": 0.762,
-   "V": 0.412,
-   "name": "IN AIR",
+   "cam": "11A",
+   "E": 0.511,
+   "V": 0.0769,
+   "name": "Eutow",
    "art": [
-    "Binary Digit"
+    "Autechre"
    ],
-   "dur": 6.161533333333334
+   "dur": 4.26555
   },
   {
-   "id": "79GwxbEyNYTEzlsXQZv5WR",
+   "id": "0fEc4egKNQsYff5XwfV8N9",
    "bpm": 132.0,
-   "cam": "4B",
-   "E": 0.841,
-   "V": 0.431,
-   "name": "Telescope Array",
+   "cam": null,
+   "E": 0.685,
+   "V": 0.374,
+   "name": "Asking For A Friend",
    "art": [
-    "Dopplereffekt",
-    "K-1"
+    "Cignol"
    ],
-   "dur": 7.943766666666667
+   "dur": 4.729533333333333
   },
   {
-   "id": "2tn6Dw6kCg4wyl4E39feNt",
+   "id": "5LetYRHnZK8T7SPgNAO2tz",
    "bpm": 134.0,
-   "cam": "1B",
-   "E": 0.724,
-   "V": 0.123,
-   "name": "Hichi Nist",
+   "cam": "2B",
+   "E": 0.629,
+   "V": 0.387,
+   "name": "At the End of the World",
    "art": [
-    "Cnjim",
-    "Erph",
-    "Ellora"
+    "James Shinra"
    ],
-   "dur": 2.8059666666666665
+   "dur": 4.108083333333333
   },
   {
-   "id": "1DGJVIfaCJYiWNi8eOdPDR",
+   "id": "1BXjDljc0orjQtbfMU3a28",
    "bpm": 136.0,
-   "cam": "9B",
-   "E": 0.879,
-   "V": 0.146,
-   "name": "Simulant",
+   "cam": "7B",
+   "E": 0.917,
+   "V": 0.16,
+   "name": "Not Human - Client_03 Remix",
    "art": [
-    "Assembler Code"
+    "Client_03",
+    "CYRK"
    ],
-   "dur": 5.55475
+   "dur": 5.707683333333334
   },
   {
-   "id": "09hMhn3g1zJd8LBxcmjQp5",
+   "id": "3QqMTNRZcsvSImAGj90vdP",
    "bpm": 138.0,
    "cam": null,
-   "E": 0.707,
-   "V": 0.0882,
-   "name": "Strange Forms",
+   "E": 0.642,
+   "V": 0.466,
+   "name": "Enigma",
    "art": [
     "Aloka"
    ],
-   "dur": 3.8260833333333335
+   "dur": 4.407866666666667
   },
   {
-   "id": "5gEEWc3VWt4PoNhj0tE8Ek",
+   "id": "3fTRGq6rxBwidgtZnzpu6K",
    "bpm": 142.0,
-   "cam": "7A",
-   "E": 0.815,
-   "V": 0.375,
-   "name": "Transcendents from the Outer Sphere",
+   "cam": null,
+   "E": 0.64,
+   "V": 0.0358,
+   "name": "B4-XL",
    "art": [
-    "Reptant"
+    "Aloka"
    ],
-   "dur": 8.914566666666667
+   "dur": 7.310566666666666
   }
  ]
 }
