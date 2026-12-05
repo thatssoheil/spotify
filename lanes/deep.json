@@ -7,135 +7,130 @@
  ],
  "chain": [
   {
-   "id": "45ueaBF3PKVpDI4h04r4yk",
+   "id": "0dEltPN4zAHEKiARt0gdMC",
    "bpm": 118.0,
-   "cam": "4A",
-   "E": 0.421,
-   "V": 0.236,
-   "name": "Pink & Orange Sky",
+   "cam": "9A",
+   "E": 0.524,
+   "V": 0.401,
+   "name": "The Akashic Records",
    "art": [
-    "Satori",
-    "Miou Amadée"
+    "YokoO",
+    "Retza"
    ],
-   "dur": 6.152433333333334
+   "dur": 6.84745
   },
   {
-   "id": "42dFL1w9kTKqzPriRwv0dd",
+   "id": "44COSTXHkxPVGfeyA038Qq",
+   "bpm": 119.9,
+   "cam": "3A",
+   "E": 0.79,
+   "V": 0.497,
+   "name": "Baby Run",
+   "art": [
+    "Jimi Jules"
+   ],
+   "dur": 4.783333333333333
+  },
+  {
+   "id": "6jYXP1jrYIHkEYglFgeL2Q",
    "bpm": 120.0,
-   "cam": "6A",
-   "E": 0.742,
-   "V": 0.0376,
-   "name": "Home - Mind Against Remix",
+   "cam": "7A",
+   "E": 0.767,
+   "V": 0.0458,
+   "name": "Home",
    "art": [
     "Adriatique",
     "Marino Canal",
-    "Delhia De France",
-    "Mind Against"
+    "Delhia De France"
    ],
-   "dur": 7.294116666666667
+   "dur": 5.508333333333334
   },
   {
-   "id": "6qB3U3IsEQvYiRCA6klIKr",
+   "id": "2ROhi2EHKwlBcHWyylPJa4",
    "bpm": 121.0,
-   "cam": "9A",
-   "E": 0.374,
-   "V": 0.264,
-   "name": "Fill Me Up",
-   "art": [
-    "Henry Saiz",
-    "Cornelia"
-   ],
-   "dur": 4.739033333333333
-  },
-  {
-   "id": "2hM018N10PBVAfWKOnKY6K",
-   "bpm": 121.3,
    "cam": "8B",
-   "E": 0.4,
-   "V": 0.381,
-   "name": "Oblivion",
+   "E": 0.539,
+   "V": 0.42,
+   "name": "After Dark",
    "art": [
-    "Mano Le Tough",
-    "WhoMadeWho"
+    "Hraach"
    ],
-   "dur": 6.9953666666666665
+   "dur": 7.43135
   },
   {
-   "id": "2IxPD80hhWrq9mwYYW8ge7",
+   "id": "3eEdbkAYt1mYKDoHYzc4Ig",
    "bpm": 122.0,
    "cam": "10B",
-   "E": 0.716,
-   "V": 0.0876,
-   "name": "Never Let Go (Of Me)",
+   "E": 0.624,
+   "V": 0.216,
+   "name": "The Only One - Radio Edit",
    "art": [
-    "Baltra"
+    "Bedouin",
+    "Karl Williams",
+    "Luch"
    ],
-   "dur": 6.909833333333333
+   "dur": 5.1475333333333335
   },
   {
-   "id": "19pZBVcKIpZe6DqpzTEPCM",
+   "id": "73RyhUtQnXgHB0Ko51EniR",
    "bpm": 123.0,
-   "cam": "4A",
-   "E": 0.602,
-   "V": 0.277,
-   "name": "Accordia",
+   "cam": "7A",
+   "E": 0.63,
+   "V": 0.365,
+   "name": "All I Ever Wanted",
    "art": [
     "Adriatique",
     "Marino Canal"
    ],
-   "dur": 6.139766666666667
+   "dur": 6.537333333333334
   },
   {
-   "id": "75iPqrBdyUSziSBEXfSoPe",
+   "id": "5mJHRZWDywaS3UYUGUGs3A",
    "bpm": 124.0,
-   "cam": "3A",
-   "E": 0.736,
-   "V": 0.409,
-   "name": "Lost In Mind - Volen Sentir Vision",
+   "cam": "7A",
+   "E": 0.809,
+   "V": 0.0363,
+   "name": "There's Still Time",
    "art": [
-    "Ben Böhmer",
-    "Malou",
-    "Volen Sentir"
+    "Braxton"
    ],
-   "dur": 4.43145
+   "dur": 3.489916666666667
   },
   {
-   "id": "1rGnpPG0QHfqjDgM8cIf4A",
+   "id": "5KkRMv91vbi3rJ44HDpeih",
    "bpm": 125.0,
-   "cam": null,
-   "E": 0.592,
-   "V": 0.19,
-   "name": "Closer",
-   "art": [
-    "ARTBAT",
-    "WhoMadeWho"
-   ],
-   "dur": 7.68
-  },
-  {
-   "id": "63G26wyRVzWcfCIUa8WUUM",
-   "bpm": 126.0,
-   "cam": "8B",
-   "E": 0.728,
-   "V": 0.268,
-   "name": "No Worries - Dennis Quin Remix",
-   "art": [
-    "Butch",
-    "Dennis Quin"
-   ],
-   "dur": 3.55555
-  },
-  {
-   "id": "1IPrjsTNfq2sMuMrDuiGBP",
-   "bpm": 127.0,
    "cam": "8A",
-   "E": 0.923,
-   "V": 0.295,
-   "name": "Give It All",
+   "E": 0.581,
+   "V": 0.19,
+   "name": "Fade Away - Vocal",
    "art": [
-    "Emanuel Satie"
+    "Baltra"
    ],
-   "dur": 2.9921166666666665
+   "dur": 6.948
+  },
+  {
+   "id": "648Mm61Clktn0Hlzkgstp6",
+   "bpm": 126.0,
+   "cam": "3B",
+   "E": 0.458,
+   "V": 0.39,
+   "name": "HOT THOUGHTS (COME TO LIFE)",
+   "art": [
+    "CHAIME"
+   ],
+   "dur": 2.8095166666666667
+  },
+  {
+   "id": "13KHM37DXfWlEDVsaOiCQO",
+   "bpm": 127.0,
+   "cam": "1A",
+   "E": 0.855,
+   "V": 0.103,
+   "name": "Ornamentz",
+   "art": [
+    "Dosem"
+   ],
+   "dur": 4.094483333333334
   }
  ]
 }

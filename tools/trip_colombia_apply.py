@@ -107,8 +107,19 @@ def main():
 
     # resolve every id on this account, in order.
     # GET_SEVERAL_TRACKS 403s on this account (retired path); GET_TRACK with `id` works, one call each.
+    # Resolution cache: a metered GET_TRACK per id, and a budget stop in the middle of a plan
+    # used to re-spend every id on the retry. Cache the ids that already resolved on this account
+    # (.state/trip_resolve_cache.json) so a retry only pays for the ones still unknown.
+    CACHE_PATH = os.path.join(ROOT, '.state', 'trip_resolve_cache.json')
+    try:
+        rcache = json.load(open(CACHE_PATH))
+    except Exception:
+        rcache = {}
     names = {}
     for t in tracks:
+        if (rcache.get(t['id']) or {}).get('ok') and (rcache.get(t['id']) or {}).get('date') == datetime.date.today().isoformat():
+            names[t['id']] = {'id': t['id'], 'is_playable': True}
+            continue
         try:
             got = execute('SPOTIFY_GET_TRACK', {'id': t['id']})
         except Exception as e:
@@ -120,6 +131,11 @@ def main():
                 fail(f'{t["name"]} ({t["id"]}) did not resolve: {str(e2)[:120]}')
         if got and got.get('id'):
             names[got['id']] = got
+            rcache[t['id']] = {'ok': True, 'name': got.get('name'), 'date': datetime.date.today().isoformat()}
+            try:
+                json.dump(rcache, open(CACHE_PATH, 'w'), indent=1)
+            except Exception:
+                pass
     for t in tracks:
         got = names.get(t['id'])
         if not got:

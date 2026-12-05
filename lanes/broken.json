@@ -7,102 +7,102 @@
  ],
  "chain": [
   {
-   "id": "2tYKnmwiOrpbgtMNelF4vA",
+   "id": "6PdrgQTQBMuFkjYqBF3xWh",
    "bpm": 126.0,
+   "cam": "7B",
+   "E": 0.741,
+   "V": 0.221,
+   "name": "Alice Matter",
+   "art": [
+    "Obergman"
+   ],
+   "dur": 8.444866666666666
+  },
+  {
+   "id": "28KIBEcvct9uCQ2gm5SEWw",
+   "bpm": 127.9,
+   "cam": "3A",
+   "E": 0.259,
+   "V": 0.0954,
+   "name": "Odyssey",
+   "art": [
+    "Jossy Mitsu"
+   ],
+   "dur": 2.5946666666666665
+  },
+  {
+   "id": "09a0g18Z1CTgr8HdcJ4W8W",
+   "bpm": 129.9,
    "cam": "3B",
-   "E": 0.496,
-   "V": 0.0369,
-   "name": "At Les - Christian Smith's Hypnotica Remix",
+   "E": 0.88,
+   "V": 0.359,
+   "name": "Lardossen Funk",
    "art": [
-    "Carl Craig",
-    "Christian Smith"
+    "Drexciya"
    ],
-   "dur": 9.233333333333333
+   "dur": 3.94065
   },
   {
-   "id": "4E5ROmvLQIT8PkNNaQhLEl",
-   "bpm": 128.0,
-   "cam": null,
-   "E": 0.539,
-   "V": 0.13,
-   "name": "Botnet",
+   "id": "5naPQFvHKRHo2iNgUOgMX1",
+   "bpm": 131.9,
+   "cam": "3B",
+   "E": 0.677,
+   "V": 0.0474,
+   "name": "1982",
    "art": [
-    "Cignol"
+    "Miss Kittin",
+    "The Hacker"
    ],
-   "dur": 4.0511
+   "dur": 5.324883333333333
   },
   {
-   "id": "4uRXAyNL5T4KY7iawdfJBZ",
-   "bpm": 130.0,
-   "cam": "11A",
-   "E": 0.511,
-   "V": 0.0769,
-   "name": "Eutow",
+   "id": "6JW0vdIv3xx00CxbEKgsED",
+   "bpm": 133.9,
+   "cam": "8A",
+   "E": 0.883,
+   "V": 0.105,
+   "name": "Positron",
    "art": [
+    "Cygnus X"
+   ],
+   "dur": 7.2617666666666665
+  },
+  {
+   "id": "5MpfKZh2pjNkCkaDlvPWAv",
+   "bpm": 135.9,
+   "cam": "3A",
+   "E": 0.934,
+   "V": 0.421,
+   "name": "Hall Of Mirrors",
+   "art": [
+    "B12"
+   ],
+   "dur": 6.639333333333333
+  },
+  {
+   "id": "5cfG8t3fouDJbeNEdar7vN",
+   "bpm": 138.0,
+   "cam": "6A",
+   "E": 0.544,
+   "V": 0.278,
+   "name": "Tape Brunch",
+   "art": [
+    "Binary Digit"
+   ],
+   "dur": 4.811583333333333
+  },
+  {
+   "id": "0P6Q4maWS41Q9aw1H5p3EE",
+   "bpm": 141.8,
+   "cam": "9B",
+   "E": 0.922,
+   "V": 0.358,
+   "name": "Refractions In The Plastic Pulse [Feebate Mix] - Autechre Remix",
+   "art": [
+    "Stereolab",
     "Autechre"
    ],
-   "dur": 4.26555
-  },
-  {
-   "id": "0fEc4egKNQsYff5XwfV8N9",
-   "bpm": 132.0,
-   "cam": null,
-   "E": 0.685,
-   "V": 0.374,
-   "name": "Asking For A Friend",
-   "art": [
-    "Cignol"
-   ],
-   "dur": 4.729533333333333
-  },
-  {
-   "id": "5LetYRHnZK8T7SPgNAO2tz",
-   "bpm": 134.0,
-   "cam": "2B",
-   "E": 0.629,
-   "V": 0.387,
-   "name": "At the End of the World",
-   "art": [
-    "James Shinra"
-   ],
-   "dur": 4.108083333333333
-  },
-  {
-   "id": "1BXjDljc0orjQtbfMU3a28",
-   "bpm": 136.0,
-   "cam": "7B",
-   "E": 0.917,
-   "V": 0.16,
-   "name": "Not Human - Client_03 Remix",
-   "art": [
-    "Client_03",
-    "CYRK"
-   ],
-   "dur": 5.707683333333334
-  },
-  {
-   "id": "3QqMTNRZcsvSImAGj90vdP",
-   "bpm": 138.0,
-   "cam": null,
-   "E": 0.642,
-   "V": 0.466,
-   "name": "Enigma",
-   "art": [
-    "Aloka"
-   ],
-   "dur": 4.407866666666667
-  },
-  {
-   "id": "3fTRGq6rxBwidgtZnzpu6K",
-   "bpm": 142.0,
-   "cam": null,
-   "E": 0.64,
-   "V": 0.0358,
-   "name": "B4-XL",
-   "art": [
-    "Aloka"
-   ],
-   "dur": 7.310566666666666
+   "dur": 7.8572
   }
  ]
 }

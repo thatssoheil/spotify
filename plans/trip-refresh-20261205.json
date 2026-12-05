@@ -1,0 +1,135 @@
+{
+ "lane": "Trip",
+ "cycle": "2026-12-05",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "tracks": [
+  {
+   "id": "5h0M2GbBfvOj8GdG7sIDQT",
+   "name": "Human",
+   "artists": "Sevdaliza",
+   "bpm": 97.793,
+   "energy": 0.168,
+   "valence": 0.163,
+   "minutes": 3.2,
+   "why": "opens on bare voice and space - 0.17 energy, minor, the voice closer than the beat; the drive starts before the road"
+  },
+  {
+   "id": "7MXlRIl901aXfJ2oSGn0E2",
+   "name": "Into The Black",
+   "artists": "Chromatics",
+   "bpm": 109.02,
+   "energy": 0.384,
+   "valence": 0.131,
+   "minutes": 5.38,
+   "why": "Chromatics at 0.38: cold synth and a deadpan vocal, the first sense of speed under the set"
+  },
+  {
+   "id": "4EeXxhc9Wqc23rHgEcxKnP",
+   "name": "One Day",
+   "artists": "Warhaus",
+   "bpm": 125.966,
+   "energy": 0.633,
+   "valence": 0.24,
+   "minutes": 4.16,
+   "why": "Warhaus, gravel and continental: 0.63 energy, a real drum, still 0.24 valence - the night gets a body"
+  },
+  {
+   "id": "4O2DCyhtMkzOXe9RaW024f",
+   "name": "LA",
+   "artists": "Boy Harsher",
+   "bpm": 133.978,
+   "energy": 0.679,
+   "valence": 0.226,
+   "minutes": 5.59,
+   "why": "Boy Harsher's LA is the first hard thing - 0.68 energy and still dark, machine pulse under a flat voice"
+  },
+  {
+   "id": "1DBkUFoOcyd9wWGHB9ENv2",
+   "name": "Walk Walk",
+   "artists": "Sylvie Kreusch",
+   "bpm": 134.901,
+   "energy": 0.656,
+   "valence": 0.458,
+   "minutes": 4.86,
+   "why": "Sylvie Kreusch struts rather than broods - the one sensual record of the middle, 0.66 / 0.46"
+  },
+  {
+   "id": "1CuNAntYhT2j6LNJoIEfF4",
+   "name": "Sulk",
+   "artists": "TR/ST",
+   "bpm": 127.988,
+   "energy": 0.903,
+   "valence": 0.103,
+   "minutes": 6.29,
+   "why": "TR/ST at 0.90: the crest, and 0.10 valence - loud and black, not bright"
+  },
+  {
+   "id": "6R5pHpupq0XkwpisJvIIGC",
+   "name": "; john",
+   "artists": "iamamiwhoami, ionnalee",
+   "bpm": 121.497,
+   "energy": 0.871,
+   "valence": 0.235,
+   "minutes": 6.64,
+   "why": "iamamiwhoami holds the plateau rather than climbing again - 0.87, eerie, six and a half minutes of it"
+  },
+  {
+   "id": "27824hvVGxllQecjb1dqDg",
+   "name": "Just A Western - Boy Harsher Remix",
+   "artists": "Nilüfer Yanya, Boy Harsher",
+   "bpm": 96.009,
+   "energy": 0.687,
+   "valence": 0.376,
+   "minutes": 4.02,
+   "why": "Nilufer Yanya through Boy Harsher: guitar, 0.69 / 0.38, the plateau thinning out without going soft"
+  },
+  {
+   "id": "5FqHPGV9kVjW9Hl09cVusE",
+   "name": "No one Owns the Sunrise",
+   "artists": "Kwamie Liv",
+   "bpm": 80.978,
+   "energy": 0.52,
+   "valence": 0.294,
+   "minutes": 3.42,
+   "why": "Kwamie Liv at 81 BPM - the first track that is slower than the pulse, the drive easing off the throttle"
+  },
+  {
+   "id": "7zFTcMAZVXm5p0AK4Xkabf",
+   "name": "Solace",
+   "artists": "Fyfe",
+   "bpm": 125.049,
+   "energy": 0.469,
+   "valence": 0.151,
+   "minutes": 4.0,
+   "why": "Fyfe alone at 0.47 / 0.15 - the lift gone, voice and a low room"
+  },
+  {
+   "id": "2WRDu73mfK4aZiVucqs0PZ",
+   "name": "Lately",
+   "artists": "Celeste, Gotts Street Park",
+   "bpm": 133.637,
+   "energy": 0.277,
+   "valence": 0.361,
+   "minutes": 4.08,
+   "why": "Celeste with Gotts Street Park: 0.28 energy, close-miked, the car nearly stopped"
+  },
+  {
+   "id": "1b2X7P04hWxGSK0zEPhV6S",
+   "name": "Shortline",
+   "artists": "RY X",
+   "bpm": 120.004,
+   "energy": 0.142,
+   "valence": 0.0369,
+   "minutes": 3.9,
+   "why": "RY X 'Shortline' closes quieter than the opener (0.14 vs 0.17) - almost no beat left, the room empties"
+  }
+ ],
+ "notes": [
+  "NIGHT DRIVE: full rotation - zero ids from the version live since 2026-12-04",
+  "pool grown this morning with tools/vibe_harvest.py (8 artists adjacent to the night-drive register, 49 new ids) then tf_fetch.py; 88 free ids / 33 free lead artists before design",
+  "close designed first: RY X 'Shortline' at 0.14 energy, quieter than the 0.17 opener; the peak is Sulk at 0.90, the only record above 0.90, and nothing after it climbs",
+  "one record per lead artist; no song repeats a title from any prior version; second half (0.51 mean energy) is softer than the first (0.57)",
+  "new names outside the roster (Sevdaliza, Boy Harsher, TR/ST, Chromatics, Sylvie Kreusch, Warhaus, iamamiwhoami, Nilufer Yanya, RY X) are the discovery layer the lane's brief allows",
+  "risk named: 'Human' is Sevdaliza's best-known track - if a recognisable topline is the wrong kind of familiar, that is the slot to swap"
+ ]
+}
