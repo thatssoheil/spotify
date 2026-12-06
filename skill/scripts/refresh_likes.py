@@ -34,7 +34,9 @@ _STATE = os.path.join(ROOT, '.state')
 _BUDGET = os.path.join(_STATE, 'api_budget.json')
 _CALLS = os.path.join(_STATE, 'api_calls.log')
 _COOLDOWN = os.path.join(_STATE, 'quota_cooldown.json')
-DEFAULT_CAP = int(os.environ.get('SPOTIFY_DAILY_CAP', '30'))
+DEFAULT_CAP = int(os.environ.get('SPOTIFY_DAILY_CAP', '40'))
+# 40 since 2026-12-06 (Soheil). The 30-call cap could not carry a three-lane day: the first run at
+# the new daily cadence emptied Trip at exactly 30/30 and had to raise itself to finish the write.
 
 
 class QuotaStop(RuntimeError):

@@ -19,8 +19,8 @@ design that gets you a 429.
 Every Spotify call in this workspace funnels through `execute()` in
 `~/Music/spotify/skill/scripts/refresh_likes.py`. That function now meters:
 
-- `.state/api_budget.json` — `{date, used, cap}`; resets at midnight; `cap` defaults to 30 from
-  `SPOTIFY_DAILY_CAP`.
+- `.state/api_budget.json` — `{date, used, cap}`; resets at midnight; `cap` defaults to 40 from
+  `SPOTIFY_DAILY_CAP` (30 until 2026-12-06).
 - `.state/api_calls.log` — one line per call: local time, tool slug, running count. This is how you
   learn what a lane cycle really costs instead of guessing.
 - `.state/quota_cooldown.json` — written automatically when an error body contains `429` or `QUOTA`.
@@ -44,7 +44,12 @@ Every Spotify call in this workspace funnels through `execute()` in
 | `quota_probe.py` | 1 per probe |
 | `scripts/strict_check.py`, `plan_sweep.py`, `store.py audit-likes` | 0 — local caches and `taste.db` only |
 
-A day therefore fits: **12 polling + 6 writing (two lanes) + 12 headroom** = the 30-call cap.
+A day therefore fits: **12 polling + 6 writing (two lanes) + headroom** = the 40-call cap. A
+three-lane day with a designed no-tempo rotation is the exception and it is measured, not guessed:
+2026-12-06 spent 31 writing calls on Deep + Broken + Trip (12 of them the Trip read-back alone),
+which with the full 12-poll day lands at 43 — so on those days the last first-party polls of the
+day, not the writes, are what a 40-call cap truncates. Batch that read-back
+(`SPOTIFY_GET_SEVERAL_TRACKS`) before reaching for a higher cap.
 The player poller runs `5 */2 * * *` in crontab. It was `*/30` (48 calls/day, more than the whole
 budget) and nothing was gained: `played_at` comes from Spotify, so a two-hour window loses no play.
 
@@ -63,7 +68,7 @@ budget) and nothing was gained: `played_at` comes from Spotify, so a two-hour wi
   the portfolio table from `lane_report` once, in the turn that answers the question — not again inside
   the write loop.
 - **Hitting the cap is not a 429, and the two need different responses.** A `QuotaStop` with
-  `budget spent: 30/30` means this station's own guard fired; the provider may be perfectly happy
+  `budget spent: 40/40` means this station's own guard fired; the provider may be perfectly happy
   (`quota_probe.py` answering FREE proves it). The sanctioned move for a cycle that is already designed
   is to raise `cap` in `.state/api_budget.json` (or set `SPOTIFY_DAILY_CAP`) for the rest of the day,
   record a one-line `_note` saying which write needed the room, and say it in the reply. A real 429 is
