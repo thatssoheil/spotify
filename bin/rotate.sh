@@ -21,6 +21,14 @@ cd "$ROOT" || exit 1
 DRY=""
 [ "${1:-}" = "--dry" ] && DRY="--dry"
 
+# Feedback first, rotation second. He removes what does not fit; a full rotation replaces every
+# track, so after the build a removal and a replacement look identical. Reading the lanes before
+# the build is the one moment the difference is visible. 1 metered call per rotation lane.
+echo "== feedback: what he cut since the last delivery =="
+/usr/bin/python3 tools/removal_scan.py --rotation ${DRY:+--dry} \
+  || echo "!! removal scan failed — rotating anyway, but this run learns nothing from his cuts"
+echo
+
 OUT=$(/usr/bin/python3 bin/rotate.py)
 echo "$OUT"
 echo

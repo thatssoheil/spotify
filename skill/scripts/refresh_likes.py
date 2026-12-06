@@ -34,9 +34,11 @@ _STATE = os.path.join(ROOT, '.state')
 _BUDGET = os.path.join(_STATE, 'api_budget.json')
 _CALLS = os.path.join(_STATE, 'api_calls.log')
 _COOLDOWN = os.path.join(_STATE, 'quota_cooldown.json')
-DEFAULT_CAP = int(os.environ.get('SPOTIFY_DAILY_CAP', '40'))
-# 40 since 2026-12-06 (Soheil). The 30-call cap could not carry a three-lane day: the first run at
-# the new daily cadence emptied Trip at exactly 30/30 and had to raise itself to finish the write.
+DEFAULT_CAP = int(os.environ.get('SPOTIFY_DAILY_CAP', '50'))
+# 50 since 2026-12-06. Measured daily cost: 12 play polls + 3 for the removal scan + 4 for the two
+# mechanical lanes + ~27 for Trip's designed set and its one-per-id read-back = 46, and a day that
+# needs a re-cut needs room above that. (Was 30, then 40 for a few hours, which could not carry the
+# scan Soheil asked for on the same day.)
 
 
 class QuotaStop(RuntimeError):

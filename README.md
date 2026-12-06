@@ -205,6 +205,13 @@ open a company review tier. This is personal curation, not task development: whe
 judgement the pass cannot make, the job reports it and leaves the collection alone rather than
 buying a second model.
 
+**A removal is feedback (Soheil, 2026-12-06).** Taking a track out of a collection is the clearest
+statement the system gets, so `bin/rotate.sh` reads the live playlists *before* it rotates (a full
+rotation erases the evidence), and every vanished id becomes a permanent cut with its measured
+context in `feedback/removals.jsonl`. The next set is built against that record, and the daily
+report names the pattern when the cuts share one. Why it works this way:
+`skill/references/feedback-language.md`.
+
 ## Repo map
 
 | Path | What it holds |

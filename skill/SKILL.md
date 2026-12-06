@@ -63,6 +63,16 @@ cannot delegate to subagents, call the planner or critic seats, or open a compan
 company-card development flow does not apply to this repo. A set that needs judgement the pass
 cannot supply is reported, not escalated to another model.
 
+**A removal is a verdict (Soheil, 2026-12-06).** When he takes a track out of a lane, that is the
+system's strongest taste signal, and it is read literally: `bin/rotate.sh` runs
+`tools/removal_scan.py --rotation` *before* it builds, diffs the live playlist against the set the
+last rotation delivered, and writes each missing id to `never_again`, to `verdicts` (`reject`) and to
+`feedback/removals.jsonl` with its measured context — position, tempo, energy against the set median,
+length, reach, whether it is a remix, and whether he ever played it. The daily report then names the
+pattern if the cuts share one, and states what the new set does differently. A full rotation
+replaces every track, so after a build a removal is invisible: this is why the scan runs first.
+Protocol, refusals and the exact record: `references/feedback-language.md`.
+
 **Daily, all three (Soheil, 2026-12-01).** Deep, Broken and Trip rotate every day; the rest window
 is what makes that possible and it is set per lane to match each pool: Deep `repeat_days: 10`
 (122 legal, 10 per set), Broken `5` (49 legal, 8 per set), Trip `4` (52 curated, 12 per set). Each
