@@ -56,6 +56,13 @@ every day.
 `tools/rotation.json` is the authority on which lanes run themselves. Every other lane is manual:
 the job measures it and reports it, and must never write to it.
 
+**The rotation job is Flash-only and single-agent (Soheil, 2026-12-06).** `spotify-daily-rotation`
+and `spotify-daily-lanes` carry an explicit model pin — `deepseek-v4.1-flash` on `opencode-go`,
+effort `high` — instead of inheriting `cron.model`, and their toolset is `terminal` alone. The job
+cannot delegate to subagents, call the planner or critic seats, or open a company review tier: the
+company-card development flow does not apply to this repo. A set that needs judgement the pass
+cannot supply is reported, not escalated to another model.
+
 **Daily, all three (Soheil, 2026-12-01).** Deep, Broken and Trip rotate every day; the rest window
 is what makes that possible and it is set per lane to match each pool: Deep `repeat_days: 10`
 (122 legal, 10 per set), Broken `5` (49 legal, 8 per set), Trip `4` (52 curated, 12 per set). Each
