@@ -1,0 +1,136 @@
+{
+ "lane": "Trip",
+ "cycle": "20261206",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "notes": [
+  "NIGHT DRIVE: full rotation - zero ids from the version live since 2026-12-05; pool 76 free ids / 30 free lead artists, no harvest needed",
+  "close designed first: Fyfe/Iskra 'Two One, Four' at 0.04 energy / -21.6 dB, decisively quieter than the 0.19 opener",
+  "one record per lead artist; no repeated song; 12 tracks, 52.2 min against the lane's 65-minute cap",
+  "measured register: 11 of 12 inside 0.10-0.80 energy, median 0.57, exactly one record at 0.90+ (TR/ST Bulbform 0.95 / valence 0.19 - dark, not bright)",
+  "arc: 0.19 open -> 0.95 crest at track 7 -> five records falling to 0.04; second-half mean 0.58 vs first-half 0.48, so the hardest record sits mid-set and the tail is the quietest part",
+  "all 12 ids measured in features_cache; no unmeasured pick; every record is sung, per the brief",
+  "left two pool collisions out: 'Sohno' (not SOHN) and BLOW RECORDS / Mc Jhey matched the seed tokens but are different acts"
+ ],
+ "tracks": [
+  {
+   "id": "6ET37KSyZN4tlJDFRbvKRO",
+   "name": "Shape Of America",
+   "artists": "Gotts Street Park, Sofia and the Antoinettes",
+   "bpm": 143.918,
+   "energy": 0.186,
+   "valence": 0.329,
+   "minutes": 3.5,
+   "why": "opens on bare voice and space - the Antoinettes at 0.19 energy, a piano and a close-miked voice; the drive starts before the road does"
+  },
+  {
+   "id": "7uVS81zMKC34RJPdJDIvbJ",
+   "name": "Amandine Insensible",
+   "artists": "Sevdaliza",
+   "bpm": 133.956,
+   "energy": 0.312,
+   "valence": 0.262,
+   "minutes": 4.25,
+   "why": "Sevdaliza at 0.31 / 0.26 - the same intimacy with a pulse underneath, the first sign the night is going somewhere"
+  },
+  {
+   "id": "5gLC6xR1vEM1gFu1BI220z",
+   "name": "Machinery",
+   "artists": "Warhaus, Sylvie Kreusch",
+   "bpm": 71.017,
+   "energy": 0.344,
+   "valence": 0.127,
+   "minutes": 3.98,
+   "why": "Warhaus and Sylvie Kreusch at 0.34 / 0.13: slow, sultry, a little sinister - the first body in the set"
+  },
+  {
+   "id": "3sJQGz6WX2YIBaHsH3bRMq",
+   "name": "Shadow",
+   "artists": "Chromatics",
+   "bpm": 106.604,
+   "energy": 0.543,
+   "valence": 0.534,
+   "minutes": 3.74,
+   "why": "Chromatics 'Shadow' at 0.54: a cold synth line and a deadpan vocal, the car settling into a speed"
+  },
+  {
+   "id": "0OA21c0lyBEV102c6hOcr0",
+   "name": "Cloud Nine",
+   "artists": "HÆLOS",
+   "bpm": 112.018,
+   "energy": 0.684,
+   "valence": 0.539,
+   "minutes": 5.66,
+   "why": "HAELOS 'Cloud Nine' at 0.68 / 0.54 - the set gets a room and a drum, still no brightness"
+  },
+  {
+   "id": "4s2JGLY3tPJiVM7GCq24Dt",
+   "name": "Give Me a Reason",
+   "artists": "Boy Harsher",
+   "bpm": 124.981,
+   "energy": 0.789,
+   "valence": 0.58,
+   "minutes": 4.43,
+   "why": "Boy Harsher 'Give Me a Reason' at 0.79 / 0.58 - the machine pulse arrives, the last step before the crest"
+  },
+  {
+   "id": "5c5LFrdYFQSyb5gIUiVCY9",
+   "name": "Bulbform",
+   "artists": "TR/ST",
+   "bpm": 114.005,
+   "energy": 0.948,
+   "valence": 0.189,
+   "minutes": 4.82,
+   "why": "TR/ST 'Bulbform' at 0.95 / 0.19 - the crest, loud and black; the only record in the set above 0.90"
+  },
+  {
+   "id": "0kGj6A84wBS143RHoHvq0x",
+   "name": "shadowshow",
+   "artists": "iamamiwhoami, ionnalee",
+   "bpm": 94.191,
+   "energy": 0.785,
+   "valence": 0.189,
+   "minutes": 5.41,
+   "why": "iamamiwhoami 'shadowshow' at 0.79 / 0.19 - the plateau holds instead of climbing again, eerie and unhurried"
+  },
+  {
+   "id": "5bzDWaYC3FPQ4qjWh4GQOv",
+   "name": "Breathing",
+   "artists": "Oscar and the Wolf",
+   "bpm": 102.99,
+   "energy": 0.748,
+   "valence": 0.602,
+   "minutes": 3.84,
+   "why": "Oscar and the Wolf 'Breathing' at 0.75 / 0.60 - the throttle comes off; the voice opens as the set turns home"
+  },
+  {
+   "id": "4HrJu1oEafqA6vLMWDJUQn",
+   "name": "On This Love",
+   "artists": "Suki Waterhouse",
+   "bpm": 156.004,
+   "energy": 0.605,
+   "valence": 0.448,
+   "minutes": 2.83,
+   "why": "Suki Waterhouse 'On This Love' at 0.61 / 0.45 - softer again, a small song for the empty road"
+  },
+  {
+   "id": "5Sl8kEh9d1mK8dNSeBXaJT",
+   "name": "Howling",
+   "artists": "RY X",
+   "bpm": 119.992,
+   "energy": 0.324,
+   "valence": 0.114,
+   "minutes": 5.16,
+   "why": "RY X 'Howling' at 0.32 / 0.11 - almost no beat left, just the voice and the dark"
+  },
+  {
+   "id": "0GhHDVvKf8StiNIK6UKppC",
+   "name": "Two One, Four",
+   "artists": "Fyfe, Iskra Strings",
+   "bpm": 79.601,
+   "energy": 0.0383,
+   "valence": 0.0349,
+   "minutes": 4.62,
+   "why": "Fyfe and Iskra Strings 'Two One, Four' closes at 0.04 / 0.03, quieter than the opener - strings, no drums, the car off and the engine ticking"
+  }
+ ]
+}

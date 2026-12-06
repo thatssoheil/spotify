@@ -7,102 +7,107 @@
  ],
  "chain": [
   {
-   "id": "6PdrgQTQBMuFkjYqBF3xWh",
+   "id": "6nuMagDC2BNpAWzUg1GYOY",
    "bpm": 126.0,
-   "cam": "7B",
-   "E": 0.741,
-   "V": 0.221,
-   "name": "Alice Matter",
+   "cam": null,
+   "E": 0.723,
+   "V": 0.05,
+   "name": "Wildfire",
    "art": [
-    "Obergman"
+    "Placid Angles",
+    "John Beltran",
+    "Yushh"
    ],
-   "dur": 8.444866666666666
+   "dur": 5.843133333333333
   },
   {
-   "id": "28KIBEcvct9uCQ2gm5SEWw",
+   "id": "5KoutNJZAGGihrevphv86g",
    "bpm": 127.9,
-   "cam": "3A",
-   "E": 0.259,
-   "V": 0.0954,
-   "name": "Odyssey",
+   "cam": "8A",
+   "E": 0.362,
+   "V": 0.137,
+   "name": "State Of Grace - Silicon Scally Rework",
    "art": [
-    "Jossy Mitsu"
+    "Swayzak",
+    "Silicon Scally"
    ],
-   "dur": 2.5946666666666665
+   "dur": 5.6311
   },
   {
-   "id": "09a0g18Z1CTgr8HdcJ4W8W",
-   "bpm": 129.9,
-   "cam": "3B",
-   "E": 0.88,
-   "V": 0.359,
-   "name": "Lardossen Funk",
+   "id": "0Lu3aE79Tb0zIVMe6oKOYo",
+   "bpm": 129.8,
+   "cam": "3A",
+   "E": 0.792,
+   "V": 0.252,
+   "name": "Elecktroids Bonus Circuit",
+   "art": [
+    "Elecktroids"
+   ],
+   "dur": 2.7202166666666665
+  },
+  {
+   "id": "04cEzo6rKcS8tITiRpayD1",
+   "bpm": 131.5,
+   "cam": null,
+   "E": 0.429,
+   "V": 0.438,
+   "name": "Sinkhole",
+   "art": [
+    "Ali Love",
+    "Radioactive Man",
+    "Chloé Raunet",
+    "Suade Bergemann"
+   ],
+   "dur": 5.5648333333333335
+  },
+  {
+   "id": "4ZeHfbdVPTdU481pefkbTd",
+   "bpm": 133.4,
+   "cam": "10A",
+   "E": 0.914,
+   "V": 0.309,
+   "name": "Every 7th Bullet (Ardisson Vip)",
+   "art": [
+    "Scanone"
+   ],
+   "dur": 6.5084
+  },
+  {
+   "id": "3HFRKpX0j21tDY97ZMLnQs",
+   "bpm": 135.2,
+   "cam": "1B",
+   "E": 0.488,
+   "V": 0.334,
+   "name": "Twin Paradox",
+   "art": [
+    "Arpanet"
+   ],
+   "dur": 4.586216666666667
+  },
+  {
+   "id": "6lxkSyeW0uTFTrIx4CkmrJ",
+   "bpm": 137.1,
+   "cam": "9A",
+   "E": 0.929,
+   "V": 0.402,
+   "name": "Nautilus 12",
    "art": [
     "Drexciya"
    ],
-   "dur": 3.94065
+   "dur": 2.809283333333333
   },
   {
-   "id": "5naPQFvHKRHo2iNgUOgMX1",
-   "bpm": 131.9,
-   "cam": "3B",
-   "E": 0.677,
-   "V": 0.0474,
-   "name": "1982",
+   "id": "5dgerugXxQVbgL6MimnLZk",
+   "bpm": 141.0,
+   "cam": "10A",
+   "E": 0.988,
+   "V": 0.287,
+   "name": "Granada - Convextion Remix",
    "art": [
-    "Miss Kittin",
-    "The Hacker"
+    "Stojche",
+    "Convextion"
    ],
-   "dur": 5.324883333333333
-  },
-  {
-   "id": "6JW0vdIv3xx00CxbEKgsED",
-   "bpm": 133.9,
-   "cam": "8A",
-   "E": 0.883,
-   "V": 0.105,
-   "name": "Positron",
-   "art": [
-    "Cygnus X"
-   ],
-   "dur": 7.2617666666666665
-  },
-  {
-   "id": "5MpfKZh2pjNkCkaDlvPWAv",
-   "bpm": 135.9,
-   "cam": "3A",
-   "E": 0.934,
-   "V": 0.421,
-   "name": "Hall Of Mirrors",
-   "art": [
-    "B12"
-   ],
-   "dur": 6.639333333333333
-  },
-  {
-   "id": "5cfG8t3fouDJbeNEdar7vN",
-   "bpm": 138.0,
-   "cam": "6A",
-   "E": 0.544,
-   "V": 0.278,
-   "name": "Tape Brunch",
-   "art": [
-    "Binary Digit"
-   ],
-   "dur": 4.811583333333333
-  },
-  {
-   "id": "0P6Q4maWS41Q9aw1H5p3EE",
-   "bpm": 141.8,
-   "cam": "9B",
-   "E": 0.922,
-   "V": 0.358,
-   "name": "Refractions In The Plastic Pulse [Feebate Mix] - Autechre Remix",
-   "art": [
-    "Stereolab",
-    "Autechre"
-   ],
-   "dur": 7.8572
+   "dur": 10.894
   }
  ]
 }

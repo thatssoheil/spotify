@@ -7,130 +7,131 @@
  ],
  "chain": [
   {
-   "id": "0dEltPN4zAHEKiARt0gdMC",
-   "bpm": 118.0,
-   "cam": "9A",
-   "E": 0.524,
-   "V": 0.401,
-   "name": "The Akashic Records",
-   "art": [
-    "YokoO",
-    "Retza"
-   ],
-   "dur": 6.84745
-  },
-  {
-   "id": "44COSTXHkxPVGfeyA038Qq",
-   "bpm": 119.9,
-   "cam": "3A",
-   "E": 0.79,
-   "V": 0.497,
-   "name": "Baby Run",
-   "art": [
-    "Jimi Jules"
-   ],
-   "dur": 4.783333333333333
-  },
-  {
-   "id": "6jYXP1jrYIHkEYglFgeL2Q",
+   "id": "3KSQ7Qu7094gKAJayYciII",
    "bpm": 120.0,
-   "cam": "7A",
-   "E": 0.767,
-   "V": 0.0458,
-   "name": "Home",
+   "cam": "9B",
+   "E": 0.493,
+   "V": 0.116,
+   "name": "My God, You Never Loved Me",
    "art": [
-    "Adriatique",
-    "Marino Canal",
-    "Delhia De France"
+    "Avangart Tabldot"
    ],
-   "dur": 5.508333333333334
+   "dur": 5.238883333333333
   },
   {
-   "id": "2ROhi2EHKwlBcHWyylPJa4",
-   "bpm": 121.0,
-   "cam": "8B",
-   "E": 0.539,
-   "V": 0.42,
-   "name": "After Dark",
+   "id": "6S9fwblHAkALIrnlqOn5kh",
+   "bpm": 120.0,
+   "cam": "3A",
+   "E": 0.933,
+   "V": 0.0939,
+   "name": "Sense",
    "art": [
-    "Hraach"
+    "Baril"
    ],
-   "dur": 7.43135
+   "dur": 4.10155
   },
   {
-   "id": "3eEdbkAYt1mYKDoHYzc4Ig",
-   "bpm": 122.0,
+   "id": "4qoOy1JM2jsd6l1vs8DRuq",
+   "bpm": 120.0,
+   "cam": null,
+   "E": 0.913,
+   "V": 0.477,
+   "name": "Clapa",
+   "art": [
+    "Bawrut"
+   ],
+   "dur": 6.980666666666667
+  },
+  {
+   "id": "1hchcXyOsDcLOM6AA0nFsx",
+   "bpm": 120.0,
    "cam": "10B",
-   "E": 0.624,
-   "V": 0.216,
-   "name": "The Only One - Radio Edit",
+   "E": 0.409,
+   "V": 0.181,
+   "name": "Second Sun",
    "art": [
-    "Bedouin",
-    "Karl Williams",
-    "Luch"
+    "Ben Böhmer",
+    "Nils Hoffmann"
    ],
-   "dur": 5.1475333333333335
+   "dur": 3.7388666666666666
   },
   {
-   "id": "73RyhUtQnXgHB0Ko51EniR",
+   "id": "4F6dlpCLyi8jWWFEjdxCQ0",
+   "bpm": 121.0,
+   "cam": "6A",
+   "E": 0.524,
+   "V": 0.283,
+   "name": "Moments - Ben Böhmer & Nils Hoffmann Remix",
+   "art": [
+    "Kidnap",
+    "Ben Böhmer",
+    "Nils Hoffmann",
+    "Leo Stannard"
+   ],
+   "dur": 4.1701
+  },
+  {
+   "id": "6VgC7VWTfOJauZRjkwA6ZU",
+   "bpm": 122.0,
+   "cam": "6A",
+   "E": 0.445,
+   "V": 0.182,
+   "name": "Uvanet",
+   "art": [
+    "Chris Avantgarde",
+    "Recondite"
+   ],
+   "dur": 6.134666666666667
+  },
+  {
+   "id": "12W6ykZdXtGPmNfgJzJmEP",
    "bpm": 123.0,
-   "cam": "7A",
-   "E": 0.63,
-   "V": 0.365,
-   "name": "All I Ever Wanted",
+   "cam": "4B",
+   "E": 0.659,
+   "V": 0.224,
+   "name": "Better Than This",
    "art": [
-    "Adriatique",
-    "Marino Canal"
+    "Bedouin"
    ],
-   "dur": 6.537333333333334
+   "dur": 3.902433333333333
   },
   {
-   "id": "5mJHRZWDywaS3UYUGUGs3A",
+   "id": "6eHm8kpxPwQfYhaZ6FbVvY",
    "bpm": 124.0,
-   "cam": "7A",
-   "E": 0.809,
-   "V": 0.0363,
-   "name": "There's Still Time",
+   "cam": null,
+   "E": 0.663,
+   "V": 0.145,
+   "name": "Tell Me One More Time - Mona Yim Remix",
    "art": [
-    "Braxton"
+    "DJ Seinfeld",
+    "Mona Yim"
    ],
-   "dur": 3.489916666666667
+   "dur": 3.4698333333333333
   },
   {
-   "id": "5KkRMv91vbi3rJ44HDpeih",
+   "id": "5EGaUEnzZjoNiIlFzbyNK1",
    "bpm": 125.0,
-   "cam": "8A",
-   "E": 0.581,
-   "V": 0.19,
-   "name": "Fade Away - Vocal",
+   "cam": "4A",
+   "E": 0.693,
+   "V": 0.461,
+   "name": "Gravity",
    "art": [
-    "Baltra"
+    "Delhia De France",
+    "Monkey Safari"
    ],
-   "dur": 6.948
+   "dur": 5.4945
   },
   {
-   "id": "648Mm61Clktn0Hlzkgstp6",
+   "id": "7bhp992MbLQU8QKxT4DXZy",
    "bpm": 126.0,
-   "cam": "3B",
-   "E": 0.458,
-   "V": 0.39,
-   "name": "HOT THOUGHTS (COME TO LIFE)",
+   "cam": "9B",
+   "E": 0.594,
+   "V": 0.309,
+   "name": "Midas Touch",
    "art": [
-    "CHAIME"
+    "Yotam Avni"
    ],
-   "dur": 2.8095166666666667
-  },
-  {
-   "id": "13KHM37DXfWlEDVsaOiCQO",
-   "bpm": 127.0,
-   "cam": "1A",
-   "E": 0.855,
-   "V": 0.103,
-   "name": "Ornamentz",
-   "art": [
-    "Dosem"
-   ],
-   "dur": 4.094483333333334
+   "dur": 6.72085
   }
  ]
 }
