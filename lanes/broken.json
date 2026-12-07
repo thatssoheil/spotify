@@ -7,107 +7,101 @@
  ],
  "chain": [
   {
-   "id": "6nuMagDC2BNpAWzUg1GYOY",
+   "id": "73dvJeU6RwHP4ECdj903Zm",
    "bpm": 126.0,
-   "cam": null,
-   "E": 0.723,
-   "V": 0.05,
-   "name": "Wildfire",
+   "cam": "11B",
+   "E": 0.595,
+   "V": 0.0619,
+   "name": "IntrospectionDecimator",
    "art": [
-    "Placid Angles",
-    "John Beltran",
-    "Yushh"
+    "Client_03"
    ],
-   "dur": 5.843133333333333
+   "dur": 4.735766666666667
   },
   {
-   "id": "5KoutNJZAGGihrevphv86g",
-   "bpm": 127.9,
-   "cam": "8A",
-   "E": 0.362,
-   "V": 0.137,
-   "name": "State Of Grace - Silicon Scally Rework",
+   "id": "0yploXpGrjABP1my5oyV8O",
+   "bpm": 128.0,
+   "cam": "6A",
+   "E": 0.806,
+   "V": 0.0673,
+   "name": "Nostalgia System Cache Dump",
    "art": [
-    "Swayzak",
-    "Silicon Scally"
+    "Client_03"
    ],
-   "dur": 5.6311
+   "dur": 3.9376166666666665
   },
   {
-   "id": "0Lu3aE79Tb0zIVMe6oKOYo",
-   "bpm": 129.8,
-   "cam": "3A",
-   "E": 0.792,
-   "V": 0.252,
-   "name": "Elecktroids Bonus Circuit",
-   "art": [
-    "Elecktroids"
-   ],
-   "dur": 2.7202166666666665
-  },
-  {
-   "id": "04cEzo6rKcS8tITiRpayD1",
-   "bpm": 131.5,
-   "cam": null,
-   "E": 0.429,
-   "V": 0.438,
-   "name": "Sinkhole",
-   "art": [
-    "Ali Love",
-    "Radioactive Man",
-    "Chloé Raunet",
-    "Suade Bergemann"
-   ],
-   "dur": 5.5648333333333335
-  },
-  {
-   "id": "4ZeHfbdVPTdU481pefkbTd",
-   "bpm": 133.4,
+   "id": "6r9w4SQ3FpsYlUsUZi2ouM",
+   "bpm": 130.0,
    "cam": "10A",
-   "E": 0.914,
-   "V": 0.309,
-   "name": "Every 7th Bullet (Ardisson Vip)",
+   "E": 0.867,
+   "V": 0.274,
+   "name": "Red Light District",
    "art": [
-    "Scanone"
+    "Anthony Rother"
    ],
-   "dur": 6.5084
+   "dur": 6.904883333333333
   },
   {
-   "id": "3HFRKpX0j21tDY97ZMLnQs",
-   "bpm": 135.2,
-   "cam": "1B",
-   "E": 0.488,
-   "V": 0.334,
-   "name": "Twin Paradox",
+   "id": "6pV7JO7Fx7dF1M826nVu7l",
+   "bpm": 132.0,
+   "cam": "11A",
+   "E": 0.967,
+   "V": 0.323,
+   "name": "Lab 8",
    "art": [
-    "Arpanet"
+    "Cignol"
    ],
-   "dur": 4.586216666666667
+   "dur": 5.0
   },
   {
-   "id": "6lxkSyeW0uTFTrIx4CkmrJ",
-   "bpm": 137.1,
-   "cam": "9A",
-   "E": 0.929,
-   "V": 0.402,
-   "name": "Nautilus 12",
+   "id": "3BhPcVp2yFGF7O5hrm31rc",
+   "bpm": 134.0,
+   "cam": "9B",
+   "E": 0.722,
+   "V": 0.0914,
+   "name": "When The Sun Goes Down",
    "art": [
-    "Drexciya"
+    "Anthony Rother"
    ],
-   "dur": 2.809283333333333
+   "dur": 8.740083333333333
   },
   {
-   "id": "5dgerugXxQVbgL6MimnLZk",
-   "bpm": 141.0,
-   "cam": "10A",
-   "E": 0.988,
-   "V": 0.287,
-   "name": "Granada - Convextion Remix",
+   "id": "3K6ms1vFgFiT8jJiRxNoB7",
+   "bpm": 136.0,
+   "cam": "10B",
+   "E": 0.91,
+   "V": 0.0389,
+   "name": "Convex",
    "art": [
-    "Stojche",
-    "Convextion"
+    "Aloka"
    ],
-   "dur": 10.894
+   "dur": 5.445533333333334
+  },
+  {
+   "id": "2qA6PwbkqRPk3rNTp0MHqQ",
+   "bpm": 138.0,
+   "cam": null,
+   "E": 0.889,
+   "V": 0.0756,
+   "name": "Mind Wash",
+   "art": [
+    "Aloka"
+   ],
+   "dur": 5.833333333333333
+  },
+  {
+   "id": "3UFnBcMSsdnyDFr1xpXnQq",
+   "bpm": 142.0,
+   "cam": "11B",
+   "E": 0.79,
+   "V": 0.444,
+   "name": "Futuros",
+   "art": [
+    "The Exaltics",
+    "Helena Hauff"
+   ],
+   "dur": 4.150166666666666
   }
  ]
 }

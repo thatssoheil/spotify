@@ -1,0 +1,148 @@
+{
+ "lane": "Trip",
+ "cycle": "20261207",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "notes": [
+  "NIGHT DRIVE: full rotation - none of the 12 ids live since 2026-12-06 appears; pool 64 free ids / 27 free lead artists from this cycle's candidates",
+  "feedback: the removal scan found 0 cuts across Deep, Broken and Trip, so this set keeps the 2026-12-06 register that survived intact - same artists' families, different records",
+  "close designed first: RY X 'Holy Water' at 0.37 energy / -11.6 dB, the same master level the set opens on, solo voice over no drums",
+  "arc: 0.26 open -> 0.92 crest at #8 -> four records falling to 0.37; the tail's last two are the quietest pair in the set (0.61 -> 0.37)",
+  "one record per lead artist; no repeated song; 12 tracks, 51.9 min against the lane's 65-minute cap; every id measured in features_cache",
+  "RY X is the featured voice inside &ME's 'Feeling' at #5 and closes alone at #12 - one voice bookending the night, deliberately",
+  "no EDM/festival names from the pool (ODESZA, Anyma, CamelPhat, Gryffin, KC Lights, Franky Wah) and no covers (Chromatics' Running Up That Hill, Girls Just Wanna Have Dub) were used"
+ ],
+ "tracks": [
+  {
+   "id": "2cRz2BlpnJYQzNknHn11uZ",
+   "name": "Leave With Me",
+   "artists": "Warhaus, Sylvie Kreusch",
+   "bpm": 92.0,
+   "energy": 0.256,
+   "valence": 0.5,
+   "loudness": -11.633,
+   "minutes": 3.31,
+   "why": "opens on bare voice and space - Warhaus and Sylvie Kreusch at 0.26 energy, a close-miked duet with no drums yet"
+  },
+  {
+   "id": "3JdTG2onivSd4Aupw9hnRQ",
+   "name": "Hallucinate",
+   "artists": "Fyfe, Iskra Strings",
+   "bpm": 83.0,
+   "energy": 0.393,
+   "valence": 0.0816,
+   "loudness": -12.735,
+   "minutes": 3.59,
+   "why": "Fyfe at 0.39 / 0.08 - piano and a dark vocal, the first turn of the key"
+  },
+  {
+   "id": "3OiIlQHfvw4cwTYzNH7O6m",
+   "name": "Candy Walls",
+   "artists": "TR/ST",
+   "bpm": 98.0,
+   "energy": 0.459,
+   "valence": 0.0847,
+   "loudness": -11.538,
+   "minutes": 4.62,
+   "why": "TR/ST 'Candy Walls' at 0.46 / 0.08 - the cold pulse arrives, sinister and slow"
+  },
+  {
+   "id": "2ncwkPlvdbLpgd3d1Kvlo6",
+   "name": "Everything",
+   "artists": "Gotts Street Park, Rosie Lowe",
+   "bpm": 82.1,
+   "energy": 0.495,
+   "valence": 0.616,
+   "loudness": -9.316,
+   "minutes": 3.59,
+   "why": "Gotts Street Park with Rosie Lowe at 0.50 - a low, sensual groove, the car settling into a speed"
+  },
+  {
+   "id": "3TyPz3L5D2lWncHNYVbzSM",
+   "name": "Feeling",
+   "artists": "&ME, Rampa, Adam Port, RY X",
+   "bpm": 118.0,
+   "energy": 0.54,
+   "valence": 0.0732,
+   "loudness": -13.014,
+   "minutes": 5.0,
+   "why": "&ME / Rampa / Adam Port with RY X at 0.54 / 0.07 - the night gets its weight; the voice is the same one that closes the set, bookending it"
+  },
+  {
+   "id": "2KVStewnFKCp6gjREeHRDy",
+   "name": "Twist The Knife",
+   "artists": "Chromatics",
+   "bpm": 128.3,
+   "energy": 0.589,
+   "valence": 0.518,
+   "loudness": -7.367,
+   "minutes": 3.46,
+   "why": "Chromatics 'Twist The Knife' at 0.59 - deadpan synth, headlights on wet asphalt"
+  },
+  {
+   "id": "3F2oDw99SMB0c0zIIWMIpd",
+   "name": "High Alone",
+   "artists": "Sevdaliza",
+   "bpm": 114.1,
+   "energy": 0.742,
+   "valence": 0.309,
+   "loudness": -8.187,
+   "minutes": 3.89,
+   "why": "Sevdaliza 'High Alone' at 0.74 / 0.31 - the last breath before the crest"
+  },
+  {
+   "id": "2tpfPi4qSamU9EX5Q8FnNi",
+   "name": "Pain",
+   "artists": "Boy Harsher",
+   "bpm": 128.0,
+   "energy": 0.924,
+   "valence": 0.791,
+   "loudness": -4.707,
+   "minutes": 7.32,
+   "why": "Boy Harsher 'Pain' at 0.92 - the crest: slow, loud, black; the one record that hits"
+  },
+  {
+   "id": "6PrewoOlJ4yOwwG83Oycpo",
+   "name": "fountain",
+   "artists": "iamamiwhoami, ionnalee",
+   "bpm": 95.3,
+   "energy": 0.742,
+   "valence": 0.0626,
+   "loudness": -6.642,
+   "minutes": 6.01,
+   "why": "iamamiwhoami 'fountain' at 0.74 / 0.06 - the plateau holds instead of climbing, eerie and unhurried"
+  },
+  {
+   "id": "0iwgldb9jw0O9HOj1FUWgH",
+   "name": "Cosmos",
+   "artists": "Zinadelphia",
+   "bpm": 76.7,
+   "energy": 0.72,
+   "valence": 0.56,
+   "loudness": -4.901,
+   "minutes": 3.05,
+   "why": "Zinadelphia 'Cosmos' at 0.72 - the throttle comes off, the road opens out"
+  },
+  {
+   "id": "7E8rNzgr0EmLgH0Vx6jcGH",
+   "name": "One song away from crying",
+   "artists": "Rachel Chinouriri",
+   "bpm": 115.0,
+   "energy": 0.608,
+   "valence": 0.687,
+   "loudness": -7.075,
+   "minutes": 3.66,
+   "why": "Rachel Chinouriri 'One song away from crying' at 0.61 - a small, sad song for the empty road"
+  },
+  {
+   "id": "5ZgSjcbX3EPbYszNBPvUHz",
+   "name": "Holy Water",
+   "artists": "RY X",
+   "bpm": 60.1,
+   "energy": 0.365,
+   "valence": 0.142,
+   "loudness": -11.624,
+   "minutes": 4.41,
+   "why": "RY X 'Holy Water' closes at 0.37 / 0.14 on the same -11.6 dB master the set opened on - solo voice, no drums, the engine ticking"
+  }
+ ]
+}
