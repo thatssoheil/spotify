@@ -1234,7 +1234,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 12PI7eWdw4fQAOY1sHixL5,Moongazer,"['Guy Mantzur', 'Tamir Regev']",,,,518012,2026-11-03T15:49:23
 12R6npsSMx8g0k5GN19poM,Saquarema,"['MC Rogê', 'DJ Meek', 'Boladinho DJ', 'Mc G Talibã']",,,,201600,2026-11-07T01:58:59
 12UaIk3AJI8Vh4QdHW8cJM,Reel Phase - Yagya Radio Version,"['Federsen', 'Yagya']",,,,404640,2026-11-16T12:53:00
-12W6ykZdXtGPmNfgJzJmEP,Better Than This,['Bedouin'],,,,234146,2026-11-16T15:23:32
+12W6ykZdXtGPmNfgJzJmEP,Better Than This,"Bedouin, Iveta Mukuchyan",,,,234146,2026-11-16T15:23:32
 12aouEbQ2CAzBg7yc4IYVf,Simple Things (feat. Theo Croker),"['Petite Noir', 'Theo Croker']",,,,197333,2026-11-03T16:18:02
 12bAWTImaxmuf9AHYgu11U,The Last Droid,Blixaboy,,,,266808,2026-11-12T21:15:09
 12cknKcAEanf3PlwPOYvg5,Rise Of The 2nd Sun,['Stereo Express'],,,,425927,2026-11-03T16:58:32
@@ -1868,7 +1868,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 1ZIAdNDL37RrOpf8ikpPYs,Nadie Se Muere,['Los Corraleros De Majagual'],,,,221243,2026-11-16T12:53:00
 1ZJxephbHtizIFXbKKQb2o,Tool 3 - Mix Cut,['Zeta Reticula'],,,,60480,2026-11-03T15:49:23
 1ZK59WU2txAW6PmkxdUTf1,Chromium,['Budakid'],,,,344489,2026-11-18T11:47:41
-1ZPpZvEWTeX1WT1rzMnHgf,Conspectus,['Carl Finlow'],,,,366703,2026-11-09T15:30:13
+1ZPpZvEWTeX1WT1rzMnHgf,Conspectus,Carl Finlow,,,,366703,2026-11-09T15:30:13
 1ZQGYExbszZdNZtNkkG4fA,Dubwise (Original Mix),['Scanone'],,,,380413,2026-11-03T15:49:23
 1ZQZqMudJTHKzGDQ5OL7H5,"L'estro armonico, Concerto for 2 Violins in G Minor, RV 578, Op. 3 No. 2: I. Adagio e spiccato","['Antonio Vivaldi', 'Simon Standage', 'Micaela Comberti', 'Jaap Ter Linden', 'The English Concert', 'Trevor Pinnock']",,,,88960,2026-11-18T15:18:38
 1ZRFGqGsjHl4QX81SFRfE9,Veracruz,['Toña La Negra'],,,,131840,2026-11-18T15:18:38
@@ -2017,7 +2017,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 1hapaziAI9aEirZ2fh2xQT,Goodness of God - Reggae Version,['Steffi Claire'],,,,246449,2026-11-12T20:52:06
 1hbChDNHgkTollxDkMR9VK,Silence feat. Sarah McLachlan - Stereo Express Remix,"['Delerium', 'Sarah McLachlan', 'Stereo Express']",,,,436189,2026-11-03T16:58:32
 1hbGHzjSGIdkuuX45xXteI,They Sleep We Love (Sev's Bay Area Remix) - Mixed,"['thatmanmonkz', 'Seven Davis Jr.', 'Dave Aju', 'Foxxee']",,,,60974,2026-11-18T10:52:40
-1hchcXyOsDcLOM6AA0nFsx,Second Sun,"['Ben Böhmer', 'Nils Hoffmann']",,,,224332,2026-11-16T15:23:32
+1hchcXyOsDcLOM6AA0nFsx,Second Sun,"Nils Hoffmann, Ben Böhmer",,,,224332,2026-11-16T15:23:32
 1hgKVJD0Rh6G2Xp5WTzYWH,Restoration,['Martin Schulte'],,,,410990,2026-11-16T12:53:00
 1hiJiRC5ANYvaFC3heq0TK,"Symphony No. 3 ""Symphony of Sorrowful Songs"": IIb. Lento e Largo – Tranquillissimo ""Mamo, Mamo, Mamo, Niebios Przeczysta Królowo""","['Henryk Górecki', 'Hera Hyesang Park', 'Orchestra del Teatro Carlo Felice', 'Jochen Rieder']",,,,212333,2026-11-18T15:18:38
 1hlpBZQKvvjt69U8hn9s0M,Lost Somewhere in the Day,['efdemin'],,,,386031,2026-11-03T15:49:23
@@ -2330,6 +2330,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 1wmF2oUvxum4MUoCzJkb4T,Surface Tension - Edit,['Nicola Cruz'],,,,222857,2026-11-18T15:18:38
 1wslbrIwALYlhLu2Q2XB28,Canta Bajo,"['La Lupe', 'Mongo Santamaria']",,,,217800,2026-11-18T15:18:38
 1wy0VLQFdSZxhYDWuANvp0,Irene,['Rodrigo Amarante'],,,,197920,2026-11-18T15:18:38
+1x28uLZ7BRma9JgE5Ovuh5,Dockside,BETON,,,,240000,2026-12-08T02:05:03
 1x3aU7KQ7WHIevh24IBk08,P8 - Original Mix,['Zadig'],,,,444240,2026-11-12T20:52:06
 1x4VD53nzgGJNK7510Fw2s,Hisen,['Susumu Yokota'],,,,228680,2026-11-03T16:58:32
 1x4aqnTAz35rNSm7DWaPJt,"2-Part Invention No. 1 in C Major, BWV 772","['Johann Sebastian Bach', 'Angela Hewitt']",,,,66626,2026-11-18T15:18:38
@@ -2857,6 +2858,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 2QhGpDkkhKrgQXtw9EWVPS,Mangwana - A Vision of Panorama Mix,"['Zeke Manyika', 'Faze Action', 'A Vision of Panorama']",,,,404000,2026-11-07T01:58:59
 2QmtAdLjSt0pYLUUipGmt0,OH MY,"['Teksa', 'ATIPIC']",,,,163909,2026-11-07T01:58:59
 2Qn6K6ytz5O3ckq4pH6oV3,Lost in Space,"['Konstantin Sibold', 'KAF3R']",,,,212812,2026-11-21T02:11:38
+2QnKZ1In1i4yT1usVw3oan,It Gets Worse & Worse,Yo Speed,,,,331751,2026-12-08T02:05:03
 2QsDDvIk8B9K9eAj4P1gyU,Havets sång,['Purl'],,,,440482,2026-11-16T12:53:00
 2QxekHjOYDnzNO5w8hu2D9,Empty Out Your Pockets,['Juice WRLD'],,,,135653,2026-11-03T16:18:02
 2QxzrvlkCCtuPLYOpYKbyD,Better - Deeper Mix,['Cody Currie'],,,,382380,2026-11-07T01:58:59
@@ -3271,6 +3273,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 2nWlv5eGarGPiZCoRcNJu5,Diaspora,['Fantastic Man'],,,,356512,2026-11-03T15:49:23
 2nZ3TNNJ77QapkhF8cel0e,Thought Process,"Infiniti, Juan Atkins",,,,266317,2026-11-12T21:15:09
 2na9Oqe9zNngne1hhcTnoX,High Violets,DJ Counselling,,,,269998,2026-11-12T21:15:09
+2ncwkPlvdbLpgd3d1Kvlo6,Everything,"Gotts Street Park, Rosie Lowe",,,,215573,2026-12-07T14:05:03
 2nmgHVFopEAUWTRgBnwN2U,PLAYMAKER,['KindlyNxsh'],,,,124724,2026-11-07T01:58:59
 2no5Pgd8Yx1nTggGGSD9l3,Inolvidable,"['Bebo Valdés', 'Diego El Cigala']",,,,200133,2026-11-18T15:18:38
 2noTwvXJQeKZ3gAk1s23UI,Liar,Univac,,,,326392,2026-11-12T21:15:09
@@ -3304,6 +3307,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 2pRLcPSxahGWU0HOH2OXxJ,Empty Dancefloors,['Yan Cook'],,,,350571,2026-11-12T20:52:06
 2pSIjhJFBuWK8sNBO3F1jv,Steak Um (feat. ScHoolboy Q),"['ScHoolboy Q', 'Black Thought']",,,,208211,2026-11-18T10:52:40
 2pa96dSFmYfIV284Fivscl,Para Los Rumberos,['Tito Puente'],,,,243093,2026-11-18T15:18:38
+2pgW2pJTgWOQlxINOSmJVi,Liquid Programming,Sansibar,,,,364282,2026-12-08T04:05:04
 2pmesl0JcIE7L68lLKBt9u,It Should Be (Free),"['Huerco S.', 'Perko', 'Fergus Jones']",,,,313978,2026-11-03T15:49:23
 2pnZ1QlP4G7lr9wMEqnmoC,240mph,['Atheus'],,,,149461,2026-11-16T12:53:00
 2poXh4p1WZYKkodwqMYFNW,Strong Booze - Transparent Sound Remix 1,['Radioactive Man'],,,,423720,2026-11-16T13:28:46
@@ -3888,7 +3892,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 3McLibRLiUV9ztunoTg291,Da Capo,['Jeroen Search'],,,,389546,2026-11-12T20:52:06
 3McQKUCkleRyLToXUIPzdY,Barbados,['A Vision of Panorama'],,,,320574,2026-11-03T16:58:32
 3Mep8LVvhULlNgkn6oTLNu,PEOPLE IN THE PLACE,"['Silva Bumpa', 'Rossi.', 'A.B.C.']",,,,203105,2026-11-07T01:58:59
-3Mf0NRfSjCz05vnjo3v2wW,View Source,['Aloka'],,,,354000,2026-11-03T15:49:23
+3Mf0NRfSjCz05vnjo3v2wW,View Source,Aloka,,,,354000,2026-11-03T15:49:23
 3MfCnSt07lBCzovkXVrIrF,Guararé - Remastered 2025,"['Ray Barretto', 'Tito Gómez']",,,,338409,2026-11-18T15:18:38
 3MgTrOCP146lidEP2lukyY,Babalú - Remastered,['Bebo Valdés'],,,,169228,2026-11-18T15:18:38
 3MuNFlbjiSrMeKbtS6Zclm,Clouds and Water - Rrose Remix,"['Rrose', 'Minilogue']",,,,398048,2026-11-12T20:52:06
@@ -3967,6 +3971,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 3PzsbWSQdLCKDLxn7YZfkM,I'm On Fire,['Bruce Springsteen'],,,,159313,2026-11-03T15:49:23
 3Q3BiXkIO8qrf9mKwc3mTN,Prípyat',['Boris Divider'],,,,404631,2026-11-03T15:49:23
 3Q4PqrGH2Tgt1y1KBdHCpd,Rumba Guajira - Remastered 2011,['Arsenio Rodríguez'],,,,174785,2026-11-18T15:18:38
+3Q4f82vyCRKCS4rRrU7qCC,Trespassing,Kosh,,,,323260,2026-12-08T12:05:06
 3Q6JygttHJF7yPeDcTheqQ,Ay Candela,['Ibrahim Ferrer'],,,,205133,2026-11-18T15:18:38
 3QCjbuDSw5OHRJaCQ7zKU1,We Will Together Forever - Mixed,"['DJ Sprinkles', 'Hardrock Striker', 'Octo Octa']",,,,251013,2026-11-16T12:53:00
 3QFJTLaNBEgv5BUjIm3d2H,Wreck IV,Peverelist,,,,388500,2026-11-12T21:15:09
@@ -4124,7 +4129,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 3Xyk2VfgnvaxQzy8HgFPS8,Qué Bueno Baila Usted,['Beny Moré'],,,,195812,2026-11-18T15:18:38
 3XzcxB5qTQZQjLbBMNaxDp,Repeat Myself - Rodhad Remix,"['Radio Slave', 'Rodhad']",,,,370573,2026-11-03T16:31:23
 3Y2jXJYwCZC5anQSkIE28R,X-dub II (revisited) - Revisited,['Ovatow'],,,,361764,2026-11-16T12:53:00
-3Y3wN1aaMm3MXaBjpbRdBu,Transport - Carl Craig Remix - DJ Deep & Roman Poncet Rework,"['Carl Craig', 'Juan Atkins', 'Moritz Von Oswald']",,,,470769,2026-11-16T12:53:00
+3Y3wN1aaMm3MXaBjpbRdBu,Transport - Carl Craig Remix - DJ Deep & Roman Poncet Rework,"Juan Atkins, Moritz Von Oswald, Borderland, Carl Craig",,,,470769,2026-11-16T12:53:00
 3YBIGUYAa1WlNzosBjMmp0,Redemtion,"['Kamilo Sanclemente', 'Giovanny Aparicio']",,,,572027,2026-11-16T15:23:32
 3YCYuR7u67g1Jkp8ovSFEW,LIBRA,['DAVID AUGUST'],,,,220467,2026-11-21T02:11:38
 3YEeCOk26Oo6F0eXY0i3rI,Breathing - Extended Mix,"['Malou', 'Ben Böhmer', 'Nils Hoffmann']",,,,380904,2026-11-16T15:23:32
@@ -4343,6 +4348,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 3kOgoEUpRsc86cIZCX7ALp,Play - Objekt Remix,"['James K', 'Objekt']",,,,237600,2026-11-07T01:58:59
 3kRCL0dLbg57DpJIMB2aPt,Neon Portal (Claudio PRC Remix),"['Claudio PRC', 'Forest On Stasys']",,,,406119,2026-11-12T20:52:06
 3kS1aE39L3zPkLdHcMBz1l,We Stood in Fields of Light,"Bvdub, East Of Oceans",,,,1201000,2026-11-12T21:15:09
+3kXx9wyOXsoovEEwMkr7Dr,10000 Dancer,Anthony Rother,,,,493346,2026-12-08T04:05:04
 3kgdMcZQK0f7sMc0QTjbeE,The Weather (Instrumental),"['Black Thought', 'El Michels Affair']",,,,179756,2026-11-18T10:52:40
 3kotCGxtIdRUlX2oOU41A0,Don't You Want It - Mixed,['Davina'],,,,314758,2026-11-18T10:52:40
 3kpEWFAzNVgFTGdxVX3E8w,Phylyps Trak,['Basic Channel'],,,,597367,2026-11-12T21:15:09
@@ -4398,6 +4404,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 3nKi108qWZGC4Ba7Fvtyt0,Warning,['Model 500'],,,,347346,2026-11-18T10:52:40
 3nLbkW4eNtzU4an7VAbphe,Still Doesn't Care,['Luuk Van Dijk'],,,,345015,2026-11-03T15:49:23
 3nNfog9BV3xqtkrHIBYaXp,Blue 13 - Steve Coby Remix,"['Tempelhof', 'Gigi Masin']",,,,608213,2026-11-03T16:58:32
+3nRvRzvh3CqdFv8JC0sdJo,Pkbday,Gesloten Cirkel,,,,364527,2026-12-08T02:05:03
 3nZgoaaTq9Y79gsZsGoqEh,Alone,['Adana Twins'],,,,459808,2026-11-03T16:58:32
 3niofqU7cWwBtf4BkiylMr,el cielo no es de nadie - Edit,['Ela Minus'],,,,221953,2026-11-16T12:53:14
 3nnN24bKSmmvHNOk44FX5E,In Memory,Patrick Holland,,,,312096,2026-11-12T21:15:09
@@ -4586,6 +4593,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 3wsWRUS06lRAhSiZvfdooR,Snooze 4 Love,['Todd Terje'],,,,488135,2026-11-03T16:58:32
 3wytE1CpXkaTkkuy8vs0nz,Una Aventura Mas,"['Jorge Oñate', 'Álvaro López']",,,,254093,2026-11-16T12:53:00
 3x4xn0YATLCOzB81BbNcbU,Kahn,['Gigi'],,,,227000,2026-11-03T16:18:02
+3x6CEyquRREaQ9ZBbBhrGe,Ghost Dance,"Brunello, Vargas",,,,372480,2026-12-07T14:05:03
 3x9Yg3j9TB1EqtZvBJqahH,Further Spiralling Down,Anatolian Weapons,,,,354565,2026-11-12T21:15:09
 3xFhPv8bxNHNMEZm2bJiMb,Stillpoint,['Purl'],,,,585212,2026-11-16T12:53:00
 3xJW4rrff7M1jD8t1J5Dj0,Hope We Never Surface,['Two Lone Swordsmen'],,,,143626,2026-11-03T15:49:23
@@ -4970,7 +4978,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 4ErtZL6YBxc0YbBRr8CjpI,Cyber Skin - Schacke Remix,"['Omon Breaker', 'Schacke', 'Supergloss']",,,,358432,2026-11-12T20:52:06
 4ExtqIKNZLLmatRTVzlzFu,"Consolations, S. 172: No. 3, Lento placido","['Franz Liszt', 'Khatia Buniatishvili']",,,,312813,2026-11-18T15:18:38
 4F4XbR8oZKp4iNj1WAq11d,Beethoven 250,['A Winged Victory for the Sullen'],,,,251560,2026-11-12T20:52:06
-4F6dlpCLyi8jWWFEjdxCQ0,Moments - Ben Böhmer & Nils Hoffmann Remix,"['Kidnap', 'Ben Böhmer', 'Nils Hoffmann', 'Leo Stannard']",,,,250206,2026-11-16T15:23:32
+4F6dlpCLyi8jWWFEjdxCQ0,Moments - Ben Böhmer & Nils Hoffmann Remix,"Kidnap, Leo Stannard, Ben Böhmer, Nils Hoffmann",,,,250206,2026-11-16T15:23:32
 4FDFUM1CC2JT3jchEGnvsB,Reverence,"Function, Nastia Reigel",,,,349500,2026-11-12T21:15:09
 4FEe7mAeqNdhAtlpZ1jo1R,Rumba,['Bawrut'],,,,481814,2026-11-10T13:42:29
 4FGO1qsLMZ22X31CGmitlr,Fault Line - Plaid Remix,"['Chris Liebing', 'Ralf Hildenbeutel', 'Miles Cooper Seaton', 'Plaid']",,,,348387,2026-11-03T15:49:23
@@ -5761,7 +5769,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 4uxPYDEhqrkxb2FwyuMKdF,ITO,['Rod Modell'],,,,355200,2026-11-16T12:53:00
 4v0weuF468xAeMvPcambCX,"Suite in D Minor-Major, RCT 1: XVIII. Les cyclopes - Live at Großes Festspielhaus, Salzburg Festival, 2016","['Jean-Philippe Rameau', 'Grigory Sokolov']",,,,239906,2026-11-18T15:18:38
 4v1hsWUCAtm0f8x3bJMWwj,Bahia,['Antigone'],,,,308097,2026-11-12T20:52:06
-4v2EuZGI2keGtmUoOBucwk,Spur,['Helena Hauff'],,,,258798,2026-11-03T15:58:30
+4v2EuZGI2keGtmUoOBucwk,Spur,Helena Hauff,,,,258798,2026-11-03T15:58:30
 4v5EK6bCLCceOBUII6H8yS,たまんないね,['吉村 宏'],,,,222447,2026-11-03T16:58:32
 4v6tUYejx48ZyOlXO3mOqn,"Massenet: 10 Pièces de genre, Op. 10: No. 5, Mélodie ""Élégie""","['Jules Massenet', 'Alexandre Tharaud']",,,,124386,2026-11-18T15:18:38
 4v7kKFlEDmpVToHOICsXaM,Hooked,['NOTION'],Hooked,2019-11-01,,206250,2025-03-16T15:14:32Z
@@ -6110,14 +6118,14 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 5DlHIr2yBNmmz7A3sV7Gyc,Found A Way - DJ Mix,['Round Four'],,,,122306,2026-11-16T12:53:00
 5DleOS6sc6C4xVUphyihK1,Random Pain,"['Jensen Interceptor', 'Assembler Code']",,,,346933,2026-11-07T01:58:59
 5Do1iYJ5MELHEcrRFXUCqS,Concave,Aloka,Concave / Convex,2019-03-01,,303258,2026-02-11T06:10:27Z
-5DsrE8bJhyk5Gxo4q0ZKW1,Lover's Crime - The Hacker Remix,"['Years Of Denial', 'The Hacker']",,,,352523,2026-11-03T15:49:23
+5DsrE8bJhyk5Gxo4q0ZKW1,Lover's Crime - The Hacker Remix,"Years Of Denial, The Hacker",,,,352523,2026-11-03T15:49:23
 5Dync3Py6TIkcpq9aSGtfl,Ritmo Lilly Wood - Slowed,"['Mc Oliveira', 'FreesTyle Sounds', 'MC Star Rj', 'DJ ML ORIGINAL', 'DJ LKC ORIGINAL', 'DJ MTN']",,,,160288,2026-11-07T01:58:59
 5E0FlnYaZBf3GVf19Gndfe,South Bend,Yotam Avni,,,,376619,2026-11-12T21:15:09
 5E7iMVIKpBcZPVcHs6ccTv,Idilio Trunco,['Los Visconti'],,,,147573,2026-11-16T12:53:00
 5E7tF1fpcQlT7dv2nzk0zD,Call Me When You Leave (feat. Lucile),"Oscar and the Wolf, Lucile",,,,258733,2026-11-26T18:05:04
 5E8kItvfqBycrEFTpSajqs,Danza De La Lluvia,Polygonia,,,,424400,2026-11-12T21:15:09
 5EAtZRQPWrt2OtkJjMdLH2,In Time,['Rodrigo Amarante'],,,,210614,2026-11-18T15:18:38
-5EGaUEnzZjoNiIlFzbyNK1,Gravity,"['Delhia De France', 'Monkey Safari']",,,,329670,2026-11-18T11:47:41
+5EGaUEnzZjoNiIlFzbyNK1,Gravity,"Monkey Safari, Delhia De France",,,,329670,2026-11-18T11:47:41
 5EHjnZTvLkiOiviR3OD46M,Suffocating窒 - 現場,"7Vevive, grouper",,,,133193,2026-11-12T21:15:09
 5EIZUAQMspvtQvnZE1v4ey,Que Quiere Esa Música Esta Noche,"['El Sexteto Miramar', 'Rodolfo Aicardi']",,,,194668,2026-11-16T12:53:00
 5ENmhAV3061zYYhH9eekL0,Mack Equation,['Rick Wade'],,,,289932,2026-11-16T12:53:00
@@ -7067,6 +7075,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 60P4X4J5akassqZlfpG1lM,Como Voy a Olvidarte,"['Varios', 'Rodolfo Aicardi']",,,,211591,2026-11-16T12:53:00
 60R2C0PhXpQ1Ro0KZNqujp,Make It Stay,"['Lauer', 'Dena']",,,,258021,2026-11-03T15:49:23
 60SXh7HWwIy4ZeiQAE8tmK,Lapacha - Original Live Mix,Kollektiv Turmstrasse,,,,537927,2026-11-03T16:58:32
+60UVD6c9vICieon5Vs9plD,Broken Remote,London Modular Alliance,,,,302759,2026-12-08T02:05:03
 60cAn5puZpX0W5DS0POfPF,Androgenous,['Kenny Larkin'],,,,311853,2026-11-18T13:07:12
 60dyhittzt2ETdXgyVAAL6,Prefix,"['Fadi Mohem', 'Ben Klock']",,,,339400,2026-11-12T20:52:06
 60lHEAU0NPcP5jmsMlE6HW,Ódiame,"['Diego Guerrero', 'Muerdo', 'Barbaro Crespo aka Machito']",,,,257770,2026-11-18T15:18:38
@@ -7485,7 +7494,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 6Mx1BuRjrYZeKqEDkEG6wX,At The End,Viken Arman,,,,274323,2026-11-16T15:23:32
 6N0LjfP5WCGlwNUYeUbzmH,Balance,Yan Cook,,,,344052,2026-11-12T21:15:09
 6N0fQaUb7UV3JQnXs33mdE,Make Up Your Mind - Slight Return Mix,['Swayzak'],,,,370066,2026-11-18T10:52:40
-6NCxXrSTFtupZRDuA5JeYw,Aquarazorda,['Drexciya'],,,,352809,2026-11-18T10:52:40
+6NCxXrSTFtupZRDuA5JeYw,Aquarazorda,Drexciya,,,,352809,2026-11-18T10:52:40
 6NDoytd28adyw1ZvsJI1vL,Long Nights Alone - Intro,"['SUBSTANCE810', 'Observe Since 98']",,,,120015,2026-11-12T20:52:06
 6NIDXfKRdyMCycjWUTyp5C,Fever,"['Lhasa De Sela', 'Yves Desrosiers']",,,,152066,2026-11-18T15:18:38
 6NIqs8jqZbS03apG1bhcP3,Feelit,['Functionist'],,,,218139,2026-11-10T13:42:29
@@ -7536,7 +7545,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 6PslLP8aOsBre5vzdXKEQr,Closer - Edit,['Jaden Thompson'],,,,176612,2026-11-16T13:28:46
 6PthvT7olgWykKpbqTKY8i,First Departure,Chihei Hatakeyama,,,,135053,2026-11-12T21:15:09
 6PxZki5DK3aUXObAvw8Csh,Loop 2,['Kenny Larkin'],,,,268600,2026-11-18T13:07:12
-6Q0yIk2L4Tnl40Lawqq1iE,Decommission Me,"['James Shinra', 'Client_03']",,,,267700,2026-11-07T01:58:59
+6Q0yIk2L4Tnl40Lawqq1iE,Decommission Me,"Client_03, James Shinra",,,,267700,2026-11-07T01:58:59
 6Q5uDNuuFYa8ToL3CCoHPC,Poison Tree,['Grouper'],,,,196893,2026-11-12T20:52:06
 6QAgGdavQJaNsEcUrN6QDz,Popcorn Beats - umami Remix,"['Stereo Express', 'Stavroz']",,,,378997,2026-11-03T16:58:32
 6QCG5L1q5UO4YYcs4o8J9Q,Personal Velocity,['Purelink'],,,,262105,2026-11-03T15:49:23
@@ -7569,7 +7578,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 6Ry1ACOniOv7tmvErETfAI,Holowuka,['Sraunus'],,,,620500,2026-11-16T12:53:00
 6S5OLNh4U9TD368BXUDz7l,Wait And See,"[""B'MIND""]",,,,190551,2026-11-16T12:53:00
 6S672BeUow5jTxxuHdU9EJ,Starlight - Moritz Mix,"['Model 500', 'Moritz Von Oswald']",,,,386920,2026-11-17T23:00:06
-6S9fwblHAkALIrnlqOn5kh,Sense,['Baril'],,,,246093,2026-11-18T11:47:41
+6S9fwblHAkALIrnlqOn5kh,Sense,Baril,,,,246093,2026-11-18T11:47:41
 6SFZ8KH9M7n10UZIyCbOnA,No Me Platiques Mas,['Lucho Gatica'],,,,193000,2026-11-18T15:18:38
 6SLmXcSlZeQyNhFhVagomK,Calm Down,['Answer Code Request'],,,,354711,2026-11-03T16:31:23
 6SV5iCSsY40LF0X5gWdvYH,NOCTURNE,['Aleksandir'],,,,253499,2026-11-03T15:49:23
@@ -7602,6 +7611,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 6UPdoH94Gy5pL8c1m22sYc,World's End,['Jossy Mitsu'],,,,344426,2026-11-03T15:49:23
 6UUefOLs6X9fyT3BS7Fc4s,Satellites,['Dopplereffekt'],,,,173960,2026-11-18T10:52:40
 6UYqH33JZXC788WpQwIlrO,Maria de los Guardias,['Helenita Vargas'],,,,190986,2026-11-18T15:18:38
+6UbQ3bUDswGYl77BFKeRRk,Elastic Touch,Aloka,,,,288096,2026-12-08T02:05:03
 6UhZJArgiJb82pkfOuQ54a,Spicy (feat. Ginger) - Edit,"['Boris Brejcha', 'Ginger']",,,,211200,2026-11-03T16:58:32
 6UrmBbjUITM6pSFsKNj0f8,Wish You Were - Guy Mantzur Remix,"['Black Coffee', 'Msaki', 'Guy Mantzur']",,,,512947,2026-11-07T01:58:59
 6UuMjJ2WHUTS1lwrDUDXiS,Mechanic moles,dynArec,,,,149989,2026-11-12T21:15:09
@@ -7617,7 +7627,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 6VSp1UldlPIwAWW4bZ3s0i,Ranta,['Vladislav Delay'],,,,271813,2026-11-16T12:53:00
 6VWDRAooPQC84exa4ZSrvv,Instant Gods Out Of The Box - 2023 Remaster,['Arovane'],,,,275439,2026-11-16T12:53:00
 6VbXNbFCAJYvJEOh1kBUpI,Sunshine Easy,['Lauer'],,,,324638,2026-11-16T13:28:46
-6VgC7VWTfOJauZRjkwA6ZU,Uvanet,"['Chris Avantgarde', 'Recondite']",,,,368080,2026-11-16T15:23:32
+6VgC7VWTfOJauZRjkwA6ZU,Uvanet,"Chris Avantgarde, Recondite",,,,368080,2026-11-16T15:23:32
 6Vkr7xs2qo9rr2YSP22dmV,"Matthäus-Passion, BWV 244, Pt. 2: No. 44, Chorale. Befiel du deine Wege","['Johann Sebastian Bach', 'The Hilliard Ensemble']",,,,84226,2026-11-18T15:18:38
 6VnJxuS7PPiXOtnTY4416s,Far-Flung,['Gi Gi'],,,,470400,2026-11-07T01:58:59
 6VqRQKCnS5L2mh3ziTyeI7,Cali Drought - Mixed,['Lone'],,,,181765,2026-11-18T10:52:40
@@ -7774,7 +7784,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 6e2pwVmuj9bkzbxtrvuTSX,"Música callada I: No. 8, Semplice","['Federico Mompou', 'Stephen Hough']",,,,44266,2026-11-18T15:18:38
 6eALRFRrtNNC9RdEOhs2ma,Nannytown,['Underground Resistance'],,,,301786,2026-11-12T03:30:12
 6eH9THqxr5yGxAAdzXOJbm,Sonic Synergy,['Oscar Mulero'],,,,355755,2026-11-07T01:58:59
-6eHm8kpxPwQfYhaZ6FbVvY,Tell Me One More Time - Mona Yim Remix,"['DJ Seinfeld', 'Mona Yim']",,,,208190,2026-11-03T15:49:23
+6eHm8kpxPwQfYhaZ6FbVvY,Tell Me One More Time - Mona Yim Remix,"DJ Seinfeld, Mona Yim",,,,208190,2026-11-03T15:49:23
 6eHw8zFXGSjqMAd7KfxGfV,I-94 - Remastered,"Infiniti, Juan Atkins",,,,273430,2026-11-12T21:15:09
 6eJ6Ygi5UlvIeGzWHB2Qxy,Latexa,['Antigone'],,,,344801,2026-11-12T20:52:06
 6eSYrZrueocTwrVPbbhahS,lawless world (number three),['Vladislav Delay'],,,,554733,2026-11-16T12:53:00
@@ -8664,7 +8674,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 7bZAuZlhRWIVwTVvhz7n6Q,Floating On Salt Water,A Sagittariun,,,,245399,2026-11-03T21:00:04
 7beoRG4NavkhAbOEXtqwpK,Cracks In The Glass - PRZ Remix,"['PRZ', 'Captain Mustache', 'Dynarec']",,,,299506,2026-11-10T13:42:29
 7bhfPxNDc3Wtzu5Fx8FnNx,"Circle of Life - From ""The Lion King"" Soundtrack","['Carmen Twillie', 'Lebo M.', 'Carmen Twillie', 'Lebo M.', 'Carmen Twillie', 'Lebo M.', 'Carmen Twillie', 'Lebo M.']",,,,237560,2026-11-10T13:42:29
-7bhp992MbLQU8QKxT4DXZy,Midas Touch,['Yotam Avni'],,,,403251,2026-11-03T15:49:23
+7bhp992MbLQU8QKxT4DXZy,Midas Touch,Yotam Avni,,,,403251,2026-11-03T15:49:23
 7bp5DfkdK1OAvNJ1U4HfDA,Shadowboxin',"['GZA', 'Method Man']",Liquid Swords,1995-11-07,,209973,2023-02-10T18:24:51Z
 7bqe0mNTl2Ql9JwmM8nkFg,Thistle,"['Skrillex', 'Blawan', 'Mc Dricka', 'Randomer']",,,,235034,2026-11-03T15:49:23
 7bqytRU8u6CIdNfNPCfo1U,CHELSEA,"['YKB', 'BOLA BMH', '1DRAG']",,,,160000,2026-11-07T01:58:59
@@ -8850,7 +8860,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 7mODzaynOzh6TltnAMpNSa,Absence Of Being - DJ Mix,['Sansibar'],,,,97040,2026-11-18T10:52:40
 7mY1LR71yeCJWYcNGT5xMF,The Coup,"['MEUTE', 'Henrik Schwarz']",,,,300168,2026-11-16T15:23:32
 7maSJr7slfxD7zWlUlDuuz,Alpha Prime,['Petar Dundov'],,,,486622,2026-11-16T15:23:32
-7meJ8QcZsFz2ZndIg3g8ap,TranSonicDelta_A5,['Client_03'],,,,259066,2026-11-07T01:58:59
+7meJ8QcZsFz2ZndIg3g8ap,TranSonicDelta_A5,Client_03,,,,259066,2026-11-07T01:58:59
 7mkGyBb7Bhftg5St3Aka5K,Warming Up,['Galcher Lustwerk'],,,,216000,2026-11-03T16:18:02
 7mkiY469rMLRMlTYmqQ2eT,Derinkuyu,Konduku,,,,409411,2026-11-12T21:15:09
 7mla8hBokKIZBdBseOHeRB,Pulse XVIII,['Peverelist'],,,,375047,2026-11-03T15:49:23

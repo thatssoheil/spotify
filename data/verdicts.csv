@@ -8,3 +8,5 @@ track_id,lane,verdict,reason,at
 6hYDLldh9zlzQtgjLB0Zr5,,reject,U Gotta Believe (removed by Soheil),2026-11-03T15:49:24
 0XnOw74cs2EEHDyuaMZl25,Broken,reject,"Juan Atkins - Session 1 (0.58 valence, brightest record in a <=0.50 lane, 11.7 min; rejected by Soheil 2026-11-14)",2026-11-16T12:52:59
 5tMMwt4iwS2fVm7KmGjxH4,Broken,reject,"Pangaea - Installation (mid-set +0.41 energy cliff to 0.94, only major-key record in the lane; rejected by Soheil 2026-11-14)",2026-11-16T12:52:59
+3KSQ7Qu7094gKAJayYciII,Deep,reject,"Avangart Tabldot — My God, You Never Loved Me (removed from the lane by Soheil 2026-12-08: pos 1/10 (opener), 120.0 BPM, E=0.49 vs set 0.63, 5.2 min vs 4.15 between the rest, no plays since delivery)",2026-12-08T08:00:38
+4qoOy1JM2jsd6l1vs8DRuq,Deep,reject,"Bawrut — Clapa (removed from the lane by Soheil 2026-12-08: pos 3/10 (front third), 120.0 BPM, E=0.91 vs set 0.63, 7.0 min vs 4.15 between the rest, no plays since delivery)",2026-12-08T08:00:38

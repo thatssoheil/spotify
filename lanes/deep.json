@@ -7,131 +7,134 @@
  ],
  "chain": [
   {
-   "id": "3KSQ7Qu7094gKAJayYciII",
+   "id": "31zTeINz22W9ttYsWqnng1",
    "bpm": 120.0,
-   "cam": "9B",
-   "E": 0.493,
-   "V": 0.116,
-   "name": "My God, You Never Loved Me",
+   "cam": "11B",
+   "E": 0.783,
+   "V": 0.363,
+   "name": "The Trip",
    "art": [
-    "Avangart Tabldot"
+    "Eagles & Butterflies"
    ],
-   "dur": 5.238883333333333
+   "dur": 7.477333333333333
   },
   {
-   "id": "6S9fwblHAkALIrnlqOn5kh",
+   "id": "63XQAKlZDwweHUzoLeEibo",
    "bpm": 120.0,
-   "cam": "3A",
-   "E": 0.933,
-   "V": 0.0939,
-   "name": "Sense",
+   "cam": "9A",
+   "E": 0.485,
+   "V": 0.472,
+   "name": "Of Muses and Slaves",
    "art": [
-    "Baril"
+    "Henry Saiz"
    ],
-   "dur": 4.10155
+   "dur": 3.70535
   },
   {
-   "id": "4qoOy1JM2jsd6l1vs8DRuq",
+   "id": "4A4Q7oe9jOpRdXM8dTqBxh",
    "bpm": 120.0,
-   "cam": null,
-   "E": 0.913,
-   "V": 0.477,
-   "name": "Clapa",
+   "cam": "12A",
+   "E": 0.547,
+   "V": 0.0639,
+   "name": "Rave Flute",
    "art": [
-    "Bawrut"
+    "Henry Saiz"
    ],
-   "dur": 6.980666666666667
+   "dur": 5.920016666666666
   },
   {
-   "id": "1hchcXyOsDcLOM6AA0nFsx",
+   "id": "32fdWZrgtAX2VRqCGkIuaF",
    "bpm": 120.0,
-   "cam": "10B",
-   "E": 0.409,
-   "V": 0.181,
-   "name": "Second Sun",
+   "cam": "7B",
+   "E": 0.569,
+   "V": 0.0693,
+   "name": "9 Days",
    "art": [
-    "Ben Böhmer",
+    "Julia Church",
     "Nils Hoffmann"
    ],
-   "dur": 3.7388666666666666
+   "dur": 3.96175
   },
   {
-   "id": "4F6dlpCLyi8jWWFEjdxCQ0",
+   "id": "4V5CI7i0zZJxXUgwzfjuDI",
    "bpm": 121.0,
-   "cam": "6A",
-   "E": 0.524,
-   "V": 0.283,
-   "name": "Moments - Ben Böhmer & Nils Hoffmann Remix",
+   "cam": "12A",
+   "E": 0.74,
+   "V": 0.301,
+   "name": "Hide U",
    "art": [
-    "Kidnap",
-    "Ben Böhmer",
-    "Nils Hoffmann",
-    "Leo Stannard"
+    "Marten Lou",
+    "Kosheen",
+    "Isidoros"
    ],
-   "dur": 4.1701
+   "dur": 3.80165
   },
   {
-   "id": "6VgC7VWTfOJauZRjkwA6ZU",
+   "id": "4wmtjVvJE2EkHfJDa5IILU",
    "bpm": 122.0,
-   "cam": "6A",
-   "E": 0.445,
-   "V": 0.182,
-   "name": "Uvanet",
+   "cam": "10A",
+   "E": 0.585,
+   "V": 0.348,
+   "name": "Birdsong - Super Flu Remix",
    "art": [
-    "Chris Avantgarde",
-    "Recondite"
+    "Claptone",
+    "Zola Blood",
+    "Super Flu"
    ],
-   "dur": 6.134666666666667
+   "dur": 7.60655
   },
   {
-   "id": "12W6ykZdXtGPmNfgJzJmEP",
+   "id": "5k1S9YYZUlxD8R57KFjh8p",
    "bpm": 123.0,
-   "cam": "4B",
-   "E": 0.659,
-   "V": 0.224,
-   "name": "Better Than This",
+   "cam": "11A",
+   "E": 0.491,
+   "V": 0.488,
+   "name": "The Melody - Henrik Schwarz Remix",
    "art": [
-    "Bedouin"
+    "Carl Craig",
+    "Henrik Schwarz",
+    "Francesco Tristano",
+    "Les Siècles",
+    "François-Xavier Roth"
    ],
-   "dur": 3.902433333333333
+   "dur": 7.6946666666666665
   },
   {
-   "id": "6eHm8kpxPwQfYhaZ6FbVvY",
+   "id": "6nnLUzmXArmWvtEEzfkqk5",
    "bpm": 124.0,
    "cam": null,
-   "E": 0.663,
-   "V": 0.145,
-   "name": "Tell Me One More Time - Mona Yim Remix",
+   "E": 0.49,
+   "V": 0.465,
+   "name": "Empty Hours",
    "art": [
-    "DJ Seinfeld",
-    "Mona Yim"
+    "Echonomist",
+    "Alexandros Miaris"
    ],
-   "dur": 3.4698333333333333
+   "dur": 6.064433333333334
   },
   {
-   "id": "5EGaUEnzZjoNiIlFzbyNK1",
+   "id": "4zvvaeK1lKZ7m4iUE1E6i6",
    "bpm": 125.0,
-   "cam": "4A",
-   "E": 0.693,
-   "V": 0.461,
-   "name": "Gravity",
+   "cam": "5B",
+   "E": 0.926,
+   "V": 0.305,
+   "name": "Levitize",
    "art": [
-    "Delhia De France",
-    "Monkey Safari"
+    "Dosem"
    ],
-   "dur": 5.4945
+   "dur": 4.192
   },
   {
-   "id": "7bhp992MbLQU8QKxT4DXZy",
+   "id": "2QBMxByChhXHhlzFLz58Ys",
    "bpm": 126.0,
-   "cam": "9B",
-   "E": 0.594,
-   "V": 0.309,
-   "name": "Midas Touch",
+   "cam": "9A",
+   "E": 0.6,
+   "V": 0.048,
+   "name": "Jorniel",
    "art": [
     "Yotam Avni"
    ],
-   "dur": 6.72085
+   "dur": 7.030333333333333
   }
  ]
 }

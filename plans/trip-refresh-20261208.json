@@ -1,0 +1,148 @@
+{
+ "lane": "Trip",
+ "cycle": "20261208",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "notes": [
+  "NIGHT DRIVE: full rotation - none of the 12 ids live since 2026-12-07 appears; 52 free pool ids / 19 free lead artists this cycle, 12 used, one per lead artist",
+  "feedback: the removal scan found 0 cuts in Trip (and 0 in Broken, 2 in Deep), so this set keeps the surviving 2026-12-07 register rather than moving away from it",
+  "close designed first: Fyfe with Iskra Strings at 0.42 energy / 0.04 valence on strings and one voice - a quiet landing, no crescendo",
+  "arc: bare voice open -> 0.75-0.77 lift -> 0.87 -> 0.95 crest at #10 -> 0.59 -> 0.42 close; the set ends quieter than it starts and the median energy is 0.59 against the kept set's 0.565",
+  "excluded by name, as in the last cycle: ODESZA, Anyma, CAMELPHAT, Gryffin, KC Lights, Franky Wah (festival register), Chromatics' Running Up That Hill and Girls Just Wanna Have Dub (covers), Sohno and BLOW RECORDS (unverified acts from search collisions)",
+  "one track (Emilie Nicolas, the opener) has no trackify row: opener chosen on the voice that closed the last set on a later album track; the other eleven carry measured energy/valence/loudness",
+  "12 tracks, 43.7 min against the lane's 65-minute cap; one record per lead artist, no repeated song"
+ ],
+ "tracks": [
+  {
+   "id": "77K00KJNqFcj6KZE6CtCw4",
+   "name": "Oh Love",
+   "artists": "Emilie Nicolas",
+   "bpm": null,
+   "energy": null,
+   "valence": null,
+   "loudness": null,
+   "minutes": 3.04,
+   "why": "opens on bare voice and cold space - Emilie Nicolas, the same voice that closed the last set alone, now to begin it: no drums, no groove, just the room"
+  },
+  {
+   "id": "1l4W91HGWsJOLIfMiss4bp",
+   "name": "No Surprise",
+   "artists": "Warhaus",
+   "bpm": 124.996,
+   "energy": 0.461,
+   "valence": 0.548,
+   "loudness": -8.564,
+   "minutes": 3.74,
+   "why": "Warhaus at 0.46 / -8.6 dB - the band that opened the last set returns with a new record: low, unhurried, close-miked, the car pulling out"
+  },
+  {
+   "id": "59QJsTw38Jj13WnR1qz1MC",
+   "name": "Got To Be Good",
+   "artists": "Gotts Street Park, Pip Millett",
+   "bpm": 89.945,
+   "energy": 0.504,
+   "valence": 0.675,
+   "loudness": -9.119,
+   "minutes": 2.67,
+   "why": "Gotts Street Park with Pip Millett at 0.50 - a low, sensual soul groove, voice set back in the mix, the headlights settling"
+  },
+  {
+   "id": "00axgzroYkux1s1srQwxWP",
+   "name": "Shadow",
+   "artists": "Chromatics",
+   "bpm": 106.604,
+   "energy": 0.543,
+   "valence": 0.534,
+   "loudness": -9.263,
+   "minutes": 3.74,
+   "why": "Chromatics at 0.54 - deadpan synth and Ruth Radelet over a slow pulse, wet asphalt under the tyres"
+  },
+  {
+   "id": "0u9vMnJ1897Dd5qNxjYnrz",
+   "name": "sever",
+   "artists": "iamamiwhoami, ionnalee",
+   "bpm": 140.784,
+   "energy": 0.562,
+   "valence": 0.0643,
+   "loudness": -6.285,
+   "minutes": 3.97,
+   "why": "iamamiwhoami at 0.56 / valence 0.06 - cold, eerie, a small sinister turn of the key before the night opens up"
+  },
+  {
+   "id": "7oFef7lgYDeQDTS65hyFOi",
+   "name": "New Boo",
+   "artists": "Kwamie Liv",
+   "bpm": 127.931,
+   "energy": 0.61,
+   "valence": 0.833,
+   "loudness": -9.07,
+   "minutes": 3.44,
+   "why": "Kwamie Liv at 0.61 - smoky, unhurried dark pop, the first real weight in the low end"
+  },
+  {
+   "id": "2hn11FTEwM9YrJyz3XnU5M",
+   "name": "Love Language",
+   "artists": "Zinadelphia",
+   "bpm": 93.118,
+   "energy": 0.745,
+   "valence": 0.722,
+   "loudness": -4.888,
+   "minutes": 3.48,
+   "why": "Zinadelphia at 0.75 - the lift: a wider room, a drum kit arriving, still minor and unimpressed"
+  },
+  {
+   "id": "0xECkiH2ooS63wgQKqBmdk",
+   "name": "Don't Wait for Us",
+   "artists": "BLOW",
+   "bpm": 112.016,
+   "energy": 0.767,
+   "valence": 0.508,
+   "loudness": -7.961,
+   "minutes": 4.34,
+   "why": "BLOW at 0.77 / -8.0 dB - the night gets its speed; a hard, close vocal over a tight electronic bed"
+  },
+  {
+   "id": "0LiXd8DgPozcJVQq3QceEh",
+   "name": "Bicep",
+   "artists": "TR/ST",
+   "bpm": 108.002,
+   "energy": 0.869,
+   "valence": 0.266,
+   "loudness": -7.34,
+   "minutes": 4.62,
+   "why": "TR/ST at 0.87 - the last breath before the crest: black, mechanical, Bicep hits like a door closing"
+  },
+  {
+   "id": "3Bd2WMsjL9XbMQeuzBSN1t",
+   "name": "Motion",
+   "artists": "Boy Harsher",
+   "bpm": 118.006,
+   "energy": 0.952,
+   "valence": 0.888,
+   "loudness": -8.308,
+   "minutes": 4.0,
+   "why": "the crest and the only record that hits - Boy Harsher at 0.95, a proven voice in this lane, slow and loud and black"
+  },
+  {
+   "id": "1awQLv1J6LkeEQ5co4OOoQ",
+   "name": "All I Ever Asked",
+   "artists": "Rachel Chinouriri",
+   "bpm": 115.028,
+   "energy": 0.59,
+   "valence": 0.916,
+   "loudness": -6.171,
+   "minutes": 3.63,
+   "why": "the throttle comes off - Rachel Chinouriri at 0.59, a small sad guitar song for the empty road"
+  },
+  {
+   "id": "1W1bgMxuKbMoCvb0Uz7D3c",
+   "name": "Peaks",
+   "artists": "Fyfe, Iskra Strings",
+   "bpm": 134.597,
+   "energy": 0.421,
+   "valence": 0.0391,
+   "loudness": -8.46,
+   "minutes": 3.02,
+   "why": "closes at 0.42 / valence 0.04 / -8.5 dB on strings and a single voice, quieter than it opened - the car stopped, the night over"
+  }
+ ]
+}

@@ -7,101 +7,103 @@
  ],
  "chain": [
   {
-   "id": "73dvJeU6RwHP4ECdj903Zm",
-   "bpm": 126.0,
-   "cam": "11B",
-   "E": 0.595,
-   "V": 0.0619,
-   "name": "IntrospectionDecimator",
+   "id": "6NCxXrSTFtupZRDuA5JeYw",
+   "bpm": 126.3,
+   "cam": "1A",
+   "E": 0.918,
+   "V": 0.149,
+   "name": "Aquarazorda",
    "art": [
-    "Client_03"
+    "Drexciya"
    ],
-   "dur": 4.735766666666667
+   "dur": 5.88015
   },
   {
-   "id": "0yploXpGrjABP1my5oyV8O",
+   "id": "5DsrE8bJhyk5Gxo4q0ZKW1",
    "bpm": 128.0,
-   "cam": "6A",
-   "E": 0.806,
-   "V": 0.0673,
-   "name": "Nostalgia System Cache Dump",
+   "cam": "1B",
+   "E": 0.893,
+   "V": 0.383,
+   "name": "Lover's Crime - The Hacker Remix",
    "art": [
-    "Client_03"
+    "Years Of Denial",
+    "The Hacker"
    ],
-   "dur": 3.9376166666666665
+   "dur": 5.875383333333334
   },
   {
-   "id": "6r9w4SQ3FpsYlUsUZi2ouM",
+   "id": "3Y3wN1aaMm3MXaBjpbRdBu",
    "bpm": 130.0,
-   "cam": "10A",
-   "E": 0.867,
-   "V": 0.274,
-   "name": "Red Light District",
-   "art": [
-    "Anthony Rother"
-   ],
-   "dur": 6.904883333333333
-  },
-  {
-   "id": "6pV7JO7Fx7dF1M826nVu7l",
-   "bpm": 132.0,
-   "cam": "11A",
-   "E": 0.967,
-   "V": 0.323,
-   "name": "Lab 8",
-   "art": [
-    "Cignol"
-   ],
-   "dur": 5.0
-  },
-  {
-   "id": "3BhPcVp2yFGF7O5hrm31rc",
-   "bpm": 134.0,
    "cam": "9B",
-   "E": 0.722,
-   "V": 0.0914,
-   "name": "When The Sun Goes Down",
+   "E": 0.798,
+   "V": 0.307,
+   "name": "Transport - Carl Craig Remix - DJ Deep & Roman Poncet Rework",
    "art": [
-    "Anthony Rother"
+    "Carl Craig",
+    "Juan Atkins",
+    "Moritz Von Oswald"
    ],
-   "dur": 8.740083333333333
+   "dur": 7.84615
   },
   {
-   "id": "3K6ms1vFgFiT8jJiRxNoB7",
-   "bpm": 136.0,
-   "cam": "10B",
-   "E": 0.91,
-   "V": 0.0389,
-   "name": "Convex",
+   "id": "3bw9Epk1Dw4J4DOvQXWLgW",
+   "bpm": 132.0,
+   "cam": "4B",
+   "E": 0.779,
+   "V": 0.329,
+   "name": "Plankton",
    "art": [
-    "Aloka"
+    "Morphology"
    ],
-   "dur": 5.445533333333334
+   "dur": 5.704633333333334
   },
   {
-   "id": "2qA6PwbkqRPk3rNTp0MHqQ",
-   "bpm": 138.0,
-   "cam": null,
-   "E": 0.889,
-   "V": 0.0756,
-   "name": "Mind Wash",
+   "id": "7cYSQ4M48bgy8xWKkK8Yu8",
+   "bpm": 133.8,
+   "cam": "12A",
+   "E": 0.908,
+   "V": 0.3,
+   "name": "Depressurization",
    "art": [
-    "Aloka"
+    "Drexciya"
    ],
-   "dur": 5.833333333333333
+   "dur": 5.0712166666666665
   },
   {
-   "id": "3UFnBcMSsdnyDFr1xpXnQq",
-   "bpm": 142.0,
-   "cam": "11B",
-   "E": 0.79,
-   "V": 0.444,
-   "name": "Futuros",
+   "id": "692idgjq1NnU7mrB51GEFP",
+   "bpm": 135.8,
+   "cam": "4B",
+   "E": 0.972,
+   "V": 0.312,
+   "name": "Floatation",
    "art": [
-    "The Exaltics",
-    "Helena Hauff"
+    "Elecktroids"
    ],
-   "dur": 4.150166666666666
+   "dur": 5.8219
+  },
+  {
+   "id": "1iTzckA5goBvgfPXIoIjxP",
+   "bpm": 137.6,
+   "cam": "5A",
+   "E": 0.74,
+   "V": 0.193,
+   "name": "Trespasser",
+   "art": [
+    "Radioactive Man"
+   ],
+   "dur": 6.108
+  },
+  {
+   "id": "0Q6sQi09tdlI036kmbC0FL",
+   "bpm": 141.0,
+   "cam": "11A",
+   "E": 0.785,
+   "V": 0.0387,
+   "name": "Borderline",
+   "art": [
+    "Nite Fleit"
+   ],
+   "dur": 4.334383333333333
   }
  ]
 }
