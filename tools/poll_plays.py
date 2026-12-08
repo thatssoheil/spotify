@@ -27,7 +27,7 @@ for it in (d or {}).get('items') or []:
     at = it.get('played_at')
     if c.execute('SELECT 1 FROM plays WHERE track_id=? AND played_at=?', (tid, at)).fetchone():
         continue
-    c.execute('INSERT INTO plays VALUES (?,?,?)', (tid, at, (t.get('context') or {}).get('uri')))
+    c.execute('INSERT INTO plays VALUES (?,?,?)', (tid, at, (it.get('context') or {}).get('uri')))
     c.execute('''INSERT INTO tracks(id,name,artists,duration_ms,first_seen) VALUES (?,?,?,?,?)
                  ON CONFLICT(id) DO UPDATE SET name=excluded.name, artists=excluded.artists''',
               (tid, t.get('name'), ', '.join(a['name'] for a in t.get('artists', [])),

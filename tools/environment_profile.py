@@ -20,74 +20,29 @@ import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
 import sqlite3, statistics, collections, datetime, json, os
+import dwell                                   # the one dwell ÷ length + guest-window implementation
 
 DB = os.path.join(ROOT, 'taste.db')
-GUEST = os.path.join(ROOT, 'guest_plays.json')
-OFFSET = datetime.timedelta(hours=3, minutes=30)
-
-
-def guest_windows():
-    """Sessions that were somebody else using the account (Soheil, 2026-11-30).
-
-    A friend's plays are not taste evidence, and a read that keeps them invents a listener he
-    is not: one guest afternoon produced a whole 'Persian thread' in the 2026-11-30 profile.
-    Windows are local time and inclusive; see ~/Music/spotify/guest_plays.json.
-    """
-    try:
-        with open(GUEST) as f:
-            data = json.load(f)
-    except Exception:
-        return []
-    out = []
-    for w in data.get('windows', []):
-        try:
-            out.append((datetime.datetime.fromisoformat(w['from']),
-                        datetime.datetime.fromisoformat(w['to']), w.get('reason', '')))
-        except Exception:
-            continue
-    return out
 
 
 def load():
+    """Every play with its dwell ratio charged to the right side, guest windows already removed.
+
+    `played_at` marks when a track ended, so the gap BEFORE the stamp is the time this record
+    was actually heard; charging the gap after it measures the next record's length instead
+    (r=0.05 vs 0.38 over 605 pairs, measured 2026-11-16). That rule, the +03:30 offset and the
+    guest-window filter now live in one place: `tools/dwell.py`.
+    """
     c = sqlite3.connect(DB)
     lane_of = {tid: lane for lane, tid in c.execute('select lane, track_id from lanes')}
-    rows = list(c.execute("""select p.track_id, p.played_at, t.name, t.artists, t.duration_ms
-                             from plays p join tracks t on t.id = p.track_id
-                             order by p.played_at"""))
-    out = []
-    for tid, when, name, artists, dur in rows:
-        try:
-            ts = datetime.datetime.strptime(when[:19], '%Y-%m-%dT%H:%M:%S')
-        except Exception:
-            continue
-        out.append({'tid': tid, 'utc': ts, 'local': ts + OFFSET, 'name': name, 'artists': artists,
-                    'dur': (dur or 0) / 1000.0, 'lane': lane_of.get(tid)})
-    for i, r in enumerate(out):
-        # Gap BEFORE the stamp, charged to this track: played_at is the end of a play, so this
-        # is the time he actually spent on this record. Gap after the stamp answers a different
-        # question (how long the next record ran).
-        if i > 0 and r['dur']:
-            gap = (r['utc'] - out[i - 1]['utc']).total_seconds()
-            if 0 <= gap <= 60 * 60:
-                r['dwell'] = gap / r['dur']
-
-    windows = guest_windows()
-    if not windows:
-        return out
-    kept, dropped, prev_was_guest = [], 0, False
-    for r in out:
-        if any(a <= r['local'] <= b for a, b, _ in windows):
-            dropped += 1
-            prev_was_guest = True
-            continue
-        if prev_was_guest:
-            # The gap this play was charged belongs to the guest block, not to him.
-            r.pop('dwell', None)
-        prev_was_guest = False
-        kept.append(r)
+    plays, dropped = dwell.play_series(c)
+    c.close()
+    for p in plays:
+        p['lane'] = lane_of.get(p['tid'])
     if dropped:
-        print(f'({dropped} guest plays excluded: {len(windows)} window(s) in guest_plays.json)\n')
-    return kept
+        print(f'({dropped} guest plays excluded: {len(dwell.guest_windows())} window(s) '
+              f'in guest_plays.json)\n')
+    return plays
 
 
 def bucket(h):
@@ -135,7 +90,8 @@ def main():
     for p in plays:
         if (now - p['utc']).total_seconds() < 36 * 3600:
             d = f"{p['dwell']:.2f}" if 'dwell' in p else '  - '
-            print(f"  {p['local'].strftime('%a %H:%M')}  dwell {d}  {(p['lane'] or '-'):9} {p['name'][:38]:38} — {p['artists'][:24]}")
+            print(f"  {p['local'].strftime('%a %H:%M')}  dwell {d}  {(p['lane'] or '-'):9} "
+                  f"{(p['name'] or '?')[:38]:38} — {(p['artists'] or '?')[:24]}")
 
 
 if __name__ == '__main__':

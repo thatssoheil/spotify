@@ -123,7 +123,11 @@ def sync_plays(c):
         at = it.get('played_at')
         if c.execute('SELECT 1 FROM plays WHERE track_id=? AND played_at=?', (t['id'], at)).fetchone():
             continue
-        c.execute('INSERT INTO plays VALUES (?,?,?)', (t['id'], at, (t.get('context') or {}).get('uri')))
+        # `context` belongs to the play item, not the track object (bug until 2026-12-08: every
+        # row in `plays` carried a NULL context, so "played from this lane" vs "from Liked Songs"
+        # was never distinguishable).
+        c.execute('INSERT INTO plays VALUES (?,?,?)',
+                  (t['id'], at, (it.get('context') or {}).get('uri')))
         n += 1
     return n
 

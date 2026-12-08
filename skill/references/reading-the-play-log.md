@@ -18,6 +18,16 @@ Gap to the next play ÷ duration, five bands:
 Clamp or ignore the extreme tail: a dwell of 20–190 means he left the app, not that the record held twenty
 times. Rule 4's "long dwell is not love" still stands — most listening is background while working.
 
+## One implementation: `tools/dwell.py`
+
+`play_series()` charges the gap **before** the stamp and drops `guest_plays.json` windows (plus the
+dwell of the first play after a guest block); `by_track()` reduces it to a median per track and
+`band()` is the classifier in the table above. `daily_cycle.py` and `environment_profile.py` both
+call it — do not rebuild the ratio in a tool. Until 2026-12-08 `daily_cycle` charged the gap *after*
+the stamp (the side measured at r=0.05 vs 0.38) and counted guest plays, so the lane verdict that
+forces a rotation ran on the wrong signal and could be triggered by a friend's session. The daily
+pass also counts plays from this same series, so an unentered lane can no longer look entered.
+
 ## One play is not a vote
 
 - He plays a set from the top, so the opener collects plays by default and a playless tail reads **not reached**,

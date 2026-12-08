@@ -31,13 +31,14 @@ Usage:
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 from paths import ROOT, SKILL_SCRIPTS, ENV_FILE  # noqa: E402  (project root resolver)
-import sys, os, json, subprocess, sqlite3, datetime, statistics
+import sys, os, json, subprocess, sqlite3, datetime, collections
 STATE = os.path.join(ROOT, '.state')
 DB = os.path.join(ROOT, 'taste.db')
 PLANS = os.path.join(ROOT, 'plans')
 REPORTS = os.path.join(ROOT, 'reports')
 sys.path.insert(0, SKILL_SCRIPTS)
 import refresh_likes as rl
+import dwell as _dwell          # the one dwell ÷ length + guest-window implementation
 
 FEAT = json.load(open(os.path.join(ROOT, 'features_cache.json')))
 LANES = json.load(open(os.path.join(ROOT, 'tools', 'lanes.json')))
@@ -71,29 +72,13 @@ def lane_tracks(con, lane):
 
 
 def dwell_by_track(con, since):
-    """gap to the next play, divided by the record's length. Median per track."""
-    rows = con.execute(
-        """select p.track_id, p.played_at, t.duration_ms
-           from plays p join tracks t on t.id=p.track_id
-           where p.played_at >= ? order by p.played_at""", (since,)).fetchall()
-    ratios = {}
-    for i, (tid, at, dur) in enumerate(rows):
-        if not dur:
-            continue
-        try:
-            t0 = datetime.datetime.fromisoformat(at.replace('Z', '+00:00'))
-        except Exception:
-            continue
-        if i + 1 < len(rows):
-            try:
-                t1 = datetime.datetime.fromisoformat(rows[i + 1][1].replace('Z', '+00:00'))
-            except Exception:
-                continue
-            gap = (t1 - t0).total_seconds()
-        else:
-            gap = dur / 1000
-        ratios.setdefault(tid, []).append(min(gap / (dur / 1000), 12.0))
-    return {k: statistics.median(v) for k, v in ratios.items()}
+    """Median dwell ratio per track — the gap BEFORE the stamp, guest plays already dropped.
+
+    One implementation for the repo: `tools/dwell.py`. The gap after a stamp measures the NEXT
+    record's length (r=0.05 vs 0.38, see `environment_profile.py`), and a guest session read as
+    his can mark a lane spent.
+    """
+    return _dwell.by_track(_dwell.play_series(con, since)[0])
 
 
 def standing_days(lane):
@@ -117,14 +102,16 @@ def verdict(tracks, dwell, plays):
         return 'cold', 'not entered once in the window'
     if dead:
         return 'wearing', f'{len(dead)} of {len(tracks)} cut short'
-    return 'ok', f'{len(tracks) - len(unplayed)} of {len(tracks)} played through'
+    return 'ok', f'{len(tracks) - len(unplayed)} of {len(tracks)} entered'
 
 
 def main():
     a = args()
     con = sqlite3.connect(DB)
     since = (datetime.date.today() - datetime.timedelta(days=LOOKBACK_DAYS)).isoformat()
-    dwell = dwell_by_track(con, since)
+    series, guest_dropped = _dwell.play_series(con, since)
+    dwell = _dwell.by_track(series)
+    plays_by_track = collections.Counter(p['tid'] for p in series)
     b = rl.budget_state()
     cd = rl.cooldown_state()
 
@@ -132,9 +119,8 @@ def main():
     rows, due = [], []
     for lane in lanes:
         tracks = lane_tracks(con, lane)
-        plays = con.execute(
-            """select count(*) from plays p join lanes l on l.track_id=p.track_id and l.lane=?
-               where p.played_at >= ?""", (lane, since)).fetchone()[0]
+        # Guest plays are not his: counting them made an unentered lane look entered.
+        plays = sum(plays_by_track.get(t['id'], 0) for t in tracks)
         kind, why = verdict(tracks, dwell, plays)
         age = standing_days(lane)
         rotate_after = int(LANES.get(lane, {}).get('rotate_days', 5))
@@ -159,7 +145,8 @@ def main():
     lines = [f'# Daily lane pass - {datetime.date.today().isoformat()}', '']
     lines.append(f'quota: {b["used"]}/{b["cap"]} calls used today'
                  + (f', cooldown until {cd["until"]}' if cd else ', no cooldown')
-                 + ' - this pass spends none')
+                 + ' - this pass spends none'
+                 + (f'; {guest_dropped} guest play(s) excluded' if guest_dropped else ''))
     lines.append('')
     lines.append('| lane | tracks | plays (21d) | standing | verdict | due? |')
     lines.append('|---|---|---|---|---|---|')
