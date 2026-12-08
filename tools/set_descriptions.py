@@ -32,12 +32,21 @@ DESC = {
               "graduate.",
     'Forge': "Built for the set, not the floor. A hard pulse that keeps time so you don't have to, lifting "
              "every few minutes to carry you through the next one.",
+    'Gilt': "Glossy, expensive tech house and melodic techno, built on a hook rather than a drop. Basslines "
+            "with money in them — daylight on a terrace, with somewhere better to be later.",
 }
 
+# One lane named on the command line is an explicit edit: skip the pre-read (one call) and let the
+# read-back after the write decide. A bare run still compares every lane first and writes only the
+# ones that differ.  Budget: 2 calls per lane written, 1 per lane already correct.
+ONLY = (sys.argv[1] if len(sys.argv) > 1 else None)
+
 for lane, text in DESC.items():
+    if ONLY and lane.lower() != ONLY.lower():
+        continue
     assert len(text) <= 300, (lane, len(text))
     pid = L[lane]['playlist_id']
-    before = (execute('SPOTIFY_GET_PLAYLIST', {'playlist_id': pid}) or {}).get('description')
+    before = None if ONLY else (execute('SPOTIFY_GET_PLAYLIST', {'playlist_id': pid}) or {}).get('description')
     if before == text:
         print(f'{lane:8s} unchanged'); continue
     execute('SPOTIFY_CHANGE_PLAYLIST_DETAILS', {'playlist_id': pid, 'description': text})
