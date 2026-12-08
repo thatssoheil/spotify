@@ -63,15 +63,21 @@ cannot delegate to subagents, call the planner or critic seats, or open a compan
 company-card development flow does not apply to this repo. A set that needs judgement the pass
 cannot supply is reported, not escalated to another model.
 
-**A removal is a verdict (Soheil, 2026-12-06).** When he takes a track out of a lane, that is the
-system's strongest taste signal, and it is read literally: `bin/rotate.sh` runs
-`tools/removal_scan.py --rotation` *before* it builds, diffs the live playlist against the set the
+**A removal is a verdict, and the rest of his edit is read too (Soheil, 2026-12-06 / 2026-12-08).**
+When he takes a track out of a lane, that is the system's strongest taste signal, and it is read
+literally: `bin/rotate.sh` refreshes the likes canon (1 call), then runs
+`tools/lane_verdicts.py --rotation` *before* it builds, diffs the live playlist against the set the
 last rotation delivered, and writes each missing id to `never_again`, to `verdicts` (`reject`) and to
 `feedback/removals.jsonl` with its measured context — position, tempo, energy against the set median,
-length, reach, whether it is a remix, and whether he ever played it. The daily report then names the
-pattern if the cuts share one, and states what the new set does differently. A full rotation
-replaces every track, so after a build a removal is invisible: this is why the scan runs first.
-Protocol, refusals and the exact record: `references/feedback-language.md`.
+length, reach, whether it is a remix, whether he played it and at what dwell. The same row reads the
+rest of what he did: an id he **added** (+1, lane fit — the clearest statement of what the lane
+missed), a delivered id he **liked** (+1, taste scope — it does not prove the lane's register), a
+**reorder** (±0.5 by rank inside the kept subset, with any seam break recorded as our fault rather
+than a second verdict), and new likes **outside** every set as discovery leads. A like on a record
+he previously cut is a `rescue` flag for his confirmation, never a silent un-ban. The daily report
+names the pattern when the cuts share one, and states what the new set does differently. A full
+rotation replaces every track, so after a build all of this is invisible: this is why the scan runs
+first. Weights, scopes and refusals: `references/feedback-language.md`.
 
 **Daily, all three (Soheil, 2026-12-01).** Deep, Broken and Trip rotate every day; the rest window
 is what makes that possible and it is set per lane to match each pool: Deep `repeat_days: 10`

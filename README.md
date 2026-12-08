@@ -205,12 +205,14 @@ open a company review tier. This is personal curation, not task development: whe
 judgement the pass cannot make, the job reports it and leaves the collection alone rather than
 buying a second model.
 
-**A removal is feedback (Soheil, 2026-12-06).** Taking a track out of a collection is the clearest
-statement the system gets, so `bin/rotate.sh` reads the live playlists *before* it rotates (a full
-rotation erases the evidence), and every vanished id becomes a permanent cut with its measured
-context in `feedback/removals.jsonl`. The next set is built against that record, and the daily
-report names the pattern when the cuts share one. Why it works this way:
-`skill/references/feedback-language.md`.
+**A removal is feedback — and now the whole edit is (Soheil, 2026-12-06 / 2026-12-08).** Taking a
+track out of a collection is the clearest statement the system gets, so `bin/rotate.sh` refreshes
+the likes canon (1 call) and then reads the live playlists *before* it rotates (a full rotation
+erases the evidence). `tools/lane_verdicts.py` turns that read into one ledger row per lane: a
+vanished id is a permanent cut, an id he added is a +1 for the lane, a delivered id he liked is a
++1 for his taste (not lane proof), a reorder carries the arc, and a new like outside every set is a
+discovery lead. The daily report names the pattern when the cuts share one. Why it works this way:
+`skill/references/feedback-language.md`; the audit behind it: `docs/feedback-rework-20261208.md`.
 
 ## Repo map
 
@@ -220,6 +222,7 @@ report names the pattern when the cuts share one. Why it works this way:
 | `skill/` | the ruleset, loaded by the agent as the `spotify` skill |
 | `plans/` | every design brief and plan — the decision record |
 | `reports/` | the daily pass, one file per day |
+| `feedback/` | the verdict ledger — one row per lane per day, every channel he used |
 | `docs/` | taste profiles, cycle decisions, playbooks |
 | `lanes/` | `_served.json` (live / resting / never), harvest pools, per-collection stacks |
 | `data/` | full-state CSVs exported from `taste.db` — the diffable record |
@@ -248,6 +251,7 @@ decisions instead of re-deriving them.
 | What the 08:00 job would rotate | `bin/rotate.py` (zero API calls) |
 | Rotate the daily collections now | `bin/rotate.sh` · `--dry` to see the sets first |
 | Today's pass, no writes | `python3 tools/daily_cycle.py --dry` |
+| What he did to the last set | `python3 tools/lane_verdicts.py --rotation` (1 call per lane) · `--dry` to look |
 | Commit and push now | `bin/sync.sh` |
 | Add a collection | a block in `tools/lanes.json`, then `python3 tools/build_lane.py <Name>` |
 | Retire a collection | move its block to `tools/lanes_retired.json` **with the reason** |

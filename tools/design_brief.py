@@ -158,6 +158,78 @@ def evidence(lane):
     return out
 
 
+def ledger(lane, path=None):
+    """The newest lane-verdicts row for this lane — every channel, not only the removals.
+
+    `feedback/lane-verdicts.jsonl` is written by tools/lane_verdicts.py before each build. The block
+    is deliberately explicit about scope: an ADD is a lane-fit verdict, a LIKE is a taste lead that
+    does not prove the lane's register, and a reorder is arc evidence. A designer must not read a
+    like as permission to copy the register.
+    """
+    path = path or os.path.join(ROOT, 'feedback', 'lane-verdicts.jsonl')
+    if not os.path.exists(path):
+        return []
+    row, bad = None, 0
+    with open(path) as fh:
+        for line in fh:
+            try:
+                r = json.loads(line)
+            except Exception:
+                bad += 1
+                continue
+            if r.get('lane') != lane:
+                continue
+            if not row or (r.get('at') or '') >= (row.get('at') or ''):
+                row = r
+    if not row:
+        return [f'(no verdict scan on record for {lane})', ''] if bad == 0 else []
+    v = row.get('verdicts') or []
+    cuts = [x for x in v if x.get('kind') == 'cut']
+    adds = [x for x in v if x.get('kind') == 'add']
+    likes = [x for x in v if x.get('kind') == 'like']
+    reo = [x for x in v if x.get('kind') == 'reorder']
+    out = [f"## What he did to the last set (delivered {row['delivered']['date']}, "
+           f"scanned {row['at'][:10]})", '']
+    if cuts:
+        out.append('**He removed these. Never design near them.**')
+        out += [f"- {x['evidence'].get('artists')} — {x['evidence'].get('name')} "
+                f"(#{x['evidence']['pos']} of {x['evidence']['n']})" for x in cuts]
+        out.append('')
+    if adds:
+        out.append('**He added these to the lane. The clearest statement of what the lane missed — '
+                   'build near them, not around them.**')
+        out += [f"- {x['evidence'].get('artists')} — {x['evidence'].get('name')} at "
+                f"#{x['evidence']['pos']}"
+                + (f", dwell {x['evidence']['dwell_median']:.2f}"
+                   if x['evidence'].get('dwell_median') is not None else '')
+                for x in adds]
+        out.append('')
+    if likes:
+        out.append("**He liked these delivered records. The record worked for him; this is a taste "
+                   "lead, not proof that the lane's register was right.**")
+        out += [f"- {x['evidence'].get('artists')} — {x['evidence'].get('name')}" for x in likes]
+        out.append('')
+    if reo:
+        out.append('**He changed this order** (earlier is positive):')
+        out += [f"- {x['evidence'].get('name') or x['id']}: #{x['evidence']['from']} -> "
+                f"#{x['evidence']['to']}"
+                + (f"  ! seam: {x['evidence']['seam']}" if x['evidence'].get('seam_break') else '')
+                for x in reo]
+        out.append('')
+    if row.get('leads'):
+        out.append('**New likes outside every set — taste leads, direction only, never lane fit:**')
+        out += [f"- {l.get('artists')} — {l.get('name')} (liked {l.get('added')})"
+                for l in row['leads']]
+        out.append('')
+    for f in row.get('flags') or []:
+        out.append(f"**Flag:** {f.get('artists')} — {f.get('name')}: {f.get('why')} "
+                   f"(cut {f.get('cut')}, liked {f.get('liked')}).")
+        out.append('')
+    if not (cuts or adds or likes or reo or row.get('leads') or row.get('flags')):
+        out += ['He did not change the last set. No positive or negative verdict to act on.', '']
+    return out
+
+
 def lane_state(lane, cfg):
     """Current contents of the lane.
 
@@ -560,6 +632,8 @@ def main():
       'it as unproven, not as bad. A held track with plays always outranks a popular stranger.')
     A('')
     for line in evidence(lane):
+        A(line)
+    for line in ledger(lane):
         A(line)
     A(f'## The candidate pool (not resting — nothing served in the last {rest} days, measured tempo)')
     A('')

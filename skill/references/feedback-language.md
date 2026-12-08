@@ -32,12 +32,40 @@ read that literally.
    because of the feedback (median energy, span, remix share, length distribution), or says plainly
    that nothing changed. "Noted" is not an answer.
 
+## The other channels (2026-12-08)
+
+A removal was the only channel the scan read until 2026-12-08. `tools/lane_verdicts.py` now reads
+four more from the same diff and writes one row per lane per day to `feedback/lane-verdicts.jsonl`:
+
+| channel | weight | scope | what it is |
+|---|---|---|---|
+| cut | −1.0, permanent | the lane | he does not want it here |
+| add | +1.0 | the lane | an id we never delivered — the clearest "the lane missed this" |
+| like | +1.0 | his taste | a delivered id liked after delivery |
+| reorder | ±0.5 / ±0.25 | the lane | rank inside the kept subset; earlier is positive |
+| play | −0.6 … +0.75 | the lane | dwell band × position (an opener's play counts less) |
+
+- **A like is not lane proof.** He keeps likes "onboard overall" and says they "doesn't necessarily
+  all align together": a like says the record worked for him, not that the lane's register was
+  right. It scores at taste scope, and a designer may use it as a lead — never as licence to copy
+  the register.
+- **A like outside every set is a lead too** (his words: "a track out of your rotation work is also
+  a lead and should be considered"). The row lists it under `leads` with its date.
+- **A reorder is measured by rank inside the kept subset.** Absolute positions also shift when he
+  cuts a track above, and reading that as "moved earlier" would invent a verdict for every record
+  below a cut.
+- **A reorder that breaks a seam gets one weight.** The energy/tempo break is our design fault; it
+  is recorded as `seam_break` evidence and fixed next set. Two weights would double-count one act.
+- **A like on a record he cut is a `rescue` flag, not an un-ban.** `never_again` stays until he
+  confirms; the report and the brief say so.
+
 ## Why it runs before the build
 
 A full rotation replaces every track. After the build, a record he removed and a record the builder
-replaced look identical — both are simply absent. `bin/rotate.sh` therefore runs
-`tools/removal_scan.py --rotation` **first**, reads each lane's live playlist (1 metered call per
-lane), diffs it against the delivered set, and writes the verdicts before anything is rebuilt.
+replaced look identical — both are simply absent. `bin/rotate.sh` therefore refreshes the likes
+snapshot (1 call, approved 2026-12-08) and runs `tools/lane_verdicts.py --rotation` **first**, reads
+each lane's live playlist (1 metered call per lane), diffs it against the delivered set, and writes
+the verdicts before anything is rebuilt.
 
 ## Before designing a manual lane
 
@@ -68,6 +96,10 @@ The scan refuses to record a verdict when the evidence cannot carry one:
 - `feedback/removals.jsonl` — one JSON object per cut: the whole evidence dict plus the reason. This
   is the file to read when asking "is there a pattern across weeks", because it survives the set it
   came from.
+- `feedback/lane-verdicts.jsonl` — one row per lane per scan: the delivered and live ids, every
+  verdict with its weight, scope and measured evidence, the taste leads, the flags and the summary.
+  `design_brief.py` prints its newest row under *"What he did to the last set"*. This is the ledger
+  the next designer reads.
 
 ## What the agent may not do
 

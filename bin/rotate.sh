@@ -21,12 +21,24 @@ cd "$ROOT" || exit 1
 DRY=""
 [ "${1:-}" = "--dry" ] && DRY="--dry"
 
-# Feedback first, rotation second. He removes what does not fit; a full rotation replaces every
-# track, so after the build a removal and a replacement look identical. Reading the lanes before
-# the build is the one moment the difference is visible. 1 metered call per rotation lane.
-echo "== feedback: what he cut since the last delivery =="
-/usr/bin/python3 tools/removal_scan.py --rotation ${DRY:+--dry} \
-  || echo "!! removal scan failed — rotating anyway, but this run learns nothing from his cuts"
+# Likes first: a like is a vote on a delivered record and a lead for discovery, so the canon must
+# be fresh before the scan reads it (1 metered call). A dry run leaves the snapshot alone.
+if [ -z "$DRY" ]; then
+  echo "== likes: refresh the canon before the verdict scan =="
+  /usr/bin/python3 "$ROOT/skill/scripts/refresh_likes.py" \
+    || echo "!! likes refresh failed — the ledger keeps the previous snapshot and names its age"
+  echo
+else
+  echo "== likes: dry run, refresh skipped =="
+  echo
+fi
+
+# Every channel, before the build. A full rotation replaces every track, so after the build his
+# removals, his additions and his reorders look identical to our replacements. 1 metered call per
+# rotation lane. A removal is still permanent, and still the strongest verdict.
+echo "== verdicts: what he did to the last set =="
+/usr/bin/python3 "$ROOT/tools/lane_verdicts.py" --rotation ${DRY:+--dry} \
+  || echo "!! verdict scan failed — rotating anyway, but this run learns nothing from his edits"
 echo
 
 OUT=$(/usr/bin/python3 bin/rotate.py)

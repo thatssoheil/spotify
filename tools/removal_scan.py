@@ -194,40 +194,50 @@ def _median(vals):
     return round(statistics.median(vals), 2) if vals else None
 
 
+def context(cfg, delivered_ids, kept_ids, feat_of):
+    """The set medians a verdict is compared against. One definition for both scans."""
+    return {
+        'n_delivered': len(delivered_ids),
+        'kept_E': _median([feat_of(i)['E'] for i in kept_ids]),
+        'kept_bpm': _median([feat_of(i)['bpm'] for i in kept_ids]),
+        'kept_min': _median([feat_of(i)['min'] for i in kept_ids]),
+        'kept_V': _median([feat_of(i)['V'] for i in kept_ids]),
+        'kept_pop': _median([feat_of(i)['pop'] for i in kept_ids]),
+        'set_E': _median([feat_of(i)['E'] for i in delivered_ids]),
+        'set_bpm': _median([feat_of(i)['bpm'] for i in delivered_ids]),
+        'lane_max_valence': cfg.get('max_valence'),
+        'lane_min_pop': cfg.get('min_pop'),
+        'lane_bpm': cfg.get('bpm'),
+    }
+
+
+def cut_row(tid, pos, n, f, ctx, plays_n):
+    """The evidence dict for one vanished id. One shape, used by removal_scan and lane_verdicts."""
+    return {
+        'id': tid, 'pos': pos, 'n': n,
+        'where': 'opener' if pos == 1 else ('closer' if pos == n
+                                            else ('front third' if pos <= n / 3
+                                                  else ('back third' if pos > 2 * n / 3 else 'middle'))),
+        'plays_since': plays_n,
+        **f,
+        'bpm_vs_set': (round(f['bpm'] - ctx['set_bpm'], 1) if f['bpm'] is not None and ctx['set_bpm'] is not None else None),
+        'E_vs_set': (round(f['E'] - ctx['set_E'], 2) if f['E'] is not None and ctx['set_E'] is not None else None),
+        'is_remix': any(w in (f['name'] or '').lower() for w in ('remix', 'rework', 'edit', 'vip', 'mixed')),
+    }
+
+
 def evidence(lane, cfg, delivered_ids, live_ids, chain_by_id, date):
     """One dict per cut, with the measurement that makes the cut legible."""
     live_set = set(live_ids)
     kept = [i for i in delivered_ids if i in live_set]
     cut = [i for i in delivered_ids if i not in live_set]
-    ctx = {
-        'n_delivered': len(delivered_ids),
-        'n_live': len(live_ids),
-        'kept_E': _median([feat(i, chain_by_id)['E'] for i in kept]),
-        'kept_bpm': _median([feat(i, chain_by_id)['bpm'] for i in kept]),
-        'kept_min': _median([feat(i, chain_by_id)['min'] for i in kept]),
-        'kept_V': _median([feat(i, chain_by_id)['V'] for i in kept]),
-        'kept_pop': _median([feat(i, chain_by_id)['pop'] for i in kept]),
-        'set_E': _median([feat(i, chain_by_id)['E'] for i in delivered_ids]),
-        'set_bpm': _median([feat(i, chain_by_id)['bpm'] for i in delivered_ids]),
-        'lane_max_valence': cfg.get('max_valence'),
-        'lane_min_pop': cfg.get('min_pop'),
-        'lane_bpm': cfg.get('bpm'),
-    }
+    ctx = context(cfg, delivered_ids, kept, lambda i: feat(i, chain_by_id))
+    ctx['n_live'] = len(live_ids)
     out = []
     for tid in cut:
         pos = delivered_ids.index(tid) + 1
-        f = feat(tid, chain_by_id)
-        out.append({
-            'id': tid, 'pos': pos, 'n': len(delivered_ids),
-            'where': 'opener' if pos == 1 else ('closer' if pos == len(delivered_ids)
-                                                else ('front third' if pos <= len(delivered_ids) / 3
-                                                      else ('back third' if pos > 2 * len(delivered_ids) / 3 else 'middle'))),
-            'plays_since': plays_since(tid, date),
-            **f,
-            'bpm_vs_set': (round(f['bpm'] - ctx['set_bpm'], 1) if f['bpm'] is not None and ctx['set_bpm'] is not None else None),
-            'E_vs_set': (round(f['E'] - ctx['set_E'], 2) if f['E'] is not None and ctx['set_E'] is not None else None),
-            'is_remix': any(w in (f['name'] or '').lower() for w in ('remix', 'rework', 'edit', 'vip', 'mixed')),
-        })
+        out.append(cut_row(tid, pos, len(delivered_ids), feat(tid, chain_by_id), ctx,
+                           plays_since(tid, date)))
     return out, ctx, kept
 
 
@@ -248,6 +258,8 @@ def reason(cut, ctx):
         bits.append('no plays since delivery')
     elif cut['plays_since']:
         bits.append(f'{cut["plays_since"]} play(s) since delivery')
+    if cut.get('dwell_median') is not None:
+        bits.append(f'dwell {cut["dwell_median"]:.2f} ({cut.get("dwell_band") or "unbanded"})')
     return f"{cut['artists']} — {cut['name']} (removed from the lane by Soheil {TODAY}: " + ', '.join(bits) + ')'
 
 
@@ -286,8 +298,24 @@ def patterns(cuts, ctx, kept):
 
 # --------------------------------------------------------------------------- writing the verdict
 
+def _already_recorded(lane, tid):
+    """A cut is permanent, so a second scan must not append a duplicate line."""
+    p = os.path.join(FEEDBACK_DIR, 'removals.jsonl')
+    if not os.path.exists(p):
+        return False
+    with open(p) as fh:
+        for line in fh:
+            try:
+                r = json.loads(line)
+            except Exception:
+                continue
+            if r.get('lane') == lane and (r.get('track') or {}).get('id') == tid:
+                return True
+    return False
+
+
 def record(lane, cut, why, dry=False):
-    if dry:
+    if dry or _already_recorded(lane, cut['id']):
         return
     reg = json.load(open(SERVED_PATH))
     reg.setdefault('never_again', {})[cut['id']] = (

@@ -46,29 +46,28 @@ Gilt ok); the counted-through figures corrected (Deep 9→7 of 10 entered; Class
 No migration was done for the 1,782 historical rows: their context is unrecoverable, and the
 dwell of every historical play is recomputed from the same rows each pass.
 
-## Agreed for pass 2 — the lane verdict ledger
+## Decided (2026-12-08)
 
-One row per lane per day, five channels, one weight ladder. Both explicit positive channels carry
-the same weight (Soheil, 2026-12-08):
+1. **A reorder that also breaks a seam gets one weight.** My call: the seam break is our design
+   fault, not his statement. It is recorded as `seam_break` evidence and fixed next set; a second
+   weight would double-count one action.
+2. **A like is a taste lead, not lane alignment.** His words: likes go *"onboard overall"*, they
+   *"doesn't necessarily all align together"*, and *"a track out of your rotation work is also a lead
+   and should be considered."* So a like scores +1 at taste scope; a like outside every set becomes a
+   `leads` entry; a like on a record he previously cut is a `rescue` flag, never a silent un-ban.
+3. **Refresh likes before the 08:00 pass.** Approved. One metered call; the daily total moves from
+   46 to 47 against the 50 cap.
 
-| channel | weight | statement |
-|---|---|---|
-| cut (delivered id gone) | −1.0, permanent | does not belong here |
-| hand-add (live id not delivered) | +1.0 | wanted — build near it |
-| like (delivered id liked after delivery) | +1.0 | wanted, quieter |
-| reorder (same set, order changed) | ±0.5 by position delta | keep, change the arc |
-| play | −0.6 (cut) … +0.75 (loop at depth) | graded by dwell × position |
+## Built (pass 2)
 
-`removal_scan.py` becomes `lane_verdicts.py` in the same pre-build slot, diffs **both ways**, joins
-the likes delta (refreshed before the pass) to the delivered ids, and writes
-`feedback/lane-verdicts.jsonl`. `design_brief` gets a `## What he did to the last set` block; the
-daily report keeps the rule that it must state what the next set does differently.
-`never_again` stays permanent and only cuts go into it.
+`tools/lane_verdicts.py` replaces the removal scan in the pre-build slot. It diffs both ways, ranks
+reorders inside the kept subset (an absolute position also shifts when he cuts a track above), reads
+the likes snapshot for delivered likes and outside leads, and grades plays with `tools/dwell.py`.
+It writes `feedback/lane-verdicts.jsonl` and keeps `removals.jsonl`, `never_again` and
+`verdicts.reject` for cuts. `design_brief.py` prints the newest row under *"What he did to the last
+set"*. `bin/rotate.sh` refreshes likes, then scans, then builds. `removal_scan.py` stays for a
+manual `--lane` scan and shares `context()`, `cut_row()` and `reason()` with the ledger.
 
-## Open questions for pass 2
-
-- Weight of a reorder that pairs with an energy/tempo change (e.g. moved up *and* the seam broke) —
-  one number or two?
-- Whether a like of a *non-delivered* track that appears in a lane's world is a +1 for the artist
-  or only a like for the record. Default: only the record.
-- Likes refresh cadence: daily before the 08:00 pass (1 call) so the delta is never stale.
+Verified: `--selftest` covers cut, add, like, lead, rescue, reorder, seam, play weights and the
+replaced-set guard. A live `--dry` on Deep read 10 delivered / 10 live and found 0 cuts — today's
+set is intact, which is the correct reading after the 08:00 build.

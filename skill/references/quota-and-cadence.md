@@ -39,16 +39,17 @@ Every Spotify call in this workspace funnels through `execute()` in
 | `design_brief.py` — one lane read (degrades to "empty lane" offline) | 1 per brief |
 | `apply_plan.py` — read holds, write, read back | 3 per lane written |
 | `poll_plays.py` — recently-played | 1 per run (12/day at a 2-hour cadence) |
+| `scripts/refresh_likes.py` — the likes snapshot | 1 per day, before the 08:00 verdict scan |
 | `harvest.py` (scholar path) | 2 per artist — the expensive one, weekly at most |
 | `vibe_harvest.py` (`artist:"X"`, 10 tracks per call) | 1 per artist — the discovery surface for a vibe lane |
 | `quota_probe.py` | 1 per probe |
 | `scripts/strict_check.py`, `plan_sweep.py`, `store.py audit-likes` | 0 — local caches and `taste.db` only |
 
-A day therefore fits: **12 polling + 3 removal scan + 4 mechanical lanes (2 writes + 2 read-backs)
-+ ~27 for a designed no-tempo set** = 46, against a 50-call cap. The Trip number is measured, not
-guessed: on 2026-12-06 its write and read-back took 27 of the day's calls, 12 of them the
-one-per-id verification (`GET_SEVERAL_TRACKS` 403s on this account, so `GET_TRACK` is the only
-path). A day that needs a re-cut needs room above 46, which is why the cap is 50 rather than 46.
+A day therefore fits: **12 polling + 1 likes refresh + 3 verdict scan + 4 mechanical lanes (2 writes
++ 2 read-backs) + ~27 for a designed no-tempo set** = 47, against a 50-call cap. The Trip number is
+measured, not guessed: on 2026-12-06 its write and read-back took 27 of the day's calls, 12 of them
+the one-per-id verification (`GET_SEVERAL_TRACKS` 403s on this account, so `GET_TRACK` is the only
+path). A day that needs a re-cut needs room above 47, which is why the cap is 50 rather than 47.
 The player poller runs `5 */2 * * *` in crontab. It was `*/30` (48 calls/day, more than the whole
 budget) and nothing was gained: `played_at` comes from Spotify, so a two-hour window loses no play.
 
