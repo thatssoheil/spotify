@@ -26,7 +26,7 @@ SERVED = json.load(open(os.path.join(ROOT, 'lanes', '_served.json')))
 
 
 def standing_days(lane):
-    stamp = (SERVED.get('cycles') or {}).get(lane)
+    stamp = (SERVED.get('clocks') or {}).get(lane) or (SERVED.get('cycles') or {}).get(lane)
     if not stamp:
         return None
     return (datetime.date.today() - datetime.datetime.fromisoformat(stamp).date()).days

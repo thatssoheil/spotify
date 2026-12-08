@@ -1,0 +1,115 @@
+{
+ "lane": "Gilt",
+ "cycle": "20261208",
+ "playlist_id": "338FfSywmKSb1FBov53ali",
+ "notes": [
+  "FIRST AUTOMATIC CYCLE: Gilt joins tools/rotation.json on 2026-12-08 (Soheil: 'add the gilt playlist to the daily rotation job'). Full rotation - none of the 10 ids live since 2026-11-23 appears; every id here is from the never-served pool (30-day rest).",
+  "arc: 0.62 open -> 0.70 -> 0.72 -> 0.74 -> 0.69 (texture step back) -> 0.80 -> 0.89 crest at #7 -> 0.88 -> 0.77 -> 0.79 close; max climb 0.11 against the 0.25 limit, max fall 0.11 against 0.15, two records at or above 0.85 against a cap of 4.",
+  "tempo: 120-128 inside the 120-130 band, every step 2 BPM or less (limit 2.5). The band's top is thin by measurement - 128-129 holds 4 legal candidates and 130-131 holds 2 - so the set tops out at 128 rather than padding a 130 slot.",
+  "valence: exactly one record above 0.72, Itgehane at 0.77, in slot 7 - the rule says at most one, never in the first two or the last two slots. Peggy Gou is the lane's named anchor; her euphoric canon (Han Jan 0.92, Find The Way 0.96) stays out.",
+  "10 records / 54.6 min against the 55-minute cap; 10 lead artists, one each; no title repeated in two versions.",
+  "excluded by name this cycle: WORKOUT I (workout-series edit), Hollow (MORTEN - festival vocal), We Are The People (Empire of the Sun), Best of Me - Radio Edit, Metro (Mau P), Lost in Space (0.98), Rajada, Rumpta, Closer (Adriatique x GENESI), Wait So Long (Swedish House Mafia), Moth To A Flame (pop single). The mechanical builder's 2026-12-08 dry run picked WORKOUT I and Hollow on tempo alone - the reason this lane is designed, not sorted."
+ ],
+ "tracks": [
+  {
+   "id": "1IkPg6cCScDHqSbbq61IXA",
+   "name": "All In A Dream - Extended Mix",
+   "artists": "LP Giobbi, DJ Tennis, Joseph Ashworth",
+   "bpm": 120.0,
+   "energy": 0.622,
+   "valence": 0.462,
+   "minutes": 6.14,
+   "why": "opens on a piano motif and a soft vocal at 0.62 / valence 0.46 - daylight confidence, not a drop; the extended mix, not the radio edit"
+  },
+  {
+   "id": "2GPMiGUblJN7TV9ZIkLBJN",
+   "name": "Luxor",
+   "artists": "Marino Canal",
+   "bpm": 120.0,
+   "energy": 0.698,
+   "valence": 0.2,
+   "minutes": 4.84,
+   "why": "Marino Canal's Innervisions motif record, 0.70 / 0.20 - the room widens without getting louder"
+  },
+  {
+   "id": "7ugIm8ReiveXtrK9jpqOJ4",
+   "name": "No Distance",
+   "artists": "Guy Gerber, Dixon",
+   "bpm": 122.0,
+   "energy": 0.719,
+   "valence": 0.13,
+   "minutes": 7.95,
+   "why": "7.9 minutes of patient weight; the first long arrangement and still no payoff drop"
+  },
+  {
+   "id": "1RGeDvetEUCGQBlGsBQHdq",
+   "name": "Martian",
+   "artists": "Colyn",
+   "bpm": 123.0,
+   "energy": 0.739,
+   "valence": 0.102,
+   "minutes": 4.26,
+   "why": "Afterlife motif at 0.74, short by design so the arc keeps moving"
+  },
+  {
+   "id": "1Ou1g6tCGdwp2SFnNyfZXw",
+   "name": "Atlas - Adriatique Remix",
+   "artists": "Marc Romboy, Stephan Bodzin, Adriatique",
+   "bpm": 124.0,
+   "energy": 0.688,
+   "valence": 0.036,
+   "minutes": 6.3,
+   "why": "the lane's own pole: Bodzin's motif rebuilt by Adriatique, 0.69 - a step back for texture, not a drop in intent"
+  },
+  {
+   "id": "7yU6xmRV36pHpsGTO9QMli",
+   "name": "Reflected Wisdom - Five Phases Project - 4 / 5",
+   "artists": "Innellea",
+   "bpm": 124.0,
+   "energy": 0.8,
+   "valence": 0.075,
+   "minutes": 4.99,
+   "why": "Innellea's arpeggio at 0.80 - the set's first real lift"
+  },
+  {
+   "id": "1GZJu6ciZ55S8Kp1s8Z5ex",
+   "name": "It Makes You Forget (Itgehane) - Edit",
+   "artists": "Peggy Gou",
+   "bpm": 125.0,
+   "energy": 0.89,
+   "valence": 0.77,
+   "minutes": 3.94,
+   "why": "the lane's named anchor: vocal hook at 0.89 / 0.77 - the ONE record above the 0.72 valence rule, in slot 7 as the rule requires"
+  },
+  {
+   "id": "22uFagCnhvRwZ0zM1OtYbO",
+   "name": "Only Human",
+   "artists": "Agents Of Time",
+   "bpm": 126.0,
+   "energy": 0.88,
+   "valence": 0.396,
+   "minutes": 3.43,
+   "why": "3.4 minutes at 0.88 - the crest, the voice cut into the motif rather than sung over a drop"
+  },
+  {
+   "id": "5MmDAFQa8SP9bA5J3f5vYc",
+   "name": "Origin",
+   "artists": "ARTBAT, Shall Ocin, braev",
+   "bpm": 126.0,
+   "energy": 0.767,
+   "valence": 0.039,
+   "minutes": 7.68,
+   "why": "7.7 minutes at 0.77 - the long descent out of the crest; ARTBAT's melodic side, no big-room vocal"
+  },
+  {
+   "id": "4o8zLuWFHCYVC2aH0CxRmj",
+   "name": "Dots - Losless Remix",
+   "artists": "Samuel Miller, 8Kays, Losless",
+   "bpm": 128.0,
+   "energy": 0.794,
+   "valence": 0.185,
+   "minutes": 5.06,
+   "why": "closes at 128 / 0.79: bright enough to land, short enough to stop"
+  }
+ ]
+}

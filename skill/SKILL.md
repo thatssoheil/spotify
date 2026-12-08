@@ -50,7 +50,7 @@ every day.
 
 | time | job | what it may do |
 |---|---|---|
-| 08:00 | `spotify-daily-rotation` | rotate the lanes listed in `tools/rotation.json` — today **Deep, Broken, Trip** — and nothing else |
+| 08:00 | `spotify-daily-rotation` | rotate the lanes listed in `tools/rotation.json` — today **Deep, Broken, Trip, Gilt** — and nothing else |
 | 14:00 | `spotify-daily-backup` | snapshot `data/`, commit, push (`bin/nightly.sh`); it never touches a playlist |
 
 `tools/rotation.json` is the authority on which lanes run themselves. Every other lane is manual:
@@ -79,9 +79,12 @@ names the pattern when the cuts share one, and states what the new set does diff
 rotation replaces every track, so after a build all of this is invisible: this is why the scan runs
 first. Weights, scopes and refusals: `references/feedback-language.md`.
 
-**Daily, all three (Soheil, 2026-12-01).** Deep, Broken and Trip rotate every day; the rest window
-is what makes that possible and it is set per lane to match each pool: Deep `repeat_days: 10`
-(122 legal, 10 per set), Broken `5` (49 legal, 8 per set), Trip `4` (52 curated, 12 per set). Each
+**Daily cadence (Soheil, 2026-12-01; Gilt added 2026-12-08).** Deep, Broken and Trip rotate every
+day; Gilt rotates every 5 days (`rotate_days: 5`, `min_len: 10`, band 120-130). The rest window is
+what makes a daily rotation possible and it is set per lane to match each pool: Deep `repeat_days: 10`
+(122 legal, 10 per set), Broken `5` (49 legal, 8 per set), Trip `4` (52 curated, 12 per set); Gilt
+keeps the default 30 (84 legal, 10 per set) because its band is thin at the top and the lane is
+designed, not recycled mechanically. Each
 window is size ÷ legal, rounded down, so a lane's whole pool is free again the day it needs to
 repeat. A month-long rest is only possible on a lane that rotates every few days; with a daily
 rotation and these pools the same records come back roughly every 10 / 5 / 4 days. Raising a
@@ -90,9 +93,10 @@ more records into the lane, never serving from outside its pool. A lane is a can
 `bin/rotate.py` says DUE and its pool is not short — the same script refuses a lane whose honest
 maximum is below its current set size, because the answer to a thin pool is widening it, never
 padding the set. Deep and Broken rotate through `tools/build_lane.py` (mechanical: pool -> tempo
-chain -> REPLACE -> read-back). Trip has no tempo band, where the method forbids a sorter from
-choosing, so the job designs that set from `lanes/trip_colombia_curated.json` and applies it with
-`tools/trip_colombia_apply.py`.
+chain -> REPLACE -> read-back). Trip has no tempo band, and Gilt's register is a judgement its
+brief makes rather than one a BPM chain preserves — the method forbids a sorter from choosing
+either, so the job marks both NEEDS DESIGN (`design: true` on Gilt) and designs them, applying
+Trip with `tools/trip_colombia_apply.py` and Gilt with `tools/apply_plan.py`.
 **It is public on purpose** (his decision, 2026-11-30): the play log, the likes snapshot, the plans
 and this file are readable by anyone, and the nightly job adds a day at a time. Nothing here is a
 credential — never write one into a tracked file; `config/spotify.env` is the only place a key

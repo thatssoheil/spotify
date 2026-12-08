@@ -649,7 +649,9 @@
    130
   ],
   "halve_above": 400,
-  "min_len": 7,
+  "design": true,
+  "_design_note": "DESIGNED 2026-12-08: the daily job designs this lane instead of sorting it. Its first mechanical dry run picked WORKOUT I and Hollow (feat. Bonn) on tempo alone - a workout-series edit and a MORTEN festival vocal, both against the brief - because span_chain reads BPM and not register. rotate.sh therefore reports Gilt NEEDS DESIGN, and the 08:00 job writes plans/gilt-refresh-<YYYYMMDD>.json (lane, cycle, playlist_id, tracks[] each with a why) and applies it with tools/apply_plan.py, the same path as Trip. Every id must come from the never-served pool and full rotation still holds.",
+  "min_len": 10,
   "max_per_artist": 2,
   "max_minutes": 55,
   "brief": "High-confidence tech house and melodic techno that smells like money: glossy, expensively produced, built on a motif or a vocal hook rather than a drop. Peggy Gou and Adriatique are the poles - her Italo-tinged tech funk, their Zurich melodic weight - and the rest is the Afterlife/Diynamic/Innervisions orbit that Deep deliberately excludes. Nothing that reads cheap: no radio edits, no festival EDM drop, no plinky-plonk toy melody, no vocal topline that belongs on a compilation advert, no wedding-EDM chord stack. Confidence is the register, not brightness.",

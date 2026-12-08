@@ -121,7 +121,14 @@ def save(reg):
 
 
 def record(lane, ids, when=None, reg=None):
-    """Stamp ids as served today and keep them in the lane's historical list."""
+    """Stamp ids as served today, keep them in the lane's historical list, and move the clock.
+
+    `clocks[lane]` is the rotation clock that `bin/rotate.py` and `daily_cycle.py` read. It is NOT
+    `cycles[lane]`: that older key doubles as the conservative served-stamp for undated legacy ids
+    (`served_map` takes the later of `dates[id]` and `cycles[lane]`), so moving it would re-stamp
+    every old record in the lane. Gilt, 2026-12-08: rotated today, clock still read 2026-11-23 and
+    a 5-day lane was due again the next morning.
+    """
     want = save if reg is None else None
     reg = load() if reg is None else reg
     day = (when or dt.date.today()).isoformat()
@@ -130,6 +137,7 @@ def record(lane, ids, when=None, reg=None):
         dates[tid] = day
     lanes = reg.setdefault('lanes', {})
     lanes[lane] = sorted(set(lanes.get(lane) or []) | set(ids))
+    reg.setdefault('clocks', {})[lane] = day
     if want:
         want(reg)
     return reg

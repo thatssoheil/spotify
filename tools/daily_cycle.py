@@ -82,7 +82,7 @@ def dwell_by_track(con, since):
 
 
 def standing_days(lane):
-    c = (SERVED.get('cycles') or {}).get(lane)
+    c = (SERVED.get('clocks') or {}).get(lane) or (SERVED.get('cycles') or {}).get(lane)
     if not c:
         return None
     try:

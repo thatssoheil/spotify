@@ -34,11 +34,11 @@ _STATE = os.path.join(ROOT, '.state')
 _BUDGET = os.path.join(_STATE, 'api_budget.json')
 _CALLS = os.path.join(_STATE, 'api_calls.log')
 _COOLDOWN = os.path.join(_STATE, 'quota_cooldown.json')
-DEFAULT_CAP = int(os.environ.get('SPOTIFY_DAILY_CAP', '50'))
-# 50 since 2026-12-06. Measured daily cost: 12 play polls + 3 for the removal scan + 4 for the two
-# mechanical lanes + ~27 for Trip's designed set and its one-per-id read-back = 46, and a day that
-# needs a re-cut needs room above that. (Was 30, then 40 for a few hours, which could not carry the
-# scan Soheil asked for on the same day.)
+DEFAULT_CAP = int(os.environ.get('SPOTIFY_DAILY_CAP', '55'))
+# 55 since 2026-12-08 (Gilt joined the rotation). Measured daily cost: 12 play polls + 1 likes
+# refresh + 4 verdict scans (one per rotation lane) + 4 for the two mechanical lanes + ~27 for
+# Trip's designed set and its one-per-id read-back = 48, and every fifth day Gilt's designed apply
+# adds 3 = 51. A day that needs a re-cut needs room above that. (Was 30, then 40, then 50.)
 
 
 class QuotaStop(RuntimeError):

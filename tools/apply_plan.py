@@ -491,8 +491,8 @@ def main():
         print(f'WARN lane table not updated: {str(_e)[:90]}')
 
     # Dated write (2026-11-30): the registry is a rest window now, so every record this plan puts
-    # live gets today's date. A lane's older ids keep theirs; `cycles[lane]` is the rotation clock
-    # the daily pass reads, and `served.record` maintains both.
+    # live gets today's date. `clocks[lane]` is the rotation clock the daily pass reads; `cycles`
+    # stays the older conservative stamp for undated legacy ids. served.record maintains both.
     served.record(lane, seen_ids)
     SERVED = served.load()
     print(f'VERIFY  -> {len(rows)} tracks, {sum(1 for r in rows if (r.get("is_playable")))}/{len(rows)} playable')

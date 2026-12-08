@@ -45,11 +45,12 @@ Every Spotify call in this workspace funnels through `execute()` in
 | `quota_probe.py` | 1 per probe |
 | `scripts/strict_check.py`, `plan_sweep.py`, `store.py audit-likes` | 0 — local caches and `taste.db` only |
 
-A day therefore fits: **12 polling + 1 likes refresh + 3 verdict scan + 4 mechanical lanes (2 writes
-+ 2 read-backs) + ~27 for a designed no-tempo set** = 47, against a 50-call cap. The Trip number is
+A day therefore fits: **12 polling + 1 likes refresh + 4 verdict scan + 4 mechanical lanes (2 writes
++ 2 read-backs) + ~27 for a designed no-tempo set** = 48, and every fifth day Gilt's designed apply
+adds 3 = 51, against a 55-call cap. The Trip number is
 measured, not guessed: on 2026-12-06 its write and read-back took 27 of the day's calls, 12 of them
 the one-per-id verification (`GET_SEVERAL_TRACKS` 403s on this account, so `GET_TRACK` is the only
-path). A day that needs a re-cut needs room above 47, which is why the cap is 50 rather than 47.
+path). A day that needs a re-cut needs room above 51, which is why the cap is 55 rather than 51.
 The player poller runs `5 */2 * * *` in crontab. It was `*/30` (48 calls/day, more than the whole
 budget) and nothing was gained: `played_at` comes from Spotify, so a two-hour window loses no play.
 

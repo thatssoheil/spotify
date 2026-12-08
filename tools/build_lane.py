@@ -182,6 +182,26 @@ def trim(chain, used, cfg, max_tracks=None):
         titles.add(k_title)
     return out
 
+def sync_lane_table(lane, ids):
+    """Mirror the written set into taste.db `lanes`, the table the daily pass measures from.
+
+    apply_plan.py has done this since 2026-11-23; build_lane did not, so for every mechanically
+    built lane the daily pass counted plays against the last *designed* set (Deep on 2026-12-08:
+    table still held the 2026-12-02 ids while the live playlist held the 08:00 chain). A stale
+    table also makes bin/rotate.py's pool guard compare against a set that no longer exists.
+    """
+    try:
+        import sqlite3
+        c = sqlite3.connect(os.path.join(ROOT, 'taste.db'))
+        c.execute('delete from lanes where lane=?', (lane,))
+        for i, tid in enumerate(ids):
+            c.execute('insert into lanes (lane, track_id, position) values (?,?,?)', (lane, tid, i))
+        c.commit()
+        c.close()
+    except Exception as e:
+        print(f'WARN lane table not updated: {str(e)[:90]}')
+
+
 def write_out(lane, cfg, chain, used, dry):
     prev = None
     for i, r in enumerate(chain, 1):
@@ -198,6 +218,7 @@ def write_out(lane, cfg, chain, used, dry):
     got = execute('SPOTIFY_GET_PLAYLIST_ITEMS', {'playlist_id': pid, 'limit': 50, 'offset': 0})
     rows = [r.get('item') or {} for r in got.get('items') or []]
     print(f'VERIFY  -> {len(rows)} tracks, playable {sum(1 for t in rows if t.get("is_playable"))}/{len(rows)}')
+    sync_lane_table(lane, [t['id'] for t in chain])
     served.record(lane, [t['id'] for t in chain])
     print(f'[registry] {lane}: {len(chain)} records rested for {served.repeat_days(cfg)} days')
 

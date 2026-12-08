@@ -58,12 +58,14 @@ for L in "${LANES[@]}"; do
   [ -z "$L" ] && continue
   # A tempo grid, not merely a declared band: a no-tempo lane (allow_untempoed) carries a band only
   # so the tempo tools can read one, and a sorter must never choose its records. Trip went through
-  # this branch on 2026-12-01 and came out a four-track stub with a 4 BPM seam.
-  if /usr/bin/python3 -c "import json,sys; c=json.load(open('tools/lanes.json')).get('$L',{}); sys.exit(0 if (c.get('bpm') and not c.get('allow_untempoed')) else 1)"; then
+  # this branch on 2026-12-01 and came out a four-track stub with a 4 BPM seam. A `design: true`
+  # lane is curated by register, not by BPM arithmetic: Gilt's first mechanical run picked a
+  # workout-series edit and a MORTEN festival vocal that the brief bans (2026-12-08).
+  if /usr/bin/python3 -c "import json,sys; c=json.load(open('tools/lanes.json')).get('$L',{}); sys.exit(0 if (c.get('bpm') and not c.get('allow_untempoed') and not c.get('design')) else 1)"; then
     echo "== $L: mechanical build =="
     /usr/bin/python3 tools/build_lane.py "$L" $DRY || { echo "!! $L build failed"; FAILED=1; }
   else
-    echo "== $L: NEEDS DESIGN (no tempo band — the job designs this one) =="
+    echo "== $L: NEEDS DESIGN (curated register or no tempo band — the job designs this one) =="
   fi
   echo
 done
