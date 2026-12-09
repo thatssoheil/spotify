@@ -34,11 +34,14 @@ _STATE = os.path.join(ROOT, '.state')
 _BUDGET = os.path.join(_STATE, 'api_budget.json')
 _CALLS = os.path.join(_STATE, 'api_calls.log')
 _COOLDOWN = os.path.join(_STATE, 'quota_cooldown.json')
-DEFAULT_CAP = int(os.environ.get('SPOTIFY_DAILY_CAP', '55'))
-# 55 since 2026-12-08 (Gilt joined the rotation). Measured daily cost: 12 play polls + 1 likes
-# refresh + 4 verdict scans (one per rotation lane) + 4 for the two mechanical lanes + ~27 for
-# Trip's designed set and its one-per-id read-back = 48, and every fifth day Gilt's designed apply
-# adds 3 = 51. A day that needs a re-cut needs room above that. (Was 30, then 40, then 50.)
+DEFAULT_CAP = int(os.environ.get('SPOTIFY_DAILY_CAP', '75'))
+# 75 since 2026-12-09 (Gilt made daily; Soheil asked for all four lanes daily). Baseline daily cost
+# once both designed lanes rotate: 12 play polls + 1 likes refresh + 4 verdict scans (one per
+# rotation lane) + 4 for Deep and Broken (replace + read-back) + 3 for Trip's apply + 3 for Gilt's
+# apply = 27. A discovery day adds a harvest (2026-12-09 spent 31 calls on 19 searches and 12 track
+# reads to refill Trip's pool) and lands near 58, and a re-cut day needs room above that. 55 bound
+# before Gilt was daily and refused Trip's write on 2026-12-09 with the set fully designed.
+# (Was 30, then 40, then 50, then 55.)
 
 
 class QuotaStop(RuntimeError):

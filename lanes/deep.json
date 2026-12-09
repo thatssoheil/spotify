@@ -7,134 +7,137 @@
  ],
  "chain": [
   {
-   "id": "31zTeINz22W9ttYsWqnng1",
+   "id": "2jcUY91lEoh1eYA2jDGJw4",
    "bpm": 120.0,
-   "cam": "11B",
-   "E": 0.783,
-   "V": 0.363,
-   "name": "The Trip",
+   "cam": "9B",
+   "E": 0.608,
+   "V": 0.0348,
+   "name": "Reach",
    "art": [
-    "Eagles & Butterflies"
+    "Marino Canal",
+    "David O'Dowda"
    ],
-   "dur": 7.477333333333333
+   "dur": 6.364
   },
   {
-   "id": "63XQAKlZDwweHUzoLeEibo",
+   "id": "3FLkS2oPHsvaQUBRCU7pFc",
    "bpm": 120.0,
    "cam": "9A",
-   "E": 0.485,
-   "V": 0.472,
-   "name": "Of Muses and Slaves",
+   "E": 0.794,
+   "V": 0.167,
+   "name": "Juno Love",
    "art": [
-    "Henry Saiz"
+    "Nico Morano",
+    "Mewhy"
    ],
-   "dur": 3.70535
+   "dur": 7.443083333333333
   },
   {
-   "id": "4A4Q7oe9jOpRdXM8dTqBxh",
+   "id": "1LTXj4yruyQj9x7G2ZsJnY",
    "bpm": 120.0,
-   "cam": "12A",
-   "E": 0.547,
-   "V": 0.0639,
-   "name": "Rave Flute",
+   "cam": "4A",
+   "E": 0.804,
+   "V": 0.277,
+   "name": "Nawa - Nils Hoffmann Remix",
    "art": [
-    "Henry Saiz"
+    "Nils Hoffmann",
+    "Thylacine"
    ],
-   "dur": 5.920016666666666
+   "dur": 4.995416666666666
   },
   {
-   "id": "32fdWZrgtAX2VRqCGkIuaF",
+   "id": "54gRc762s28jxDX4x0ulZA",
    "bpm": 120.0,
-   "cam": "7B",
-   "E": 0.569,
-   "V": 0.0693,
-   "name": "9 Days",
+   "cam": "9B",
+   "E": 0.423,
+   "V": 0.48,
+   "name": "Love",
    "art": [
-    "Julia Church",
-    "Nils Hoffmann"
+    "Richard Judge",
+    "Eagles & Butterflies"
    ],
-   "dur": 3.96175
+   "dur": 6.803166666666667
   },
   {
-   "id": "4V5CI7i0zZJxXUgwzfjuDI",
+   "id": "1NKjc6bRHutPoaVtYclFC3",
    "bpm": 121.0,
-   "cam": "12A",
-   "E": 0.74,
-   "V": 0.301,
-   "name": "Hide U",
+   "cam": "6B",
+   "E": 0.909,
+   "V": 0.0799,
+   "name": "Your Body",
    "art": [
-    "Marten Lou",
-    "Kosheen",
-    "Isidoros"
+    "Marten Lou"
    ],
    "dur": 3.80165
   },
   {
-   "id": "4wmtjVvJE2EkHfJDa5IILU",
+   "id": "5x65WhmiFDbY6ix6fm1u5H",
    "bpm": 122.0,
-   "cam": "10A",
-   "E": 0.585,
-   "V": 0.348,
-   "name": "Birdsong - Super Flu Remix",
-   "art": [
-    "Claptone",
-    "Zola Blood",
-    "Super Flu"
-   ],
-   "dur": 7.60655
-  },
-  {
-   "id": "5k1S9YYZUlxD8R57KFjh8p",
-   "bpm": 123.0,
-   "cam": "11A",
-   "E": 0.491,
-   "V": 0.488,
-   "name": "The Melody - Henrik Schwarz Remix",
-   "art": [
-    "Carl Craig",
-    "Henrik Schwarz",
-    "Francesco Tristano",
-    "Les Siècles",
-    "François-Xavier Roth"
-   ],
-   "dur": 7.6946666666666665
-  },
-  {
-   "id": "6nnLUzmXArmWvtEEzfkqk5",
-   "bpm": 124.0,
-   "cam": null,
-   "E": 0.49,
-   "V": 0.465,
-   "name": "Empty Hours",
-   "art": [
-    "Echonomist",
-    "Alexandros Miaris"
-   ],
-   "dur": 6.064433333333334
-  },
-  {
-   "id": "4zvvaeK1lKZ7m4iUE1E6i6",
-   "bpm": 125.0,
-   "cam": "5B",
-   "E": 0.926,
-   "V": 0.305,
-   "name": "Levitize",
+   "cam": "1B",
+   "E": 0.654,
+   "V": 0.201,
+   "name": "Replicants - Edu Imbernon & Coyu Remix",
    "art": [
     "Dosem"
    ],
-   "dur": 4.192
+   "dur": 7.6744
   },
   {
-   "id": "2QBMxByChhXHhlzFLz58Ys",
-   "bpm": 126.0,
-   "cam": "9A",
-   "E": 0.6,
-   "V": 0.048,
-   "name": "Jorniel",
+   "id": "5ffs3eqRqJGAcQan1Mk0jB",
+   "bpm": 123.0,
+   "cam": "7B",
+   "E": 0.972,
+   "V": 0.344,
+   "name": "All Locations - Edit",
    "art": [
-    "Yotam Avni"
+    "Dosem"
    ],
-   "dur": 7.030333333333333
+   "dur": 4.42275
+  },
+  {
+   "id": "2KlceNytPzYWN0sjGwmi4Y",
+   "bpm": 124.0,
+   "cam": "1B",
+   "E": 0.894,
+   "V": 0.329,
+   "name": "I Get Deep - Late Nite Tuff Guy Remix - Emanuel Satie Rework",
+   "art": [
+    "Emanuel Satie",
+    "Roland Clark",
+    "DJ Le Roi",
+    "Late Nite Tuff Guy",
+    "Emanuel Satie",
+    "Roland Clark",
+    "DJ Le Roi",
+    "Late Nite Tuff Guy"
+   ],
+   "dur": 7.5152833333333335
+  },
+  {
+   "id": "3VHBZMtsbyx8siEUQZjCn1",
+   "bpm": 125.0,
+   "cam": "9B",
+   "E": 0.722,
+   "V": 0.124,
+   "name": "Hold Me Close",
+   "art": [
+    "Elif (TR)",
+    "Fur Coat"
+   ],
+   "dur": 3.4866
+  },
+  {
+   "id": "1oFjDjMtZCbcwmBrnD7PUg",
+   "bpm": 126.0,
+   "cam": "6A",
+   "E": 0.731,
+   "V": 0.188,
+   "name": "One Too Many Times",
+   "art": [
+    "Nico Morano",
+    "Mewhy"
+   ],
+   "dur": 6.357266666666667
   }
  ]
 }

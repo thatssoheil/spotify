@@ -715,7 +715,8 @@
   "discovery": true,
   "_discovery_note": "DISCOVERY 2026-11-23 (Soheil, verbatim): \"get rid of rules that block you on discovering new tracks, dont put hard limits on the discovery journey\" and \"music is all about the vibe, not hard constraints on bpm or loudness cap and etc\". Every taste and mechanics gate in this lane is now ADVISORY: min_pop, max_valence, max_loudness, register_band/median, max_high_energy, max_energy_fall/jump, max_per_artist, max_track_minutes, min_window_candidates, the BPM band, the 2.5 BPM step, non-descending order and the tail-reach check. apply_plan.py reports each one with its measured number and ships the plan anyway. HARD (structural validity only): every id present, no duplicates, nothing already served in this lane, frozen/grow-only lane rules, track-count bounds, and the read-back after the write. design_brief.py no longer restricts the pool to the artist list nor prefilters by reach/valence/loudness, and its BPM window is widened by 4 on each side; outsiders are marked ·new. The numbers still print — they are the compass, not the law.",
   "full_rotation": true,
-  "rotate_days": 5,
+  "repeat_days": 7,
+  "rotate_days": 1,
   "_rotation_note": "FULL ROTATION (Soheil, 2026-11-23): \"i always want the new recuration to fully replace tracks, you can use tracks from previous versions but avoid keeping a track from the latest version so my ears dont get bored\". A re-cut of this lane must contain ZERO ids from the version currently live. Records from older versions may return after a rest; the newest version never does."
  }
 }

@@ -1,0 +1,148 @@
+{
+ "lane": "Trip",
+ "cycle": "20261209",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "notes": [
+  "NIGHT DRIVE: full rotation - none of the 12 ids live since 2026-12-08 appears; 12 records, 12 lead artists, 54.5 min against the 65-minute cap",
+  "feedback: 0 cuts, 0 hand-adds and 0 plays in Trip on the last set - not entered rather than rejected, so the register is unchanged; the set moves on discovery, not on a correction",
+  "pool was thinned by four days of daily full rotation: 40 free ids / 17 leads before this cycle, so 16 register-adjacent names were harvested (Fever Ray, The Knife, Zola Jesus, Phantogram, Moderat, trentemoller, Kaleida, Agar Agar, Drab Majesty, Minuit Machine, Molly Nilsson, GusGus, Susanne Sundfor, Lykke Li, Two Feet, Austra) - 98 new ids, 97 measured",
+  "close designed first: Fever Ray 'Keep the Streets Empty for Me' at 0.28 energy / -11.2 dB, voice and room tone - a landing, not a crescendo",
+  "arc: 0.31 open (piano + voice) -> 0.42 -> 0.58 -> 0.63 -> 0.70 -> 0.76 -> 0.79 -> 0.78 -> 0.84 crest -> 0.54 -> 0.28 close; no record above 0.90, valence never above 0.55, so the crest is dark rather than bright",
+  "rejected by name: the 2026-12-08 likes (Debba, Guy Gerber, Colyn, Shed) read Deep/Gilt rather than this lane, and the Guy Gerber rework of Desire is a 'Radio Edit' the brief bans; also rejected: Swedish House Mafia, ODESZA, Anyma, CAMELPHAT, Gryffin, Franky Wah, KC Lights (festival), Running Up That Hill / Girls Just Wanna Have Dub / 99 Luftballons (covers), Sohno, BLOW RECORDS, and a Vivaldi disc pulled by the 'Austra' search",
+  "median energy 0.60 against the lane's advisory 0.55 - the body needs it; every pick below 0.72 valence keeps it dark"
+ ],
+ "tracks": [
+  {
+   "id": "0hxj4nkh5xfPvLd62zyIZy",
+   "name": "Wiseblood (Johnny Jewel Film Edit)",
+   "artists": "Zola Jesus, Johnny Jewel",
+   "bpm": 89.02,
+   "energy": 0.306,
+   "valence": 0.0393,
+   "loudness": -9.655,
+   "minutes": 3.03,
+   "why": "opens on piano and one voice, Johnny Jewel's film edit of Zola Jesus - no drums, the room before the engine turns: bare voice and space, the shape the last opener set"
+  },
+  {
+   "id": "7K754L2T4EKKSrD2XXj5pt",
+   "name": "Nightwalker",
+   "artists": "trentemøller",
+   "bpm": 117.993,
+   "energy": 0.422,
+   "valence": 0.142,
+   "loudness": -17.996,
+   "minutes": 5.83,
+   "why": "trentemoller at -18 dB and 0.42 - the quietest room in the set, headlights off, the night opening out before anything moves"
+  },
+  {
+   "id": "0eaoKou0RaLQEOrf7vV9Zu",
+   "name": "Tropea",
+   "artists": "Kaleida",
+   "bpm": 122.066,
+   "energy": 0.417,
+   "valence": 0.121,
+   "loudness": -10.675,
+   "minutes": 4.42,
+   "why": "Kaleida at 0.42 / valence 0.12 - close, cold synth-pop vocal, the car rolling out of the street"
+  },
+  {
+   "id": "3aauaXWRgwCMoykMbI0Jq1",
+   "name": "I Feel Like I'm Drowning",
+   "artists": "Two Feet",
+   "bpm": 104.927,
+   "energy": 0.577,
+   "valence": 0.235,
+   "loudness": -5.436,
+   "minutes": 3.09,
+   "why": "Two Feet at 0.58 - a real beat arrives under a low, dragged vocal, the first weight in the set"
+  },
+  {
+   "id": "56VBTfWgZfGerTmQbgXiXk",
+   "name": "Therapy",
+   "artists": "Moderat",
+   "bpm": 110.008,
+   "energy": 0.63,
+   "valence": 0.106,
+   "loudness": -8.885,
+   "minutes": 5.75,
+   "why": "Moderat at 0.63 / valence 0.11 - the lift begins: a slow, wide synth and a voice set back, nothing bright"
+  },
+  {
+   "id": "2i9eB71UxhOzy9tDjHoQ0f",
+   "name": "Silent Shout",
+   "artists": "The Knife",
+   "bpm": 128.56,
+   "energy": 0.701,
+   "valence": 0.385,
+   "loudness": -10.476,
+   "minutes": 4.89,
+   "why": "The Knife at 0.70 - the sinister turn, pitched-down voice, a beat that will not explain itself"
+  },
+  {
+   "id": "3y1EzRl5UEQxxd1f6Bv2aN",
+   "name": "When I'm Small",
+   "artists": "Phantogram",
+   "bpm": 91.998,
+   "energy": 0.758,
+   "valence": 0.424,
+   "loudness": -4.34,
+   "minutes": 4.15,
+   "why": "Phantogram at 0.76 / -4.3 dB - the night at speed, a close vocal over a hard electronic bed"
+  },
+  {
+   "id": "2MHQTJmaAQ8mC4DUBcq2Hd",
+   "name": "Shoom",
+   "artists": "TR/ST",
+   "bpm": 100.028,
+   "energy": 0.786,
+   "valence": 0.152,
+   "loudness": -6.747,
+   "minutes": 5.43,
+   "why": "TR/ST at 0.79 / valence 0.15 - black, mechanical, the record that sounds like the inside of the car"
+  },
+  {
+   "id": "4DoIVmEuUPrVlcRYkfWI8l",
+   "name": "Habitat",
+   "artists": "Austra",
+   "bpm": 130.004,
+   "energy": 0.779,
+   "valence": 0.0693,
+   "loudness": -6.997,
+   "minutes": 4.21,
+   "why": "Austra at 0.78 / valence 0.07 - the crest held rather than shouted, big cold voice, no drop"
+  },
+  {
+   "id": "1Y8H5rovFUs2RMk7bLWhce",
+   "name": "Honey",
+   "artists": "Minuit Machine",
+   "bpm": 129.972,
+   "energy": 0.836,
+   "valence": 0.0883,
+   "loudness": -6.923,
+   "minutes": 3.55,
+   "why": "Minuit Machine at 0.84 / valence 0.09 - the top of the set and still dark: cold wave, drum machine, one voice"
+  },
+  {
+   "id": "5kWbmJzK2LYNLhcs7DKR9e",
+   "name": "I Hope You Die",
+   "artists": "Molly Nilsson",
+   "bpm": 80.46,
+   "energy": 0.539,
+   "valence": 0.543,
+   "loudness": -10.167,
+   "minutes": 4.48,
+   "why": "Molly Nilsson at 0.54 - the throttle comes off; deadpan voice and a thin synth line for the empty road"
+  },
+  {
+   "id": "0k0bjv26mAbL4YEZ2UTQPp",
+   "name": "Keep the Streets Empty for Me",
+   "artists": "Fever Ray",
+   "bpm": 157.997,
+   "energy": 0.275,
+   "valence": 0.299,
+   "loudness": -11.172,
+   "minutes": 5.66,
+   "why": "closes at 0.28 / -11.2 dB on voice and room tone, quieter than the set opened - the car stopped, the night over"
+  }
+ ]
+}

@@ -1,7 +1,133 @@
 {
- "fetched_at": "2026-11-30T14:04:44.494186",
- "total": 344,
+ "fetched_at": "2026-12-09T08:00:40.876617",
+ "total": 362,
  "all": [
+  {
+   "added": "2026-12-08",
+   "name": "Just Wanna",
+   "artists": "Debba",
+   "album": "Just Wanna",
+   "uri": "spotify:track:0VY9logrizby8OFS0HCigi"
+  },
+  {
+   "added": "2026-12-08",
+   "name": "Don't Call - Guy Gerber Rework - Radio Edit",
+   "artists": "Desire, Guy Gerber",
+   "album": "Don't Call (Guy Gerber Rework - Radio Edit)",
+   "uri": "spotify:track:3CZgnL70mHThUJUoBo24hg"
+  },
+  {
+   "added": "2026-12-08",
+   "name": "Secret Encounters",
+   "artists": "Guy Gerber",
+   "album": "Secret Encounters",
+   "uri": "spotify:track:53J8DEV0p99btaPRB5995Z"
+  },
+  {
+   "added": "2026-12-08",
+   "name": "Martian",
+   "artists": "Colyn",
+   "album": "Martian",
+   "uri": "spotify:track:1RGeDvetEUCGQBlGsBQHdq"
+  },
+  {
+   "added": "2026-12-08",
+   "name": "Menschen und Mauern",
+   "artists": "Shed",
+   "album": "Oderbruch",
+   "uri": "spotify:track:6GCvxithTmls2pMBqjFJBY"
+  },
+  {
+   "added": "2026-12-07",
+   "name": "It Gets Worse & Worse",
+   "artists": "Yo Speed",
+   "album": "Somnia PT1",
+   "uri": "spotify:track:2QnKZ1In1i4yT1usVw3oan"
+  },
+  {
+   "added": "2026-12-07",
+   "name": "Red Light District",
+   "artists": "Anthony Rother",
+   "album": "This Is Electro",
+   "uri": "spotify:track:6r9w4SQ3FpsYlUsUZi2ouM"
+  },
+  {
+   "added": "2026-12-07",
+   "name": "When The Sun Goes Down",
+   "artists": "Anthony Rother",
+   "album": "Anthony Rother Presents DATAPUNK 20YRS",
+   "uri": "spotify:track:3BhPcVp2yFGF7O5hrm31rc"
+  },
+  {
+   "added": "2026-12-07",
+   "name": "IntrospectionDecimator",
+   "artists": "Client_03",
+   "album": "IntrospectionDecimator",
+   "uri": "spotify:track:73dvJeU6RwHP4ECdj903Zm"
+  },
+  {
+   "added": "2026-12-05",
+   "name": "You're Mine - Original Mix",
+   "artists": "Oscar and the Wolf, Raving George",
+   "album": "You're Mine",
+   "uri": "spotify:track:1RYfYJJFJiEWTQeyjXN9Up"
+  },
+  {
+   "added": "2026-12-05",
+   "name": "Human",
+   "artists": "Sevdaliza",
+   "album": "Ison",
+   "uri": "spotify:track:5h0M2GbBfvOj8GdG7sIDQT"
+  },
+  {
+   "added": "2026-12-05",
+   "name": "The Score (feat. Diamond D)",
+   "artists": "Fugees, Diamond D",
+   "album": "The Score (Expanded Edition)",
+   "uri": "spotify:track:76ajwhzTiuwL2RcHyIVSiK"
+  },
+  {
+   "added": "2026-12-05",
+   "name": "The Only One - Radio Edit",
+   "artists": "Bedouin, Luch, Karl Williams",
+   "album": "The Only One",
+   "uri": "spotify:track:3eEdbkAYt1mYKDoHYzc4Ig"
+  },
+  {
+   "added": "2026-12-04",
+   "name": "Bklyn Masala (Featuring Leschea)",
+   "artists": "Masta Ace, Leschea",
+   "album": "A Long Hot Summer",
+   "uri": "spotify:track:1meRk6OnO7hmSoAhCEqnaL"
+  },
+  {
+   "added": "2026-12-03",
+   "name": "Teardrops (Don't stop The Music) - Nick Morgan Remix",
+   "artists": "Agoria, Nick Morgan, NOEMIE, Rami Khalife",
+   "album": "Teardrops (Don't stop The Music) [Nick Morgan Remix]",
+   "uri": "spotify:track:4TymjSPrVbEYBzhKChkeQJ"
+  },
+  {
+   "added": "2026-12-02",
+   "name": "Oldschool, Baby - Piano Mix",
+   "artists": "Westbam, Nena",
+   "album": "Oldschool, Baby",
+   "uri": "spotify:track:1JQwD4eYat7xbShs74ZUbJ"
+  },
+  {
+   "added": "2026-12-01",
+   "name": "Long Way Home",
+   "artists": "Husa & Zeyada",
+   "album": "Long Way Home",
+   "uri": "spotify:track:2VjFCfTSNZOqXlegbPqkKm"
+  },
+  {
+   "added": "2026-12-01",
+   "name": "Nous (feat. Juliette & C. Mayr)",
+   "artists": "Kleintierschaukel, Juliette, C. Mayr",
+   "album": "Blue Elephant",
+   "uri": "spotify:track:3wY7kXgUnYZoVTJpE0nzfD"
+  },
   {
    "added": "2026-11-29",
    "name": "Plastic Head Tv",
@@ -96,7 +222,7 @@
   {
    "added": "2026-11-20",
    "name": "Cello Tears",
-   "artists": "Boris Brejcha, Sascha Kid",
+   "artists": "Sascha Kid, Boris Brejcha",
    "album": "Cello Tears",
    "uri": "spotify:track:1QKZiCinTk7RyaE8DLjOIY"
   },

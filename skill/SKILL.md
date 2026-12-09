@@ -79,15 +79,15 @@ names the pattern when the cuts share one, and states what the new set does diff
 rotation replaces every track, so after a build all of this is invisible: this is why the scan runs
 first. Weights, scopes and refusals: `references/feedback-language.md`.
 
-**Daily cadence (Soheil, 2026-12-01; Gilt added 2026-12-08).** Deep, Broken and Trip rotate every
-day; Gilt rotates every 5 days (`rotate_days: 5`, `min_len: 10`, band 120-130). The rest window is
-what makes a daily rotation possible and it is set per lane to match each pool: Deep `repeat_days: 10`
-(122 legal, 10 per set), Broken `5` (49 legal, 8 per set), Trip `4` (52 curated, 12 per set); Gilt
-keeps the default 30 (84 legal, 10 per set) because its band is thin at the top and the lane is
-designed, not recycled mechanically. Each
+**Daily cadence (Soheil, 2026-12-01; Gilt made daily 2026-12-09).** All four rotation lanes — Deep,
+Broken, Trip, Gilt — rotate every day. The rest window is what makes a daily rotation possible and it
+is set per lane to match each pool: Deep `repeat_days: 10` (122 legal, 10 per set), Broken `5` (49
+legal, 8 per set), Trip `4` (52 curated, 12 per set), Gilt `7` (95 legal, 10 per set). Each
 window is size ÷ legal, rounded down, so a lane's whole pool is free again the day it needs to
-repeat. A month-long rest is only possible on a lane that rotates every few days; with a daily
-rotation and these pools the same records come back roughly every 10 / 5 / 4 days. Raising a
+repeat; with a daily rotation and these pools the same records come back roughly every 10 / 5 / 4 / 7
+days. Gilt held 30 while it rotated every five days; the daily cadence forced it to 7, and its band
+is thin at the top (honest max ~10 against a 10-track set), so it stays designed and full-rotation —
+if it starts coming up POOL SHORT, widen the roster; never shorten the rest. Raising a
 cadence back to weekly is a `rotate_days` change; widening the recycle instead means harvesting
 more records into the lane, never serving from outside its pool. A lane is a candidate only when
 `bin/rotate.py` says DUE and its pool is not short — the same script refuses a lane whose honest

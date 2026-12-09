@@ -7,103 +7,100 @@
  ],
  "chain": [
   {
-   "id": "6NCxXrSTFtupZRDuA5JeYw",
-   "bpm": 126.3,
-   "cam": "1A",
-   "E": 0.918,
-   "V": 0.149,
-   "name": "Aquarazorda",
+   "id": "5lv8FjabZC7IgQs243xY8z",
+   "bpm": 126.7,
+   "cam": "9A",
+   "E": 0.698,
+   "V": 0.18,
+   "name": "Off To Battle - Remix",
    "art": [
-    "Drexciya"
+    "Model 500"
    ],
-   "dur": 5.88015
+   "dur": 6.118883333333334
   },
   {
-   "id": "5DsrE8bJhyk5Gxo4q0ZKW1",
-   "bpm": 128.0,
-   "cam": "1B",
-   "E": 0.893,
-   "V": 0.383,
-   "name": "Lover's Crime - The Hacker Remix",
-   "art": [
-    "Years Of Denial",
-    "The Hacker"
-   ],
-   "dur": 5.875383333333334
-  },
-  {
-   "id": "3Y3wN1aaMm3MXaBjpbRdBu",
+   "id": "3bTVsFl49czonx8Gb6alyT",
    "bpm": 130.0,
+   "cam": "3B",
+   "E": 0.251,
+   "V": 0.376,
+   "name": "Reprise",
+   "art": [
+    "Carl Finlow"
+   ],
+   "dur": 5.7271
+  },
+  {
+   "id": "67Y637t7ss6VuuEVEAFs37",
+   "bpm": 131.5,
+   "cam": "5A",
+   "E": 0.95,
+   "V": 0.0283,
+   "name": "Computronium",
+   "art": [
+    "Dopplereffekt"
+   ],
+   "dur": 6.066666666666666
+  },
+  {
+   "id": "46G2fCUlbr31DbzhhXehrR",
+   "bpm": 133.0,
+   "cam": "4A",
+   "E": 0.987,
+   "V": 0.304,
+   "name": "Wireframe Images",
+   "art": [
+    "Arpanet"
+   ],
+   "dur": 5.6211
+  },
+  {
+   "id": "3NITGXvCFGjl064NCz7SDZ",
+   "bpm": 134.9,
+   "cam": "10A",
+   "E": 0.571,
+   "V": 0.379,
+   "name": "Unordinary Realities",
+   "art": [
+    "Transllusion"
+   ],
+   "dur": 4.859766666666666
+  },
+  {
+   "id": "1HTKQGlzVB7XfyVoT80spT",
+   "bpm": 136.6,
    "cam": "9B",
-   "E": 0.798,
-   "V": 0.307,
-   "name": "Transport - Carl Craig Remix - DJ Deep & Roman Poncet Rework",
-   "art": [
-    "Carl Craig",
-    "Juan Atkins",
-    "Moritz Von Oswald"
-   ],
-   "dur": 7.84615
-  },
-  {
-   "id": "3bw9Epk1Dw4J4DOvQXWLgW",
-   "bpm": 132.0,
-   "cam": "4B",
-   "E": 0.779,
-   "V": 0.329,
-   "name": "Plankton",
-   "art": [
-    "Morphology"
-   ],
-   "dur": 5.704633333333334
-  },
-  {
-   "id": "7cYSQ4M48bgy8xWKkK8Yu8",
-   "bpm": 133.8,
-   "cam": "12A",
-   "E": 0.908,
-   "V": 0.3,
-   "name": "Depressurization",
+   "E": 0.698,
+   "V": 0.339,
+   "name": "Hydro Cubes",
    "art": [
     "Drexciya"
    ],
-   "dur": 5.0712166666666665
+   "dur": 7.187383333333333
   },
   {
-   "id": "692idgjq1NnU7mrB51GEFP",
-   "bpm": 135.8,
-   "cam": "4B",
-   "E": 0.972,
-   "V": 0.312,
-   "name": "Floatation",
+   "id": "6aV7zhWqZKrbLNDIxbih51",
+   "bpm": 138.1,
+   "cam": null,
+   "E": 0.958,
+   "V": 0.416,
+   "name": "Déjà Vu",
    "art": [
-    "Elecktroids"
+    "Pugilist"
    ],
-   "dur": 5.8219
+   "dur": 5.846816666666666
   },
   {
-   "id": "1iTzckA5goBvgfPXIoIjxP",
-   "bpm": 137.6,
-   "cam": "5A",
-   "E": 0.74,
-   "V": 0.193,
-   "name": "Trespasser",
+   "id": "3UKxhBKhjnLriNJsnVbRY4",
+   "bpm": 140.1,
+   "cam": null,
+   "E": 0.244,
+   "V": 0.0606,
+   "name": "After8",
    "art": [
-    "Radioactive Man"
+    "Pugilist"
    ],
-   "dur": 6.108
-  },
-  {
-   "id": "0Q6sQi09tdlI036kmbC0FL",
-   "bpm": 141.0,
-   "cam": "11A",
-   "E": 0.785,
-   "V": 0.0387,
-   "name": "Borderline",
-   "art": [
-    "Nite Fleit"
-   ],
-   "dur": 4.334383333333333
+   "dur": 3.6355166666666667
   }
  ]
 }
