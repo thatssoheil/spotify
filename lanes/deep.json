@@ -7,137 +7,126 @@
  ],
  "chain": [
   {
-   "id": "2jcUY91lEoh1eYA2jDGJw4",
+   "id": "2ouFrmMwYik8nQX2n9SeZu",
    "bpm": 120.0,
-   "cam": "9B",
-   "E": 0.608,
-   "V": 0.0348,
-   "name": "Reach",
+   "cam": "3B",
+   "E": 0.571,
+   "V": 0.29,
+   "name": "On My Knees",
    "art": [
-    "Marino Canal",
-    "David O'Dowda"
+    "RÜFÜS DU SOL"
    ],
-   "dur": 6.364
+   "dur": 4.350016666666667
   },
   {
-   "id": "3FLkS2oPHsvaQUBRCU7pFc",
-   "bpm": 120.0,
-   "cam": "9A",
-   "E": 0.794,
-   "V": 0.167,
-   "name": "Juno Love",
-   "art": [
-    "Nico Morano",
-    "Mewhy"
-   ],
-   "dur": 7.443083333333333
-  },
-  {
-   "id": "1LTXj4yruyQj9x7G2ZsJnY",
+   "id": "5iFW2iWkRnjwfGtJlCB8P5",
    "bpm": 120.0,
    "cam": "4A",
-   "E": 0.804,
-   "V": 0.277,
-   "name": "Nawa - Nils Hoffmann Remix",
+   "E": 0.679,
+   "V": 0.1,
+   "name": "Chaleur, Pt. 2",
    "art": [
-    "Nils Hoffmann",
-    "Thylacine"
+    "Sames"
    ],
-   "dur": 4.995416666666666
+   "dur": 3.8
   },
   {
-   "id": "54gRc762s28jxDX4x0ulZA",
+   "id": "6zQnJ8yHqFpvlwXqrQKZkB",
    "bpm": 120.0,
-   "cam": "9B",
-   "E": 0.423,
-   "V": 0.48,
-   "name": "Love",
-   "art": [
-    "Richard Judge",
-    "Eagles & Butterflies"
-   ],
-   "dur": 6.803166666666667
-  },
-  {
-   "id": "1NKjc6bRHutPoaVtYclFC3",
-   "bpm": 121.0,
-   "cam": "6B",
-   "E": 0.909,
-   "V": 0.0799,
-   "name": "Your Body",
-   "art": [
-    "Marten Lou"
-   ],
-   "dur": 3.80165
-  },
-  {
-   "id": "5x65WhmiFDbY6ix6fm1u5H",
-   "bpm": 122.0,
-   "cam": "1B",
-   "E": 0.654,
-   "V": 0.201,
-   "name": "Replicants - Edu Imbernon & Coyu Remix",
-   "art": [
-    "Dosem"
-   ],
-   "dur": 7.6744
-  },
-  {
-   "id": "5ffs3eqRqJGAcQan1Mk0jB",
-   "bpm": 123.0,
-   "cam": "7B",
-   "E": 0.972,
-   "V": 0.344,
-   "name": "All Locations - Edit",
-   "art": [
-    "Dosem"
-   ],
-   "dur": 4.42275
-  },
-  {
-   "id": "2KlceNytPzYWN0sjGwmi4Y",
-   "bpm": 124.0,
-   "cam": "1B",
-   "E": 0.894,
-   "V": 0.329,
-   "name": "I Get Deep - Late Nite Tuff Guy Remix - Emanuel Satie Rework",
-   "art": [
-    "Emanuel Satie",
-    "Roland Clark",
-    "DJ Le Roi",
-    "Late Nite Tuff Guy",
-    "Emanuel Satie",
-    "Roland Clark",
-    "DJ Le Roi",
-    "Late Nite Tuff Guy"
-   ],
-   "dur": 7.5152833333333335
-  },
-  {
-   "id": "3VHBZMtsbyx8siEUQZjCn1",
-   "bpm": 125.0,
-   "cam": "9B",
-   "E": 0.722,
-   "V": 0.124,
-   "name": "Hold Me Close",
-   "art": [
-    "Elif (TR)",
-    "Fur Coat"
-   ],
-   "dur": 3.4866
-  },
-  {
-   "id": "1oFjDjMtZCbcwmBrnD7PUg",
-   "bpm": 126.0,
    "cam": "6A",
-   "E": 0.731,
-   "V": 0.188,
-   "name": "One Too Many Times",
+   "E": 0.572,
+   "V": 0.0382,
+   "name": "Day One",
    "art": [
-    "Nico Morano",
-    "Mewhy"
+    "Stereoclip"
    ],
-   "dur": 6.357266666666667
+   "dur": 4.400366666666667
+  },
+  {
+   "id": "5JIC3AqDuyFtva4oExpNcx",
+   "bpm": 120.0,
+   "cam": "7A",
+   "E": 0.887,
+   "V": 0.235,
+   "name": "Believe",
+   "art": [
+    "Super Flu"
+   ],
+   "dur": 3.8333333333333335
+  },
+  {
+   "id": "4PKp0KbO2W70oAXc43O3RG",
+   "bpm": 121.0,
+   "cam": "3B",
+   "E": 0.748,
+   "V": 0.376,
+   "name": "Safe",
+   "art": [
+    "Monkey Safari"
+   ],
+   "dur": 4.826716666666667
+  },
+  {
+   "id": "2R5eXInJs150NlbnW8kEo8",
+   "bpm": 122.0,
+   "cam": "10B",
+   "E": 0.856,
+   "V": 0.0611,
+   "name": "Alive Again",
+   "art": [
+    "Guy J"
+   ],
+   "dur": 7.903683333333333
+  },
+  {
+   "id": "5CRQfrehCe9D1xmdOGWF0I",
+   "bpm": 123.0,
+   "cam": "5A",
+   "E": 0.79,
+   "V": 0.165,
+   "name": "The Pulse",
+   "art": [
+    "Henry Saiz"
+   ],
+   "dur": 6.880933333333333
+  },
+  {
+   "id": "3bWGWA6EGpZKKfO10nTjxD",
+   "bpm": 124.0,
+   "cam": "11A",
+   "E": 0.901,
+   "V": 0.372,
+   "name": "Tres - Fahlberg Remix",
+   "art": [
+    "Fahlberg",
+    "Sainte Vie"
+   ],
+   "dur": 6.4839
+  },
+  {
+   "id": "67pklsrPkjGQkCgcFV6gPg",
+   "bpm": 125.0,
+   "cam": "8B",
+   "E": 0.969,
+   "V": 0.0671,
+   "name": "Tranced House",
+   "art": [
+    "Dosem"
+   ],
+   "dur": 3.648
+  },
+  {
+   "id": "4JS2cv7AXUUbHujLvN7YrC",
+   "bpm": 126.0,
+   "cam": "9A",
+   "E": 0.926,
+   "V": 0.0574,
+   "name": "Body To Body",
+   "art": [
+    "Maga",
+    "Emanuel Satie"
+   ],
+   "dur": 3.1111
   }
  ]
 }

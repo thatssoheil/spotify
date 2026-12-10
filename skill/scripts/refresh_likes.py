@@ -122,6 +122,9 @@ def _api(method, path, body=None):
         raise RuntimeError(f'{path} -> HTTP {e.code}: {e.read()[:200].decode("utf-8", "replace")}')
 
 
+SPOTIFY_USER_ID = os.environ.get('SPOTIFY_USER_ID', '31zmu23yjq72nc6x5whnraarzufy')
+
+
 def _account():
     """(user_id, connected_account_id) for the ACTIVE Spotify connection."""
     global _ACCOUNT
@@ -134,6 +137,22 @@ def _account():
         raise RuntimeError('no ACTIVE spotify connected account in Composio')
     _ACCOUNT = (act.get('user_id'), act.get('id'))
     return _ACCOUNT
+
+
+def create_playlist(name, description='', public=True):
+    """Create a playlist on the connected account and return its id.
+
+    The `user_id` ARGUMENT must be the SPOTIFY user id, not Composio's — passing the
+    placeholder that `_account()` returns is what made this call answer 403 for months
+    (see skill/SKILL.md, corrected 2026-12-09).
+    """
+    d = execute('SPOTIFY_CREATE_PLAYLIST',
+                {'name': name, 'description': description, 'public': public,
+                 'user_id': SPOTIFY_USER_ID})
+    pid = (d or {}).get('id') if isinstance(d, dict) else None
+    if not pid:
+        raise RuntimeError(f'create returned no playlist id: {str(d)[:200]}')
+    return pid
 
 
 def execute(slug, arguments):

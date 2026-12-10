@@ -1,0 +1,115 @@
+{
+ "lane": "Gilt",
+ "cycle": "20261209",
+ "playlist_id": "338FfSywmKSb1FBov53ali",
+ "notes": [
+  "DAILY CYCLE: Gilt moves to rotate_days 1 on 2026-12-09 (Soheil: all four rotation lanes daily), so its rest window drops 30 -> 7 - the size/legal rule for a 10-track set across 95 legal ids. Full rotation: none of the 10 ids live since 2026-12-08 appears.",
+  "arc: 0.56 open -> 0.62 -> 0.58 -> 0.71 -> 0.79 -> 0.83 -> 0.83 -> 0.85 -> 0.88 -> 0.74 close; every step within the 0.25 climb and 0.15 fall limits, the crest (0.88) sits at slot 9 so the back half is where the set is loudest, and the ARTBAT close lands 0.14 under it.",
+  "tempo: 121.0-128.0 inside the 120-130 band, every step 2.0 or less against the 2.5 limit; the top of the band stays unused by measurement - 128-129 holds 5 legal candidates, 130-131 holds 2 - so nothing is padded above 128.",
+  "valence: exactly one record above 0.72, Peggy Gou's Where Do We Go at 0.76 in slot 6 (rule: at most one, never slots 1, 2, 9, 10). Her euphoric canon - Han Jan 0.92, Find The Way 0.96, Starry Night 0.90 - stays out.",
+  "10 records / 52.7 min against the 55-minute cap; Tale Of Us lead twice (Mystery, Time) against the cap of 2, every other lead artist once; no title repeated in two versions.",
+  "excluded by name: WORKOUT I (workout-series edit), Hollow (MORTEN festival vocal), We Are The People (Empire of the Sun), Best of Me - Radio Edit, Metro (Mau P), Lost in Space (0.98), Rajada, Rumpta, Closer, Wait So Long (Swedish House Mafia), Moth To A Flame (pop single), Atlas - Shall Ocin & ARTBAT Remix (a second Atlas right after the Adriatique one on the live set), Apricots (0.85 -> 0.60 sawtooth at slot 9), Palm Of Your Hands (0.92 energy), Don't Waste My Time (would be a second record above 0.72 valence)."
+ ],
+ "tracks": [
+  {
+   "id": "3so70hAlmiYsFhAcbLjIfc",
+   "name": "Colossal",
+   "artists": "Mind Against, Sideral",
+   "bpm": 121.022,
+   "energy": 0.556,
+   "valence": 0.204,
+   "minutes": 4.01,
+   "why": "opens on a Mind Against motif at 0.56 energy with no drop - a confident first move that states the register without shouting"
+  },
+  {
+   "id": "7qIKh1DjIxP5WLFAFIqqyj",
+   "name": "Futura",
+   "artists": "Undercatt",
+   "bpm": 123.014,
+   "energy": 0.62,
+   "valence": 0.116,
+   "minutes": 6.57,
+   "why": "Futura at 0.62 - Undercatt's cold, gliding arpeggio; the room opens out before anything is asked of it"
+  },
+  {
+   "id": "5PmtkO6wsY7Xj2cMm8c9dY",
+   "name": "Mystery (Tale Of Us & Mathame Remix)",
+   "artists": "Tale Of Us, Adriatique, Mathame",
+   "bpm": 124.003,
+   "energy": 0.58,
+   "valence": 0.0367,
+   "minutes": 7.07,
+   "why": "Tale Of Us reading Adriatique at 0.04 valence - the weight carried by a bassline rather than a lead, Mathame's groove dry underneath"
+  },
+  {
+   "id": "1t8Mp9MJiqZNnFuOncaVCM",
+   "name": "What Else Is There? - DJ Tennis Remix",
+   "artists": "Röyksopp, Fever Ray, DJ Tennis",
+   "bpm": 124.016,
+   "energy": 0.709,
+   "valence": 0.122,
+   "minutes": 3.99,
+   "why": "Röyksopp and Fever Ray through DJ Tennis - a dark, glossy remix built on a synth line, the record that turns the set from atmosphere to motion"
+  },
+  {
+   "id": "72TEUKkFT1sBWGG4jw5QTD",
+   "name": "It's All Over",
+   "artists": "Colyn",
+   "bpm": 124.988,
+   "energy": 0.79,
+   "valence": 0.0567,
+   "minutes": 7.72,
+   "why": "Colyn at 0.79 over 7:43 - builds without a breakdown, the crest held through length rather than volume; also the artist he played three times on the last set"
+  },
+  {
+   "id": "7icTQjIbMxfkOU71InqarB",
+   "name": "Where Do We Go - Peggy Gou Remix",
+   "artists": "Ayra Starr, Peggy Gou",
+   "bpm": 125.983,
+   "energy": 0.83,
+   "valence": 0.762,
+   "minutes": 5.26,
+   "why": "the lane's one bright record and it earns the slot: Peggy Gou's Italo bassline under Ayra Starr's voice, 0.76 valence, mid-set where it lifts without taking over"
+  },
+  {
+   "id": "4d2Gndzn9dnmUC8jIzI9d4",
+   "name": "Time - feat. Jules Buckley",
+   "artists": "Tale Of Us, Pete Tong, Jules Buckley",
+   "bpm": 126,
+   "energy": 0.834,
+   "valence": 0.0404,
+   "minutes": 5.18,
+   "why": "Tale Of Us with Pete Tong and Jules Buckley at 0.83 - strings and a low vocal, the emotional peak, and the reason the last three can land"
+  },
+  {
+   "id": "36i2NckUKCHdpJzrvgukx6",
+   "name": "Deeper For You",
+   "artists": "Agents Of Time",
+   "bpm": 127.006,
+   "energy": 0.846,
+   "valence": 0.394,
+   "minutes": 4.06,
+   "why": "Agents Of Time at 0.85 - the hardest thing here, a hook repeated until it is the only thing left in the room"
+  },
+  {
+   "id": "5NIh6RvA8hOV31OnQGdk4d",
+   "name": "Meet Me",
+   "artists": "Mathame, Son Of Son, JONOS",
+   "bpm": 127.994,
+   "energy": 0.881,
+   "valence": 0.0844,
+   "minutes": 3.25,
+   "why": "Mathame with Son Of Son at 0.88 - melodic techno at its most physical: a short, hard crest that carries the set into the ARTBAT landing instead of letting it fall away"
+  },
+  {
+   "id": "7lLuAZCes4jKORs3ak8xZP",
+   "name": "In Your Arms",
+   "artists": "ARTBAT, Another Life",
+   "bpm": 128.005,
+   "energy": 0.736,
+   "valence": 0.182,
+   "minutes": 5.56,
+   "why": "ARTBAT with Another Life at 0.74 closes it - confident and unhurried, a full stop rather than a fade"
+  }
+ ]
+}

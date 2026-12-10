@@ -7,100 +7,103 @@
  ],
  "chain": [
   {
-   "id": "5lv8FjabZC7IgQs243xY8z",
+   "id": "0cqLlnUEhPavMiGY8vabfH",
    "bpm": 126.7,
-   "cam": "9A",
-   "E": 0.698,
-   "V": 0.18,
-   "name": "Off To Battle - Remix",
+   "cam": null,
+   "E": 0.737,
+   "V": 0.128,
+   "name": "Overwhelmer",
    "art": [
-    "Model 500"
+    "Tom VR",
+    "Jeigo"
    ],
-   "dur": 6.118883333333334
+   "dur": 6.31335
   },
   {
-   "id": "3bTVsFl49czonx8Gb6alyT",
-   "bpm": 130.0,
-   "cam": "3B",
-   "E": 0.251,
-   "V": 0.376,
-   "name": "Reprise",
-   "art": [
-    "Carl Finlow"
-   ],
-   "dur": 5.7271
-  },
-  {
-   "id": "67Y637t7ss6VuuEVEAFs37",
-   "bpm": 131.5,
-   "cam": "5A",
-   "E": 0.95,
-   "V": 0.0283,
-   "name": "Computronium",
-   "art": [
-    "Dopplereffekt"
-   ],
-   "dur": 6.066666666666666
-  },
-  {
-   "id": "46G2fCUlbr31DbzhhXehrR",
-   "bpm": 133.0,
-   "cam": "4A",
-   "E": 0.987,
-   "V": 0.304,
-   "name": "Wireframe Images",
-   "art": [
-    "Arpanet"
-   ],
-   "dur": 5.6211
-  },
-  {
-   "id": "3NITGXvCFGjl064NCz7SDZ",
-   "bpm": 134.9,
-   "cam": "10A",
-   "E": 0.571,
-   "V": 0.379,
-   "name": "Unordinary Realities",
-   "art": [
-    "Transllusion"
-   ],
-   "dur": 4.859766666666666
-  },
-  {
-   "id": "1HTKQGlzVB7XfyVoT80spT",
-   "bpm": 136.6,
-   "cam": "9B",
-   "E": 0.698,
-   "V": 0.339,
-   "name": "Hydro Cubes",
+   "id": "1fdDasmoFSBRdsuCLL3ger",
+   "bpm": 128.6,
+   "cam": "11A",
+   "E": 0.639,
+   "V": 0.168,
+   "name": "Bubble Metropolis",
    "art": [
     "Drexciya"
    ],
-   "dur": 7.187383333333333
+   "dur": 5.907916666666667
   },
   {
-   "id": "6aV7zhWqZKrbLNDIxbih51",
-   "bpm": 138.1,
-   "cam": null,
-   "E": 0.958,
-   "V": 0.416,
-   "name": "Déjà Vu",
+   "id": "3CSn2AqNs0SvOFUdNtaAcA",
+   "bpm": 130.0,
+   "cam": "8B",
+   "E": 0.852,
+   "V": 0.28,
+   "name": "Helvetica Calcium",
    "art": [
-    "Pugilist"
+    "Datassette"
    ],
-   "dur": 5.846816666666666
+   "dur": 6.037716666666666
   },
   {
-   "id": "3UKxhBKhjnLriNJsnVbRY4",
-   "bpm": 140.1,
+   "id": "06cK1qRR4NZpGwts1OKnwb",
+   "bpm": 133.0,
    "cam": null,
-   "E": 0.244,
-   "V": 0.0606,
-   "name": "After8",
+   "E": 0.694,
+   "V": 0.325,
+   "name": "Plains of Neptune",
    "art": [
-    "Pugilist"
+    "Cignol"
    ],
-   "dur": 3.6355166666666667
+   "dur": 6.1641
+  },
+  {
+   "id": "1emrbX7VzHRaboMeQ1INyw",
+   "bpm": 134.9,
+   "cam": "9A",
+   "E": 0.933,
+   "V": 0.372,
+   "name": "Days of Dissent",
+   "art": [
+    "Umwelt"
+   ],
+   "dur": 5.9887
+  },
+  {
+   "id": "3UMEJQTuNYYHQqct7FuoMA",
+   "bpm": 136.3,
+   "cam": "9B",
+   "E": 0.846,
+   "V": 0.479,
+   "name": "Speak & Spell",
+   "art": [
+    "Dopplereffekt"
+   ],
+   "dur": 4.5311
+  },
+  {
+   "id": "4IFeorc3giRvV4J5HrvCGQ",
+   "bpm": 138.0,
+   "cam": "3B",
+   "E": 0.843,
+   "V": 0.226,
+   "name": "Atom",
+   "art": [
+    "Bluetoof",
+    "Jossy Mitsu",
+    "BLUMITSU"
+   ],
+   "dur": 4.708333333333333
+  },
+  {
+   "id": "4nV33v6QAUUtFX3kXQAAie",
+   "bpm": 140.0,
+   "cam": "8A",
+   "E": 0.852,
+   "V": 0.0831,
+   "name": "Vivre - Original Mix",
+   "art": [
+    "Scanone"
+   ],
+   "dur": 5.9637
   }
  ]
 }

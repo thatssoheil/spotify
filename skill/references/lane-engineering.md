@@ -497,11 +497,10 @@ Cycle order becomes: `keeps.py` → `poll_plays.py` → `chain.sh` → `design_b
 
 Two rules for the tooling: **Hermes never writes to a kept shell** (if a write seems needed, the answer
 is a plan file), and detection is by name (`<Lane> kept`, or any of keep/kept/liked/loved/faves/favourites)
-with `kept_playlist_id` in `lanes.json` as the pin when he renames one. A playlist can be created without the dedicated tool: `COMPOSIO_PROXY_EXECUTE` → `POST /me/playlists`
-with `{name, description, public}` returns 201 and the full playlist object (id included), and a public
-lane created that way is immediately writable. `SPOTIFY_CREATE_PLAYLIST` still 403s even with the right
-`user_id` — reach for the proxy first; a shell is now something we can make rather than something he
-must. Editing an existing playlist works fine through either path.
+with `kept_playlist_id` in `lanes.json` as the pin when he renames one. A playlist is created by `refresh_likes.create_playlist(name, description)`
+(201, id in the response; it passes the real Spotify user id, which is what the old 403 was about).
+`COMPOSIO_PROXY_EXECUTE` 404s on `/tools/execute` and on the platform MCP server, so it is unreachable from scripts and from codex; it exists only as an agent-side tool on the Composio connector MCP. Raw-endpoint reads therefore stay an agent move, and playlist creation goes through `refresh_likes.create_playlist()`. Editing an existing playlist works through the connector: `SPOTIFY_CHANGE_PLAYLIST_DETAILS`,
+`POST /playlists/{id}/items`, `DELETE` the same path.
 
 
 
@@ -604,10 +603,7 @@ claim made from the table alone is the single most expensive kind of wrong.
 
 ## Naming and dressing a kept shell (2026-11-18)
 
-The dedicated create tool 403s even with `user_id`; `POST /me/playlists` through `COMPOSIO_PROXY_EXECUTE`
-creates one (201, id in the response). Changing one works through the same proxy or the connector: `SPOTIFY_CHANGE_PLAYLIST_DETAILS` for name/description, and raw Spotify endpoints through
-`COMPOSIO_PROXY_EXECUTE` (`PUT /playlists/{id}`, method + endpoint + JSON body). Cover art is the one thing
-that needs the browser — the API wants raw bytes in the request body and the proxy only sends JSON:
+The dedicated create tool 403ed only because the Composio placeholder `pg-test-…` was passed as `user_id`; with the real Spotify user id it returns 201 (`refresh_likes.create_playlist()`). `COMPOSIO_PROXY_EXECUTE` is not callable from the repo helper or from codex: it 404s on `/tools/execute` and on the platform MCP server, and exists only as a Hermes agent tool on the Composio connector MCP (`mcp__composio__COMPOSIO_PROXY_EXECUTE`) — so raw-endpoint reads stay an agent-side move, never a scripted one. Changing a playlist: `SPOTIFY_CHANGE_PLAYLIST_DETAILS` for name/description and the item tools for contents. **Cover art cannot be set through the connector, and the reason is a scope, not a payload shape.** Spotify's `PUT /playlists/{id}/images` takes `{"image": "<base64 jpeg>"}` as JSON — the proxy sends it fine — but the connected app's token lacks `ugc-image-upload`, so Spotify answers `403 Insufficient client scope`. (Measured 2026-12-09 through `tools/upload_cover_mcp.py`, which drives the connector MCP directly so the image never enters a model context. Watch the proxy's payload ceiling too: ~314 k base64 chars is rejected as "too large", 42 k goes through.) Until the Spotify connection is re-authorised with `ugc-image-upload`, a cover goes in by hand in the player — or the browser route, when the player loads:
 
 1. `new_tab("https://open.spotify.com/playlist/<id>")` in the **local** browser (the agent-browser profile
    holds the login).

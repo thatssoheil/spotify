@@ -1,0 +1,147 @@
+{
+ "lane": "Trip",
+ "cycle": "20261210",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "sleeve_note": "night drive: intimate dark pop with its own pulse — voice in the room, headlights on the wet road, ending where the car stops",
+ "notes": [
+  "NIGHT DRIVE: full rotation - none of the 12 ids live since 2026-12-09 appears; 12 records, 12 lead artists, 56.4 min against the 65-minute cap",
+  "feedback: 0 cuts, 0 hand-adds, 0 likes and 5 graded plays on the last set - all through or looped (dwell 1.89 on the opener, 1.10, 1.11, 0.95, 0.93), so the register held: this set changes the records, not the sound",
+  "close designed first: trentemøller 'Miss You' at 0.16 energy / -21.7 dB - voice and room tone, the car stopping; nothing after it",
+  "arc: 0.20 open (lute + voice) -> 0.35 -> 0.49 -> 0.48 -> 0.51 -> 0.56 -> 0.63 -> 0.67 -> 0.74 -> 0.85 crest -> 0.61 -> 0.16 close; median energy 0.535 against the advisory 0.55, no record at 0.90+, every valence under 0.56",
+  "rejected by name: the Gilt cut 'What Else Is There? - DJ Tennis Remix' and every other version of that song, the covers (Running Up That Hill, 99 Luftballons, Girls Just Wanna Have Dub), Sohno, BLOW RECORDS, Swedish House Mafia, Gryffin, Anyma/CAMELPHAT festival material, and the Drab Majesty/Minuit Machine records above 0.89 energy that would have turned the close into a rave"
+ ],
+ "tracks": [
+  {
+   "id": "2xXdbPyMRHY82oJ2gg9F7w",
+   "name": "In Templum Dei",
+   "artists": "Jozef Van Wissem, Zola Jesus",
+   "bpm": 119.323,
+   "energy": 0.203,
+   "valence": 0.0336,
+   "loudness": -11.213,
+   "minutes": 2.94,
+   "why": "opens on lute and one voice, no drums - Jozef Van Wissem and Zola Jesus in a church-sick room: bare voice and space, the shape every good opener in this lane has taken"
+  },
+  {
+   "id": "7l4QU7xv6PT4OPLDv8Z7Zh",
+   "name": "Echo Saw You",
+   "artists": "Kaleida",
+   "bpm": 120.018,
+   "energy": 0.355,
+   "valence": 0.119,
+   "loudness": -9.637,
+   "minutes": 4.47,
+   "why": "Kaleida's slow, treated vocal over a minimal beat; the engine turns without the room getting brighter"
+  },
+  {
+   "id": "3qadzDCaO7fPtSIG86a5L5",
+   "name": "The Fool",
+   "artists": "Moderat",
+   "bpm": 132.725,
+   "energy": 0.491,
+   "valence": 0.122,
+   "loudness": -10.535,
+   "minutes": 4.2,
+   "why": "Moderat at their most withdrawn - a low vocal loop and a patient pulse, sinister at 0.49 energy"
+  },
+  {
+   "id": "5ivXg85TnUTKCJBZAfEVMX",
+   "name": "Black Out Days - Future Islands Remix",
+   "artists": "Phantogram, Future Islands",
+   "bpm": 170.026,
+   "energy": 0.483,
+   "valence": 0.123,
+   "loudness": -9.413,
+   "minutes": 4.14,
+   "why": "Phantogram's Black Out Days through Future Islands: a familiar song turned cold and intimate, voice first"
+  },
+  {
+   "id": "5YNdHRnR4jIlfjF3MDh5zR",
+   "name": "Dangerous",
+   "artists": "Warhaus, Sylvie Kreusch",
+   "bpm": 138.012,
+   "energy": 0.512,
+   "valence": 0.47,
+   "loudness": -9.744,
+   "minutes": 5.62,
+   "why": "Warhaus and Sylvie Kreusch in a slow, smoked duet - menace held at conversational volume"
+  },
+  {
+   "id": "3aY3gBVJ9rc104V1nRHiPa",
+   "name": "Lose It",
+   "artists": "Austra",
+   "bpm": 138.011,
+   "energy": 0.555,
+   "valence": 0.494,
+   "loudness": -7.176,
+   "minutes": 4.51,
+   "why": "Austra's Lose It: a hard little bassline and a voice that never opens up, the set's first real stride"
+  },
+  {
+   "id": "0wXtBUnOihiNsQ6nXa0QoD",
+   "name": "When I Grow Up",
+   "artists": "Fever Ray",
+   "bpm": 184.106,
+   "energy": 0.63,
+   "valence": 0.551,
+   "loudness": -9.674,
+   "minutes": 4.52,
+   "why": "Fever Ray's When I Grow Up - the purest night-drive record here, wide and unhurried at 0.63"
+  },
+  {
+   "id": "64pYYblMdOrTrEva3iR4Yz",
+   "name": "My Life",
+   "artists": "Two Feet",
+   "bpm": 127.007,
+   "energy": 0.671,
+   "valence": 0.334,
+   "loudness": -4.958,
+   "minutes": 4.07,
+   "why": "Two Feet's clipped guitar and low vocal: short, dark and physical, the record that keeps the middle from floating"
+  },
+  {
+   "id": "2gJqvIPF8NCBmZ9Ivlj3XV",
+   "name": "Oh, Lover",
+   "artists": "Röyksopp, Susanne Sundfør",
+   "bpm": 94.992,
+   "energy": 0.741,
+   "valence": 0.212,
+   "loudness": -6.418,
+   "minutes": 6.23,
+   "why": "Röyksopp and Susanne Sundfør - the crest, and it is sorrow rather than uplift: a long minor-key cry at 0.74"
+  },
+  {
+   "id": "5Cj1UNdBWSuDyFjF19mLa4",
+   "name": "Cold Souls",
+   "artists": "Drab Majesty",
+   "bpm": 149.979,
+   "energy": 0.855,
+   "valence": 0.359,
+   "loudness": -5.776,
+   "minutes": 5.43,
+   "why": "Drab Majesty at full width - the one high-energy record in the set, cold and glamorous rather than bright"
+  },
+  {
+   "id": "7uW5Fb2Q19FxrchneVPSz9",
+   "name": "Arabian Horse",
+   "artists": "GusGus",
+   "bpm": 123.023,
+   "energy": 0.608,
+   "valence": 0.525,
+   "loudness": -9.617,
+   "minutes": 6.12,
+   "why": "GusGus bring it down to a slow, dubbed pulse; the descent starts here, not with a gear change"
+  },
+  {
+   "id": "5FE9EjOf2QaIEN74PxSJM7",
+   "name": "Miss You",
+   "artists": "trentemøller",
+   "bpm": 126.921,
+   "energy": 0.16,
+   "valence": 0.198,
+   "loudness": -21.672,
+   "minutes": 4.13,
+   "why": "trentemøller's Miss You ends it in near-silence - voice, room tone and nothing else; the drive stops, the car sits"
+  }
+ ]
+}

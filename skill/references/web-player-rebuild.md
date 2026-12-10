@@ -21,13 +21,22 @@ as text.
 - The playlist's **"Add" button opens recommendations, not a search box.** Its `+
   [data-testid="add-to-playlist-button"]` rows are suggestions for that lane; they cannot be
   pointed at a specific track.
+- **The onboarding gate re-arms on every route load** (measured 2026-12-09): `Choose a language`
+  and `Location` dialogs reappear seconds after you dismiss them, and any click while they are up
+  is swallowed — including navigation, which drops you on `Your Library` instead of the playlist
+  you asked for. `Page.addScriptToEvaluateOnNewDocument` + a MutationObserver that clicks
+  `English`/`Close` kills them reliably, but it does not make the playlist route render.
+- **If `open.spotifycdn.com` is unreachable the player is hollow**: `performance.getEntriesByType('resource')`
+  shows the web-player `*.js`/`*.css` with `transferSize: 0`, `document.body.innerText` is empty,
+  and the gate loops forever. That is a network/proxy condition, not a selector problem — check the
+  VPN route (`v2rayn-vpn-switch`) before blaming the DOM.
 
 ## Creating the playlist itself
 
-`SPOTIFY_CREATE_PLAYLIST` is the one call in the whole workflow that the connector answers with a
-plain `403 Forbidden` even when it has `user_id` and a live token — reads, adds, removals and
-`SPOTIFY_CHANGE_PLAYLIST_DETAILS` all keep working. So create the shell in the player and do the
-rest over the API:
+`SPOTIFY_CREATE_PLAYLIST` works — the old 403 came from passing Composio's placeholder `pg-test-…`
+as `user_id`. Pass the **Spotify** user id (`31zmu23yjq72nc6x5whnraarzufy`) and it returns 201 with a
+playlist id; `refresh_likes.create_playlist()` does this for you. Create by API first, and keep the
+player route below as the fallback when the connector is down:
 
 1. On `https://open.spotify.com/`, click the library button with `aria-label="Create"`, then the
    `Playlist` item in its menu (`Bound`, `Folder` are the others). The URL becomes

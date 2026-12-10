@@ -1,0 +1,124 @@
+{
+ "lane": "Gilt",
+ "cycle": "20261210",
+ "playlist_id": "338FfSywmKSb1FBov53ali",
+ "notes": [
+  "FEEDBACK: he cut 'What Else Is There? - DJ Tennis Remix' at pos 4/10 - the set's softest pick (E 0.71 vs the 0.76 set median), its shortest (4.0 min vs 5.3 between the rest), no plays since delivery. The kept records ran 0.79-0.88 in the back half, so this set holds 0.74-0.86 through the body and nothing lighter than 0.65; the song is not re-served in any version.",
+  "full rotation: none of the 9 ids live since 2026-12-09 appears; 10 records, 10 lead artists, 47.4 min against the 55-minute cap",
+  "arc: 0.67 open -> 0.79 -> 0.79 -> 0.74 -> 0.65 -> 0.86 -> 0.83 -> 0.76 -> 0.78 -> 0.75 close; crest at slot 6, close under the 0.85 landing rule; valence never above 0.70, so no record over the 0.72 ceiling at all",
+  "tempo: 122.0-130.0, every step <=2.01 against the 2.5 limit, ascending; the 128-130 end used for the close rather than padding the thin 128-129 window",
+  "excluded by name: WORKOUT I, Hollow (MORTEN), Lost in Space, Rumpta, Wait So Long, Free Your Mind, Houdini, Easy Lover, Juan Magan, Billie Eilish, Phil Collins, Eminem, and the 'Radio Edit'/'Edit' singles; also excluded two Fideles-led records for concentration (he appears as a remixer twice already)"
+ ],
+ "tracks": [
+  {
+   "id": "6Oj89UHfmYp9yR4t0t1q8F",
+   "name": "Our Broken Mind Embassy",
+   "artists": "Jan Blomqvist",
+   "bpm": 122.015,
+   "energy": 0.674,
+   "valence": 0.458,
+   "pop": 283230,
+   "minutes": 4.44,
+   "why": "opens on a Jan Blomqvist vocal fragment over a slow-moving bass figure at 0.67 energy - the register stated quietly, no drop"
+  },
+  {
+   "id": "0I5kavrL6aUxqMVYdtrReQ",
+   "name": "Late at Night",
+   "artists": "Mind Against, Anakim, HUMAN404",
+   "bpm": 122.988,
+   "energy": 0.79,
+   "valence": 0.224,
+   "pop": 357926,
+   "minutes": 3.43,
+   "why": "Mind Against's low, wide bass and a clipped vocal at 0.79; the step that tells the room where the set is going"
+  },
+  {
+   "id": "3hLynaOFj7Pj8rYUj5ujpP",
+   "name": "Last Night - Fideles Remix",
+   "artists": "Rivo, Fideles",
+   "bpm": 123.006,
+   "energy": 0.789,
+   "valence": 0.0692,
+   "pop": 268349,
+   "minutes": 4.77,
+   "why": "Fideles rebuilds Rivo's melody into a rolling, glossy groove - the motif does the work, not a topline"
+  },
+  {
+   "id": "2i2jrx6EIQCSQx1SquJ2l0",
+   "name": "Away With Me - Fideles Remix",
+   "artists": "Ross Quinn, Fideles",
+   "bpm": 123.966,
+   "energy": 0.737,
+   "valence": 0.0597,
+   "pop": 251549,
+   "minutes": 4.06,
+   "why": "Ross Quinn's voice used as texture over a deep, patient Fideles bassline; the one breather before the body lifts"
+  },
+  {
+   "id": "74Yrlq2CTZMeOD9mi6HPQN",
+   "name": "Britannia",
+   "artists": "Undercatt",
+   "bpm": 125.002,
+   "energy": 0.647,
+   "valence": 0.627,
+   "pop": 347316,
+   "minutes": 6.72,
+   "why": "Undercatt's long, unhurried Britannia - dark melodic weight, nothing cheap in the arrangement"
+  },
+  {
+   "id": "1TLbo5g8bNTqKRjYjUqDSO",
+   "name": "Uno Y Cuatro",
+   "artists": "Agents Of Time",
+   "bpm": 125.993,
+   "energy": 0.858,
+   "valence": 0.041,
+   "pop": 232915,
+   "minutes": 3.94,
+   "why": "Agents Of Time at their most physical: a hard, clean bass motif and a vocal chopped into percussion"
+  },
+  {
+   "id": "0f69kmykZGERLzywXJQ983",
+   "name": "Time (feat. Jules Buckley)",
+   "artists": "Tale Of Us, Pete Tong, Jules Buckley",
+   "bpm": 126,
+   "energy": 0.834,
+   "valence": 0.0404,
+   "pop": 492254,
+   "minutes": 5.18,
+   "why": "Tale Of Us with Jules Buckley's orchestra - the lane's expensive melodic crest, a motif that unfolds rather than a drop"
+  },
+  {
+   "id": "74hpO9h4PYyG6KLvtWBc33",
+   "name": "Signs - Rødhåd Remix",
+   "artists": "Howling, RY X, Frank Wiedemann, Rødhåd",
+   "bpm": 126.019,
+   "energy": 0.759,
+   "valence": 0.31,
+   "pop": null,
+   "minutes": 7.88,
+   "why": "Rødhåd takes Howling's voice into a long, hypnotic tunnel; the deepest record in the set and the one that earns the peak"
+  },
+  {
+   "id": "263Ecah3YA4hVZHxR2Ex9p",
+   "name": "Good Girl",
+   "artists": "Cloonee, Prospa, Tristan Henry",
+   "bpm": 128.004,
+   "energy": 0.78,
+   "valence": 0.696,
+   "pop": 813793,
+   "minutes": 3.02,
+   "why": "Cloonee's clipped tech-house groove with the vocal used as rhythm - the confident late lift, still under the crest"
+  },
+  {
+   "id": "6hu6bSo7Vsu4iv1zKvlCxJ",
+   "name": "Trouble Symphony",
+   "artists": "DJ Tennis, Carlita",
+   "bpm": 130.009,
+   "energy": 0.747,
+   "valence": 0.458,
+   "pop": 339200,
+   "minutes": 3.94,
+   "why": "DJ Tennis and Carlita land it: a warm, unhurried outro with the melody still in the room, closing at 0.75"
+  }
+ ]
+}
