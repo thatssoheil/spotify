@@ -7,103 +7,104 @@
  ],
  "chain": [
   {
-   "id": "0cqLlnUEhPavMiGY8vabfH",
+   "id": "5mMv7uoBn2u2z1c7DOEPsl",
    "bpm": 126.7,
-   "cam": null,
-   "E": 0.737,
-   "V": 0.128,
-   "name": "Overwhelmer",
+   "cam": "11A",
+   "E": 0.851,
+   "V": 0.349,
+   "name": "Negative Flash",
    "art": [
-    "Tom VR",
-    "Jeigo"
+    "Transllusion"
    ],
-   "dur": 6.31335
+   "dur": 4.477333333333333
   },
   {
-   "id": "1fdDasmoFSBRdsuCLL3ger",
+   "id": "1qlUkYNrsRjabmUnTRAE0n",
    "bpm": 128.6,
-   "cam": "11A",
-   "E": 0.639,
-   "V": 0.168,
-   "name": "Bubble Metropolis",
+   "cam": "2B",
+   "E": 0.327,
+   "V": 0.199,
+   "name": "Powers of the Deep",
    "art": [
     "Drexciya"
    ],
-   "dur": 5.907916666666667
+   "dur": 5.702216666666667
   },
   {
-   "id": "3CSn2AqNs0SvOFUdNtaAcA",
+   "id": "1jEZgf3kKjpeDepBEGSTS8",
    "bpm": 130.0,
-   "cam": "8B",
-   "E": 0.852,
-   "V": 0.28,
-   "name": "Helvetica Calcium",
+   "cam": "6A",
+   "E": 0.804,
+   "V": 0.0437,
+   "name": "Prism",
    "art": [
-    "Datassette"
+    "Fasme"
    ],
-   "dur": 6.037716666666666
+   "dur": 4.36765
   },
   {
-   "id": "06cK1qRR4NZpGwts1OKnwb",
+   "id": "3v7Kd2QFu1dPboRb8BGYeO",
    "bpm": 133.0,
-   "cam": null,
-   "E": 0.694,
-   "V": 0.325,
-   "name": "Plains of Neptune",
+   "cam": "6A",
+   "E": 0.785,
+   "V": 0.499,
+   "name": "Aquatic Bata Particles",
    "art": [
-    "Cignol"
+    "Drexciya"
    ],
-   "dur": 6.1641
+   "dur": 3.2632166666666667
   },
   {
-   "id": "1emrbX7VzHRaboMeQ1INyw",
-   "bpm": 134.9,
-   "cam": "9A",
-   "E": 0.933,
+   "id": "0VxEto6wImGHsovJJsbPTb",
+   "bpm": 134.2,
+   "cam": "10A",
+   "E": 0.953,
    "V": 0.372,
-   "name": "Days of Dissent",
+   "name": "Transmission of Life",
    "art": [
-    "Umwelt"
+    "Transllusion"
    ],
-   "dur": 5.9887
+   "dur": 4.5102166666666665
   },
   {
-   "id": "3UMEJQTuNYYHQqct7FuoMA",
-   "bpm": 136.3,
-   "cam": "9B",
-   "E": 0.846,
-   "V": 0.479,
-   "name": "Speak & Spell",
-   "art": [
-    "Dopplereffekt"
-   ],
-   "dur": 4.5311
-  },
-  {
-   "id": "4IFeorc3giRvV4J5HrvCGQ",
-   "bpm": 138.0,
+   "id": "7KJWb7cCVfchW4zRjvjgpJ",
+   "bpm": 136.0,
    "cam": "3B",
-   "E": 0.843,
-   "V": 0.226,
-   "name": "Atom",
+   "E": 0.787,
+   "V": 0.323,
+   "name": "Easy - Der Zyklus - Quantum Matrix",
    "art": [
-    "Bluetoof",
-    "Jossy Mitsu",
-    "BLUMITSU"
+    "Der Zyklus",
+    "Tiga"
    ],
-   "dur": 4.708333333333333
+   "dur": 5.235283333333333
   },
   {
-   "id": "4nV33v6QAUUtFX3kXQAAie",
+   "id": "0wDp4ImQsQwOHU0emcAE6F",
+   "bpm": 138.0,
+   "cam": "11B",
+   "E": 0.998,
+   "V": 0.292,
+   "name": "Hello Beautiful - Delta IV & Escea & Steffi T. Remix",
+   "art": [
+    "Escea",
+    "Steffi T.",
+    "Laucco",
+    "Delta IV"
+   ],
+   "dur": 7.246366666666667
+  },
+  {
+   "id": "0JZPCAusTESfsGT9oKbr2t",
    "bpm": 140.0,
-   "cam": "8A",
-   "E": 0.852,
-   "V": 0.0831,
-   "name": "Vivre - Original Mix",
+   "cam": "9B",
+   "E": 0.955,
+   "V": 0.0469,
+   "name": "Skip 1 (Original Mix)",
    "art": [
     "Scanone"
    ],
-   "dur": 5.9637
+   "dur": 7.338066666666666
   }
  ]
 }

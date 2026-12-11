@@ -1,0 +1,125 @@
+{
+ "lane": "Gilt",
+ "cycle": "20261211",
+ "playlist_id": "338FfSywmKSb1FBov53ali",
+ "notes": [
+  "full rotation: none of the 10 ids live since 2026-12-10 appears; 10 records, 10 lead artists, 49.1 min against the 55-minute cap",
+  "feedback on the last set: 0 cuts, 0 hand-adds, 0 likes, 0 graded plays - no verdict at all, so this set keeps the register and changes every record; the one new like (VIC MENSA) is outside the lane and is a lead, not an instruction",
+  "arc: 0.64 open -> 0.57 -> 0.60 -> 0.73 -> 0.78 -> 0.82 -> 0.86 -> 0.91 crest at #8 -> 0.78 -> 0.68 close; max climb 0.18 against the 0.25 limit, max fall 0.14 against 0.15",
+  "tempo: 122.0-126.0 inside the 120-130 band, every step <=2.01 against the 2.5 limit; the thin 128-130 window is not padded",
+  "valence: exactly one record above 0.72, Ame at 0.733 in slot 6 - never in the first two or the last two slots; every other record sits 0.04-0.63",
+  "rejected by name: Hollow (MORTEN), Rumpta, Wait So Long (Swedish House Mafia), We Are The People (Empire of the Sun), Moth To A Flame, Best of Me and Madeleine radio edits, WORKOUT I, Han Jan (0.92), Lost in Space, Lazer Beams, Cafe Del Mar, Love is Gonna Save Us, and every Anyma/CAMELPHAT/Monolink credit"
+ ],
+ "tracks": [
+  {
+   "id": "1RU86zP9rjDtmrOZ2DSJ8H",
+   "name": "Part Of Me",
+   "artists": "Kevin de Vries, Y do I",
+   "bpm": 125.003,
+   "energy": 0.638,
+   "valence": 0.076,
+   "pop": 143155,
+   "minutes": 5.04,
+   "why": "opens on Kevin de Vries' clipped vocal and a patient bass figure at 0.64 / valence 0.08 - confidence stated quietly, no drop"
+  },
+  {
+   "id": "2LAgN5956cEbkUARGV4xaE",
+   "name": "Never (Colyn Remix)",
+   "artists": "Joris Voorn, Colyn",
+   "bpm": 123.976,
+   "energy": 0.573,
+   "valence": 0.165,
+   "pop": 201339,
+   "minutes": 3.62,
+   "why": "Joris Voorn's Never through Colyn: a soft, low groove that steps the room back before the build - texture, not a dip in intent"
+  },
+  {
+   "id": "0bU7RBZ1tkm8XXZzDrdsMC",
+   "name": "Need You Now - Adriatique Remix",
+   "artists": "RY X, Adriatique, Howling, Frank Wiedemann",
+   "bpm": 123.006,
+   "energy": 0.604,
+   "valence": 0.421,
+   "pop": null,
+   "minutes": 6.35,
+   "why": "RY X's voice used as texture over Adriatique's rolling bassline, 0.60 / 0.42 - the first real stretch of road"
+  },
+  {
+   "id": "2r9YISB3SpXkEsNF1iceu6",
+   "name": "Bridges In The Sky (feat. Maurits Colijn)",
+   "artists": "Colyn, Maurits Colijn",
+   "bpm": 122.992,
+   "energy": 0.731,
+   "valence": 0.632,
+   "pop": 216451,
+   "minutes": 5.76,
+   "why": "Colyn's arpeggio and a warm vocal line at 0.73 - the melodic weight the lane is named for, still no cheap chord stack"
+  },
+  {
+   "id": "5BbnrO364L4mMCp5zSbTKc",
+   "name": "Freedom",
+   "artists": "Mind Against, Dyzen",
+   "bpm": 121.996,
+   "energy": 0.783,
+   "valence": 0.195,
+   "pop": 188238,
+   "minutes": 4.73,
+   "why": "Mind Against at their most restrained: a wide, dark bass and a vocal chopped into the groove"
+  },
+  {
+   "id": "2fczhPC8VXDGpDJDzesG3e",
+   "name": "Don't Waste My Time",
+   "artists": "Âme, Jens Kuross, Trikk",
+   "bpm": 124.006,
+   "energy": 0.821,
+   "valence": 0.733,
+   "pop": 469956,
+   "minutes": 3.78,
+   "why": "Ame with Jens Kuross and Trikk - the one bright record in the set, a glossy vocal hook earned by the arrangement around it"
+  },
+  {
+   "id": "53pGJNOTQbGhDSgETn8h1K",
+   "name": "Talking",
+   "artists": "Massano",
+   "bpm": 123.994,
+   "energy": 0.855,
+   "valence": 0.465,
+   "pop": 240969,
+   "minutes": 4.08,
+   "why": "Massano's Talking: a clipped tech-house groove with the vocal used as rhythm, the confident late lift"
+  },
+  {
+   "id": "5Bw4Yuk88dpRkFdiVSoJ7M",
+   "name": "Friend Of Mine",
+   "artists": "Agents Of Time, Ross Quinn",
+   "bpm": 125.988,
+   "energy": 0.914,
+   "valence": 0.185,
+   "pop": 306933,
+   "minutes": 3.56,
+   "why": "Agents Of Time at full width with Ross Quinn - the crest at 0.91: a short, expensive melodic peak, not a festival blowout"
+  },
+  {
+   "id": "3qAElDyuiy12mNq441pRRk",
+   "name": "We Are Your Friends",
+   "artists": "Undercatt",
+   "bpm": 125.989,
+   "energy": 0.777,
+   "valence": 0.207,
+   "pop": 185855,
+   "minutes": 5.74,
+   "why": "Undercatt land it back down - a familiar title rebuilt as their own, warm and unhurried"
+  },
+  {
+   "id": "6MFewCIrcIej0wcVj7iVIH",
+   "name": "Intelligence - Toto Chiavetta Remix",
+   "artists": "Marc Romboy, Toto Chiavetta",
+   "bpm": 126.016,
+   "energy": 0.682,
+   "valence": 0.0391,
+   "pop": 135915,
+   "minutes": 6.41,
+   "why": "Marc Romboy's Intelligence through Toto Chiavetta: a dark, patient motif closing at 0.68, the evening still in the room"
+  }
+ ]
+}

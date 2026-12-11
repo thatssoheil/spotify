@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-10T08:00:55.792609",
- "total": 362,
+ "fetched_at": "2026-12-11T08:00:51.632739",
+ "total": 363,
  "all": [
+  {
+   "added": "2026-12-10",
+   "name": "Down On My Luck",
+   "artists": "VIC MENSA",
+   "album": "Down On My Luck",
+   "uri": "spotify:track:3ZuHoaPp0mQllnIzOyc2k6"
+  },
   {
    "added": "2026-12-08",
    "name": "Just Wanna",

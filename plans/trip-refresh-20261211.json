@@ -1,0 +1,147 @@
+{
+ "lane": "Trip",
+ "cycle": "20261211",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "sleeve_note": "night drive: intimate dark pop with its own pulse — voice in the room, headlights on the wet road, ending where the car stops",
+ "notes": [
+  "NIGHT DRIVE: full rotation - none of the 12 ids live since 2026-12-10 appears; 12 records, 12 lead artists, 56.3 min against the 65-minute cap",
+  "feedback: 0 cuts, 0 hand-adds, 5 graded plays on the last set, four of them looped or through (dwell 1.85, 1.24, 1.60, 0.90, 0.92) - the register held, so this set changes the records, not the sound; the one new like (VIC MENSA) sits outside this lane and is a lead, not a lane instruction",
+  "close designed first: Two Feet \"Love Is a Bitch\" at 0.18 energy / -9.8 dB - voice and guitar, the car stopping; nothing after it",
+  "arc: 0.34 open (bare synth + voice) -> 0.38 -> 0.40 -> 0.53 -> 0.61 -> 0.64 -> 0.64 -> 0.66 -> 0.71 -> 0.76 -> 0.81 crest -> 0.18 close; median energy 0.57 against the advisory 0.55, one record above 0.80, every valence under 0.61",
+  "rejected by name: the Chromatics cover and the Running Up That Hill edit, Sohno, BLOW RECORDS, Anyma, CAMELPHAT, Gryffin, Swedish House Mafia, the Drab Majesty records above 0.90 energy, and the three unmeasured ids that cannot be judged against the register"
+ ],
+ "tracks": [
+  {
+   "id": "22GaXfLJi6Ts5YvPe0Vlze",
+   "name": "Meanwhile in Berlin",
+   "artists": "Molly Nilsson",
+   "bpm": 101.119,
+   "energy": 0.343,
+   "valence": 0.477,
+   "loudness": -15.683,
+   "minutes": 3.34,
+   "why": "opens on a bare synth line and a voice kept close to the mic - Molly Nilsson alone in the room, -15.7 dB, no drums to hide behind"
+  },
+  {
+   "id": "2sezFaefMm8XN2o5t8QXhh",
+   "name": "Wiseblood (Johnny Jewel Remix)",
+   "artists": "Zola Jesus, Johnny Jewel",
+   "bpm": 112.95,
+   "energy": 0.376,
+   "valence": 0.0953,
+   "loudness": -8.16,
+   "minutes": 4.59,
+   "why": "Zola Jesus through Johnny Jewel: a slow pulse under a voice that stays restrained, the headlights coming on"
+  },
+  {
+   "id": "2JoAbvKBwp2OlkiiANRBc5",
+   "name": "Tick Of The Clock (Film Edit)",
+   "artists": "Chromatics",
+   "bpm": 100.55,
+   "energy": 0.398,
+   "valence": 0.124,
+   "loudness": -12.921,
+   "minutes": 4.79,
+   "why": "the tick of the clock over a cold bass figure - Chromatics in film-edit form, humid and patient"
+  },
+  {
+   "id": "336ZYcU6poBWi3s8yzRcAD",
+   "name": "I Follow Rivers",
+   "artists": "Lykke Li",
+   "bpm": 122.262,
+   "energy": 0.533,
+   "valence": 0.607,
+   "loudness": -14.032,
+   "minutes": 3.81,
+   "why": "Lykke Li's original, not the remix: a quiet master and a voice with nothing to prove, the first real stride"
+  },
+  {
+   "id": "79npfYK6N5RnBc1jiaoHCr",
+   "name": "Oblivion",
+   "artists": "M83, Susanne Sundfør",
+   "bpm": 128.167,
+   "energy": 0.612,
+   "valence": 0.0567,
+   "loudness": -7.814,
+   "minutes": 5.94,
+   "why": "M83 and Susanne Sundfør in a minor key - wide, cinematic, sorrow rather than uplift"
+  },
+  {
+   "id": "4RwgKvyQZ5uMEqIKOVvTEi",
+   "name": "For You",
+   "artists": "Fyfe",
+   "bpm": 140.121,
+   "energy": 0.642,
+   "valence": 0.334,
+   "loudness": -5.223,
+   "minutes": 3.76,
+   "why": "Fyfe's clipped electronic soul: short, physical, keeps the middle from floating"
+  },
+  {
+   "id": "759NVNoAdRqoMTvHwSdpjE",
+   "name": "Cuidado, Peligro, Eclipse",
+   "artists": "Agar Agar",
+   "bpm": 118.318,
+   "energy": 0.638,
+   "valence": 0.33,
+   "loudness": -9.541,
+   "minutes": 6.0,
+   "why": "Agar Agar's French whisper over a slow, sinister groove - menace held at conversational volume"
+  },
+  {
+   "id": "3RHN3asE9XLDwRNGbFFqYM",
+   "name": "play",
+   "artists": "iamamiwhoami, ionnalee",
+   "bpm": 114.121,
+   "energy": 0.655,
+   "valence": 0.278,
+   "loudness": -7.257,
+   "minutes": 5.25,
+   "why": "iamamiwhoami's play: a low vocal loop and a beat that never opens up, the drive tightening"
+  },
+  {
+   "id": "2zzxC5mg2izatZFkPvRSUF",
+   "name": "New France",
+   "artists": "Orbital, Zola Jesus",
+   "bpm": 127.99,
+   "energy": 0.712,
+   "valence": 0.523,
+   "loudness": -6.558,
+   "minutes": 4.8,
+   "why": "Orbital and Zola Jesus - New France at full width, the one real lift before the crest"
+  },
+  {
+   "id": "46bc0GYrNHXO84T0t016qM",
+   "name": "Like a Pen",
+   "artists": "The Knife",
+   "bpm": 124.99,
+   "energy": 0.756,
+   "valence": 0.162,
+   "loudness": -9.994,
+   "minutes": 6.22,
+   "why": "the Knife's Like a Pen: a hard little bassline, voice used as texture, no brightness at all"
+  },
+  {
+   "id": "0iTgZn1PG2KyjRInMBwTvX",
+   "name": "Danger",
+   "artists": "Minuit Machine",
+   "bpm": 122.007,
+   "energy": 0.811,
+   "valence": 0.181,
+   "loudness": -6.758,
+   "minutes": 4.81,
+   "why": "Minuit Machine at their most physical - the crest, cold and glamorous at 0.81, not a rave"
+  },
+  {
+   "id": "6MiVIH3fQlmz44jGx2DXn4",
+   "name": "Love Is a Bitch",
+   "artists": "Two Feet",
+   "bpm": 149.879,
+   "energy": 0.178,
+   "valence": 0.103,
+   "loudness": -9.754,
+   "minutes": 3.02,
+   "why": "Two Feet ends it in near-silence - a low voice and a guitar, the car stopping, nothing after it"
+  }
+ ]
+}

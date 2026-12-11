@@ -7,126 +7,132 @@
  ],
  "chain": [
   {
-   "id": "2ouFrmMwYik8nQX2n9SeZu",
-   "bpm": 120.0,
-   "cam": "3B",
-   "E": 0.571,
-   "V": 0.29,
-   "name": "On My Knees",
-   "art": [
-    "RÜFÜS DU SOL"
-   ],
-   "dur": 4.350016666666667
-  },
-  {
-   "id": "5iFW2iWkRnjwfGtJlCB8P5",
-   "bpm": 120.0,
-   "cam": "4A",
-   "E": 0.679,
-   "V": 0.1,
-   "name": "Chaleur, Pt. 2",
-   "art": [
-    "Sames"
-   ],
-   "dur": 3.8
-  },
-  {
-   "id": "6zQnJ8yHqFpvlwXqrQKZkB",
+   "id": "4x0JmMnNWwdF01latFGxJe",
    "bpm": 120.0,
    "cam": "6A",
-   "E": 0.572,
-   "V": 0.0382,
-   "name": "Day One",
+   "E": 0.812,
+   "V": 0.0601,
+   "name": "Put All Your Faith In Me - Tensnake Remix",
    "art": [
-    "Stereoclip"
+    "Tensnake",
+    "Henrik Schwarz",
+    "Richard Judge"
    ],
-   "dur": 4.400366666666667
+   "dur": 3.4353333333333333
   },
   {
-   "id": "5JIC3AqDuyFtva4oExpNcx",
+   "id": "1ieouFxB2A3JjKEt1OoEiB",
    "bpm": 120.0,
-   "cam": "7A",
-   "E": 0.887,
-   "V": 0.235,
-   "name": "Believe",
+   "cam": "8A",
+   "E": 0.563,
+   "V": 0.364,
+   "name": "Spanish Guitar",
    "art": [
-    "Super Flu"
+    "Toni Braxton"
    ],
-   "dur": 3.8333333333333335
+   "dur": 4.816666666666666
   },
   {
-   "id": "4PKp0KbO2W70oAXc43O3RG",
+   "id": "0rfLJGjPdvqHXgvDCTdGc6",
+   "bpm": 120.0,
+   "cam": "9B",
+   "E": 0.689,
+   "V": 0.0825,
+   "name": "UUUU - &ME Remix",
+   "art": [
+    "WhoMadeWho",
+    "&ME",
+    "Rampa"
+   ],
+   "dur": 6.955766666666666
+  },
+  {
+   "id": "3hAfmM8O1VgtFmSfbm5FSc",
+   "bpm": 120.0,
+   "cam": "2B",
+   "E": 0.762,
+   "V": 0.0653,
+   "name": "All The Love",
+   "art": [
+    "WhoMadeWho",
+    "Everything Is Art"
+   ],
+   "dur": 3.6027666666666667
+  },
+  {
+   "id": "2j9LkYpcExkrmmfHKzVOGy",
    "bpm": 121.0,
-   "cam": "3B",
-   "E": 0.748,
-   "V": 0.376,
-   "name": "Safe",
+   "cam": "6A",
+   "E": 0.292,
+   "V": 0.178,
+   "name": "Buteo",
    "art": [
-    "Monkey Safari"
+    "Recondite"
    ],
-   "dur": 4.826716666666667
+   "dur": 5.89355
   },
   {
-   "id": "2R5eXInJs150NlbnW8kEo8",
+   "id": "26a6ECnX9wEaLgHoUFdfWe",
    "bpm": 122.0,
-   "cam": "10B",
-   "E": 0.856,
-   "V": 0.0611,
-   "name": "Alive Again",
+   "cam": "2B",
+   "E": 0.862,
+   "V": 0.174,
+   "name": "Nothing Lasts",
    "art": [
-    "Guy J"
+    "Guy Mantzur",
+    "Khen"
    ],
-   "dur": 7.903683333333333
+   "dur": 7.63205
   },
   {
-   "id": "5CRQfrehCe9D1xmdOGWF0I",
+   "id": "2ceAES8GVnawE9qylOXKsT",
    "bpm": 123.0,
-   "cam": "5A",
-   "E": 0.79,
-   "V": 0.165,
-   "name": "The Pulse",
+   "cam": "12A",
+   "E": 0.23,
+   "V": 0.148,
+   "name": "Unfold",
    "art": [
-    "Henry Saiz"
+    "Marino Canal"
    ],
-   "dur": 6.880933333333333
+   "dur": 7.6754
   },
   {
-   "id": "3bWGWA6EGpZKKfO10nTjxD",
+   "id": "0MwZ8Tu0oFIbm85sq8I7Tr",
    "bpm": 124.0,
-   "cam": "11A",
-   "E": 0.901,
-   "V": 0.372,
-   "name": "Tres - Fahlberg Remix",
+   "cam": "1A",
+   "E": 0.547,
+   "V": 0.285,
+   "name": "The Lattice - Frank Wiedemann Remix",
    "art": [
-    "Fahlberg",
-    "Sainte Vie"
+    "Frank Wiedemann",
+    "Petar Dundov"
    ],
-   "dur": 6.4839
+   "dur": 6.943466666666667
   },
   {
-   "id": "67pklsrPkjGQkCgcFV6gPg",
+   "id": "0v5PIy22vY76r9qUEVCEMc",
    "bpm": 125.0,
-   "cam": "8B",
-   "E": 0.969,
-   "V": 0.0671,
-   "name": "Tranced House",
+   "cam": "4A",
+   "E": 0.716,
+   "V": 0.422,
+   "name": "Destination Lost - Extended Mix",
    "art": [
-    "Dosem"
+    "Jan Blomqvist",
+    "Rodriguez Jr."
    ],
-   "dur": 3.648
+   "dur": 5.03325
   },
   {
-   "id": "4JS2cv7AXUUbHujLvN7YrC",
+   "id": "5Td9pB0LDRLMs1kio8wQXB",
    "bpm": 126.0,
-   "cam": "9A",
-   "E": 0.926,
-   "V": 0.0574,
-   "name": "Body To Body",
+   "cam": null,
+   "E": 0.849,
+   "V": 0.497,
+   "name": "No More Push-Backs",
    "art": [
-    "Maga",
-    "Emanuel Satie"
+    "Lauer"
    ],
-   "dur": 3.1111
+   "dur": 4.639266666666667
   }
  ]
 }
