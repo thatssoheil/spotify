@@ -7,104 +7,102 @@
  ],
  "chain": [
   {
-   "id": "5mMv7uoBn2u2z1c7DOEPsl",
-   "bpm": 126.7,
-   "cam": "11A",
-   "E": 0.851,
-   "V": 0.349,
-   "name": "Negative Flash",
-   "art": [
-    "Transllusion"
-   ],
-   "dur": 4.477333333333333
-  },
-  {
-   "id": "1qlUkYNrsRjabmUnTRAE0n",
-   "bpm": 128.6,
-   "cam": "2B",
-   "E": 0.327,
-   "V": 0.199,
-   "name": "Powers of the Deep",
-   "art": [
-    "Drexciya"
-   ],
-   "dur": 5.702216666666667
-  },
-  {
-   "id": "1jEZgf3kKjpeDepBEGSTS8",
-   "bpm": 130.0,
-   "cam": "6A",
-   "E": 0.804,
-   "V": 0.0437,
-   "name": "Prism",
-   "art": [
-    "Fasme"
-   ],
-   "dur": 4.36765
-  },
-  {
-   "id": "3v7Kd2QFu1dPboRb8BGYeO",
-   "bpm": 133.0,
-   "cam": "6A",
-   "E": 0.785,
-   "V": 0.499,
-   "name": "Aquatic Bata Particles",
-   "art": [
-    "Drexciya"
-   ],
-   "dur": 3.2632166666666667
-  },
-  {
-   "id": "0VxEto6wImGHsovJJsbPTb",
-   "bpm": 134.2,
-   "cam": "10A",
-   "E": 0.953,
-   "V": 0.372,
-   "name": "Transmission of Life",
-   "art": [
-    "Transllusion"
-   ],
-   "dur": 4.5102166666666665
-  },
-  {
-   "id": "7KJWb7cCVfchW4zRjvjgpJ",
-   "bpm": 136.0,
+   "id": "2tYKnmwiOrpbgtMNelF4vA",
+   "bpm": 126.0,
    "cam": "3B",
-   "E": 0.787,
-   "V": 0.323,
-   "name": "Easy - Der Zyklus - Quantum Matrix",
+   "E": 0.496,
+   "V": 0.0369,
+   "name": "At Les - Christian Smith's Hypnotica Remix",
    "art": [
-    "Der Zyklus",
-    "Tiga"
+    "Carl Craig",
+    "Christian Smith"
    ],
-   "dur": 5.235283333333333
+   "dur": 9.233333333333333
   },
   {
-   "id": "0wDp4ImQsQwOHU0emcAE6F",
-   "bpm": 138.0,
-   "cam": "11B",
-   "E": 0.998,
-   "V": 0.292,
-   "name": "Hello Beautiful - Delta IV & Escea & Steffi T. Remix",
+   "id": "4E5ROmvLQIT8PkNNaQhLEl",
+   "bpm": 128.0,
+   "cam": null,
+   "E": 0.539,
+   "V": 0.13,
+   "name": "Botnet",
    "art": [
-    "Escea",
-    "Steffi T.",
-    "Laucco",
-    "Delta IV"
+    "Cignol"
    ],
-   "dur": 7.246366666666667
+   "dur": 4.0511
   },
   {
-   "id": "0JZPCAusTESfsGT9oKbr2t",
-   "bpm": 140.0,
+   "id": "6r9w4SQ3FpsYlUsUZi2ouM",
+   "bpm": 130.0,
+   "cam": "10A",
+   "E": 0.867,
+   "V": 0.274,
+   "name": "Red Light District",
+   "art": [
+    "Anthony Rother"
+   ],
+   "dur": 6.904883333333333
+  },
+  {
+   "id": "0fEc4egKNQsYff5XwfV8N9",
+   "bpm": 132.0,
+   "cam": null,
+   "E": 0.685,
+   "V": 0.374,
+   "name": "Asking For A Friend",
+   "art": [
+    "Cignol"
+   ],
+   "dur": 4.729533333333333
+  },
+  {
+   "id": "3BhPcVp2yFGF7O5hrm31rc",
+   "bpm": 134.0,
    "cam": "9B",
-   "E": 0.955,
-   "V": 0.0469,
-   "name": "Skip 1 (Original Mix)",
+   "E": 0.722,
+   "V": 0.0914,
+   "name": "When The Sun Goes Down",
    "art": [
-    "Scanone"
+    "Anthony Rother"
    ],
-   "dur": 7.338066666666666
+   "dur": 8.740083333333333
+  },
+  {
+   "id": "3K6ms1vFgFiT8jJiRxNoB7",
+   "bpm": 136.0,
+   "cam": "10B",
+   "E": 0.91,
+   "V": 0.0389,
+   "name": "Convex",
+   "art": [
+    "Aloka"
+   ],
+   "dur": 5.445533333333334
+  },
+  {
+   "id": "3QqMTNRZcsvSImAGj90vdP",
+   "bpm": 138.0,
+   "cam": null,
+   "E": 0.642,
+   "V": 0.466,
+   "name": "Enigma",
+   "art": [
+    "Aloka"
+   ],
+   "dur": 4.407866666666667
+  },
+  {
+   "id": "3UFnBcMSsdnyDFr1xpXnQq",
+   "bpm": 142.0,
+   "cam": "11B",
+   "E": 0.79,
+   "V": 0.444,
+   "name": "Futuros",
+   "art": [
+    "The Exaltics",
+    "Helena Hauff"
+   ],
+   "dur": 4.150166666666666
   }
  ]
 }

@@ -198,7 +198,7 @@ They live in the scheduler, not in this repo; `bin/install.sh` prints the lines 
 Without a scheduler, run `bin/rotate.sh` and `bin/nightly.sh` from your own cron — they are plain
 scripts, and both stay silent when there is nothing to do.
 
-**One model, one agent (Soheil, 2026-12-06).** The rotation job is pinned to `deepseek-v4.1-flash`
+**One model, one agent (Soheil, 2026-12-06; switched 2026-12-11).** The rotation job is pinned to `meta/muse-ember-1.1:free` on `openrouter`
 (model and provider set on the job, not inherited from the scheduler default) and holds the
 `terminal` toolset only. It therefore cannot spawn subagents, call the planner or critic seats, or
 open a company review tier. This is personal curation, not task development: when a set needs a

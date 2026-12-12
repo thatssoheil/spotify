@@ -1,0 +1,147 @@
+{
+ "lane": "Gilt",
+ "cycle": "20261211",
+ "playlist_id": "338FfSywmKSb1FBov53ali",
+ "notes": [
+  "night round 2026-12-11 (forced extra round at Soheil's request; morning set was DeepSeek-era): full rotation — none of today's 10 live ids appears, every id free of the 7-day rest; 10 records, 10 lead artists, 54.1 min against the 55-minute cap",
+  "feedback on today's set (Soheil, direct, tonight): the live Gilt set 'hits well' and he likes it — so this set keeps its register and arc shape (patient open, long melodic build, crest in the penultimate slot, closer a step under) and changes every record",
+  "arc: 0.513 -> 0.549 -> 0.668 -> 0.73 -> 0.751 -> 0.669 -> 0.739 -> 0.842 -> 0.95 -> 0.866; max climb 0.12 against the 0.25 limit, max fall 0.08 against 0.15",
+  "tempo: 122.99-127.98 inside the 120-130 band, ordered on raw tempo, every step <=1.97 against the 2.5 limit",
+  "valence: max 0.588, none above 0.72 — brightness is not the axis, confidence is",
+  "rejected by name: Hollow (MORTEN), Rumpta, Wait So Long (Swedish House Mafia), We Are The People (ARTBAT remix), Nanana, Han Jan / Starry Night (valence 0.9+), every Anyma/CAMELPHAT/Monolink credit, all WORKOUT-series and Radio Edit renderings"
+ ],
+ "tracks": [
+  {
+   "id": "215z00CrTsmjBop1O4kbWz",
+   "name": "River - Adriatique Remix",
+   "artists": [
+    "Stephan Bodzin",
+    "Adriatique"
+   ],
+   "bpm": 122.99,
+   "energy": 0.513,
+   "valence": 0.156,
+   "minutes": 6.35,
+   "why": "opens the set the way today's liked set does: Stephan Bodzin's River through Adriatique's hands — rolling melodic weight at 0.51 energy, confidence stated before it lifts"
+  },
+  {
+   "id": "3Qpu1wWIAot60NJc2gbUUW",
+   "name": "See You In Dreams",
+   "artists": [
+    "Fideles",
+    "Be No Rain"
+   ],
+   "bpm": 123.01,
+   "energy": 0.549,
+   "valence": 0.104,
+   "minutes": 4.53,
+   "why": "Fideles with Be No Rain floating over a patient groove — the vocal as atmosphere, the first gentle stretch of road at 0.55"
+  },
+  {
+   "id": "5kua8KlgGDC38pnLB5GYZ1",
+   "name": "Inside - Jerome Isma-Ae Remix",
+   "artists": [
+    "Jerome Isma-Ae",
+    "8Kays",
+    "Diana Miro"
+   ],
+   "bpm": 123.99,
+   "energy": 0.668,
+   "valence": 0.133,
+   "minutes": 3.94,
+   "why": "8Kays' Inside through Jerome Isma-Ae: a darker, clipped melodic turn that steps the energy up without a drop to hide behind"
+  },
+  {
+   "id": "2P6RQguS7aEMz5wfJupyzQ",
+   "name": "Horizon",
+   "artists": [
+    "Adriatique",
+    "Undercatt"
+   ],
+   "bpm": 124.0,
+   "energy": 0.73,
+   "valence": 0.124,
+   "minutes": 6.22,
+   "why": "Adriatique and Undercatt's Horizon — Zurich melodic weight, the signature long-note build the lane is named for"
+  },
+  {
+   "id": "6DToNuNUNCnksssin8KomZ",
+   "name": "Split",
+   "artists": [
+    "Undercatt"
+   ],
+   "bpm": 124.0,
+   "energy": 0.751,
+   "valence": 0.568,
+   "minutes": 5.29,
+   "why": "Undercatt alone on Split: precise, dry tech-house pressure under a chopped vocal figure"
+  },
+  {
+   "id": "15KUg83wL4TzfJUl75O4YI",
+   "name": "Where We At - Version 1",
+   "artists": [
+    "Âme",
+    "Henrik Schwarz",
+    "Dixon",
+    "Derrick Carter"
+   ],
+   "bpm": 124.06,
+   "energy": 0.669,
+   "valence": 0.588,
+   "minutes": 7.47,
+   "why": "Âme with Henrik Schwarz and Dixon on Where We At — Innervisions patience, a slow-burning motif that lets the set breathe before the lift"
+  },
+  {
+   "id": "2Hslrcg7tm6YRP4f7ohSHG",
+   "name": "Exhilaration - Shall Ocin Remix",
+   "artists": [
+    "Solee",
+    "Shall Ocin"
+   ],
+   "bpm": 125.01,
+   "energy": 0.739,
+   "valence": 0.453,
+   "minutes": 7.7,
+   "why": "Solee's Exhilaration through Shall Ocin's remix: an arpeggiated lift arriving at 0.74, the crest approach"
+  },
+  {
+   "id": "1yZBuUYcA0Ug7Y7ImNdhwt",
+   "name": "Zodiac",
+   "artists": [
+    "Agents Of Time"
+   ],
+   "bpm": 125.99,
+   "energy": 0.842,
+   "valence": 0.182,
+   "minutes": 5.71,
+   "why": "Agents Of Time's Zodiac — cosmic motif, expensive and wide, the confidence peak building at 0.84"
+  },
+  {
+   "id": "3pCnL6BOtSueW8XaF63gDN",
+   "name": "Born Like That",
+   "artists": [
+    "Kevin de Vries",
+    "Jas/t"
+   ],
+   "bpm": 126.01,
+   "energy": 0.95,
+   "valence": 0.0778,
+   "minutes": 3.76,
+   "why": "Kevin de Vries at full width on Born Like That — the crest at 0.95 (penultimate slot), a short expensive peak, not a festival blowout"
+  },
+  {
+   "id": "2vXLAk4PXwX6MFdyaiZ3Xg",
+   "name": "Closer (Adriatique x GENESI)",
+   "artists": [
+    "GENESI",
+    "Emmit Fenn",
+    "Adriatique"
+   ],
+   "bpm": 127.98,
+   "energy": 0.866,
+   "valence": 0.434,
+   "minutes": 3.12,
+   "why": "Adriatique x GENESI close it: a vocal-hook record landing a step under the crest at 0.87, the evening still in the room"
+  }
+ ]
+}

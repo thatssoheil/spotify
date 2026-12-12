@@ -7,132 +7,133 @@
  ],
  "chain": [
   {
-   "id": "4x0JmMnNWwdF01latFGxJe",
+   "id": "1l32kez2302xH4qgnpBHpQ",
    "bpm": 120.0,
-   "cam": "6A",
-   "E": 0.812,
-   "V": 0.0601,
-   "name": "Put All Your Faith In Me - Tensnake Remix",
+   "cam": "3A",
+   "E": 0.491,
+   "V": 0.339,
+   "name": "Der Abend Birgt Keine Ruh",
    "art": [
-    "Tensnake",
-    "Henrik Schwarz",
-    "Richard Judge"
+    "WhoMadeWho",
+    "Perel"
    ],
-   "dur": 3.4353333333333333
+   "dur": 6.457616666666667
   },
   {
-   "id": "1ieouFxB2A3JjKEt1OoEiB",
+   "id": "7i04EIGhl9IUhHyUnJIMpJ",
+   "bpm": 120.0,
+   "cam": "11A",
+   "E": 0.86,
+   "V": 0.0536,
+   "name": "Never Alone",
+   "art": [
+    "WhoMadeWho"
+   ],
+   "dur": 5.142833333333333
+  },
+  {
+   "id": "3gviotIG0pkbYqBC7l1ZGf",
    "bpm": 120.0,
    "cam": "8A",
-   "E": 0.563,
-   "V": 0.364,
-   "name": "Spanish Guitar",
+   "E": 0.855,
+   "V": 0.346,
+   "name": "Those Words",
    "art": [
-    "Toni Braxton"
+    "Xinobi",
+    "Adana Twins",
+    "FRISO"
    ],
-   "dur": 4.816666666666666
+   "dur": 3.1374166666666667
   },
   {
-   "id": "0rfLJGjPdvqHXgvDCTdGc6",
+   "id": "58zYpJ1sE0nuSZgtwRjRTa",
    "bpm": 120.0,
-   "cam": "9B",
-   "E": 0.689,
-   "V": 0.0825,
-   "name": "UUUU - &ME Remix",
-   "art": [
-    "WhoMadeWho",
-    "&ME",
-    "Rampa"
-   ],
-   "dur": 6.955766666666666
-  },
-  {
-   "id": "3hAfmM8O1VgtFmSfbm5FSc",
-   "bpm": 120.0,
-   "cam": "2B",
-   "E": 0.762,
-   "V": 0.0653,
-   "name": "All The Love",
-   "art": [
-    "WhoMadeWho",
-    "Everything Is Art"
-   ],
-   "dur": 3.6027666666666667
-  },
-  {
-   "id": "2j9LkYpcExkrmmfHKzVOGy",
-   "bpm": 121.0,
    "cam": "6A",
-   "E": 0.292,
-   "V": 0.178,
-   "name": "Buteo",
+   "E": 0.516,
+   "V": 0.322,
+   "name": "Tarantism",
+   "art": [
+    "YokoO",
+    "Retza"
+   ],
+   "dur": 6.952333333333334
+  },
+  {
+   "id": "18jBaFUwyhKymDDDVHX6l6",
+   "bpm": 121.0,
+   "cam": "3B",
+   "E": 0.445,
+   "V": 0.108,
+   "name": "Felicity",
    "art": [
     "Recondite"
    ],
-   "dur": 5.89355
+   "dur": 5.65
   },
   {
-   "id": "26a6ECnX9wEaLgHoUFdfWe",
+   "id": "5gAWrtAMj4SGiu5eLJyTLd",
    "bpm": 122.0,
-   "cam": "2B",
-   "E": 0.862,
-   "V": 0.174,
-   "name": "Nothing Lasts",
+   "cam": "9B",
+   "E": 0.887,
+   "V": 0.173,
+   "name": "Madre Noche - Mariano Mellino Remix",
+   "art": [
+    "Henry Saiz",
+    "Mariano Mellino"
+   ],
+   "dur": 6.335233333333333
+  },
+  {
+   "id": "6Gi53jMV1JLVFYOS2iywxA",
+   "bpm": 123.0,
+   "cam": "3A",
+   "E": 0.901,
+   "V": 0.0598,
+   "name": "Ascension",
+   "art": [
+    "Marsh",
+    "Volen Sentir"
+   ],
+   "dur": 4.075283333333333
+  },
+  {
+   "id": "3u5Imfbf87QIaaNttacLpJ",
+   "bpm": 124.0,
+   "cam": "9B",
+   "E": 0.786,
+   "V": 0.231,
+   "name": "Where Is Home - Matthias Meyer remix",
    "art": [
     "Guy Mantzur",
-    "Khen"
+    "Khen",
+    "Matthias Meyer"
    ],
-   "dur": 7.63205
+   "dur": 7.35695
   },
   {
-   "id": "2ceAES8GVnawE9qylOXKsT",
-   "bpm": 123.0,
-   "cam": "12A",
-   "E": 0.23,
-   "V": 0.148,
-   "name": "Unfold",
-   "art": [
-    "Marino Canal"
-   ],
-   "dur": 7.6754
-  },
-  {
-   "id": "0MwZ8Tu0oFIbm85sq8I7Tr",
-   "bpm": 124.0,
-   "cam": "1A",
-   "E": 0.547,
-   "V": 0.285,
-   "name": "The Lattice - Frank Wiedemann Remix",
-   "art": [
-    "Frank Wiedemann",
-    "Petar Dundov"
-   ],
-   "dur": 6.943466666666667
-  },
-  {
-   "id": "0v5PIy22vY76r9qUEVCEMc",
+   "id": "4fJj5d2sms5UUsFyvrNjwr",
    "bpm": 125.0,
-   "cam": "4A",
-   "E": 0.716,
-   "V": 0.422,
-   "name": "Destination Lost - Extended Mix",
+   "cam": "9B",
+   "E": 0.933,
+   "V": 0.273,
+   "name": "Whisper To Me",
    "art": [
-    "Jan Blomqvist",
-    "Rodriguez Jr."
+    "Jimi Jules",
+    "Modern Tales"
    ],
-   "dur": 5.03325
+   "dur": 3.7816
   },
   {
-   "id": "5Td9pB0LDRLMs1kio8wQXB",
+   "id": "4wB9H3ZmyGhPnLy8wJlzlv",
    "bpm": 126.0,
    "cam": null,
-   "E": 0.849,
-   "V": 0.497,
-   "name": "No More Push-Backs",
+   "E": 0.582,
+   "V": 0.479,
+   "name": "Dauerlutscher",
    "art": [
-    "Lauer"
+    "Kollektiv Turmstrasse"
    ],
-   "dur": 4.639266666666667
+   "dur": 5.473033333333333
   }
  ]
 }

@@ -107,6 +107,6 @@ The scan refuses to record a verdict when the evidence cannot carry one:
   into `verdicts` — the reason field is evidence, and a guess there poisons every later design.
 - Re-serve a cut record, or design a lane as though a cut record were merely resting.
 - Spend a second model on the feedback. This is a one-agent pass: read the digest, name the pattern,
-  state the change. It is the job the daily rotation already runs on `deepseek-v4.1-flash`.
+  state the change. It is the job the daily rotation already runs on `meta/muse-ember-1.1:free` (OpenRouter).
 - Skip the scan because the build already succeeded. The scan is the only thing that makes the next
   build better than this one.

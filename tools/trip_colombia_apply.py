@@ -209,13 +209,13 @@ def main():
     print(f'VERIFY — {len(live)} tracks, order matches the plan position by position')
 
     # ---- registry ----
-    regp = os.path.join(ROOT, 'lanes', '_served.json')
-    reg = json.load(open(regp))
-    reg.setdefault('lanes', {}).setdefault(lane, [])
-    before = set(reg['lanes'][lane])
-    reg['lanes'][lane] = sorted(before | {t['id'] for t in tracks})
-    json.dump(reg, open(regp, 'w'), indent=0)
-    print(f'registry — {lane} now carries {len(reg["lanes"][lane])} ids (+{len(set(reg["lanes"][lane]) - before)})')
+    # served.record stamps the per-id dates AND clocks[lane]; hand-rolling only lanes[]
+    # (the old block) left the rotation clock on the previous set's date, so the lane read
+    # DUE the next morning and the job re-cut a set written hours earlier (2026-12-12).
+    import served as _served
+    _served.record(lane, [t['id'] for t in tracks])
+    reg = json.load(open(os.path.join(ROOT, 'lanes', '_served.json')))
+    print(f'registry — {lane} now carries {len(reg["lanes"][lane])} ids, clock stamped {reg["clocks"][lane]}')
 
     # ---- description read-back ----
     p = execute('SPOTIFY_GET_PLAYLIST', {'playlist_id': pid})

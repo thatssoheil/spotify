@@ -1,0 +1,173 @@
+{
+ "lane": "Trip",
+ "cycle": "20261211-night",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "sleeve_note": "night drive: intimate dark pop sung close over a real beat - bare voice to open, one crest near the end, then the car stops",
+ "notes": [
+  "NIGHT DRIVE night round 2026-12-11 (forced extra round): full rotation — none of today's 12 live ids appears, every id clears the applier's served registry (archive + never_again + all served lanes); 12 records, 12 lead artists, 52.4 min against the 65-minute cap",
+  "rebuild note: the first night draft failed the applier's registry check (10 of 12 picks had been served in earlier cycles and are permanently banned by the applier, whatever the rest window allows) — rebuilt from the applier-legal pool, keeping that draft's Detune and Spellwork",
+  "close designed first: Two Feet 'Go Fuck Yourself' at 0.33 energy — bare voice and guitar, the car stopping; nothing after it",
+  "arc: 0.40 -> 0.41 -> 0.46 -> 0.50 -> 0.58 -> 0.58 -> 0.63 -> 0.70 -> 0.71 -> 0.72 -> 0.80 -> 0.33; crest Susanne Sundfør 0.80 at slot 11 then the close; median energy 0.58 against the advisory 0.55 (stated, discovery mode), crest at the top edge of the 0.10-0.80 band, valence max 0.66 (Molly Nilsson)",
+  "feedback: today's Trip set drew no cuts/adds/reorders/plays in tonight's verdict scan (0 graded) — no measured correction, so the register stands and every record changes; tonight's other lanes are the correction (DeepSeek-era sets he did not enjoy)"
+ ],
+ "tracks": [
+  {
+   "id": "5z4rXPO6B5SSMVnRfPWb61",
+   "name": "Sorry About the Carpet",
+   "artists": [
+    "Agar Agar"
+   ],
+   "bpm": 94.999,
+   "energy": 0.396,
+   "valence": 0.566,
+   "loudness": -11.747,
+   "minutes": 6.14,
+   "why": "Agar Agar's woozy French synth-pop opens it — intimate and slightly unhinged, a voice kept close over a lazy beat"
+  },
+  {
+   "id": "14PiRPmkNgbxq3RbQzTaKO",
+   "name": "Detune",
+   "artists": [
+    "Kaleida"
+   ],
+   "bpm": 128.986,
+   "energy": 0.411,
+   "valence": 0.101,
+   "loudness": -9.815,
+   "minutes": 4.17,
+   "why": "Kaleida sung over a minimal cold synth pulse; the ticking groove starts to tighten"
+  },
+  {
+   "id": "1fmoCZ6mtMiqA5GHWPcZz9",
+   "name": "A New Error",
+   "artists": [
+    "Moderat"
+   ],
+   "bpm": 110.993,
+   "energy": 0.46,
+   "valence": 0.0961,
+   "loudness": -11.326,
+   "minutes": 6.12,
+   "why": "Moderat's A New Error: Modeselektor/Apparat melancholy with a real song inside — the pulse coming on"
+  },
+  {
+   "id": "5C0XqIOYARJjsTudtGD0fe",
+   "name": "Within You",
+   "artists": [
+    "GusGus"
+   ],
+   "bpm": 115.239,
+   "energy": 0.497,
+   "valence": 0.517,
+   "loudness": -10.495,
+   "minutes": 5.7,
+   "why": "GusGus' Within You — Icelandic electronic pop, glossy on the surface, uneasy underneath"
+  },
+  {
+   "id": "6kOwagGl16JkXwCFvykAak",
+   "name": "Going Places",
+   "artists": [
+    "Molly Nilsson"
+   ],
+   "bpm": 83.19,
+   "energy": 0.576,
+   "valence": 0.659,
+   "loudness": -9.136,
+   "minutes": 3.88,
+   "why": "Molly Nilsson alone with Going Places: solo voice and sparse keys, the intimate centre"
+  },
+  {
+   "id": "15dKV97tfPah9U97C307uo",
+   "name": "Just a Spark Away",
+   "artists": [
+    "Warhaus"
+   ],
+   "bpm": 130.007,
+   "energy": 0.578,
+   "valence": 0.244,
+   "loudness": -8.419,
+   "minutes": 2.91,
+   "why": "Warhaus stripped to a croon and a pulse — Just a Spark Away, desire held at arm's length"
+  },
+  {
+   "id": "4wCZOU5q8Xlir3MBux8WzO",
+   "name": "Stay Awhile",
+   "artists": [
+    "Röyksopp",
+    "Susanne Sundfør"
+   ],
+   "bpm": 114.006,
+   "energy": 0.631,
+   "valence": 0.181,
+   "loudness": -8.222,
+   "minutes": 6.19,
+   "why": "Röyksopp with Susanne Sundfør on Stay Awhile: her voice floating over their cold electronics"
+  },
+  {
+   "id": "5NIrChwN4QRg8sGrFalgMU",
+   "name": "Lost",
+   "artists": [
+    "Zola Jesus"
+   ],
+   "bpm": 144.959,
+   "energy": 0.703,
+   "valence": 0.343,
+   "loudness": -9.646,
+   "minutes": 3.4,
+   "why": "Zola Jesus' Lost — sinister is the brief's word and this is it, sung close over a hard beat"
+  },
+  {
+   "id": "2f3BbVM1AAzTKc31EKZpYj",
+   "name": "Spellwork",
+   "artists": [
+    "Austra"
+   ],
+   "bpm": 119.985,
+   "energy": 0.713,
+   "valence": 0.221,
+   "loudness": -7.565,
+   "minutes": 5.16,
+   "why": "Austra operatic sung voice over dark synth-pop with a real beat and no uplift"
+  },
+  {
+   "id": "6tt2gRV87mghb7uX7NTFSh",
+   "name": "Love Hurts",
+   "artists": [
+    "Fyfe",
+    "Iskra Strings"
+   ],
+   "bpm": 129.983,
+   "energy": 0.716,
+   "valence": 0.278,
+   "loudness": -7.284,
+   "minutes": 3.28,
+   "why": "Fyfe's Love Hurts: intimate male vocal over strings, the crest approach"
+  },
+  {
+   "id": "0rb0aRVkYbrwnGF2sBhGno",
+   "name": "Fade Away",
+   "artists": [
+    "Susanne Sundfør"
+   ],
+   "bpm": 99.982,
+   "energy": 0.796,
+   "valence": 0.638,
+   "loudness": -5.792,
+   "minutes": 3.31,
+   "why": "Susanne Sundfør's Fade Away — the crest at 0.80, operatic and cold"
+  },
+  {
+   "id": "4NZrZgrRoR4GwR7flWOXRI",
+   "name": "Go Fuck Yourself",
+   "artists": [
+    "Two Feet"
+   ],
+   "bpm": 74.931,
+   "energy": 0.327,
+   "valence": 0.292,
+   "loudness": -8.029,
+   "minutes": 2.16,
+   "why": "Two Feet closes it bare: voice and guitar, car stopped, nothing after — the close designed first"
+  }
+ ]
+}

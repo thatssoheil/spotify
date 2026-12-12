@@ -56,9 +56,10 @@ every day.
 `tools/rotation.json` is the authority on which lanes run themselves. Every other lane is manual:
 the job measures it and reports it, and must never write to it.
 
-**The rotation job is Flash-only and single-agent (Soheil, 2026-12-06).** `spotify-daily-rotation`
-and `spotify-daily-lanes` carry an explicit model pin — `deepseek-v4.1-flash` on `opencode-go`,
-effort `high` — instead of inheriting `cron.model`, and their toolset is `terminal` alone. The job
+**The rotation job is single-model and single-agent (Soheil, 2026-12-06; switched 2026-12-11).**
+`spotify-daily-rotation` carries an explicit model pin — `meta/muse-ember-1.1:free` on `openrouter`,
+effort `high` — instead of inheriting `cron.model`; the paused `spotify-daily-lanes` still carries
+its old `deepseek-v4.1-flash` on `opencode-go` pin. Both jobs' toolset is `terminal` alone. The job
 cannot delegate to subagents, call the planner or critic seats, or open a company review tier: the
 company-card development flow does not apply to this repo. A set that needs judgement the pass
 cannot supply is reported, not escalated to another model.
