@@ -59,11 +59,58 @@ four more from the same diff and writes one row per lane per day to `feedback/la
 - **A like on a record he cut is a `rescue` flag, not an un-ban.** `never_again` stays until he
   confirms; the report and the brief say so.
 
+## What he saved (2026-12-12)
+
+> *"another thing you should analyze everyday before the rotation is my liked songs; now my liked
+> songs are a batch of songs from various genres and vibes, you need to find the newly added tracks,
+> track their vibe and feel and if they match the playlist you are rotating, it should help you
+> better understand my taste."*
+
+His liked songs are his taste, not a verdict on a delivered set: he keeps likes "onboard overall"
+and they "doesn't necessarily all align together". So the channel is **sorted, never scored into a
+lane**. Two files carry it, both before the build:
+
+| file | written by | what it is |
+|---|---|---|
+| `feedback/like-deltas.jsonl` | `refresh_likes.py` | the day's diff: what he saved, what he unliked |
+| `feedback/like-leads.jsonl` | `tools/like_leads.py` | each new like measured against every rotation lane |
+
+Before 2026-12-12 the diff was printed and thrown away in the same run that overwrote the snapshot,
+so a run that died at the model call (as 2026-12-12's did) lost the only record of what he saved.
+
+**How a new like is read.** Against each lane's *own delivered profile* — not a genre guess:
+`strong` (in the lane's tempo band, within 0.10 energy of its median, under its declared valence
+ceiling, over its reach floor, **and** the artist is on the roster or has played in the lane),
+`near` (in band, energy within 0.15, valence under the ceiling), `weak` (in band, off on one of
+those), `off-band` (outside the band with no provenance), `flagged` (his reject reason names the
+artist — evidence, not a ban), `unmeasured` (no audio features: never guessed).
+
+Three rules the numbers respect:
+
+- **Provenance sharpens a lead; it never overrides a lane's gate.** Measured: Shed at 170 BPM on
+  Broken's roster first read "strong" purely because the name was familiar.
+- **An ungated lane needs provenance to read `near`.** A no-tempo lane (`allow_untempoed`, no
+  declared ceiling) has no band to prove fit, so energy proximity alone is a coincidence — measured:
+  Client_03 sat "near" Trip at +0.12 energy because both are on the quiet side.
+- **A missing feature is fetched, not assumed.** `like_leads.py` fills up to 8 unknown ids a run
+  from trackify.am (free, through the standing local proxy). That is not a Spotify call: 12 of the
+  19 likes in the 2026-12-09 window had no features, and every one of them read as
+  `unmeasured` until they were fetched.
+
+**An unlike is a taste withdrawal, recorded with no weight.** It is weaker than a lane cut, which
+stays the only permanent verdict, and it never reads as "this would have been wrong for the lane".
+
+**Scope.** A lead that reads like a lane is direction for discovery — where his ear is going. It is
+not proof the lane's register was right, and it does not authorise copying a register. That is why
+`design_brief.py` prints it as *"Direction for discovery"* and `lane_verdicts.py` still carries the
+like channel at taste scope only.
+
 ## Why it runs before the build
 
 A full rotation replaces every track. After the build, a record he removed and a record the builder
 replaced look identical — both are simply absent. `bin/rotate.sh` therefore refreshes the likes
-snapshot (1 call, approved 2026-12-08) and runs `tools/lane_verdicts.py --rotation` **first**, reads
+snapshot (approved 2026-12-08; **not** 1 call — saved tracks page at 50, so 363 likes cost 8 calls,
+measured 2026-12-12) and runs `tools/lane_verdicts.py --rotation` **first**, reads
 each lane's live playlist (1 metered call per lane), diffs it against the delivered set, and writes
 the verdicts before anything is rebuilt.
 

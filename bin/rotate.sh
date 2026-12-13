@@ -12,32 +12,52 @@
 #
 # Every lane NOT in rotation.json is manual. This script never touches one.
 #
-#   bin/rotate.sh          rotate
+#   bin/rotate.sh          rotate (mechanical lanes only; manual use)
 #   bin/rotate.sh --dry    measure only, pass --dry to the builder
+#   bin/rotate.sh --measure
+#                          measure only, write nothing: likes refresh is skipped
+#                          (it already ran this morning), like-leads and the verdict
+#                          scan run --dry, and the rotation loop is handed to
+#                          bin/deck.sh (planner -> builder -> critic). The 08:00
+#                          job uses this mode; nothing is written before the critic
+#                          CLEARs a set.
 set -uo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT" || exit 1
 
 DRY=""
 [ "${1:-}" = "--dry" ] && DRY="--dry"
+MEASURE=""
+[ "${1:-}" = "--measure" ] && MEASURE="--measure"
 
 # Likes first: a like is a vote on a delivered record and a lead for discovery, so the canon must
-# be fresh before the scan reads it (1 metered call). A dry run leaves the snapshot alone.
-if [ -z "$DRY" ]; then
+# be fresh before the scan reads it. It is NOT one call: the saved-tracks read pages at 50, so 363
+# likes cost 8 metered calls (measured 2026-12-12 — the budget went 60->72 across this refresh and
+# the four lane reads). A dry run leaves the snapshot alone.
+if [ -z "$DRY" ] && [ -z "$MEASURE" ]; then
   echo "== likes: refresh the canon before the verdict scan =="
   /usr/bin/python3 "$ROOT/skill/scripts/refresh_likes.py" \
     || echo "!! likes refresh failed — the ledger keeps the previous snapshot and names its age"
   echo
 else
-  echo "== likes: dry run, refresh skipped =="
+  echo "== likes: refresh skipped (dry/measure run) =="
   echo
 fi
+
+# What he saved, and what it sounds like. The refresh above just persisted the diff to
+# feedback/like-deltas.jsonl; this reads it, measures each new like against every rotation lane's
+# own delivered profile (tempo band, energy median, valence ceiling, roster/affinity) and writes the
+# leads ledger design_brief.py prints. Zero metered calls — features and affinity are local.
+echo "== likes: what is new, and which lane it reads like =="
+/usr/bin/python3 "$ROOT/tools/like_leads.py" ${DRY:+--dry} ${MEASURE:+--dry} \
+  || echo "!! like-leads scan failed — the leads block is silent this run"
+echo
 
 # Every channel, before the build. A full rotation replaces every track, so after the build his
 # removals, his additions and his reorders look identical to our replacements. 1 metered call per
 # rotation lane. A removal is still permanent, and still the strongest verdict.
 echo "== verdicts: what he did to the last set =="
-/usr/bin/python3 "$ROOT/tools/lane_verdicts.py" --rotation ${DRY:+--dry} \
+/usr/bin/python3 "$ROOT/tools/lane_verdicts.py" --rotation ${DRY:+--dry} ${MEASURE:+--dry} \
   || echo "!! verdict scan failed — rotating anyway, but this run learns nothing from his edits"
 echo
 
@@ -50,6 +70,11 @@ LIST=$(printf '%s\n' "$OUT" | sed -n 's/^ROTATE: //p')
 case "$LIST" in
   ""|none) echo "nothing to rotate"; exit 0 ;;
 esac
+
+if [ -n "$MEASURE" ]; then
+  echo "== measure only: handing $LIST to the deck (bin/deck.sh) — nothing written =="
+  exit 0
+fi
 
 IFS=',' read -ra LANES <<< "$LIST"
 FAILED=0

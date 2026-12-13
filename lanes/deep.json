@@ -7,133 +7,133 @@
  ],
  "chain": [
   {
-   "id": "1l32kez2302xH4qgnpBHpQ",
-   "bpm": 120.0,
-   "cam": "3A",
-   "E": 0.491,
-   "V": 0.339,
-   "name": "Der Abend Birgt Keine Ruh",
-   "art": [
-    "WhoMadeWho",
-    "Perel"
-   ],
-   "dur": 6.457616666666667
-  },
-  {
-   "id": "7i04EIGhl9IUhHyUnJIMpJ",
-   "bpm": 120.0,
-   "cam": "11A",
-   "E": 0.86,
-   "V": 0.0536,
-   "name": "Never Alone",
-   "art": [
-    "WhoMadeWho"
-   ],
-   "dur": 5.142833333333333
-  },
-  {
-   "id": "3gviotIG0pkbYqBC7l1ZGf",
-   "bpm": 120.0,
-   "cam": "8A",
-   "E": 0.855,
-   "V": 0.346,
-   "name": "Those Words",
-   "art": [
-    "Xinobi",
-    "Adana Twins",
-    "FRISO"
-   ],
-   "dur": 3.1374166666666667
-  },
-  {
-   "id": "58zYpJ1sE0nuSZgtwRjRTa",
-   "bpm": 120.0,
-   "cam": "6A",
-   "E": 0.516,
-   "V": 0.322,
-   "name": "Tarantism",
-   "art": [
-    "YokoO",
-    "Retza"
-   ],
-   "dur": 6.952333333333334
-  },
-  {
-   "id": "18jBaFUwyhKymDDDVHX6l6",
-   "bpm": 121.0,
-   "cam": "3B",
-   "E": 0.445,
-   "V": 0.108,
-   "name": "Felicity",
-   "art": [
-    "Recondite"
-   ],
-   "dur": 5.65
-  },
-  {
-   "id": "5gAWrtAMj4SGiu5eLJyTLd",
+   "id": "0LpPhbUeBxuPlw02CLh0k0",
    "bpm": 122.0,
-   "cam": "9B",
-   "E": 0.887,
-   "V": 0.173,
-   "name": "Madre Noche - Mariano Mellino Remix",
-   "art": [
-    "Henry Saiz",
-    "Mariano Mellino"
-   ],
-   "dur": 6.335233333333333
-  },
-  {
-   "id": "6Gi53jMV1JLVFYOS2iywxA",
-   "bpm": 123.0,
-   "cam": "3A",
-   "E": 0.901,
-   "V": 0.0598,
-   "name": "Ascension",
-   "art": [
-    "Marsh",
-    "Volen Sentir"
-   ],
-   "dur": 4.075283333333333
-  },
-  {
-   "id": "3u5Imfbf87QIaaNttacLpJ",
-   "bpm": 124.0,
-   "cam": "9B",
-   "E": 0.786,
-   "V": 0.231,
-   "name": "Where Is Home - Matthias Meyer remix",
-   "art": [
-    "Guy Mantzur",
-    "Khen",
-    "Matthias Meyer"
-   ],
-   "dur": 7.35695
-  },
-  {
-   "id": "4fJj5d2sms5UUsFyvrNjwr",
-   "bpm": 125.0,
-   "cam": "9B",
-   "E": 0.933,
-   "V": 0.273,
-   "name": "Whisper To Me",
-   "art": [
-    "Jimi Jules",
-    "Modern Tales"
-   ],
-   "dur": 3.7816
-  },
-  {
-   "id": "4wB9H3ZmyGhPnLy8wJlzlv",
-   "bpm": 126.0,
    "cam": null,
-   "E": 0.582,
-   "V": 0.479,
-   "name": "Dauerlutscher",
+   "E": 0.7,
+   "V": 0.306,
+   "name": "Stalker: Cold Love",
    "art": [
     "Kollektiv Turmstrasse"
    ],
-   "dur": 5.473033333333333
+   "dur": 4.3562
+  },
+  {
+   "id": "1StFabgkE3HjyWzbCsS9fK",
+   "bpm": 122.0,
+   "cam": "2B",
+   "E": 0.637,
+   "V": 0.0558,
+   "name": "How Can I Let Go",
+   "art": [
+    "Monkey Safari",
+    "Verboten Berlin"
+   ],
+   "dur": 6.426216666666667
+  },
+  {
+   "id": "229h5RHIeGz83Wq3TtC2dw",
+   "bpm": 122.0,
+   "cam": "11B",
+   "E": 0.607,
+   "V": 0.422,
+   "name": "Lover - Jimi Jules Electro Remix",
+   "art": [
+    "RY X",
+    "Howling",
+    "Frank Wiedemann",
+    "Jimi Jules"
+   ],
+   "dur": 6.4824
+  },
+  {
+   "id": "5TKl0PjZyqUFocUWR3rQ7v",
+   "bpm": 122.0,
+   "cam": "6A",
+   "E": 0.626,
+   "V": 0.0569,
+   "name": "I Don't Wanna Leave - Innellea Remix",
+   "art": [
+    "RÜFÜS DU SOL",
+    "Innellea"
+   ],
+   "dur": 6.3882
+  },
+  {
+   "id": "6Mx1BuRjrYZeKqEDkEG6wX",
+   "bpm": 122.0,
+   "cam": "3B",
+   "E": 0.64,
+   "V": 0.196,
+   "name": "At The End",
+   "art": [
+    "Viken Arman"
+   ],
+   "dur": 4.57205
+  },
+  {
+   "id": "4bPXeyETDREX5DiU1zMoes",
+   "bpm": 123.0,
+   "cam": "6A",
+   "E": 0.613,
+   "V": 0.126,
+   "name": "Far Behind",
+   "art": [
+    "Panama",
+    "Nils Hoffmann"
+   ],
+   "dur": 3.9114166666666668
+  },
+  {
+   "id": "1oRWajDDMOomxjqyCEL4u1",
+   "bpm": 123.0,
+   "cam": "6A",
+   "E": 0.461,
+   "V": 0.0409,
+   "name": "Levo - (Club Edit)",
+   "art": [
+    "Recondite",
+    "Recondite"
+   ],
+   "dur": 6.24555
+  },
+  {
+   "id": "5ZV9CpFAbrsCOpXXFi4GMQ",
+   "bpm": 124.0,
+   "cam": "2A",
+   "E": 0.64,
+   "V": 0.191,
+   "name": "A Fire In The Sun",
+   "art": [
+    "Marino Canal"
+   ],
+   "dur": 7.480383333333333
+  },
+  {
+   "id": "3CuZD2maWsyM00rBiTDNuW",
+   "bpm": 125.0,
+   "cam": "9A",
+   "E": 0.501,
+   "V": 0.0423,
+   "name": "Dance Machine",
+   "art": [
+    "Stereoclip",
+    "Jim Henderson"
+   ],
+   "dur": 5.668333333333333
+  },
+  {
+   "id": "3BOoEOCwmEw0c7C9UXGkwH",
+   "bpm": 126.0,
+   "cam": null,
+   "E": 0.566,
+   "V": 0.195,
+   "name": "The Right Place (feat. Teira)",
+   "art": [
+    "DJ Seinfeld",
+    "Teira"
+   ],
+   "dur": 4.5391
   }
  ]
 }

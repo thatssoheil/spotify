@@ -39,18 +39,20 @@ Every Spotify call in this workspace funnels through `execute()` in
 | `design_brief.py` — one lane read (degrades to "empty lane" offline) | 1 per brief |
 | `apply_plan.py` — read holds, write, read back | 3 per lane written |
 | `poll_plays.py` — recently-played | 1 per run (12/day at a 2-hour cadence) |
-| `scripts/refresh_likes.py` — the likes snapshot | 1 per day, before the 08:00 verdict scan |
+| `scripts/refresh_likes.py` — the likes snapshot | 8 per day at 363 saved — the saved-tracks read pages at 50, so cost it `ceil(total/50)`, never as one |
 | `harvest.py` (scholar path) | 2 per artist — the expensive one, weekly at most |
 | `vibe_harvest.py` (`artist:"X"`, 10 tracks per call) | 1 per artist — the discovery surface for a vibe lane |
 | `quota_probe.py` | 1 per probe |
 | `scripts/strict_check.py`, `plan_sweep.py`, `store.py audit-likes` | 0 — local caches and `taste.db` only |
 
-A day therefore fits: **12 polling + 1 likes refresh + 4 verdict scan + 4 mechanical lanes (2 writes
-+ 2 read-backs) + ~27 for a designed no-tempo set** = 48, and every fifth day Gilt's designed apply
-adds 3 = 51, against a 55-call cap. The Trip number is
+A day therefore fits: **12 polling + 8 likes refresh + 4 verdict scan + 4 mechanical lanes (2 writes
++ 2 read-backs) + ~27 for a designed no-tempo set** = 55, and every fifth day Gilt's designed apply
+adds 3 = 58. **Read the cap from `.state/api_budget.json`, not from this line** — it has moved twice
+already (50 → 55 → 75), and a prose number is the first thing to go stale. The Trip number is
 measured, not guessed: on 2026-12-06 its write and read-back took 27 of the day's calls, 12 of them
 the one-per-id verification (`GET_SEVERAL_TRACKS` 403s on this account, so `GET_TRACK` is the only
-path). A day that needs a re-cut needs room above 51, which is why the cap is 55 rather than 51.
+path). A day that needs a re-cut needs room above 58, which is why the cap is not set to the bare day
+figure.
 The player poller runs `5 */2 * * *` in crontab. It was `*/30` (48 calls/day, more than the whole
 budget) and nothing was gained: `played_at` comes from Spotify, so a two-hour window loses no play.
 
@@ -68,12 +70,19 @@ budget) and nothing was gained: `played_at` comes from Spotify, so a two-hour wi
   files first (all free), then spend API reads only on the lanes this cycle actually touches, and take
   the portfolio table from `lane_report` once, in the turn that answers the question — not again inside
   the write loop.
+- **A directly commanded rotate/update bypasses the courtesy cap.** `DECK_FORCE=1` in the deck driver exports `SPOTIFY_CAP_OVERRIDE=1`: every call still counts, the 429 cooldown still binds, scheduled runs never set it, and a commanded round never stops at `used == cap`. Prove the switch in an isolated state dir (monkeypatch `_STATE`/`_BUDGET`/`_CALLS`/`_COOLDOWN` to a temp dir seeded at `used == cap`; expect `QuotaStop` without the override and a counted pass with it) — exercising `_meter()` against the real budget file spends phantom counts you then have to correct by hand. Deck loop stop rule: rounds exhausted on a critic BLOCK leave the lane unrotated; a background-process notice is not a user command and cannot restart it — only an explicit fresh command starts a new round. Routing authority: `tools/deck.json` `kind` first, then `lanes.json`; reclassify a lane in both configs and the driver together or `bin/deck.sh` and `bin/rotate.sh` silently disagree about designed-vs-mechanical.
 - **Hitting the cap is not a 429, and the two need different responses.** A `QuotaStop` with
   `budget spent: 50/50` means this station's own guard fired; the provider may be perfectly happy
   (`quota_probe.py` answering FREE proves it). The sanctioned move for a cycle that is already designed
   is to raise `cap` in `.state/api_budget.json` (or set `SPOTIFY_DAILY_CAP`) for the rest of the day,
   record a one-line `_note` saying which write needed the room, and say it in the reply. A real 429 is
   different: it writes `quota_cooldown.json` and nothing may call for six hours, cap or no cap.
+- **Standing rule (Soheil, 2026-12-13): always ignore the budget cap when he directly commands a
+  rotate or update.** The cap binds scheduled work only (the 08:00 deck job, the daily cycle). A
+  direct command — "build one rn", "rotate Deep now" — runs under `SPOTIFY_CAP_OVERRIDE=1`
+  (`bin/deck.sh` with `DECK_FORCE=1` sets it): the meter still counts every call, the 429 cooldown
+  still binds, only the courtesy ceiling lifts. Never stop a commanded round at the cap and never
+  ask permission to pass it; say the spend in the reply instead.
 - **Pay for the room in the same session, and name the payer.** Two lane writes plus a from-scratch
   harvest is roughly 2× the designed day, so the raise buys a specific amount of work: skip that day's
   player polls (the next poll re-reads the same `played_at`, so a skipped window loses nothing) and state
@@ -92,7 +101,8 @@ Runs at 06:40 daily (`spotify-daily-lanes` cron job, delivered to every home cha
    (`DEAD_BELOW = 0.35`) is dead.
 2. **Verdict per lane** — `ok`, `wearing` (a record or two cut short), `spent` (≥40% dead), `cold`
    (never entered), `fresh` (written today), plus the rotation clock from `lanes/_served.json` →
-   `cycles[lane]`.
+   `clocks[lane]`. **`cycles[lane]` is not that clock** — it doubles as the conservative served-stamp
+   for undated legacy ids, so editing it re-stamps records that never played and moves no lane.
    - **A set written today is `fresh`, never `cold`.** A freshly replaced lane has no plays by
      definition, so a naive "no plays = never entered" verdict queues the lane it just rebuilt, one
      minute after the write. Any verdict that reads absence of evidence must check the write clock
@@ -106,6 +116,34 @@ Runs at 06:40 daily (`spotify-daily-lanes` cron job, delivered to every home cha
 5. **Writes nothing.** This is the important part: under full rotation (below) there is no such
    thing as a small automatic repair, because a top-up that keeps nine records breaks the rule. The
    write stays a separate step — designer → `plan_sweep.py` → `apply_plan.py` (3 calls).
+
+## Rotating on demand — "the rotation, now" is a clock edit, not a rerun
+
+A lane is due only when its `clocks[lane]` is a day old, so `bin/rotate.py` answers `ROTATE: none` on
+a lane delivered this morning and rerunning the job reproduces that answer instead of rotating
+anything. When the owner asks for the rotation now:
+
+1. Copy `lanes/_served.json` to `.state/_served.bak.<reason>-<timestamp>`, then set `clocks[lane]`
+   to yesterday for exactly the lanes asked for — leave `cycles` alone (above).
+2. Run `python3 bin/rotate.py` and read `DUE` for those lanes before spending anything else; it is
+   free and it is the check that the force took.
+3. Run the round. A successful build re-stamps the clock to today through `served.record()`, so the
+   cadence heals itself — verify it afterwards, and read a lane still on yesterday as a failed build,
+   never as "rotated".
+4. Cost it before promising it: a full four-lane round measured **61 metered calls** (8 likes pages,
+   4 lane reads, then per-lane reads, writes and read-backs, plus per-track verification on each
+   designed lane). The cap is a courtesy ceiling, not Spotify's: when the owner overrides it, raise
+   `cap` and write the reason into `_override` in the same turn. The date roll resets it to the
+   default, so an override cannot leak into tomorrow.
+5. Replacing a set delivered hours earlier is legitimate only because the feedback scan runs first —
+   the cuts, plays and likes from that short life are in the ledger before the build overwrites it.
+   Say so in the report, and never rotate a lane whose last set was never scanned.
+
+**Judge the build on its numbers, not on a green apply.** A mechanical round can land half the set on
+one BPM and a large energy jump between adjacent slots: that is the selector obeying a lane config
+with no `max_energy_jump`, and a success line never shows it. Print the span, the repeated tempos and
+the worst slot-to-slot delta, then offer a single-lane re-cut with the gate added — never loop
+repairs inside the round.
 
 ## Full rotation — a re-cut replaces the whole set
 

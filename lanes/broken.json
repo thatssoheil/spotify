@@ -7,102 +7,105 @@
  ],
  "chain": [
   {
-   "id": "2tYKnmwiOrpbgtMNelF4vA",
-   "bpm": 126.0,
-   "cam": "3B",
-   "E": 0.496,
-   "V": 0.0369,
-   "name": "At Les - Christian Smith's Hypnotica Remix",
+   "id": "4OI5s4goBTLbEdTO5ELQe7",
+   "bpm": 126.8,
+   "cam": "1B",
+   "E": 0.529,
+   "V": 0.393,
+   "name": "Leather Forever",
    "art": [
-    "Carl Craig",
-    "Christian Smith"
+    "Miss Kittin",
+    "The Hacker"
    ],
-   "dur": 9.233333333333333
+   "dur": 5.479616666666667
   },
   {
-   "id": "4E5ROmvLQIT8PkNNaQhLEl",
-   "bpm": 128.0,
-   "cam": null,
-   "E": 0.539,
-   "V": 0.13,
-   "name": "Botnet",
-   "art": [
-    "Cignol"
-   ],
-   "dur": 4.0511
-  },
-  {
-   "id": "6r9w4SQ3FpsYlUsUZi2ouM",
+   "id": "0LBTxmhGhEXbQQtmse1t4r",
    "bpm": 130.0,
-   "cam": "10A",
-   "E": 0.867,
-   "V": 0.274,
-   "name": "Red Light District",
+   "cam": "3B",
+   "E": 0.451,
+   "V": 0.217,
+   "name": "At Les",
    "art": [
-    "Anthony Rother"
+    "Carl Craig"
    ],
-   "dur": 6.904883333333333
+   "dur": 6.150883333333334
   },
   {
-   "id": "0fEc4egKNQsYff5XwfV8N9",
-   "bpm": 132.0,
+   "id": "04cEzo6rKcS8tITiRpayD1",
+   "bpm": 131.5,
    "cam": null,
-   "E": 0.685,
-   "V": 0.374,
-   "name": "Asking For A Friend",
+   "E": 0.429,
+   "V": 0.438,
+   "name": "Sinkhole",
    "art": [
-    "Cignol"
+    "Ali Love",
+    "Radioactive Man",
+    "Chloé Raunet",
+    "Suade Bergemann"
    ],
-   "dur": 4.729533333333333
+   "dur": 5.5648333333333335
   },
   {
-   "id": "3BhPcVp2yFGF7O5hrm31rc",
-   "bpm": 134.0,
-   "cam": "9B",
-   "E": 0.722,
-   "V": 0.0914,
-   "name": "When The Sun Goes Down",
+   "id": "74NMj9hBneT8SU7TaBlFEY",
+   "bpm": 133.0,
+   "cam": null,
+   "E": 0.467,
+   "V": 0.231,
+   "name": "Fig",
    "art": [
-    "Anthony Rother"
+    "Jeigo"
    ],
-   "dur": 8.740083333333333
+   "dur": 4.631566666666667
   },
   {
-   "id": "3K6ms1vFgFiT8jJiRxNoB7",
+   "id": "1dCr21NK23sbqsPl16GiZ6",
+   "bpm": 134.5,
+   "cam": "11A",
+   "E": 0.508,
+   "V": 0.455,
+   "name": "Ociya Syndor",
+   "art": [
+    "Drexciya"
+   ],
+   "dur": 5.129333333333333
+  },
+  {
+   "id": "2txAAUAuXrZJIh3ys5uAwR",
    "bpm": 136.0,
-   "cam": "10B",
-   "E": 0.91,
-   "V": 0.0389,
-   "name": "Convex",
+   "cam": "3B",
+   "E": 0.482,
+   "V": 0.169,
+   "name": "Knocking",
    "art": [
-    "Aloka"
+    "False Persona",
+    "Nite Fleit"
    ],
-   "dur": 5.445533333333334
+   "dur": 4.558816666666667
   },
   {
-   "id": "3QqMTNRZcsvSImAGj90vdP",
+   "id": "5cfG8t3fouDJbeNEdar7vN",
    "bpm": 138.0,
-   "cam": null,
-   "E": 0.642,
-   "V": 0.466,
-   "name": "Enigma",
+   "cam": "6A",
+   "E": 0.544,
+   "V": 0.278,
+   "name": "Tape Brunch",
    "art": [
-    "Aloka"
+    "Binary Digit"
    ],
-   "dur": 4.407866666666667
+   "dur": 4.811583333333333
   },
   {
-   "id": "3UFnBcMSsdnyDFr1xpXnQq",
-   "bpm": 142.0,
-   "cam": "11B",
-   "E": 0.79,
-   "V": 0.444,
-   "name": "Futuros",
+   "id": "1kdXLXKJW1uMVyhYJtzMJD",
+   "bpm": 140.0,
+   "cam": null,
+   "E": 0.521,
+   "V": 0.291,
+   "name": "The Goose that Got Away",
    "art": [
-    "The Exaltics",
-    "Helena Hauff"
+    "Objekt"
    ],
-   "dur": 4.150166666666666
+   "dur": 5.30795
   }
  ]
 }

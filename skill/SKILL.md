@@ -56,17 +56,21 @@ every day.
 `tools/rotation.json` is the authority on which lanes run themselves. Every other lane is manual:
 the job measures it and reports it, and must never write to it.
 
-**The rotation job is single-model and single-agent (Soheil, 2026-12-06; switched 2026-12-11).**
-`spotify-daily-rotation` carries an explicit model pin — `meta/muse-ember-1.1:free` on `openrouter`,
-effort `high` — instead of inheriting `cron.model`; the paused `spotify-daily-lanes` still carries
-its old `deepseek-v4.1-flash` on `opencode-go` pin. Both jobs' toolset is `terminal` alone. The job
-cannot delegate to subagents, call the planner or critic seats, or open a company review tier: the
-company-card development flow does not apply to this repo. A set that needs judgement the pass
-cannot supply is reported, not escalated to another model.
+**The rotation job runs the model-routing deck (Soheil, 2026-12-13).** `spotify-daily-rotation`
+carries an explicit model pin — `muse-ember-1.1-free` on `opencode-go`, effort `high` — and the
+`terminal` toolset alone; the paused `spotify-daily-lanes` still carries its old
+`deepseek-v4.1-flash` pin. The job delegates nothing: its pre-agent script
+(`spotify-deck.sh` → `bin/rotate.sh --measure` → `bin/deck.sh`) runs the planner → builder →
+critic loop as isolated one-shots pinned by `tools/deck.json`, looping until each DUE lane is
+CLEARed or the rounds run out. The planner seat is re-seated to Muse Ember 1.1 because the
+company planner seat is fenced to company work and is never resolved for this repo; the loop
+carries no company ticket gate, review tier or kanban. A set the critic still blocks after the
+last round is left unrotated and the finding is reported, not escalated to another model.
 
 **A removal is a verdict, and the rest of his edit is read too (Soheil, 2026-12-06 / 2026-12-08).**
 When he takes a track out of a lane, that is the system's strongest taste signal, and it is read
-literally: `bin/rotate.sh` refreshes the likes canon (1 call), then runs
+literally: `bin/rotate.sh` refreshes the likes canon (8 calls at 363 likes — the read pages at 50, so
+never cost it as one), then runs
 `tools/lane_verdicts.py --rotation` *before* it builds, diffs the live playlist against the set the
 last rotation delivered, and writes each missing id to `never_again`, to `verdicts` (`reject`) and to
 `feedback/removals.jsonl` with its measured context — position, tempo, energy against the set median,
@@ -79,6 +83,21 @@ he previously cut is a `rescue` flag for his confirmation, never a silent un-ban
 names the pattern when the cuts share one, and states what the new set does differently. A full
 rotation replaces every track, so after a build all of this is invisible: this is why the scan runs
 first. Weights, scopes and refusals: `references/feedback-language.md`.
+
+**What he saved is measured too (Soheil, 2026-12-12).** His liked songs are a mixed batch of genres
+— he saves "onboard overall" and says they "doesn't necessarily all align together" — so a like is
+never a lane verdict, but a *new* like still says where his ear is moving. The likes refresh now
+persists its diff to `feedback/like-deltas.jsonl` (it used to print `NEW LIKES` and overwrite the
+snapshot, so a run that died at the model call lost the day's diff for good), and
+`tools/like_leads.py` reads it by a cursor before the build: each new like is measured against every
+rotation lane's own delivered profile — tempo band, energy median, valence ceiling, reach floor,
+and whether its artist is on that lane's roster or has played in it — and classified `strong` /
+`near` / `weak` / `off-band` / `flagged` / `unmeasured` with the numbers that decided it. Missing
+audio features are filled from trackify.am (free, through the standing local proxy, bounded to 8 a
+run), because an unmeasured lead is a lead nobody can read; no Spotify call is spent. The result is
+printed in the run digest and in `design_brief.py` under *"New likes since … that read like this
+lane"* as direction for discovery, and an unlike is recorded as a taste withdrawal with no weight.
+The scope is fixed: a lead near a lane is where to look, never proof the register was right.
 
 **Daily cadence (Soheil, 2026-12-01; Gilt made daily 2026-12-09).** All four rotation lanes — Deep,
 Broken, Trip, Gilt — rotate every day. The rest window is what makes a daily rotation possible and it

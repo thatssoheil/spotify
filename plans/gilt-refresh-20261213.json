@@ -1,0 +1,25 @@
+{
+ "lane": "Gilt",
+ "cycle": "20261213",
+ "playlist_id": "338FfSywmKSb1FBov53ali",
+ "notes": [
+  "designed 2026-12-13: full rotation — none of the 10 live ids (2026-12-12 set) appears; every id free of the 7-day rest window and inside pool_windows.legal (58 legal). Register kept, arc rebuilt after his cuts: 11 of the 21 delivered on 2026-12-12 were cut (incl. Adriatique-fronted and Fideles records, some after through-plays at 0.84-0.93 dwell) — so this set does not lean on Adriatique (one credit) or Fideles (one credit), and opens at 0.53 rather than crest-adjacent.",
+  "arc: 0.53 -> 0.50 -> 0.45 -> 0.61 -> 0.72 -> 0.86 crest at slot 6 -> 0.82 -> 0.77 -> 0.80 -> 0.66 close; max climb 0.16 (slot 3->4) against the 0.25 limit, max fall 0.14 (slot 9->10) against 0.15; one record at/above 0.85 against a cap of 4.",
+  "tempo: 122.0-126.0 inside the 120-130 band, peak-to-peak reading (124s cluster, 126 crest, 122 close) — every step <=2.04 against the 2.5 limit. Top of the band stays thin by measurement, so the set tops at 126 rather than padding 128-130.",
+  "valence: max 0.49, none above 0.72 — brightness is not the axis, confidence is. One unscored bridge (slot 7, permitted cap 2).",
+  "10 records; every credited name at most twice (Jan Blomqvist x2, Tale Of Us x2, Undercatt x2 via remixes); no title repeated in two versions. Rejected by name this cycle: WORKOUT I, Hollow (MORTEN), Palm Of Your Hands (0.92), Lost in Space, Rumpta, Metro, Han Jan / Starry Night (Peggy Gou valence 0.9+), Wait So Long (Swedish House Mafia), every Radio Edit / WORKOUT rendering, every Anyma/CAMELPHAT/Monolink credit, Cafe Del Mar (VONYC session tag) and Trigger Your Sense (8.3 min) on length.",
+  "10 records / 53.6 min against the 55-minute cap."
+ ],
+ "tracks": [
+  {"id": "7CuXB3Dr61IvDFEWfqG3sE", "name": "More", "artists": "Jan Blomqvist, Elena Pitoulis", "bpm": 124.027, "energy": 0.528, "valence": 0.113, "minutes": 3.61, "why": "Jan Blomqvist with Elena Pitoulis opens at 0.53 — daylight confidence, her voice a fragment over a held motif; short opener (3.6 min)"},
+  {"id": "0ycTj4BB8FFmFL6tWw7m6N", "name": "Vanishing", "artists": "Tale Of Us, Fideles", "bpm": 122.004, "energy": 0.498, "valence": 0.0673, "minutes": 6.22, "why": "Tale Of Us with Fideles at 0.50 / valence 0.07 — the long melodic weight, patient and minor; a step back, not a drop"},
+  {"id": "3iC3Ih4Z4zok0iak2IxYZQ", "name": "Gordon - Atmo Version", "artists": "DJ Tennis", "bpm": 124.043, "energy": 0.448, "valence": 0.0365, "minutes": 4.72, "why": "DJ Tennis at 0.45 — the set's quietest floor, atmospheric and expensive; buys the room the next lift lands in"},
+  {"id": "3MDEbfPekrI2EzxFTUzu5m", "name": "Zulu", "artists": "Stephan Bodzin", "bpm": 124.011, "energy": 0.612, "valence": 0.076, "minutes": 7.75, "why": "Stephan Bodzin 'Zulu' at 0.61 — the lane's own hand, motif-driven and minor; the first real lift"},
+  {"id": "7HTTX1bAueqIsakTgH5len", "name": "North Star", "artists": "Tale Of Us", "bpm": 124.008, "energy": 0.718, "valence": 0.221, "minutes": 7.76, "why": "Tale Of Us 'North Star' at 0.72 — long melodic build, confidence without brightness"},
+  {"id": "02f2n3usAnFXyRejWROsHs", "name": "Do It Again - Massano Remix", "artists": "The Chemical Brothers, Massano", "bpm": 126.0, "energy": 0.858, "valence": 0.485, "minutes": 3.33, "why": "Massano rebuilds the Chemical Brothers at 0.86 — the crest arrives mid-set, short by design (3.3 min) so it passes rather than peaks; the set's one record at/above 0.85"},
+  {"id": "3idzZymcIlk0Icn8zeq5pX", "name": "Respect Me - Rodriguez Jr. Remix", "artists": "Rodriguez Jr., Lazarusman, 8Kays", "bpm": 123.994, "energy": 0.821, "valence": 0.107, "minutes": 5.13, "why": "Rodriguez Jr. with 8Kays at 0.82 — the sole unscored bridge; Lazarusman's voice as texture, valence 0.11 keeps it expensive after the crest"},
+  {"id": "6pxGh4VRJmkswOKKpmepbs", "name": "All The Little Things - Undercatt Remix", "artists": "Giorgia Angiuli, Undercatt", "bpm": 123.001, "energy": 0.772, "valence": 0.0576, "minutes": 6.9, "why": "Undercatt rebuilds Giorgia Angiuli at 0.77 / valence 0.06 — clipped and dark, the terrace holds under the crest"},
+  {"id": "5sjsIBzfE5cfRj8XBkk5B8", "name": "Real, You Know?!", "artists": "DJ Koze, Mano Le Tough", "bpm": 122.998, "energy": 0.795, "valence": 0.0619, "minutes": 3.94, "why": "DJ Koze with Mano Le Tough at 0.80 — playful motif, still minor; short (3.9 min) so the close has room"},
+  {"id": "6QcU4iwfLjjsrW7zsqyc1D", "name": "The Space In Between - Ben Böhmer Remix", "artists": "Jan Blomqvist, Ben Böhmer", "bpm": 122.007, "energy": 0.656, "valence": 0.0386, "minutes": 4.23, "why": "Ben Böhmer rebuilds Jan Blomqvist at 0.66 / valence 0.04 — closes a step under the crest's level of intent, motif intact, nothing after it"}
+ ]
+}

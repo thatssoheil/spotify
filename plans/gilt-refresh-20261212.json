@@ -1,0 +1,116 @@
+{
+ "lane": "Gilt",
+ "cycle": "20261212",
+ "playlist_id": "338FfSywmKSb1FBov53ali",
+ "notes": [
+  "designed 2026-12-12: full rotation — none of the 10 live ids (2026-12-11-night set) appears; every id free of the 7-day rest window. Register and arc shape kept from the set he liked ('hits well', 2026-12-11): patient open, melodic build, crest late, close a step under the crest's level of intent.",
+  "arc: 0.66 -> 0.75 -> 0.84 -> 0.73 (texture step back) -> 0.79 -> 0.87 crest at slot 6 -> 0.79 -> 0.78 -> 0.82 -> 0.86 close; max climb 0.09 against the 0.25 limit, max fall 0.11 against 0.15; two records at/above 0.85 against a cap of 4.",
+  "tempo: 121.0-126.0 inside the 120-130 band, ordered on raw tempo, every step <=2.0 against the 2.5 limit. The top of the band is thin by measurement, so the set tops out at 126 rather than padding a 128-130 slot.",
+  "valence: max 0.51, none above 0.72 — brightness is not the axis, confidence is.",
+  "10 records, one lead artist each except Fideles twice (Heartless remix + We Could Be Love remix, the lane's own hand); no title repeated in two versions.",
+  "rejected by name this cycle: Hollow (MORTEN festival vocal), Lost in Space (0.98 energy), Rajada, Rumpta, Metro (Mau P), Han Jan / Starry Night (Peggy Gou valence 0.9+), (It Goes Like) Nanana, Wait So Long (Swedish House Mafia), Palm Of Your Hands (0.92 — would have closed the set at crest level), every Radio Edit / WORKOUT rendering, every Anyma/CAMELPHAT/Monolink credit.",
+  "10 records / 52.5 min against the 55-minute cap."
+ ],
+ "tracks": [
+  {
+   "id": "6FEDMxhIewYQdzxFuB5640",
+   "name": "Nervous Tics - DJ Tennis Remix",
+   "artists": "Maribou State, DJ Tennis, Holly Walker",
+   "bpm": 120.998,
+   "energy": 0.661,
+   "valence": 0.329,
+   "minutes": 6.49,
+   "why": "Maribou State's rhythm rebuilt by DJ Tennis at 0.66 — patient, daylight confidence; Holly Walker's vocal is a fragment, not a topline"
+  },
+  {
+   "id": "3z0t1g7utTn732hVEBgOoT",
+   "name": "Dreamt of Tomorrow",
+   "artists": "Marino Canal",
+   "bpm": 121.997,
+   "energy": 0.751,
+   "valence": 0.0701,
+   "minutes": 6.58,
+   "why": "Marino Canal's Innervisions motif at 0.75 — the room widens without getting louder, valence 0.07 keeps it expensive"
+  },
+  {
+   "id": "4oPSYpWsIeoE63CCIC9Jul",
+   "name": "Disappear Again",
+   "artists": "Jan Blomqvist, Beobê",
+   "bpm": 121.998,
+   "energy": 0.835,
+   "valence": 0.0395,
+   "minutes": 4.62,
+   "why": "Jan Blomqvist 'Disappear Again' at 0.84 — the set's first lift, Beobê's voice as a fragment over a held motif; short (4.6 min) so it passes, then Heartless steps back"
+  },
+  {
+   "id": "5BrwxI9AW4hnPBMshABftQ",
+   "name": "Heartless - Fideles Remix",
+   "artists": "WhoMadeWho, Kölsch, Fideles",
+   "bpm": 122.991,
+   "energy": 0.73,
+   "valence": 0.0475,
+   "minutes": 6.3,
+   "why": "Fideles rebuild Heartless at 0.73 — a texture step back, still minor and dark (0.05)"
+  },
+  {
+   "id": "6u4O8qYi83mw1ECH8UkDjD",
+   "name": "We Could Be Love - Fideles Remix",
+   "artists": "Hayden James, AR/CO, Fideles",
+   "bpm": 123.973,
+   "energy": 0.794,
+   "valence": 0.47,
+   "minutes": 4.95,
+   "why": "Fideles again on Hayden James at 0.79 — the second Fideles credit, the set's one repeated hand; an AR/CO vocal hook, not a festival stack"
+  },
+  {
+   "id": "2VI5o8Jvk37pQ7qvJMnU5i",
+   "name": "Healing",
+   "artists": "Massano, Stephan Bodzin, Jem Cooke",
+   "bpm": 123.981,
+   "energy": 0.874,
+   "valence": 0.152,
+   "minutes": 3.79,
+   "why": "Massano with Stephan Bodzin at 0.87 — the crest arrives early in the second half, short by design (3.8 min) so it passes rather than peaks"
+  },
+  {
+   "id": "1CgZ0pKxdBB9trUYULmKSs",
+   "name": "Atlas - Shall Ocin & Artbat Remix",
+   "artists": "Marc Romboy, Stephan Bodzin, ARTBAT, Shall Ocin",
+   "bpm": 125.985,
+   "energy": 0.791,
+   "valence": 0.157,
+   "minutes": 6.35,
+   "why": "Bodzin's Atlas rebuilt by Shall Ocin & ARTBAT at 0.79 — the lane's own pole stepping back for texture"
+  },
+  {
+   "id": "523wSycZHBw4R3qjCZl9qM",
+   "name": "Shut Down",
+   "artists": "Massano",
+   "bpm": 126.0,
+   "energy": 0.784,
+   "valence": 0.0383,
+   "minutes": 3.85,
+   "why": "Massano 'Shut Down' at 0.78 — clipped, minor, no payoff; the terrace holds"
+  },
+  {
+   "id": "0fTyEzi3tnz8z6VwNs7Mpf",
+   "name": "Time (feat. Jules Buckley) - Edit",
+   "artists": "Tale Of Us, Pete Tong, Jules Buckley",
+   "bpm": 125.992,
+   "energy": 0.815,
+   "valence": 0.0379,
+   "minutes": 3.9,
+   "why": "Tale Of Us 'Time' edit at 0.82 — the long melodic weight, still under the crest"
+  },
+  {
+   "id": "38AQsCtT6RScepHqFA43ds",
+   "name": "KIDS - Undercatt Remix",
+   "artists": "Kölsch, Neon Capital, Undercatt",
+   "bpm": 126.001,
+   "energy": 0.86,
+   "valence": 0.372,
+   "minutes": 5.65,
+   "why": "Kölsch rebuilt by Undercatt closes at 0.86 — the set's second crest as the last word, a step up not a drop"
+  }
+ ]
+}

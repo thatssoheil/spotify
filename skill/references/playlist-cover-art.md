@@ -23,14 +23,24 @@ hand-off is the fallback, not the expectation.
    the preview is.**
 6. Click `Save` inside that dialog. It rewrites name and description too; harmless when they are
    unchanged, but re-read them if a rename was pending.
-7. **Verify from metadata, never from the page.** `SPOTIFY_GET_PLAYLIST` returns `images[0].url` — a
-   playlist with no artwork answers `images: []`, so "empty before, one entry after" is already a clean
-   pass; download that URL and look at the file to confirm *which* sleeve landed. The CDN serves a fixed
+7. **Verify from metadata, never from the page.** `SPOTIFY_GET_PLAYLIST` returns `images[0].url`, and
+   the identity to diff is its hash: a covered playlist answers one `image-cdn…/image/ab67706c…`
+   entry, an uncovered one answers a `mosaic.scdn.co` 4-up of album arts (see the diagnosis note
+   below — *not* an empty array). Download the served URL and look at the file to confirm *which*
+   sleeve landed. The CDN serves a fixed
    small size (~300 px), which is plenty to confirm identity.
 
 **The verification trap:** `document.querySelector('img[src*="image-cdn"]')` returns whatever card
 happens to be on screen — the first match on a playlist page was another lane's cover, which reads as
 a successful upload of the wrong artwork. Only the playlist object's `images` array is authoritative.
+
+**Diagnosing "the cover isn't applied" before touching the browser.** `SPOTIFY_GET_PLAYLIST` (or
+`GET_CURRENT_USER_S_PLAYLISTS`) answers `images[]` for a playlist with no custom artwork as a
+**`mosaic.scdn.co` 4-up of the first four album arts** — not an empty array. So "mosaic present" is
+the missing-cover signal and "one `image-cdn…/image/ab67706c…` entry" is the live one; an empty
+array only happens on a playlist with fewer than the tiles needed to mosaic. Klangkörper
+(`6RBOaZqYmIJERcVqT2G119`) is a standalone playlist — it is **not** in `tools/lanes.json`, so no job
+ever uploads to it and its sleeve only moves by a manual round like this one.
 
 ## Size and the thumbnail gate
 

@@ -1,7 +1,77 @@
 {
- "fetched_at": "2026-12-12T08:00:53.466964",
- "total": 363,
+ "fetched_at": "2026-12-13T08:01:07.865454",
+ "total": 372,
  "all": [
+  {
+   "added": "2026-12-12",
+   "name": "Memento",
+   "artists": "Saaren, Keymonkey",
+   "album": "Memento",
+   "uri": "spotify:track:1EOiCKedjfkU8lsdQeTxt8"
+  },
+  {
+   "added": "2026-12-12",
+   "name": "DOORIM - M.H PROJECT REMIX",
+   "artists": "poobon, M.H PROJECT",
+   "album": "DOORIM (M.H PROJECT REMIX)",
+   "uri": "spotify:track:4wpZrYpxU3WPBM1rYzUbnX"
+  },
+  {
+   "added": "2026-12-12",
+   "name": "Only Thing",
+   "artists": "Debba",
+   "album": "Only Thing",
+   "uri": "spotify:track:2SejgFmszB8YDZdJEQCG2D"
+  },
+  {
+   "added": "2026-12-12",
+   "name": "San Junipero - Edmondson Remix",
+   "artists": "Kassian, Edmondson",
+   "album": "San Junipero (Edmondson Remix)",
+   "uri": "spotify:track:1y6wZeDQ1dCoQ8JvxmifKY"
+  },
+  {
+   "added": "2026-12-12",
+   "name": "Muita",
+   "artists": "Yo Speed",
+   "album": "Deep Confessions (Album)",
+   "uri": "spotify:track:0ByPtqn4dscSKFIikzxzn6"
+  },
+  {
+   "added": "2026-12-12",
+   "name": "TST",
+   "artists": "Yo Speed",
+   "album": "Somnia PT1",
+   "uri": "spotify:track:1lB5V7Lg2KP8mVLSR4d71l"
+  },
+  {
+   "added": "2026-12-12",
+   "name": "You & I",
+   "artists": "Debba",
+   "album": "Just Wanna",
+   "uri": "spotify:track:6xmkidNAofoGKK6bSKk6aI"
+  },
+  {
+   "added": "2026-12-12",
+   "name": "TranSonicDelta_A5",
+   "artists": "Client_03",
+   "album": "TranSonicDelta_A5",
+   "uri": "spotify:track:7meJ8QcZsFz2ZndIg3g8ap"
+  },
+  {
+   "added": "2026-12-12",
+   "name": "split roads",
+   "artists": "Tom Jarmey",
+   "album": "daybreak",
+   "uri": "spotify:track:5Qttddf5r6gXVsvbdY5xMp"
+  },
+  {
+   "added": "2026-12-12",
+   "name": "Manifest/Outro",
+   "artists": "Fugees, Ms. Lauryn Hill, Wyclef Jean, Pras",
+   "album": "The Score",
+   "uri": "spotify:track:6XKLukYPwJsU8v1RaACvIc"
+  },
   {
    "added": "2026-12-10",
    "name": "Down On My Luck",
@@ -673,13 +743,6 @@
    "artists": "Mall Grab, Nia Archives",
    "album": "What I Breathe",
    "uri": "spotify:track:0MYqjhoG0r9K23MAk4ok5A"
-  },
-  {
-   "added": "2026-09-20",
-   "name": "YUGUR",
-   "artists": "Josef Tumari",
-   "album": "MAQOL98",
-   "uri": "spotify:track:0F8AbvKKUnMtAyw4MDbFbg"
   },
   {
    "added": "2026-09-19",

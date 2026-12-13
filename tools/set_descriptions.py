@@ -17,8 +17,8 @@ L = json.load(open('tools/lanes.json'))
 DESC = {
     'Haze': "Voices half-heard through a wall. Warm bass, soft edges, melodies that surface and sink again — "
             "headphones, late hours, the walk home.",
-    'Deep': "Melodic house with the hooks left in. Warm, patient, and built around a line you will still be "
-            "humming two days later — the long way home, on purpose.",
+    'Deep': "Warm melodic house, unhurried. Deep low end and a groove that stays underneath — music for getting "
+            "into yourself and into the room you're in.",
     'Drift': "Nothing to follow. Air, dust and slow chords for working, reading, and the way down.",
     'Broken': "Drums that snap instead of settle. Cold bass, sparks of static, a groove that keeps changing "
               "its mind.",

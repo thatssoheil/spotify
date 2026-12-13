@@ -1,0 +1,140 @@
+{
+ "model_policy": {
+  "note": "Spotify deck (Soheil, 2026-12-13): the model-routing seat shape, planner re-seated to Muse Ember 1.1 because the company planner seat is fenced to company work ('that is only for company work'). One-shots pin --model/--provider/--reasoning explicitly; no delegate_task, so no company seat is ever resolved. Briefs name the seat, never the model that fills it — this file is the only place ids are pinned.",
+  "provider": "opencode-go",
+  "seats": {
+   "planner": {
+    "model": "muse-ember-1.1-free",
+    "reasoning_effort": "xhigh"
+   },
+   "builder": {
+    "model": "muse-ember-1.1-free",
+    "reasoning_effort": "high"
+   },
+   "critic": {
+    "model": "muse-ember-1.1-free",
+    "reasoning_effort": "xhigh"
+   }
+  },
+  "loop": {
+   "max_rounds": 2,
+   "stopping_rule": "critic CLEAR -> apply. Rounds exhausted on a BLOCK -> the lane is left unrotated and the finding quoted; no third set is authored."
+  }
+ },
+ "trigger": {
+  "note": "bin/rotate.sh --measure measures (likes refresh, like-leads, verdict scan, due read) and writes nothing. bin/deck.sh then runs the loop per DUE lane. bin/rotate.sh without --measure is the old mechanical path, kept for manual use only.",
+  "measure": "bin/rotate.sh --measure",
+  "due_state": "prints 'ROTATE: <lane, ...> | none' (bin/rotate.py inside rotate.sh)",
+  "repo_date": "date +%Y%m%d"
+ },
+ "lanes": {
+  "Deep": {
+   "kind": "designed",
+   "builder": "author plans/deep-refresh-<YYYYMMDD>.json (shape: plans/deep-20261130.json; reference sets plans/deep-character-20261118.json + plans/deep-20261121.json)",
+   "applier": "python3 tools/apply_plan.py plans/deep-refresh-<YYYYMMDD>.json --dry | python3 tools/apply_plan.py plans/deep-refresh-<YYYYMMDD>.json",
+   "plan_artifact": "plans/deep-refresh-<YYYYMMDD>.json",
+   "brief_source": "tools/lanes.json Deep._brief/_register_note_20261213/_register_note_20261130 + skill/references/lane-identity-and-worlds.md (Deep row + 'Design from the setup')",
+   "fix_rule": "On a critic BLOCK the builder edits the flagged tracks only (same ids elsewhere untouched), re-dries, and the critic re-reads. Bounded by loop.max_rounds. Mechanical build_lane.py remains a pool inspector only for Deep: its pool is thin under hard gates (15 strict / 44 loosened, measured 2026-12-13), and a farthest-point span over a thin pool manufactures elimination picks — the designer reads the world and states per pick what makes it expensive rather than clever.",
+   "hard_gates_note": "2026-12-13: discovery OFF for Deep. The designed path runs apply_plan.py (hard register/loudness/floor gates) and the parent runs skill/scripts/strict_check.py before any write. Nothing reaches Spotify before a critic CLEAR."
+  },
+  "Broken": {
+   "kind": "designed",
+   "builder": "author plans/broken-refresh-<YYYYMMDD>.json (shape: plans/broken-20261121.json; reference sets: last graded Broken rows in feedback/lane-verdicts.jsonl)",
+   "applier": "python3 tools/apply_plan.py plans/broken-refresh-<YYYYMMDD>.json --dry | python3 tools/apply_plan.py plans/broken-refresh-<YYYYMMDD>.json",
+   "plan_artifact": "plans/broken-refresh-<YYYYMMDD>.json",
+   "brief_source": "tools/lanes.json Broken._brief/_register_note/_hard_gate_note_20261213 + skill/references/lane-identity-and-worlds.md (Broken row)",
+   "fix_rule": "On a critic BLOCK the builder edits the flagged tracks only (same ids elsewhere untouched), re-dries with apply_plan.py --dry AND skill/scripts/strict_check.py, and the critic re-reads. Mechanical build_lane.py Broken is a pool inspector only (its build_pool now filters the register band and loudness); a dry chain is a legality reference, never the delivery — the farthest-point span over BPM is what shipped median 0.81 against the 0.58 ceiling.",
+   "fallback": "If the hard-gated pool cannot stand up 8 argued records, the lane stays unrotated under the stopping rule; harvest electro/Detroit names into the roster rather than relaxing the band."
+  },
+  "Trip": {
+   "kind": "designed",
+   "builder": "author plans/trip-refresh-<YYYYMMDD>.json (shape: plans/trip-refresh-20261201.json)",
+   "applier": "python3 tools/trip_colombia_apply.py plans/trip-refresh-<YYYYMMDD>.json --dry | python3 tools/trip_colombia_apply.py plans/trip-refresh-<YYYYMMDD>.json",
+   "brief_source": "skill/SKILL.md + skill/references/lane-no-tempo.md + tools/lanes.json Trip._brief/_discovery_note/_opener_note; pool lanes/trip_candidates.txt",
+   "fix_rule": "On a critic BLOCK the builder edits the flagged tracks only (same ids elsewhere untouched), re-dries, and the critic re-reads. Bounded by loop.max_rounds.",
+   "plan_artifact": "plans/trip-refresh-<YYYYMMDD>.json"
+  },
+  "Gilt": {
+   "kind": "designed",
+   "builder": "author plans/gilt-refresh-<YYYYMMDD>.json (shape: plans/gilt-refresh-20261208.json; reference sets: plans/gilt-refresh-20261212.json + plans/gilt-refresh-20261211-night.json)",
+   "applier": "python3 tools/apply_plan.py plans/gilt-refresh-<YYYYMMDD>.json --dry | python3 tools/apply_plan.py plans/gilt-refresh-<YYYYMMDD>.json",
+   "brief_source": "tools/lanes.json Gilt.brief/_setup_note/_register_note/_valence_note/_band_note/_register_note_20261213 + skill/references/lane-identity-and-worlds.md (Gilt row)",
+   "fix_rule": "On a critic BLOCK the builder edits the flagged tracks only (same ids elsewhere untouched), re-dries with apply_plan.py --dry AND skill/scripts/strict_check.py, and the critic re-reads. Gilt gained a hard register 2026-12-13 (band 0.60-0.90, median <=0.85, <=2 above 0.85, loudness <=-8 dB, valence <=0.80) — the designer picks by world (glossy, expensive, motif/hook not drop) inside that register; the critic blocks the festival crest and the cheap records the numbers pass.",
+   "plan_artifact": "plans/gilt-refresh-<YYYYMMDD>.json"
+  }
+ },
+ "inputs": {
+  "note": "Everything a seat reads is already on disk; no seat re-measures. The likes refresh and the live re-reads were spent by bin/rotate.sh --measure before the loop starts.",
+  "verdicts": "feedback/lane-verdicts.jsonl (last row per lane)",
+  "like_leads": "feedback/like-leads.jsonl + feedback/like-deltas.jsonl",
+  "candidates_designed": "lanes/trip_candidates.txt (Trip); features_cache.json is the measured pool for Gilt",
+  "budget": ".state/api_budget.json — the cap binds SCHEDULED runs (the 08:00 deck job) only. A directly commanded round (DECK_FORCE=1 -> SPOTIFY_CAP_OVERRIDE=1, Soheil 2026-12-13) ignores the cap: the meter still counts, the 429 cooldown still binds. A refused write stops the lane; it is never retried around the cap on a scheduled run"
+ },
+ "seats_detail": {
+  "planner": {
+   "reads": [
+    "the measure output of bin/rotate.sh --measure (verdict/leads blocks)",
+    "feedback/lane-verdicts.jsonl + feedback/like-leads.jsonl (last rows)",
+    "tools/lanes.json brief fields for the DUE lane",
+    "the lane's last delivered set (its plan artifact or lanes/<lane>.json)"
+   ],
+   "writes": [
+    "plans/deck-plan-<YYYYMMDD>.md"
+   ],
+   "must": [
+    "Name the measured feedback pattern (what cuts/adds/reorders share) and the correction this round applies — energy profile, span, remix share, lengths — or state plainly that nothing changes.",
+    "Flag every value this plan chose that the lane brief did not ratify.",
+    "State each lane's set size within [min_len, max_len] and the builder constraints for mechanical lanes."
+   ],
+   "never": [
+    "designs tracks",
+    "writes a playlist",
+    "spends an API call"
+   ]
+  },
+  "builder": {
+   "reads": [
+    "plans/deck-plan-<YYYYMMDD>.md",
+    "tools/lanes.json lane config",
+    "the critic card on a fix round"
+   ],
+   "writes": [
+    "the lane plan/chain artifact named in lanes.<Lane>"
+   ],
+   "must": [
+    "Dry-run the applier/builder first, fix every refusal, then apply.",
+    "After the write: read the playlist back and confirm the count, sync the lane table, and record served ids through the writer's own path (the applier/builder already do all three — never hand-roll them).",
+    "Stamp the clock: after the apply the rotation runner must print the lane at 0d of N. If it still prints DUE, stamp through served.record and re-run bin/rotate.py to prove it."
+   ],
+   "never": [
+    "keeps a live track in a full rotation",
+    "pads a thin pool",
+    "writes a lane outside tools/rotation.json",
+    "commits or pushes",
+    "edits the plan's unflagged tracks on a fix round"
+   ]
+  },
+  "critic": {
+   "reads": [
+    "plans/deck-plan-<YYYYMMDD>.md",
+    "the built artifact (plan JSON or lanes/<lane>.json chain)",
+    "the applier/builder dry-run output the builder pasted into its report",
+    "feedback/lane-verdicts.jsonl + feedback/like-leads.jsonl"
+   ],
+   "writes": [
+    "plans/deck-critique-<YYYYMMDD>.md"
+   ],
+   "must": [
+    "Return exactly one verdict line: CLEAR, or BLOCK: <track or slot> — <what is wrong, measured> — <the one change that clears it>.",
+    "Judge against the lane brief and the planner's stated correction, not against tempo arithmetic alone; a designed lane is judged on register (banned edits, valence shape, arc), a mechanical lane on band/span/floor/ceiling compliance.",
+    "Re-check every finding against the live file before writing it; stop at the first BLOCK per lane."
+   ],
+   "never": [
+    "edits a plan",
+    "runs an applier",
+    "spends an API call",
+    "reviews code it authored (it is a separate one-shot; the parent never feeds it the builder's reasoning, only the artifacts)"
+   ]
+  }
+ }
+}

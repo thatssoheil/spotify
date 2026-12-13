@@ -1,0 +1,83 @@
+{
+ "lane": "Deep",
+ "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+ "rationale": "Full rotation built end-first from the loaded 55-record pool in plans/deep-full-brief.md (generated today, 2026-12-13), against the measured failure: the last graded delivery put 10 of 20 records above the 0.72 ceiling and left three seams broken by 0.34-0.49 energy climbs, so this set keeps all ten records inside 0.45-0.72 (energy median 0.61, inside the praised neighbourhood of 0.58 and 0.66), every seam inside fall 0.15 / jump 0.28, and the close settling instead of lifting. Hologram (Bedouin, 118.0) is the grounded opener from the 118-122 zone with full low-end weight; Bad Love and Injured Heaven are the set's two unscored bridges (applier cap), both stated per record, neither carrying the arc. Far Behind (Panama/Nils Hoffmann), The Space Between Us (Dominik Eulberg, Gabriel Ananda) and Goodbye (Monkey Safari) sit in the middle as the song-shaped records a session that ends early still lands on, and Dance Machine closes by exhaling. Nothing live is kept: the ten ids are pool-only and disjoint from both the brief's live table and the last verdict row's live set. Two records run past 8 minutes (Hologram 8.15, Bad Love 11.84) and each states in length_notes what the length buys. Round 2 (critic BLOCK on slot 5): Lonely Raver (Viken Arman's second record) is replaced by The Space Between Us (Dominik Eulberg, Gabriel Ananda) — different lead, energy 0.49 inside the band, seams 0.61->0.49 (fall 0.13) and 0.49->0.60 (jump 0.11) inside fall 0.15 / jump 0.28; it adds a third over-8-minute record (8.39 min), stated in length_notes, and its valence 0.35 is the set's only record in the 0.35-0.45 band (slot 5, non-adjacent, median 0.17).",
+ "tracks": [
+  {
+   "id": "1KhiXD8SDMXTdjaFZpYj6x",
+   "bpm": 118.0,
+   "name": "Hologram",
+   "artist": "Bedouin",
+   "why": "Bedouin's desert-deep pulse states the room in one bar: a heavy, patient low end and a groove that stays under the threshold of attention, nothing performed and nothing grinning."
+  },
+  {
+   "id": "6Ags4Ckg8RmY9D8gNSMJ5o",
+   "bpm": 120.01,
+   "name": "Bad Love (Eagles & Butterflies Remix)",
+   "artist": "RY X, Eagles & Butterflies",
+   "why": "RY X's voice is used as texture under Eagles & Butterflies' slow-burning melodic house — the ache carries the record, not a hook aimed at the ear, and the long unfolding earns its minutes (see length_notes)."
+  },
+  {
+   "id": "6Mx1BuRjrYZeKqEDkEG6wX",
+   "bpm": 122.02,
+   "name": "At The End",
+   "artist": "Viken Arman",
+   "why": "Arman's melodic house keeps its weight in the low end with a minor, unhurried line that unfolds patiently; expensive because the groove never performs."
+  },
+  {
+   "id": "4bPXeyETDREX5DiU1zMoes",
+   "bpm": 123.01,
+   "name": "Far Behind",
+   "artist": "Panama, Nils Hoffmann",
+   "why": "The loved 11-18 song record: Panama's wistful voice carried inside Hoffmann's patient melodic lift, minor and sorrowful — a song, not a loop with a vocal pasted on."
+  },
+  {
+   "id": "0aKwL27ihyHJrmfAYKqB84",
+   "bpm": 123.97,
+   "name": "The Space Between Us - Original Mix",
+   "artist": "Dominik Eulberg, Gabriel Ananda",
+   "why": "Eulberg and Gabriel Ananda's patient, bass-forward melodic house holds the middle of the set without performing: a long, even groove under a slowly unfolding top line, minor and unhurried, the weight in the low end rather than in a hook — expensive because nothing in the arrangement asks to be noticed."
+  },
+  {
+   "id": "6bM8DrDD0hOuU0e06LKehN",
+   "bpm": 124.0,
+   "name": "Goodbye",
+   "artist": "Monkey Safari",
+   "why": "Monkey Safari's elegiac synth farewell from the loved set — the emotional crest held plainly, patient and minor, with the low end carrying what the melody says."
+  },
+  {
+   "id": "3mJSYWBMTMkeKhc3dztimX",
+   "bpm": 124.02,
+   "name": "Heal Me",
+   "artist": "Rodriguez Jr.",
+   "why": "Rodriguez Jr.'s organic, bass-forward house groove stays grounded and unhurried; the record holds weight so attention can wander."
+  },
+  {
+   "id": "5Q8vA0zrnJaShtvqdrT0CR",
+   "bpm": 124.41,
+   "name": "Injured Heaven - Hraach Remix - Mixed",
+   "artist": "Hraach, Doyeq",
+   "why": "Hraach — a named centre of this lane — reworks the record into his cello-and-heartbeat register: bare, sorrowful, expensive rather than clever."
+  },
+  {
+   "id": "24VEUvUO29kl6DgdmgvFNs",
+   "bpm": 124.98,
+   "name": "Lost in Brussels",
+   "artist": "Stereoclip",
+   "why": "Stereoclip's melodic house pleads without brightening: a patient top line over a deep low end, the last sustained feeling before the close."
+  },
+  {
+   "id": "3CuZD2maWsyM00rBiTDNuW",
+   "bpm": 125.0,
+   "name": "Dance Machine",
+   "artist": "Stereoclip, Jim Henderson",
+   "why": "The settling close: Stereoclip's second record at the ratified cap, energy eased down to 0.50 so the set ends by exhaling — no last-minute peak, no bright hook."
+  }
+ ],
+ "length_notes": {
+  "1KhiXD8SDMXTdjaFZpYj6x": "Hologram runs 8.15 min, just over the 8-min cap: Bedouin's opener needs the full cycle for the low end and the patient build to state the room; cutting it turns the thesis record into a sketch.",
+  "6Ags4Ckg8RmY9D8gNSMJ5o": "Bad Love (Eagles & Butterflies Remix) runs 11.84 min, over the 8-min cap: the record is a slow two-part unfolding — voice as texture first, then the melodic house opens — and the second half is what the length buys; it is also one of only two unscored bridges the applier allows.",
+  "0aKwL27ihyHJrmfAYKqB84": "The Space Between Us - Original Mix runs 8.39 min, over the 8-min cap: Eulberg and Ananda's record earns the length by repetition with slow variation — the low end and top line are restated with small harmonic turns rather than developed toward a drop, so cutting it to 8 minutes removes the patient middle the slot exists to hold. It is the only different-lead, in-band pool record that keeps both neighbour seams inside fall 0.15 / jump 0.28 at this slot."
+ },
+ "notes": "Dry build only — nothing applied, nothing written to Spotify. Direct-command round: daily cap ignored per Soheil 2026-12-13 (.state/api_budget.json read: used 70 / cap 75 at start; calls counted, cap not obeyed). Sources: plans/deck-plan-20261213.md; pool = plans/deep-full-brief.md (today's brief, 55 pool ids) as the only legal source; reference sets plans/deep-character-20261118.json + plans/deep-20261121.json read before writing. Reach: every scored pick is at or above 120k (lowest Dance Machine 297,010; the replacement The Space Between Us measures 394,146) — the applier enforces the config floor min_pop 70,000, the brief's 120k is stricter and self-imposed here. Unscored picks: exactly 2 (Bad Love, Injured Heaven — Hraach Remix), at slots 2 and 8, never 1/9/10. Deviations from the planner's unratified choices, flagged for the critic: (1) one lead artist appears twice (Stereoclip slots 9 and 10) — config max_per_artist is 2, the planner chose 1; the round-1 second pair (Viken Arman slots 3 and 5) is removed by this round-2 fix. Round-2 slot-5 replacement, measured against the full brief pool: The Space Between Us (Dominik Eulberg, Gabriel Ananda, 123.97 BPM per cache, E 0.487, V 0.35, loudness -10.41 dB, pop 394,146, 8.39 min) is the only pool record satisfying every hard gate at slot 5 at once (different lead, in-band, fall 0.126 / jump 0.114 into Goodbye); the other seam-legal different-lead candidate, Levo (Recondite, E 0.461), falls 0.152 off Far Behind — over the 0.15 cap at full precision — and would repeat the 123.01 BPM of the record before it. The over-8-minute count rises from 2 to 3 (Hologram 8.15, Bad Love 11.84, The Space Between Us 8.39); each states in length_notes what the length buys, and no seam-legal in-band replacement exists at or under 8 minutes (Purpurreiher 0.721 and 8.64 min misses both gates). (2) Full-rotation reading: planner's union (lanes/deep.json chain + last verdict live ids) would ban six pool records including opener-zone and body material; this plan uses the ratified reading — zero ids from the version currently live per the brief's live table, which is disjoint from the pool — and none of the ten ids is in the last verdict row's live set; one pick, At The End, also appears in the on-disk lanes/deep.json chain, which disagrees with the brief's live table — under the planner's union reading it would be excluded, under the brief's ratified reading (pool ids only, nothing in the brief's live table) it is legal, and the dry-run full-rotation check passes. Injured Heaven carries '- Mixed' in its title but is not a compilation rendering: the applier's compilation regex does not match it (verified in dry run)."
+}

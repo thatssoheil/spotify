@@ -1,0 +1,32 @@
+== likes: refresh skipped (dry/measure run) ==
+
+== likes: what is new, and which lane it reads like ==
+no unprocessed likes diff — nothing new since 2026-12-13T08:01:07
+
+== verdicts: what he did to the last set ==
+Deep: delivered 10 on 2026-12-13, live 10 — 0 cut, 0 added, 0 reordered, 0 liked, 0 play(s) graded
+  → would write one ledger row (lane score +0.00)
+Broken: delivered 8 on 2026-12-13, live 7 — 1 cut, 0 added, 0 reordered, 0 liked, 0 play(s) graded
+  CUT (-1.0) Legowelt, Photonz — Institute of The Overmind - Photonz Remix (removed from the lane by Soheil 2026-12-13: pos 1/8 (opener), 126.0 BPM, E=0.83 vs set 0.79, 4.1 min vs 5.9 between the rest, no plays since delivery)
+  advice: every cut is harder than the kept median (0.83-0.83 vs 0.76): keep the next set under 0.83.
+  → would write one ledger row (lane score -1.00)
+Trip: delivered 12 on 2026-12-13, live 12 — 0 cut, 0 added, 0 reordered, 0 liked, 0 play(s) graded
+  → would write one ledger row (lane score +0.00)
+Gilt: delivered 10 on 2026-12-13, live 9 — 1 cut, 0 added, 0 reordered, 0 liked, 3 play(s) graded
+  CUT (-1.0) Tale Of Us — North Star (removed from the lane by Soheil 2026-12-13: pos 5/10 (middle), 124.0 BPM, E=0.72 vs set 0.69, 7.8 min vs 4.7 between the rest, no plays since delivery)
+  PLAY (+0.18) 0ycTj4BB8FFmFL6tWw7m6N dwell 0.97 (through, #2)
+  PLAY (+0.18) 3iC3Ih4Z4zok0iak2IxYZQ dwell 0.85 (through, #3)
+  PLAY (+0.18) 3MDEbfPekrI2EzxFTUzu5m dwell 0.81 (through, #4)
+  advice: every cut is harder than the kept median (0.72-0.72 vs 0.66): keep the next set under 0.72.
+  → would write one ledger row (lane score -0.46)
+
+rotation set: Deep, Broken, Trip, Gilt   (tools/rotation.json — every other lane is manual)
+
+  Deep       not due     0d of 1    pool 12 (measured)                set 10
+  Broken     not due     0d of 1    pool 16 (measured)                set 8
+  Trip       not due     0d of 1    pool 244 (candidates (244 on the list)) set 12
+  Gilt       not due     0d of 1    pool 10 (measured)                set 10
+
+ROTATE: none
+
+nothing to rotate

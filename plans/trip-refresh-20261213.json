@@ -1,0 +1,26 @@
+{
+ "lane": "Trip",
+ "cycle": "2026-12-13",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "notes": [
+  "NIGHT DRIVE 2026-12-13: late-night dark pop, sung, a real beat under it, brightness excluded — the 2026-11-29 re-identification. Full rotation: none of the 12 live ids (2026-12-12 set) appears; every id clears the applier registry (archive + never_again + all historically served lanes) — 78 of the 244 pool ids are applier-legal. Cut ids carry ? names in the verdict scan (pool copy lacks them) but are in never_again by id.",
+  "close designed first: Chromatics 'Girls Just Wanna Have Dub' at 0.46 / valence 0.04 / -13.3 dB — a dub strip-down, the car stopping; opener Kaleida 'Take Me To The River' is the same low shape at the other end.",
+  "arc (measured energies): 0.35 -> 0.49 -> 0.61 -> 0.61 -> 0.65 -> 0.67 -> 0.69 -> 0.70 -> 0.80 -> 0.85 crest at slot 10 -> 0.83 -> 0.46 close; median ~0.67, one record at 0.85 (advisory cap 1 above 0.90: none), valence max 0.62. One short Minuit Machine crest (3.6 min), long GusGus centre (7.6 min) kept low.",
+  "12 records, 12 lead artists, one each; 56.7 min against the 65-minute cap. Built from lanes/trip_candidates.txt (244 ids) — not thin, no vibe_harvest run.",
+  "feedback from today's scan: he cut 12 of the 24 delivered (names unmeasured), kept 12, reordered heavily (ledger -11.25). No adds, no likes on delivered ids, no plays graded — so no register correction is readable beyond 'half the set went'. This set answers with a lower, darker open and a dub close instead of the crest-at-11 shape; nothing else claimed."
+ ],
+ "tracks": [
+  {"id": "4hcrAC7GCb5mshlhsSfYZA", "name": "Take Me To The River", "artists": "Kaleida", "bpm": 97.985, "energy": 0.348, "valence": 0.262, "minutes": 3.36, "why": "Kaleida opens bare at 0.35 / -8.0 dB — low sung voice, the head of the drive; same register family as the closer, not a groove"},
+  {"id": "4L1wWr8E0GYeJ5h8tWZLxp", "name": "Prettiest Virgin", "artists": "Agar Agar", "bpm": 120.023, "energy": 0.487, "valence": 0.562, "minutes": 6.23, "why": "Agar Agar at 0.49 — cold synth-pop, voice kept distant, the beat arriving under it"},
+  {"id": "2WrxJ6w8SWXFtCRs14cpso", "name": "Simple Pleasures", "artists": "Warhaus", "bpm": 120.95, "energy": 0.605, "valence": 0.463, "minutes": 3.87, "why": "Warhaus at 0.61 — bruised vocal over a held groove, minor and unhurried"},
+  {"id": "0eDhzKTaVZRzAIYedh8vXH", "name": "Changes Come", "artists": "GusGus", "bpm": 120.992, "energy": 0.606, "valence": 0.29, "minutes": 7.64, "why": "GusGus 'Changes Come' at 0.61 / -12.6 dB — the long quiet centre, 7.6 min of patience at the set's floor loudness"},
+  {"id": "4RE5ydfoQRy2CKj9GOC8E9", "name": "chasing kites", "artists": "iamamiwhoami, ionnalee", "bpm": 113.186, "energy": 0.651, "valence": 0.509, "minutes": 5.19, "why": "iamamiwhoami at 0.65 — vowelly suspension, voice as texture over a slow pulse"},
+  {"id": "5GD884euAuIni7OGc4KOV1", "name": "What Else Is There? (True Electric)", "artists": "Röyksopp, Fever Ray, trentemøller", "bpm": 122.997, "energy": 0.674, "valence": 0.362, "minutes": 6.26, "why": "Röyksopp with Fever Ray rebuilt by trentemøller at 0.67 — clipped, minor, Berlin at walking pace; the non-Mixed rendering"},
+  {"id": "3zOmX6jiTzvCbmgeH1EPRU", "name": "City of Atlantis", "artists": "Molly Nilsson", "bpm": 124.96, "energy": 0.685, "valence": 0.618, "minutes": 3.68, "why": "Molly Nilsson at 0.69 — synth-pop at full stride but still minor-key and nocturnal; the set's brightest valence, kept mid-set"},
+  {"id": "4Kno4YoUHnuil25r5IFAxn", "name": "Deceive", "artists": "trentemøller, Sune Rose Wagner", "bpm": 119.976, "energy": 0.702, "valence": 0.178, "minutes": 4.74, "why": "trentemøller & Sune Rose Wagner at 0.70 / valence 0.18 — dark sung weight, the drive tightening"},
+  {"id": "5hyEQ6BNYKYrsRNiUxrXT4", "name": "Beat And The Pulse", "artists": "Austra", "bpm": 99.992, "energy": 0.801, "valence": 0.424, "minutes": 4.93, "why": "Austra at 0.80 — the beat finally pushes back, Katie Stelmanis's voice riding a cold pulse"},
+  {"id": "5VmAXABwtmOPa032hwPzFc", "name": "Party People", "artists": "Minuit Machine", "bpm": 128.008, "energy": 0.846, "valence": 0.294, "minutes": 3.63, "why": "Minuit Machine crest at 0.85 — short by design (3.6 min) so it passes rather than peaks; cold-wave weight, no brightness"},
+  {"id": "25rY3GbeeHIBRwyouz9jZT", "name": "Too Soon to Tell", "artists": "Drab Majesty", "bpm": 128.008, "energy": 0.827, "valence": 0.615, "minutes": 4.12, "why": "Drab Majesty steps back a notch at 0.83 — gothic guitar, the crest releasing into the close"},
+  {"id": "1C89fn3M9QZUdMWnANYem4", "name": "Girls Just Wanna Have Dub", "artists": "Chromatics", "bpm": 114.657, "energy": 0.457, "valence": 0.0357, "minutes": 3.06, "why": "Chromatics dub closes — 0.46 / valence 0.04 / -13.3 dB, the topline stripped out; the car stops, nothing after it"}
+ ]
+}

@@ -230,6 +230,60 @@ def ledger(lane, path=None):
     return out
 
 
+def like_leads(lane, path=None):
+    """New likes that read like this lane — direction, never lane proof.
+
+    Written by tools/like_leads.py before the build from the day's likes diff, measured against this
+    lane's own delivered profile (tempo band, energy median, valence ceiling, roster/affinity). A
+    lead says where discovery should look; it does not make the lane's register right — he keeps
+    likes "onboard overall" — and it never authorises a copy of one.
+    """
+    path = path or os.path.join(ROOT, 'feedback', 'like-leads.jsonl')
+    if not os.path.exists(path):
+        return []
+    row = None
+    with open(path) as fh:
+        for line in fh:
+            try:
+                r = json.loads(line)
+            except Exception:
+                continue
+            if not row or (r.get('at') or '') >= (row.get('at') or ''):
+                row = r
+    if not row:
+        return []
+    prof = (row.get('profiles') or {}).get(lane) or {}
+    picks = [e for e in (row.get('new') or [])
+             if (e.get('lanes') or {}).get(lane, {}).get('class') in ('strong', 'near')]
+    out = [f"## New likes since {str(row.get('since'))[:10]} that read like this lane", '']
+    if prof:
+        gate = ('no tempo gate' if not prof.get('tempo_gated')
+                else f"tempo {'-'.join(str(int(x)) for x in prof.get('band') or [])}")
+        out.append(f"Lane profile measured today: {prof.get('n')} records live, energy median "
+                   f"{prof.get('med_E')}, {gate}"
+                   + (f", valence ceiling {prof.get('V_ceiling')}"
+                      if prof.get('V_ceiling') is not None else '') + '.')
+        out.append('')
+    if not picks:
+        out += ['No new like reads like this lane today — design from the pool and the feedback '
+                'above.', '']
+        return out
+    picks.sort(key=lambda e: (e['lanes'][lane]['class'] != 'strong',
+                              abs(e['lanes'][lane].get('dE') if e['lanes'][lane].get('dE')
+                                  is not None else 9)))
+    out.append('**Direction for discovery — he saved these and they measure near this lane. A lead, '
+               'not a lane fit: never copy a register because a lead sits close to one.**')
+    # Three, not the whole list: a brief that hands over six "numbers only" records invites a
+    # shopping list, and one of them (Bedouin's 'Radio Edit') is banned by this lane's own brief.
+    out += [f"- {e.get('artists')} — {e.get('name')} (liked {e.get('added')}): "
+            f"{e['lanes'][lane]['why']}" for e in picks[:3]]
+    if len(picks) > 3:
+        out.append(f'({len(picks) - 3} further lead(s) in `feedback/like-leads.jsonl` for '
+                   f'{lane} — read it only if the pool is thin.)')
+    out.append('')
+    return out
+
+
 def lane_state(lane, cfg):
     """Current contents of the lane.
 
@@ -634,6 +688,8 @@ def main():
     for line in evidence(lane):
         A(line)
     for line in ledger(lane):
+        A(line)
+    for line in like_leads(lane):
         A(line)
     A(f'## The candidate pool (not resting — nothing served in the last {rest} days, measured tempo)')
     A('')

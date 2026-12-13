@@ -1,6 +1,8 @@
 # feedback/
 
-Two records, both written by `tools/lane_verdicts.py` before a rotation builds.
+Four records. Two are written by `tools/lane_verdicts.py` before a rotation builds; two are the
+likes channel — `skill/scripts/refresh_likes.py` persists the day's diff and `tools/like_leads.py`
+measures it against the lanes.
 
 ## `lane-verdicts.jsonl` — one row per lane per scan
 
@@ -47,5 +49,34 @@ be read across weeks after the set it came from has been replaced:
            "E": 0.97, "V": 0.43, "pop": 210000, "min": 2.6, "plays_since": 0,
            "is_remix": false, "where": "closer", "E_vs_set": 0.26, "bpm_vs_set": 1.0}}
 ```
+
+## `like-deltas.jsonl` — the likes diff, no longer thrown away
+
+One row per successful likes refresh: `at`, `prev_fetched_at`, `prev_total`, `total`, `new` (saved
+since the previous snapshot) and `removed` (unliked since it). Before 2026-12-12 this diff was
+printed as `NEW LIKES` and lost: the snapshot was overwritten in the same run, so a run that died
+later left no record of what he saved. `at` is the cursor `tools/like_leads.py` advances past.
+
+## `like-leads.jsonl` — those likes, measured against each lane
+
+One row per scan: `since`, `through`, the lane `profiles` measured that day, every new like with its
+features, its affinity (`roster:`/`proven:`/`elsewhere:`) and a class per rotation lane
+(`strong`/`near`/`weak`/`off-band`/`flagged`/`unmeasured`) with the numbers that decided it, the
+`removed` likes, and `summary.per_lane` counts.
+
+```json
+{"at": "2026-12-12T18:40:02", "since": "2026-12-11T08:00:51",
+ "profiles": {"Gilt": {"n": 10, "med_E": 0.734, "band": [120, 130], "tempo_gated": true,
+                       "V_ceiling": 0.8, "min_pop": 120000}},
+ "new": [{"id": "...", "name": "Martian", "artists": "Colyn", "added": "2026-12-08",
+          "feat": {"tempo": 123.997, "energy": 0.73, "valence": 0.124, "pop": 148926},
+          "lanes": {"Gilt": {"class": "strong", "dE": 0.006, "v_ok": true,
+                             "affinity": ["roster:colyn"], "why": "123.0 BPM in 120-130; ..."}}}],
+ "removed": [], "summary": {"new": 1, "removed": 0, "per_lane": {"Gilt": {"strong": 1}}}}
+```
+
+`design_brief.py` prints the newest row under *"New likes since … that read like this lane"*.
+A like is taste evidence for direction; it is **not** lane proof and never licenses copying a
+register.
 
 Protocol, weights, refusals and the rescue rule: `skill/references/feedback-language.md`.

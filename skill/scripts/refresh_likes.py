@@ -42,6 +42,13 @@ DEFAULT_CAP = int(os.environ.get('SPOTIFY_DAILY_CAP', '75'))
 # reads to refill Trip's pool) and lands near 58, and a re-cut day needs room above that. 55 bound
 # before Gilt was daily and refused Trip's write on 2026-12-09 with the set fully designed.
 # (Was 30, then 40, then 50, then 55.)
+#
+# CAP OVERRIDE (Soheil, 2026-12-13): "always ignore the budget cap when i directly command you to
+# rotate or update a playlist". The cap binds SCHEDULED work (the 08:00 deck job, the daily cycle);
+# a direct command from Soheil in chat bypasses it. `SPOTIFY_CAP_OVERRIDE=1` is the switch: the
+# meter still counts every call (used keeps climbing past cap, nothing is hidden), the 429
+# cooldown still binds — only the courtesy ceiling is lifted. bin/deck.sh sets it when invoked
+# with DECK_FORCE=1 (a manually commanded round); the 08:00 wrapper never does.
 
 
 class QuotaStop(RuntimeError):
@@ -78,12 +85,15 @@ def cooldown_state():
     return None
 
 
+CAP_OVERRIDE = os.environ.get('SPOTIFY_CAP_OVERRIDE') == '1'
+
+
 def _meter(slug):
     cd = cooldown_state()
     if cd:
         raise QuotaStop(f'quota cooldown until {cd["until"]} ({cd.get("why","429")}) - no call made')
     b = budget_state()
-    if b['used'] >= b['cap']:
+    if b['used'] >= b['cap'] and not CAP_OVERRIDE:
         raise QuotaStop(f'daily budget spent: {b["used"]}/{b["cap"]} calls today - no call made')
     b['used'] += 1
     _save_budget(b)
@@ -216,6 +226,25 @@ def main():
            if not (r['uri'] in old_uris or (r['name'], r['artists']) in old_keys)]
     removed = [r for r in old
                if not (r.get('uri') in new_uris or (r.get('name'), r.get('artists')) in new_keys)]
+
+    # Persist the diff before the snapshot is overwritten. It was printed and thrown away until
+    # 2026-12-12: a run that died later (the model call) lost the day's only record of what he
+    # saved, and the ledger the designer reads never saw it. tools/like_leads.py reads this file
+    # by a cursor, measures each new like against the lanes, and appends to feedback/like-leads.jsonl.
+    if old:
+        try:
+            prev_at = json.load(open(SNAP)).get('fetched_at')
+        except Exception:
+            prev_at = None
+        row = {'at': datetime.datetime.now().isoformat(timespec='seconds'),
+               'prev_fetched_at': prev_at, 'prev_total': len(old), 'total': len(rows),
+               'new': new, 'removed': removed, 'source': 'refresh_likes'}
+        try:
+            os.makedirs(os.path.join(ROOT, 'feedback'), exist_ok=True)
+            with open(os.path.join(ROOT, 'feedback', 'like-deltas.jsonl'), 'a') as fh:
+                fh.write(json.dumps(row, ensure_ascii=False) + '\n')
+        except Exception as e:
+            print('!! could not persist the likes diff:', str(e)[:120])
 
     print(f"TOTAL LIKES: {len(rows)} (was {len(old) if old else 'no snapshot'})")
     if old:

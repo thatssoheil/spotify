@@ -1,0 +1,134 @@
+{
+ "lane": "Trip",
+ "cycle": "2026-12-12",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "notes": [
+  "NIGHT DRIVE 2026-12-12: late-night dark pop, sung, a real beat under it, brightness excluded — the 2026-11-29 re-identification, not the Colombian reading (superseded). Full rotation: none of the 12 live ids (2026-12-11-night set) appears; every id clears the applier's served registry (archive + never_again + all served lanes) — 90 of the 244 pool ids are applier-legal.",
+  "close designed first: Kaleida 'Think' at 0.44 energy / -9.8 dB — low voice, synthetic strings, the car stopping; opener Ane Brun is the same shape at the other end (bare duet, unmeasured in cache).",
+  "arc (measured energies): unmeasured opener -> 0.57 -> 0.59 -> 0.63 -> 0.66 -> 0.71 -> 0.71 -> 0.73 -> 0.74 -> 0.82 -> 0.90 crest at slot 11 -> 0.44 close; median 0.71 against the advisory 0.55 (stated, discovery mode — the 11-29 register re-cut his own sample at 0.30-0.78, and last night's set he kept ran 0.40-0.80 with the same shape); one record above 0.85 against an advisory cap of 1, valence max 0.62.",
+  "12 records, 12 lead artists, one each; 51.8 min against the 65-minute cap. Built from lanes/trip_candidates.txt (244 ids, refreshed 2026-12-05) — not thin, no vibe_harvest run.",
+  "feedback: no cuts, adds or reorders on any lane in today's scan; plays only (Broken looped #3 and through #5, Trip looped #4, Gilt through #1/#3/#4). No measured correction to the register, so nothing changes except every record."
+ ],
+ "tracks": [
+  {
+   "id": "4r8CKFeQ35wpP2nMvToOGH",
+   "name": "How Can I Hold Your Hand",
+   "artists": "Ane Brun, Emilie Nicolas",
+   "bpm": null,
+   "energy": null,
+   "valence": null,
+   "minutes": 3.8,
+   "why": "Ane Brun with Emilie Nicolas opens bare — two close voices and space, the register the lane opens on; unmeasured in cache, sung by credit"
+  },
+  {
+   "id": "5Ujk80wRUoo8a8JmwhU8bs",
+   "name": "A Dialogue",
+   "artists": "Drab Majesty",
+   "bpm": 111.907,
+   "energy": 0.573,
+   "valence": 0.171,
+   "minutes": 4.38,
+   "why": "Drab Majesty 'A Dialogue' at 0.57 / valence 0.17 — gothic guitar, low and minor, the drive begins"
+  },
+  {
+   "id": "279LczresTWVkCsdLwgJSZ",
+   "name": "Love's a Stranger",
+   "artists": "Warhaus",
+   "bpm": 161.667,
+   "energy": 0.585,
+   "valence": 0.624,
+   "minutes": 3.44,
+   "why": "Warhaus 'Love's a Stranger' at 0.59 — a bruised vocal over a held groove, still nothing bright"
+  },
+  {
+   "id": "3dIe30jEg2c3u4cIX8CcYv",
+   "name": "You're high",
+   "artists": "Agar Agar",
+   "bpm": 107.009,
+   "energy": 0.634,
+   "valence": 0.496,
+   "minutes": 4.5,
+   "why": "Agar Agar 'You're high' at 0.63 — synth-pop gone cold, the beat under the voice"
+  },
+  {
+   "id": "7aZdQpV56UcKPbR4lDQJi4",
+   "name": "Bad Kingdom",
+   "artists": "Moderat",
+   "bpm": 118.018,
+   "energy": 0.657,
+   "valence": 0.261,
+   "minutes": 4.38,
+   "why": "Moderat 'Bad Kingdom' at 0.66 / valence 0.26 — clipped and minor, Berlin at walking pace"
+  },
+  {
+   "id": "2aaCFkiwqZeDBJapX7qyNw",
+   "name": "Night",
+   "artists": "Zola Jesus",
+   "bpm": 99.991,
+   "energy": 0.705,
+   "valence": 0.102,
+   "minutes": 3.62,
+   "why": "Zola Jesus 'Night' at 0.71 / valence 0.10 — the set's darkest sung record, voice as weather"
+  },
+  {
+   "id": "7HARo0TZ38IK458jT0nwGa",
+   "name": "Favourite Kind Of Girl",
+   "artists": "Gotts Street Park, Flikka",
+   "bpm": 94.161,
+   "energy": 0.714,
+   "valence": 0.588,
+   "minutes": 4.62,
+   "why": "Gotts Street Park 'Favourite Kind Of Girl' at 0.71 — something warmer finally allowed in, Flikka's voice kept low"
+  },
+  {
+   "id": "1kcwlTENoOeJbpqdaeOlVn",
+   "name": "y",
+   "artists": "iamamiwhoami, ionnalee",
+   "bpm": 119.973,
+   "energy": 0.732,
+   "valence": 0.155,
+   "minutes": 6.61,
+   "why": "iamamiwhoami 'y' at 0.73 — six minutes of vowelly suspension, the long centre of the drive"
+  },
+  {
+   "id": "6YmwZSqj8zbBabaTmYGLPu",
+   "name": "Mountain Time",
+   "artists": "Molly Nilsson",
+   "bpm": 107.095,
+   "energy": 0.742,
+   "valence": 0.592,
+   "minutes": 4.47,
+   "why": "Molly Nilsson 'Mountain Time' at 0.74 — synth-pop at full stride, still minor-key and unloved by daylight"
+  },
+  {
+   "id": "0wS84KJ0rn0hfBK2yDZJRn",
+   "name": "Mouthful of Diamonds",
+   "artists": "Phantogram",
+   "bpm": 99.981,
+   "energy": 0.815,
+   "valence": 0.219,
+   "minutes": 4.22,
+   "why": "Phantogram 'Mouthful of Diamonds' at 0.82 — the crest, a beat that finally pushes back; loudest master here (-4.5 dB) kept short at 4.2 min"
+  },
+  {
+   "id": "1tZMhhllqKYTMku8O2FTgS",
+   "name": "Turning Stones - Mind Against Remix",
+   "artists": "CAMELPHAT, SOHN, Mind Against",
+   "bpm": 123.987,
+   "energy": 0.903,
+   "valence": 0.0383,
+   "minutes": 4.2,
+   "why": "CAMELPHAT & SOHN 'Turning Stones' over Mind Against — the penultimate push, 0.90 energy but valence 0.04, weight without brightness"
+  },
+  {
+   "id": "3HFoyo49A7aEDwvCVJN9Vm",
+   "name": "Think",
+   "artists": "Kaleida",
+   "bpm": 137.959,
+   "energy": 0.441,
+   "valence": 0.305,
+   "minutes": 3.52,
+   "why": "Kaleida 'Think' closes the set designed first — 0.44 energy at -9.8 dB, a low vocal under synthetic strings; the car stops, nothing after it"
+  }
+ ]
+}

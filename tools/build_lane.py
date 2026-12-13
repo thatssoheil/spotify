@@ -51,6 +51,19 @@ def build_pool(lane, cfg):
     floor = int(cfg.get('min_pop', 120000))
     vmax = cfg.get('max_valence')
     tmax = cfg.get('max_track_minutes')
+    # REGISTER GATES (2026-12-13). Deep's brief is quiet luxury; the builder previously filtered
+    # only tempo band / reach / valence / length / artist and then picked by BPM spread, so a
+    # delivery this morning measured median energy 0.83 with 8 of 10 records above the lane's
+    # own 0.72 ceiling — seven weeks of discovery-mode sets at 0.71-0.83 against a 0.45-0.72
+    # band. The register, loudness and band gates live in lanes.json and are enforced here now,
+    # so the sorted pool can never contain a record strict_check would refuse.
+    rband = cfg.get('register_band')
+    lmax = cfg.get('max_loudness')
+    def _on_roster(art):
+        # Token match, never substring: a brief built on substring hits hands the designer
+        # records the referee then rejects (Adult DVD for ADULT.).
+        toks = [t.strip().strip("'\"[]").lower() for t in str(art or '').split(',') if t.strip()]
+        return any(t in arts for t in toks)
     # a record rests for the lane's repeat window, then it may return (tools/served.py)
     banned = served.banned(cfg=cfg)
     pool = []
@@ -62,7 +75,7 @@ def build_pool(lane, cfg):
             continue
         if any(x in art for x in cfg.get('avoid', [])):
             continue
-        if arts and not any(a in art for a in arts):
+        if arts and not _on_roster(art):
             continue
         nm = str(r.get('name') or '').lower()
         if any(x in nm for x in ('dj mix', 'mixed', 'continuous mix')):
@@ -77,6 +90,15 @@ def build_pool(lane, cfg):
         val = r.get('valence')
         if isinstance(val, (int, float)) and isinstance(vmax, (int, float)) and val > vmax:
             continue
+        # Energy register + loudness: a record outside the lane's band can never be a pick,
+        # however good its tempo position. (2026-12-13 — see REGISTER GATES note above.)
+        en = r.get('energy')
+        if rband and (not isinstance(en, (int, float)) or not (rband[0] <= en <= rband[1])):
+            continue
+        if isinstance(lmax, (int, float)):
+            lo = r.get('loudness')
+            if isinstance(lo, (int, float)) and lo > lmax:
+                continue
         t = float(r['tempo'])
         if t > cfg.get('halve_above', 400):
             t /= 2
