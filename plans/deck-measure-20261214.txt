@@ -1,0 +1,96 @@
+== likes: refresh skipped (dry/measure run) ==
+
+== likes: what is new, and which lane it reads like ==
+no unprocessed likes diff — nothing new since 2026-12-13T08:01:07
+
+== verdicts: what he did to the last set ==
+Deep: delivered 20 on 2026-12-13, live 10 — 10 cut, 0 added, 10 reordered, 0 liked, 8 play(s) graded
+  CUT (-1.0) Kevin McKay, Pupa Nas T, Denise Belfon, Super Flu — Work - Super Flu Remix (removed from the lane by Soheil 2026-12-14: pos 1/20 (opener), 122.0 BPM, E=0.74 vs set 0.65, 3.5 min vs 6.05 between the rest, no plays since delivery)
+  CUT (-1.0) Nico Morano, Mewhy — In My Head (removed from the lane by Soheil 2026-12-14: pos 5/20 (front third), 123.0 BPM, E=0.77 vs set 0.65, 3.2 min vs 6.05 between the rest, no plays since delivery)
+  CUT (-1.0) Henry Saiz, Kamilo Sanclemente — Hello Infinite - Kamilo Sanclemente Remix (removed from the lane by Soheil 2026-12-14: pos 8/20 (middle), 124.0 BPM, E=0.94 vs set 0.65, 7.8 min vs 6.05 between the rest, no plays since delivery)
+  CUT (-1.0) Jimi Jules — Human Rights (removed from the lane by Soheil 2026-12-14: pos 9/20 (middle), 122.0 BPM, E=0.89 vs set 0.65, 4.9 min vs 6.05 between the rest, no plays since delivery)
+  CUT (-1.0) Last Rhythm, Nick Warren, Nicolas Rada, Martin Brodin — Last Rhythm Vs. Galaxis - Nick Warren & Nicolas Rada Radio Edit (removed from the lane by Soheil 2026-12-14: pos 11/20 (middle), 122.0 BPM, E=0.99 vs set 0.65, 3.3 min vs 6.05 between the rest, no plays since delivery)
+  CUT (-1.0) Kiko Navarro, Buika, Yotam Avni — Soñando Contigo - Kiko's Rework Of Yotam Avni Remix Edit (removed from the lane by Soheil 2026-12-14: pos 14/20 (back third), 125.0 BPM, E=0.44 vs set 0.65, 4.5 min vs 6.05 between the rest, no plays since delivery)
+  CUT (-1.0) Kollektiv Turmstrasse — Crossroads (removed from the lane by Soheil 2026-12-14: pos 17/20 (back third), 122.0 BPM, E=0.63 vs set 0.65, 3.3 min vs 6.05 between the rest, no plays since delivery)
+  CUT (-1.0) Kollektiv Turmstrasse — DIK (removed from the lane by Soheil 2026-12-14: pos 18/20 (back third), 122.0 BPM, E=0.91 vs set 0.65, 4.9 min vs 6.05 between the rest, no plays since delivery)
+  CUT (-1.0) Henrik Schwarz, Das SPEZIAL — Romantic Schizophremic - Henrik Schwarz Remix (removed from the lane by Soheil 2026-12-14: pos 19/20 (back third), 126.0 BPM, E=0.89 vs set 0.65, no plays since delivery)
+  CUT (-1.0) Moderat, Keinemusik, &ME, Rampa — More Love - Rampa &ME Remix (removed from the lane by Soheil 2026-12-14: pos 20/20 (closer), 122.0 BPM, E=0.78 vs set 0.65, no plays since delivery)
+  REORDER (-0.50) 0aKwL27ihyHJrmfAYKqB84 #2->#5 (4 later)
+  REORDER (+0.25) 1KhiXD8SDMXTdjaFZpYj6x #3->#1 (1 earlier)
+  REORDER (-0.50) 24VEUvUO29kl6DgdmgvFNs #4->#9 (6 later)
+  REORDER (-0.50) 3CuZD2maWsyM00rBiTDNuW #6->#10 (6 later)
+  REORDER (-0.50) 3mJSYWBMTMkeKhc3dztimX #7->#7 (2 later)
+  REORDER (+0.50) 4bPXeyETDREX5DiU1zMoes #10->#4 (2 earlier)
+  REORDER (-0.25) 5Q8vA0zrnJaShtvqdrT0CR #12->#8 (1 later)
+  REORDER (+0.50) 6Ags4Ckg8RmY9D8gNSMJ5o #13->#2 (6 earlier)
+  REORDER (+0.50) 6Mx1BuRjrYZeKqEDkEG6wX #15->#3 (6 earlier)
+  REORDER (+0.50) 6bM8DrDD0hOuU0e06LKehN #16->#6 (4 earlier)
+  PLAY (+0.18) 0aKwL27ihyHJrmfAYKqB84 dwell 0.83 (through, #2)
+  PLAY (+0.45) 1KhiXD8SDMXTdjaFZpYj6x dwell 2.07 (loop, #3)
+  PLAY (+0.18) 3mJSYWBMTMkeKhc3dztimX dwell 0.89 (through, #7)
+  PLAY (+0.75) 4bPXeyETDREX5DiU1zMoes dwell 1.78 (loop, #10)
+  PLAY (+0.30) 5Q8vA0zrnJaShtvqdrT0CR dwell 0.82 (through, #12)
+  PLAY (+0.30) 6Ags4Ckg8RmY9D8gNSMJ5o dwell 0.92 (through, #13)
+  PLAY (+0.75) 6Mx1BuRjrYZeKqEDkEG6wX dwell 4.23 (loop, #15)
+  PLAY (+0.30) 6bM8DrDD0hOuU0e06LKehN dwell 0.85 (through, #16)
+  advice: he moved 5 record(s) earlier: the front of the arc was too slow.
+  advice: he moved 5 record(s) later: the front was pushing too hard.
+  → would write one ledger row (lane score -6.79)
+Broken: delivered 16 on 2026-12-13, live 8 — 8 cut, 0 added, 7 reordered, 0 liked, 8 play(s) graded
+  CUT (-1.0) Legowelt, Photonz — Institute of The Overmind - Photonz Remix (removed from the lane by Soheil 2026-12-14: pos 1/16 (opener), 126.0 BPM, E=0.83 vs set 0.83, 4.1 min vs 5.4 between the rest, no plays since delivery)
+  CUT (-1.0) Aloka — Strange Forms (removed from the lane by Soheil 2026-12-14: pos 2/16 (front third), 138.0 BPM, E=0.71 vs set 0.83, 3.8 min vs 5.4 between the rest, no plays since delivery)
+  CUT (-1.0) Client_03, CYRK — Not Human - Client_03 Remix (removed from the lane by Soheil 2026-12-14: pos 4/16 (front third), 136.0 BPM, E=0.92 vs set 0.83, no plays since delivery)
+  CUT (-1.0) Cignol — Near Earth Objects (removed from the lane by Soheil 2026-12-14: pos 7/16 (middle), 132.0 BPM, E=0.82 vs set 0.83, 7.0 min vs 5.4 between the rest, no plays since delivery)
+  CUT (-1.0) Binary Digit — IN AIR (removed from the lane by Soheil 2026-12-14: pos 8/16 (middle), 130.0 BPM, E=0.76 vs set 0.83, no plays since delivery)
+  CUT (-1.0) Aloka — B4-XL (removed from the lane by Soheil 2026-12-14: pos 9/16 (middle), 142.0 BPM, E=0.64 vs set 0.83, 7.3 min vs 5.4 between the rest, no plays since delivery)
+  CUT (-1.0) Fasme — Demain (removed from the lane by Soheil 2026-12-14: pos 10/16 (middle), 128.0 BPM, E=0.87 vs set 0.83, no plays since delivery)
+  CUT (-1.0) James Shinra — At the End of the World (removed from the lane by Soheil 2026-12-14: pos 12/16 (back third), 134.0 BPM, E=0.63 vs set 0.83, 4.1 min vs 5.4 between the rest, no plays since delivery)
+  REORDER (-0.50) 0jJKq0P4nuqgG459AE13UM #3->#4 (3 later)
+  REORDER (-0.50) 2ClYwWJs6wnCRH9qAnCsWW #6->#7 (4 later)
+  REORDER (-0.50) 4xmG3sTytCISzGQHnN9goo #11->#6 (2 later)
+  REORDER (-0.50) 5vh0YQHjuYwAjPuzvgAYFC #13->#8 (3 later)
+  REORDER (+0.25) 6tamXpltlhJRMfyI4sQwFD #14->#5 (1 earlier)
+  REORDER (+0.50) 6wZN2v80jyhx8KNIh1iITa #15->#1 (6 earlier)
+  REORDER (+0.50) 79GwxbEyNYTEzlsXQZv5WR #16->#3 (5 earlier)
+  PLAY (-0.36) 0jJKq0P4nuqgG459AE13UM dwell 0.48 (cut, #3)
+  PLAY (+0.18) 26rhEXorKwM1jH9GEbZpFw dwell 0.87 (through, #5)
+  PLAY (+0.18) 2ClYwWJs6wnCRH9qAnCsWW dwell 0.87 (through, #6)
+  PLAY (+0.30) 4xmG3sTytCISzGQHnN9goo dwell 0.83 (through, #11)
+  PLAY (+0.30) 5vh0YQHjuYwAjPuzvgAYFC dwell 0.85 (through, #13)
+  PLAY (+0.30) 6tamXpltlhJRMfyI4sQwFD dwell 0.87 (through, #14)
+  PLAY (+0.30) 6wZN2v80jyhx8KNIh1iITa dwell 0.97 (through, #15)
+  PLAY (+0.75) 79GwxbEyNYTEzlsXQZv5WR dwell 4.09 (loop, #16)
+  advice: he moved 3 record(s) earlier: the front of the arc was too slow.
+  advice: he moved 4 record(s) later: the front was pushing too hard.
+  → would write one ledger row (lane score -6.80)
+Trip: delivered 12 on 2026-12-13, live 12 — 0 cut, 0 added, 0 reordered, 0 liked, 9 play(s) graded
+  PLAY (+0.45) 4L1wWr8E0GYeJ5h8tWZLxp dwell 1.34 (loop, #2)
+  PLAY (+0.18) 2WrxJ6w8SWXFtCRs14cpso dwell 0.97 (through, #3)
+  PLAY (+0.18) 0eDhzKTaVZRzAIYedh8vXH dwell 0.99 (through, #4)
+  PLAY (+0.75) 3zOmX6jiTzvCbmgeH1EPRU dwell 2.98 (loop, #7)
+  PLAY (+0.30) 4Kno4YoUHnuil25r5IFAxn dwell 0.98 (through, #8)
+  PLAY (+0.30) 5hyEQ6BNYKYrsRNiUxrXT4 dwell 0.98 (through, #9)
+  PLAY (+0.30) 5VmAXABwtmOPa032hwPzFc dwell 0.98 (through, #10)
+  PLAY (+0.30) 25rY3GbeeHIBRwyouz9jZT dwell 0.98 (through, #11)
+  PLAY (+0.30) 1C89fn3M9QZUdMWnANYem4 dwell 0.97 (through, #12)
+  → would write one ledger row (lane score +3.06)
+Gilt: delivered 10 on 2026-12-13, live 9 — 1 cut, 0 added, 0 reordered, 0 liked, 4 play(s) graded
+  CUT (-1.0) Tale Of Us — North Star (removed from the lane by Soheil 2026-12-14: pos 5/10 (middle), 124.0 BPM, E=0.72 vs set 0.69, 7.8 min vs 4.7 between the rest, no plays since delivery)
+  PLAY (+0.19) 7CuXB3Dr61IvDFEWfqG3sE dwell 3.68 (loop, #1)
+  PLAY (+0.18) 0ycTj4BB8FFmFL6tWw7m6N dwell 0.97 (through, #2)
+  PLAY (+0.18) 3iC3Ih4Z4zok0iak2IxYZQ dwell 0.85 (through, #3)
+  PLAY (+0.18) 3MDEbfPekrI2EzxFTUzu5m dwell 0.81 (through, #4)
+  advice: every cut is harder than the kept median (0.72-0.72 vs 0.66): keep the next set under 0.72.
+  → would write one ledger row (lane score -0.27)
+
+rotation set: Deep, Broken, Trip, Gilt   (tools/rotation.json — every other lane is manual)
+
+  Deep       DUE         1d of 1    pool 10 (measured)                set 10
+  Broken     DUE         1d of 1    pool 16 (measured)                set 8
+  Trip       DUE         1d of 1    pool 244 (candidates (244 on the list)) set 12
+  Gilt       POOL SHORT  1d of 1    pool 6 (measured)                 needs 10 — do not pad, report it
+
+ROTATE: Deep, Broken, Trip
+POOL SHORT: Gilt — the pool cannot fill a full set today. Widen the roster or lower the floor; never pad.
+
+== measure only: handing Deep, Broken, Trip to the deck (bin/deck.sh) — nothing written ==

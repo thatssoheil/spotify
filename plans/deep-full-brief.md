@@ -1,6 +1,6 @@
 # Design brief — Deep
 
-Lane file: `/home/thatssoheil/Music/spotify/plans/deep-20261213.json`
+Lane file: `/home/thatssoheil/Music/spotify/plans/deep-20261214.json`
 Playlist id: `4Wa8OJMKtLtdZV28nP9ir2`
 Target length: **10 tracks**
 Working BPM window: 118.0–127.0
@@ -12,16 +12,16 @@ QUIET LUXURY (re-identified 2026-11-30, superseding the 2026-11-18 "character" r
 
 | raw bpm | pop | energy | valence | len | track | artist | id |
 |---|---|---|---|---|---|---|---|
-| 122.00 |  232612 | 0.89 | 0.20 | 4m54 | Human Rights — Jimi Jules  `4VEzfo8GKXvW1f5oviqM1c`
-| 121.99 |       ? | 0.74 | 0.21 | 3m28 | Work - Super Flu Remix — Pupa Nas T, Kevin McKay, Super Flu, Denise Belfon  `0OHEgl26njhrxDYsy9AM4C`
-| 122.00 |   71444 | 0.63 | 0.08 | 3m15 | Crossroads — Kollektiv Turmstrasse  `6stWd5rdc9qUSyzTVx3ggL`
-| 122.00 |  113137 | 0.91 | 0.25 | 4m51 | DIK — Kollektiv Turmstrasse  `6wTja2UORayGZxVJMWLM2m`
-| 121.99 |       ? | 0.99 | 0.47 | 3m19 | Last Rhythm Vs. Galaxis - Nick Warren & Nicolas Rada Radio Edit — Martin Brodin, Nick Warren, Nicolas Rada, Last Rhythm  `4hi6JgetyXJ8HJ6DdQ2NO4`
-| 122.00 |  595498 | 0.78 | 0.13 | 6m12 | More Love - Rampa &ME Remix — Moderat, Keinemusik, Rampa, &ME  `70ofkwt6aIb4bPQ51OQMQO`
-| 122.97 |  255450 | 0.77 | 0.04 | 3m10 | In My Head — Nico Morano, Mewhy  `2yJEXuseBBFIJ8f1yVdfjP`
-| 124.00 |  142679 | 0.94 | 0.36 | 7m45 | Hello Infinite - Kamilo Sanclemente Remix — Henry Saiz, Kamilo Sanclemente  `409j0jAf8cRR77PAmFS7zv`
-| 125.01 |  317377 | 0.44 | 0.37 | 4m32 | Soñando Contigo - Kiko's Rework Of Yotam Avni Remix Edit — Kiko Navarro, Buika, Yotam Avni  `6FM7prTIgZCPVNAIfIaERA`
-| 126.00 |       ? | 0.89 | 0.13 | 7m02 | Romantic Schizophremic - Henrik Schwarz Remix — Das SPEZIAL, Henrik Schwarz  `6wq1rfTnR40WWwk9YmfLmN`
+| 118.00 |  249279 | 0.54 | 0.16 | 8m09 | Hologram — Bedouin  `1KhiXD8SDMXTdjaFZpYj6x`
+| 120.01 |       ? | 0.68 | 0.18 | 11m51 | Bad Love (Eagles & Butterflies Remix) — RY X, Eagles & Butterflies  `6Ags4Ckg8RmY9D8gNSMJ5o`
+| 122.02 |  420532 | 0.64 | 0.20 | 4m34 | At The End — Viken Arman  `6Mx1BuRjrYZeKqEDkEG6wX`
+| 123.01 |  305766 | 0.61 | 0.13 | 3m55 | Far Behind — Nils Hoffmann, Panama  `4bPXeyETDREX5DiU1zMoes`
+| 123.97 |  394146 | 0.49 | 0.35 | 8m23 | The Space Between Us - Original Mix — Dominik Eulberg, Gabriel Ananda  `0aKwL27ihyHJrmfAYKqB84`
+| 124.00 |  263437 | 0.60 | 0.11 | 6m04 | Goodbye — Monkey Safari  `6bM8DrDD0hOuU0e06LKehN`
+| 124.02 |  211681 | 0.55 | 0.09 | 6m14 | Heal Me — Rodriguez Jr.  `3mJSYWBMTMkeKhc3dztimX`
+| 124.41 |       ? | 0.65 | 0.31 | 5m28 | Injured Heaven - Hraach Remix - Mixed — Doyeq, Hraach  `5Q8vA0zrnJaShtvqdrT0CR`
+| 124.98 |  408274 | 0.61 | 0.34 | 5m59 | Lost in Brussels — Stereoclip  `24VEUvUO29kl6DgdmgvFNs`
+| 125.00 |  297010 | 0.50 | 0.04 | 5m40 | Dance Machine — Stereoclip, Jim Henderson  `3CuZD2maWsyM00rBiTDNuW`
 
 Raw tempo is printed at two decimals because the 2.5 BPM step cap is checked against the cache, not against the rounded figure — four tracks at 120.0 may sit next to each other. **A step of 0.0 BPM is legal**; what is banned is a descending order.
 ## Your block
@@ -37,7 +37,7 @@ Every track in this plan comes from the pool below. **None of the tracks current
 
 ## Quality floor — read this before you pick
 - **Hard reach floor for this lane: every track that is NOT already in the lane must have pop ≥ 70,000.** The referee enforces it and refuses the whole plan, so a pick under it costs you a draft. This lane runs BELOW the usual 120,000 on purpose: its canon lives at 50-110k reach, and a higher floor would filter out exactly the records that define it. The floor is still a floor — nothing under it. A track already in the lane is exempt (a hold is a structural allowance, not a quality claim), which is why a held record may sit near the floor to keep a seam legal.
-- The pool below holds 55 candidates. Headroom needed: 2.5x the slots.
+- The pool below holds 45 candidates. Headroom needed: 2.5x the slots.
 - **Never fill a slot with the best of what is left.** Every pick must be able to sit next to the lane opener without embarrassing itself. If you would not defend it, leave the slot out and shorten the plan.
 - If the pool cannot support this block at that standard, **design a shorter block** and say why in `notes`. A short, strong lane beats a long, thin one.
 
@@ -48,15 +48,15 @@ He enjoys the head of a set and not all the way along, and the reason is structu
 1. **Choose the close before anything else** — the last three tracks, from the strongest and most certain material in the pool. Then the body backwards, then the open. The head is easy; the end is what the previous cycles got wrong.
 2. **The strongest records go at positions 8-10, not 1-2.** He leaves a set at a median of half its length; if the best material is in the first three tracks, the session that dies at track 8 never reached it. Put a real peak in the back half.
 3. **The tail may not be a discount.** Median reach over the last 40% must be at least 80% of the first 60%. If the pool cannot supply that, the answer is a shorter set — not cheaper records — and `tail_exemption` with the measured reason if it truly cannot.
-4. **No slot may come out of a window that holds fewer than 4 legal candidates.** A plan that does is rejected by the referee. Windows too thin to use: 128. **Honest maximum for this lane at the window rule: ~12 tracks** — the target above is a ceiling, not a quota. Ship 10 or 11 if that is what is honest.
+4. **No slot may come out of a window that holds fewer than 4 legal candidates.** A plan that does is rejected by the referee. Windows too thin to use: 118, 128. **Honest maximum for this lane at the window rule: ~10 tracks** — the target above is a ceiling, not a quota. Ship 10 or 11 if that is what is honest.
 
 | 2-BPM window | legal candidates |
 |---|---|
 | 116-117 | 9 |
-| 118-119 | 4 |
-| 120-121 | 10 |
-| 122-123 | 23 |
-| 124-125 | 15 |
+| 118-119 | 3 ⛔ |
+| 120-121 | 9 |
+| 122-123 | 20 |
+| 124-125 | 10 |
 | 126-127 | 5 |
 | 128-129 | 2 ⛔ |
 
@@ -76,20 +76,20 @@ He enjoys the head of a set and not all the way along, and the reason is structu
 
 **Read the position, not just the play.** He runs a set from the top, so positions 0-1 are heard by default and a play there is routine, not preference. A play past the halfway point, or a repeat anywhere, is the real signal. A tail track with no plays says nothing about taste — he simply did not get that far.
 
-- 2026-12-13T08:27 — **Memento** — Saaren, Keymonkey  
-- 2026-12-13T08:06 — **Zulu** — Stephan Bodzin  [Gilt #3]
-- 2026-12-13T07:59 — **Gordon - Atmo Version** — DJ Tennis  [Gilt #2]
-- 2026-12-13T07:55 — **Vanishing** — Tale Of Us, Fideles  [Gilt #1] — top of set, routine
-- 2026-12-13T07:49 — **More** — Jan Blomqvist, Elena Pitoulis  [Gilt #0] — top of set, routine
-- 2026-12-13T06:42 — **Delam Tang Shode** — Zedbazi  
-- 2026-12-13T06:38 — **DOORIM - M.H PROJECT REMIX** — poobon, M.H PROJECT  
-- 2026-12-12T19:56 — **I Can Feel U** — Yo Speed  
-- 2026-12-12T19:50 — **Handle With Care** — Conducta  
-- 2026-12-12T19:47 — **XTX3** — ['Aloka']  
-- 2026-12-12T19:41 — **UNO** — Fonzo  
-- 2026-12-12T19:37 — **Knocking** — ['False Persona', 'Nite Fleit']  
-- 2026-12-12T19:33 — **Muita** — Yo Speed  
-- 2026-12-12T19:27 — **Khakestari Intro** — Behzad Leito  
+- 2026-12-14T08:34 — **Nite Eye** — Jimmy Whoo, Sabrina Bellaouel, Loubenski  
+- 2026-12-14T08:30 — **Mystified** — System Olympia  
+- 2026-12-14T08:25 — **City of Atlantis** — Molly Nilsson  [Trip #6] — deep play, strong signal
+- 2026-12-14T06:53 — **Freeway Crush** — Ruby Haunt  
+- 2026-12-14T06:47 — **Nite Eye** — Jimmy Whoo, Sabrina Bellaouel, Loubenski  
+- 2026-12-14T06:44 — **Mystified** — System Olympia  
+- 2026-12-14T06:39 — **City of Atlantis** — Molly Nilsson  [Trip #6] — deep play, strong signal
+- 2026-12-13T20:34 — **I Hope You Die** — Molly Nilsson  
+- 2026-12-13T20:30 — **Temps De Chaos** — Galatée  
+- 2026-12-13T20:27 — **One of the Girls** — Otha  
+- 2026-12-13T20:24 — **I'm Not Your Dog** — Baxter Dury  
+- 2026-12-13T20:21 — **This World Couldn’t See Us** — Nabihah Iqbal  
+- 2026-12-13T20:17 — **Mountain Time** — Molly Nilsson  
+- 2026-12-13T20:13 — **On Division St** — Nation of Language  
 
 ## Tracks he rejected (never design near these)
 
@@ -207,15 +207,12 @@ No new like reads like this lane today — design from the pool and the feedback
 
 | raw bpm | pop | energy | valence | len | track | artist | id |
 |---|---|---|---|---|---|---|---|
-| 118.00 | 249279 | 0.54 | 0.16 | 8m09 | Hologram | ['Bedouin'] | `1KhiXD8SDMXTdjaFZpYj6x` |
 | 119.99 | 275591 | 0.72 | 0.04 | 8m38 | Purpurreiher | ['Dominik Eulberg'] | `0aNEWht4v7T61S8uREhERE` |
 | 119.99 | 250060 | 0.40 | 0.04 | 9m40 | Around One | ['Petar Dundov'] | `4CkuYeUgX6NdJKe8j4327i` |
 | 120.00 | 183980 | 0.63 | 0.07 | 12m28 | Distant Shores | ['Petar Dundov'] | `1ict89NEwXPIoyNqbKTaGq` |
-| 120.01 | ? | 0.68 | 0.18 | 11m51 | Bad Love (Eagles & Butterflies Remix) | ['RY X', 'Eagles & Butterflies'] | `6Ags4Ckg8RmY9D8gNSMJ5o` |
 | 121.00 | 277412 | 0.52 | 0.19 | 8m06 | Sansula - Max Cooper's "Lost in Sound" Mix | ['Dominik Eulberg', 'Dominik Eulberg'] | `64TNpXsQO1uX6E1aY4OuWd` |
 | 121.03 | 213037 | 0.48 | 0.35 | 8m26 | Pachamama | ['YokoO', 'Retza'] | `6dQqBZrWOzrQtTENStfHrH` |
 | 121.01 | 104085 | 0.60 | 0.46 | 9m04 | There's No Time | ['Fur Coat', 'Fur Coat'] | `50S31EmFBfCgwWht3UwhpA` |
-| 122.02 | 420532 | 0.64 | 0.20 | 4m34 | At The End | ['Viken Arman'] | `6Mx1BuRjrYZeKqEDkEG6wX` |
 | 122.00 | 377640 | 0.86 | 0.10 | 6m53 | Tell Me Are We | ['WhoMadeWho', 'Rampa'] | `7q8xVdmpBJHNOA6pZq1Hhw` |
 | 121.99 | 218351 | 0.79 | 0.31 | 3m37 | Where Are U Now | ['Super Flu'] | `2MLxSmPF5KRXpmPe1SRVoX` |
 | 121.99 | 189102 | 0.40 | 0.09 | 5m47 | Waste Tomorrow | ['Rodriguez Jr.', 'Liset Alea', 'RJLA'] | `5p3WIW5T9HQLG1Rb5lVuht` |
@@ -228,7 +225,6 @@ No new like reads like this lane today — design from the pool and the feedback
 | 123.03 | 475960 | 0.45 | 0.13 | 4m12 | Airplane Lesson | ['Stereoclip'] | `2SxeNZphx2bH5kju5Ntu8P` |
 | 123.00 | 425243 | 0.83 | 0.16 | 3m39 | Far Away Place - Rampa Remix | ['Xinobi', 'Rampa', 'Vaarwell', 'Xinobi', 'Rampa', 'Vaarwell'] | `4SpESjSScmJyuMamD9MKOL` |
 | 123.01 | 361939 | 0.46 | 0.04 | 6m15 | Levo - (Club Edit) | ['Recondite', 'Recondite'] | `1oRWajDDMOomxjqyCEL4u1` |
-| 123.01 | 305766 | 0.61 | 0.13 | 3m55 | Far Behind | ['Panama', 'Nils Hoffmann'] | `4bPXeyETDREX5DiU1zMoes` |
 | 123.01 | 184697 | 0.75 | 0.50 | 8m52 | The Biggest Heart | ['Roy Rosenfeld'] | `2dRjN943r7OheWoXZwPprz` |
 | 123.00 | 171793 | 0.61 | 0.03 | 9m30 | The Last Dance | ['Eagles & Butterflies'] | `6rlVW1pUazyFiyDsiavxt3` |
 | 123.01 | ? | 0.85 | 0.34 | 7m17 | Violet - Dot Br & Evokings Remix | ['PROFF', 'Evokings', 'Volen Sentir', 'DOT (BR)'] | `5maNR8nSHXYO39fSfyBVfU` |
@@ -239,19 +235,13 @@ No new like reads like this lane today — design from the pool and the feedback
 | 123.02 | ? | 0.39 | 0.24 | 4m10 | Oblivion - Mixed | ['Mano Le Tough', 'WhoMadeWho'] | `0DNSRgikyprnWT9nRLhuU1` |
 | 122.98 | ? | 0.53 | 0.34 | 8m39 | Not on a Map | ['Dominik Eulberg', 'Extrawelt'] | `5iRQdyNBnvPv2ypxwHyELf` |
 | 123.20 | ? | 0.76 | 0.06 | 3m38 | Maelstrom (ABGT701) - Braxton Remix (Mixed) | ['Braxton', 'Dhumen'] | `0nckZOvAxgG9pbAfFwXSUM` |
-| 123.97 | 394146 | 0.49 | 0.35 | 8m23 | The Space Between Us - Original Mix | ['Dominik Eulberg', 'Gabriel Ananda', 'Dominik Eulberg, Gabriel Ananda'] | `0aKwL27ihyHJrmfAYKqB84` |
 | 124.00 | 297137 | 0.83 | 0.08 | 4m45 | Luna | ['TWO LANES', 'Recondite'] | `4LLpiFfpE2N88GXETASspt` |
-| 124.00 | 263437 | 0.60 | 0.11 | 6m04 | Goodbye | ['Monkey Safari'] | `6bM8DrDD0hOuU0e06LKehN` |
 | 124.00 | 235457 | 0.56 | 0.21 | 7m10 | Lonely Raver | ['Viken Arman'] | `7cmnxZinUFs7jyjdHh9vY8` |
-| 124.02 | 211681 | 0.55 | 0.09 | 6m14 | Heal Me | ['Rodriguez Jr.'] | `3mJSYWBMTMkeKhc3dztimX` |
 | 124.00 | 175941 | 0.76 | 0.05 | 4m16 | Love Is All You Need | ['Henry Saiz', 'Sasha'] | `2YgoqabVqFY4BhOBsBQ7zs` |
 | 124.03 | 74325 | 0.55 | 0.32 | 4m28 | Far Behind (feat. Panama) - [Mixed] | ['Nils Hoffmann', 'Panama'] | `39fzx6WsypoamyOeOr28Hr` |
 | 123.98 | ? | 0.79 | 0.37 | 6m53 | Loving You Like Always - Sainte Vie Remix | ['Tricky', 'NTO', 'Sainte Vie'] | `4wp5DGGbvBcalN7rq8Dn2d` |
 | 124.00 | ? | 0.80 | 0.18 | 3m19 | Your Body - Tim Engelhardt Remix | ['Tim Engelhardt', 'Marten Lou'] | `7dEea1Hr6naBpyf8aE0Y6r` |
 | 123.99 | ? | 0.89 | 0.34 | 3m08 | Phantasy - Edit | ['Maga', 'Sean Doron', 'Tim Engelhardt', 'Emanuel Satie'] | `3GNe0wtYUutSqk0ZEue6l6` |
-| 124.41 | ? | 0.65 | 0.31 | 5m28 | Injured Heaven - Hraach Remix - Mixed | ['Hraach', 'Doyeq'] | `5Q8vA0zrnJaShtvqdrT0CR` |
-| 124.98 | 408274 | 0.61 | 0.34 | 5m59 | Lost in Brussels | ['Stereoclip'] | `24VEUvUO29kl6DgdmgvFNs` |
-| 125.00 | 297010 | 0.50 | 0.04 | 5m40 | Dance Machine | ['Stereoclip', 'Jim Henderson'] | `3CuZD2maWsyM00rBiTDNuW` |
 | 125.00 | 268490 | 0.83 | 0.15 | 3m54 | Sunset Drive | ['Stereoclip'] | `7zybSU9tFO9HNlwmGF7stc` |
 | 125.00 | 205181 | 0.86 | 0.32 | 8m16 | Omen | ['Monkey Safari'] | `623tC04cAwTvmOfrrhsTO5` |
 | 124.99 | 160674 | 0.84 | 0.13 | 5m34 | AMA | ['Super Flu', 'Mar+Mer'] | `4aJo4L06xodly3Gam3MSoP` |
@@ -265,7 +255,7 @@ No new like reads like this lane today — design from the pool and the feedback
 
 `?` in energy/valence means the record has no trackify audio features — treat it as unproven on the register rule rather than as a safe pick, and never lean on one to satisfy `register_in_band_min`.
 ## Output contract
-Write this JSON to `/home/thatssoheil/Music/spotify/plans/deep-20261213.json` and print nothing else:
+Write this JSON to `/home/thatssoheil/Music/spotify/plans/deep-20261214.json` and print nothing else:
 ```json
 {
   "lane": "Deep",

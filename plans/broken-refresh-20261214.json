@@ -1,0 +1,123 @@
+{
+ "cycle": "2026-12-14",
+ "lane": "Broken",
+ "notes": [
+  "full rotation, 8 tracks: zero ids from the live set, zero ids from the other 8 of the 2026-12-13 delivery (repeat_days 5), one remix, one record per lead artist",
+  "closer TranSonicDelta_A5 at 139.993 BPM in the 138-139 window (6 legal candidates in the brief table): the 140-141 window holds only 2 legal candidates and is closed by the window rule, so 139.993 is the highest legal close below it",
+  "all ids from plans/broken-full-brief.md regenerated 2026-12-14 with --lo 126 --hi 142 (the planner band); the --lo 118 --hi 127 brief was superseded before picking because it held almost no in-band legal records",
+  "energy median 0.80, valence median 0.32, one record at/above 0.92 (Hall Of Mirrors 0.934), opener Concave 1 at 0.656 under the 0.85 opener lift cap; steps <=2.5 ascending, energy fall <=0.15 and jump <=0.30 throughout",
+  "tail reach holds: last-40% median pop 149,747 against head median 130,859"
+ ],
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "rationale": "Sad adrenaline built end-first around a Client_03 closer at the top of the legal window band, with Drexciya's Depressurization and B12 carrying the back-half pressure and a single Underground Resistance remix held to the planner's 1-of-8 cap. One record per lead artist throughout, after the doubled Aloka slots both cut unplayed last round, and no Aloka pick at all this round. Valence stays minor and cold at every slot (median 0.32) while energy holds the kept-half reference (median 0.80 against 0.81-0.84 kept), and every seam holds the ratified tempo and energy caps so the set does not need re-sequencing.",
+ "tracks": [
+  {
+   "artists": [
+    "Juan Atkins",
+    "Moritz Von Oswald"
+   ],
+   "bpm": 128.006,
+   "energy": 0.656,
+   "id": "5bvHQZlEKjOaMGiziCSz3j",
+   "minutes": 5.171866666666666,
+   "name": "Concave 1",
+   "popularity": 148967,
+   "valence": 0.33,
+   "why": "Juan Atkins and Moritz Von Oswald open the set concave and dry — hollow Detroit machine funk under the opener lift cap, pressure announced without a peak spent in slot one"
+  },
+  {
+   "artists": [
+    "Elecktroids"
+   ],
+   "bpm": 129.798,
+   "energy": 0.792,
+   "id": "0Lu3aE79Tb0zIVMe6oKOYo",
+   "minutes": 2.7202166666666665,
+   "name": "Elecktroids Bonus Circuit",
+   "popularity": 40357,
+   "valence": 0.252,
+   "why": "Elecktroids' short bonus circuit keeps the drums clipped and unimpressed — a cold jolt between the opener and the body, no melody to lean on"
+  },
+  {
+   "artists": [
+    "James Holden"
+   ],
+   "bpm": 130.806,
+   "energy": 0.691,
+   "id": "2AFtfheEQwKT3d4CYKO9Ix",
+   "minutes": 5.358033333333333,
+   "name": "Common Land",
+   "popularity": 130859,
+   "valence": 0.123,
+   "why": "James Holden pulls the energy back down here — restless minor churn, sad pressure rather than lift, valence 0.12 at the floor of the set's mood"
+  },
+  {
+   "artists": [
+    "Reptant"
+   ],
+   "bpm": 133.022,
+   "energy": 0.629,
+   "id": "6njp5m0fyIGQo5QRH3WtD6",
+   "minutes": 5.302566666666666,
+   "name": "Monolith",
+   "popularity": 48669,
+   "valence": 0.387,
+   "why": "Reptant's monolith is the set's cold centre — a single heavy block of machine funk, hollow and unhurried, carrying weight without grinning"
+  },
+  {
+   "artists": [
+    "Drexciya"
+   ],
+   "bpm": 133.802,
+   "energy": 0.908,
+   "id": "7cYSQ4M48bgy8xWKkK8Yu8",
+   "minutes": 5.0712166666666665,
+   "name": "Depressurization",
+   "popularity": 52314,
+   "valence": 0.3,
+   "why": "Drexciya at full underwater pressure — the lane's spine record, relentless drums at 0.91 while the harmony stays minor and sorrowful"
+  },
+  {
+   "artists": [
+    "B12"
+   ],
+   "bpm": 135.874,
+   "energy": 0.934,
+   "id": "5MpfKZh2pjNkCkaDlvPWAv",
+   "minutes": 6.639333333333333,
+   "name": "Hall Of Mirrors",
+   "popularity": 173310,
+   "valence": 0.421,
+   "why": "B12 carries the set's single peak into the back half — dense Detroit pressure that pushes hard without resolving into happiness, the adrenaline dose at its highest"
+  },
+  {
+   "artists": [
+    "Underground Resistance",
+    "Nomadico",
+    "Underground Resistance",
+    "Nomadico"
+   ],
+   "bpm": 137.994,
+   "energy": 0.808,
+   "id": "7o8KnfGSB4rmxmc9ZHJUNP",
+   "minutes": 6.958333333333333,
+   "name": "The Final Frontier (Nomadico Remix)",
+   "popularity": 149747,
+   "valence": 0.174,
+   "why": "the set's one remix, and the exception that proves the cap — Underground Resistance through Nomadico at valence 0.17, a frontier record that stays cold rather than euphoric"
+  },
+  {
+   "artists": [
+    "Client_03"
+   ],
+   "bpm": 139.993,
+   "energy": 0.843,
+   "id": "7meJ8QcZsFz2ZndIg3g8ap",
+   "minutes": 4.3177666666666665,
+   "name": "TranSonicDelta_A5",
+   "popularity": 30933,
+   "valence": 0.304,
+   "why": "Client_03 closes it — dry, unimpressed electro at the top of the legal band, the lights off to the end; a record he saved himself, now carrying the slot it reads like"
+  }
+ ]
+}

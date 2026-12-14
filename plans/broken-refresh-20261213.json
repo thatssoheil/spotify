@@ -1,0 +1,120 @@
+{
+ "lane": "Broken",
+ "cycle": "2026-12-13",
+ "playlist_id": "0YdYdYdm6bUtWOIRhplWZu",
+ "rationale": "Sad adrenaline built end-first: Drexciya closes the set at the top of the legal window band, Dopplereffekt carries the middle weight, and every seam holds the ratified tempo and energy limits so the set does not break on re-sequencing the way the graded round did. One record per lead artist, no remixes, valence median 0.24 against the kept-half reference 0.08, energy median 0.84 against the kept-half 0.81. The closer sits at 139.4 BPM because the 140-141 window holds only 2 legal candidates and is closed by the window rule; 139.4 in the 138 window is the highest legal close.",
+ "tracks": [
+  {
+   "id": "6wZN2v80jyhx8KNIh1iITa",
+   "name": "Unleaded 98",
+   "artists": [
+    "Mikron",
+    "Jensen Interceptor"
+   ],
+   "bpm": 127.995,
+   "energy": 0.833,
+   "valence": 0.118,
+   "popularity": 123136,
+   "minutes": 6.8174,
+   "why": "Mikron and Jensen Interceptor open dry and unimpressed — clipped electro pressure from the first bar, valence 0.12, the lights off rather than a lift"
+  },
+  {
+   "id": "26rhEXorKwM1jH9GEbZpFw",
+   "name": "Double Drop Nightmare - Live At Dekmantel 2026",
+   "artists": [
+    "The Black Dog"
+   ],
+   "bpm": 129.992,
+   "energy": 0.785,
+   "valence": 0.159,
+   "popularity": 66217,
+   "minutes": 3.6935,
+   "why": "The Black Dog keeps it cold and drum-led, a short hard turn that holds the sad register without grinning — machine pressure, no consolation melody"
+  },
+  {
+   "id": "79GwxbEyNYTEzlsXQZv5WR",
+   "name": "Telescope Array",
+   "artists": [
+    "Dopplereffekt",
+    "K-1"
+   ],
+   "bpm": 132.005,
+   "energy": 0.841,
+   "valence": 0.431,
+   "popularity": 64622,
+   "minutes": 7.9438,
+   "why": "Dopplereffekt is this lane's centre — hollow, scientific machine funk, relentless and minor; the long centrepiece that carries the set's weight"
+  },
+  {
+   "id": "0jJKq0P4nuqgG459AE13UM",
+   "name": "The Caterpillar's Intervention",
+   "artists": [
+    "James Holden"
+   ],
+   "bpm": 133.0,
+   "energy": 0.711,
+   "valence": 0.269,
+   "popularity": 152779,
+   "minutes": 4.0749,
+   "why": "James Holden turns the set inward here — restless, minor-key churn under the drums, sad pressure rather than euphoria"
+  },
+  {
+   "id": "6tamXpltlhJRMfyI4sQwFD",
+   "name": "Requiem Orbital",
+   "artists": [
+    "Umwelt",
+    "Minimum Syndicat"
+   ],
+   "bpm": 134.991,
+   "energy": 0.891,
+   "valence": 0.298,
+   "popularity": 31689,
+   "minutes": 4.8235,
+   "why": "Umwelt at the reach floor of the canon — dark electro requiem, drums pushing hard while the harmony stays sorrowful"
+  },
+  {
+   "id": "4xmG3sTytCISzGQHnN9goo",
+   "name": "Sturmvogel",
+   "artists": [
+    "Legowelt"
+   ],
+   "bpm": 135.829,
+   "energy": 0.834,
+   "valence": 0.341,
+   "popularity": 151705,
+   "minutes": 5.5078,
+   "why": "Legowelt's storm-bird record — acid-leaning and unimpressed, cold density that lifts the back half without lifting the mood"
+  },
+  {
+   "id": "2ClYwWJs6wnCRH9qAnCsWW",
+   "name": "Q",
+   "artists": [
+    "Kenny Larkin"
+   ],
+   "bpm": 138.036,
+   "energy": 0.944,
+   "valence": 0.173,
+   "popularity": 208600,
+   "minutes": 6.3951,
+   "why": "Kenny Larkin carries the set's single peak — Detroit machine funk at full pressure, valence 0.17, adrenaline with no happiness in it"
+  },
+  {
+   "id": "5vh0YQHjuYwAjPuzvgAYFC",
+   "name": "Red Hills of Lardossa",
+   "artists": [
+    "Drexciya"
+   ],
+   "bpm": 139.433,
+   "energy": 0.837,
+   "valence": 0.206,
+   "popularity": 57490,
+   "minutes": 5.2829,
+   "why": "Drexciya closes it — underwater electro spine of the lane, cold and dry at the top of the band, the lights off to the end"
+  }
+ ],
+ "notes": [
+  "full rotation, 8 tracks: zero ids from the live set (taste.db Broken, lanes/broken.json, last verdict live 7), zero ids inside the 5-day rest window, zero remixes, one record per lead artist",
+  "closer at 139.433 BPM in the 138-139 window (8 legal candidates): the 140-141 window holds 2 legal candidates and the 142-143 window 1, both closed by the min_window_candidates 4 rule, so no legal 140-142 closer exists in the brief pool",
+  "energy median 0.84 (upper median 0.837), 1 record at/above 0.92, valence median 0.24, runtime 44.5 min, all steps <=2.21 BPM, all energy falls <=0.13 and jumps <=0.18"
+ ]
+}

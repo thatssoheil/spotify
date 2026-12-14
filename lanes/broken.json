@@ -7,105 +7,104 @@
  ],
  "chain": [
   {
-   "id": "4OI5s4goBTLbEdTO5ELQe7",
-   "bpm": 126.8,
-   "cam": "1B",
-   "E": 0.529,
-   "V": 0.393,
-   "name": "Leather Forever",
+   "id": "6nuMagDC2BNpAWzUg1GYOY",
+   "bpm": 126.0,
+   "cam": null,
+   "E": 0.723,
+   "V": 0.05,
+   "name": "Wildfire",
+   "art": [
+    "Placid Angles",
+    "John Beltran",
+    "Yushh"
+   ],
+   "dur": 5.843133333333333
+  },
+  {
+   "id": "5bvHQZlEKjOaMGiziCSz3j",
+   "bpm": 128.0,
+   "cam": "3A",
+   "E": 0.656,
+   "V": 0.33,
+   "name": "Concave 1",
+   "art": [
+    "Juan Atkins",
+    "Moritz Von Oswald"
+   ],
+   "dur": 5.171866666666666
+  },
+  {
+   "id": "0Lu3aE79Tb0zIVMe6oKOYo",
+   "bpm": 129.8,
+   "cam": "3A",
+   "E": 0.792,
+   "V": 0.252,
+   "name": "Elecktroids Bonus Circuit",
+   "art": [
+    "Elecktroids"
+   ],
+   "dur": 2.7202166666666665
+  },
+  {
+   "id": "5naPQFvHKRHo2iNgUOgMX1",
+   "bpm": 131.9,
+   "cam": "3B",
+   "E": 0.677,
+   "V": 0.0474,
+   "name": "1982",
    "art": [
     "Miss Kittin",
     "The Hacker"
    ],
-   "dur": 5.479616666666667
+   "dur": 5.324883333333333
   },
   {
-   "id": "0LBTxmhGhEXbQQtmse1t4r",
-   "bpm": 130.0,
+   "id": "4ZeHfbdVPTdU481pefkbTd",
+   "bpm": 133.4,
+   "cam": "10A",
+   "E": 0.914,
+   "V": 0.309,
+   "name": "Every 7th Bullet (Ardisson Vip)",
+   "art": [
+    "Scanone"
+   ],
+   "dur": 6.5084
+  },
+  {
+   "id": "1dSgzCVfBieddmwBN8PIml",
+   "bpm": 135.2,
    "cam": "3B",
-   "E": 0.451,
-   "V": 0.217,
-   "name": "At Les",
-   "art": [
-    "Carl Craig"
-   ],
-   "dur": 6.150883333333334
-  },
-  {
-   "id": "04cEzo6rKcS8tITiRpayD1",
-   "bpm": 131.5,
-   "cam": null,
-   "E": 0.429,
-   "V": 0.438,
-   "name": "Sinkhole",
-   "art": [
-    "Ali Love",
-    "Radioactive Man",
-    "Chloé Raunet",
-    "Suade Bergemann"
-   ],
-   "dur": 5.5648333333333335
-  },
-  {
-   "id": "74NMj9hBneT8SU7TaBlFEY",
-   "bpm": 133.0,
-   "cam": null,
-   "E": 0.467,
-   "V": 0.231,
-   "name": "Fig",
-   "art": [
-    "Jeigo"
-   ],
-   "dur": 4.631566666666667
-  },
-  {
-   "id": "1dCr21NK23sbqsPl16GiZ6",
-   "bpm": 134.5,
-   "cam": "11A",
-   "E": 0.508,
-   "V": 0.455,
-   "name": "Ociya Syndor",
+   "E": 0.64,
+   "V": 0.296,
+   "name": "Drexcyen R.E.S.T. Principle",
    "art": [
     "Drexciya"
    ],
-   "dur": 5.129333333333333
+   "dur": 5.155333333333333
   },
   {
-   "id": "2txAAUAuXrZJIh3ys5uAwR",
-   "bpm": 136.0,
-   "cam": "3B",
-   "E": 0.482,
-   "V": 0.169,
-   "name": "Knocking",
+   "id": "6lxkSyeW0uTFTrIx4CkmrJ",
+   "bpm": 137.1,
+   "cam": "9A",
+   "E": 0.929,
+   "V": 0.402,
+   "name": "Nautilus 12",
    "art": [
-    "False Persona",
+    "Drexciya"
+   ],
+   "dur": 2.809283333333333
+  },
+  {
+   "id": "0Q6sQi09tdlI036kmbC0FL",
+   "bpm": 141.0,
+   "cam": "11A",
+   "E": 0.785,
+   "V": 0.0387,
+   "name": "Borderline",
+   "art": [
     "Nite Fleit"
    ],
-   "dur": 4.558816666666667
-  },
-  {
-   "id": "5cfG8t3fouDJbeNEdar7vN",
-   "bpm": 138.0,
-   "cam": "6A",
-   "E": 0.544,
-   "V": 0.278,
-   "name": "Tape Brunch",
-   "art": [
-    "Binary Digit"
-   ],
-   "dur": 4.811583333333333
-  },
-  {
-   "id": "1kdXLXKJW1uMVyhYJtzMJD",
-   "bpm": 140.0,
-   "cam": null,
-   "E": 0.521,
-   "V": 0.291,
-   "name": "The Goose that Got Away",
-   "art": [
-    "Objekt"
-   ],
-   "dur": 5.30795
+   "dur": 4.334383333333333
   }
  ]
 }
