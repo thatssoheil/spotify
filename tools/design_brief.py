@@ -343,6 +343,7 @@ def main():
     # a record outside the roster or under the floor is listed and marked, because a lane that can
     # only draw from 93 names after six cycles has no material left to discover.
     DISCOVER = bool(cfg.get('discovery'))
+    SCORED = bool((cfg.get('scoring_v1') or {}).get('mode') == 'scored')
 
     def roster_tokens(raw):
         """Token match, never substring: a brief built on substring hits hands the designer
@@ -374,17 +375,19 @@ def main():
         if not _in_roster and not DISCOVER:
             continue
         # The brief's table must be pickable: a sub-floor record in it costs the designer a
-        # whole draft when the referee refuses the plan.
-        if not DISCOVER and isinstance(r.get('pop'), int) and floor_here and r['pop'] < floor_here:
+        # whole draft when the referee refuses the plan. Scored lanes (2026-12-15 trial) list
+        # sub-floor records too — scored mode reports reach, never vetoes it — but they carry
+        # their score so the designer sees the cost.
+        if not DISCOVER and not SCORED and isinstance(r.get('pop'), int) and floor_here and r['pop'] < floor_here:
             continue
         # Gate-aware, same as pool_windows.legal() (ruling 2026-11-16 §0.3): a record over the
         # lane's valence ceiling is not a candidate, and listing it invites a rejected draft.
-        if not DISCOVER and isinstance(r.get('valence'), (int, float)) \
+        if not DISCOVER and not SCORED and isinstance(r.get('valence'), (int, float)) \
                 and isinstance(cfg.get('max_valence'), (int, float)) and r['valence'] > cfg['max_valence']:
             continue
         # Loudness ceiling, same argument (2026-11-16): the brief lists only records that can ship.
         # A preview measurement stands in when trackify has none, at the calibrated cut.
-        if isinstance(cfg.get('max_loudness'), (int, float)) and not DISCOVER:
+        if isinstance(cfg.get('max_loudness'), (int, float)) and not DISCOVER and not SCORED:
             _lo = r.get('loudness')
             if isinstance(_lo, (int, float)):
                 if _lo > cfg['max_loudness']:
@@ -571,13 +574,22 @@ def main():
         A('')
     A('## Quality floor — read this before you pick')
     _floor = int(cfg.get('min_pop', 120_000))
-    A(f'- **Hard reach floor for this lane: every track that is NOT already in the lane must have pop ≥ {_floor:,}.** '
-      'The referee enforces it and refuses the whole plan, so a pick under it costs you a draft. '
-      + ('This lane runs BELOW the usual 120,000 on purpose: its canon lives at 50-110k reach, and a higher '
-         'floor would filter out exactly the records that define it. The floor is still a floor — nothing under it. '
-         if _floor < 120_000 else '')
-      + 'A track already in the lane is exempt (a hold is a structural allowance, not a quality claim), '
-      'which is why a held record may sit near the floor to keep a seam legal.')
+    if SCORED:
+        A(f'- **SCORED MODE (2026-12-15 trial): reach is a prior, not a veto.** Config floor '
+          f'{_floor:,} is the prior\'s anchor; sub-floor picks are allowed and cost score '
+          f'(see the scored pool below). Set-median reach target '
+          f'{int((cfg.get("scoring_v1") or {}).get("reach_median_target") or 0):,}. '
+          'The referee reports taste numbers and ships; the critic judges world + arc. '
+          'Validity still hard-fails: duplicates, live holds, served <3d, never_again, '
+          'compilation/radio renderings, count bounds.')
+    else:
+        A(f'- **Hard reach floor for this lane: every track that is NOT already in the lane must have pop ≥ {_floor:,}.** '
+          'The referee enforces it and refuses the whole plan, so a pick under it costs you a draft. '
+          + ('This lane runs BELOW the usual 120,000 on purpose: its canon lives at 50-110k reach, and a higher '
+             'floor would filter out exactly the records that define it. The floor is still a floor — nothing under it. '
+             if _floor < 120_000 else '')
+          + 'A track already in the lane is exempt (a hold is a structural allowance, not a quality claim), '
+          'which is why a held record may sit near the floor to keep a seam legal.')
     A(f'- The pool below holds {len(pool)} candidates. Headroom needed: 2.5x the slots.')
     A('- **Never fill a slot with the best of what is left.** Every pick must be able to sit next to '
       'the lane opener without embarrassing itself. If you would not defend it, leave the slot out '
@@ -691,6 +703,32 @@ def main():
         A(line)
     for line in like_leads(lane):
         A(line)
+    if SCORED:
+        try:
+            import centroid as _cen
+            _rows, _cen_vec = _cen.score_pool(lane, ids=set(r[3] for r in pool))
+            A(f'## Scored pool — vibe centroid ranking (trial 2026-12-15)')
+            A('')
+            A(f'Centroid from kept/played evidence (n={len(_cen.centroid_ids(lane))}); '
+              'score = vibe-distance + log-reach prior + recency decay. '
+              'Design from the top of this table; a low-scored pick must earn its slot in `why`.')
+            A('')
+            A('| score | dist | bpm | pop | E | V | len | track | artist | id |')
+            A('|---|---|---|---|---|---|---|---|---|---|')
+            for r in _rows:
+                _f = FEAT.get(r['id']) or {}
+                _dur = _f.get('duration_ms')
+                _e = '?' if r['E'] is None else format(float(r['E']), '.2f')
+                _v = '?' if r['V'] is None else format(float(r['V']), '.2f')
+                _ln = (str(int(_dur // 60000)) + 'm' + str(int(round(_dur / 1000)) % 60).zfill(2)) if _dur else '?'
+                _pp = '?' if r['pop'] is None else str(r['pop'])
+                A('| ' + format(r['score'], '+.2f') + ' | ' + str(r['dist']) + ' | ' + str(r['eff']) +
+                  ' | ' + _pp + ' | ' + _e + ' | ' + _v + ' | ' + _ln + ' | ' +
+                  str(r['name']) + ' | ' + str(r['artists']) + ' | `' + str(r['id']) + '` |')
+            A('')
+        except Exception as _e:
+            A(f'(scored pool unavailable: {_e})')
+            A('')
     A(f'## The candidate pool (not resting — nothing served in the last {rest} days, measured tempo)')
     A('')
     A('| raw bpm | pop | energy | valence | len | track | artist | id |')

@@ -1,0 +1,106 @@
+{
+ "cycle": "2026-12-15",
+ "lane": "Broken",
+ "notes": [
+  "full rotation, 8 tracks: zero ids from the live 2026-12-14 set, zero never_again ids, zero records served inside the last 3 days, no rest-decay picks; every id is in plans/broken-full-brief.md regenerated 2026-12-15",
+  "effective span 130.011-139.977 BPM ascending on raw cache values, max step 2.168; closer Blip at 139.977 sits in the 138-139 window (5 legal candidates); the 140-141 and 142-143 windows are closed by the 4-candidate rule",
+  "energy median 0.78 (upper median 0.82), span 0.64-0.90, 0 records at/above 0.92, nothing at 1.00; climax is Synthetic Nightfall 0.902 in slot 7, opener Ectoplastic 0.824 under the peak; every energy change inside fall <=0.15 / jump <=0.30",
+  "valence median 0.32, every record <=0.48; 8 distinct lead artists, no repeated credit token; zero remix/edit renderings of 8 (cap <=1); runtime 46.2 min <=75, every record <=8 min",
+  "tail reach holds: last-40% median 48,394 against head median 57,929 (bar 46,343); all reach >=30,000; 0 unscored picks",
+  "loudness: 7/8 proven under the -8.0 dB ceiling (5 measured in features_cache: Quantum Phaser -10.7, Drexcyen R.E.S.T. Principle -10.7, Speak & Spell -11.6, Synthetic Nightfall -9.2, Blip -8.2 dB; Ectoplastic and Trespasser have no trackify loudness but preview LUFS -14.0 and -15.0 are below the -12.8 cut). Plains of Neptune has no loudness value in features_cache and no preview measurement: reported as a scored-mode WARN, taste gate not veto per plans/trial-charter-20261215.md; kept because it clears the world, register, valence and centroid (+0.58, highest reach in the body 192,434) and the proven-loudness pool alone cannot stand up 8 records at valence median <=0.35 with one record per lead",
+  "centroid scores from today's scored pool: Trespasser +0.60, Plains of Neptune +0.58, Drexcyen R.E.S.T. Principle +0.52, Blip +0.52, Quantum Phaser +0.45, Ectoplastic +0.41, Synthetic Nightfall +0.40, Speak & Spell +0.38; the lower-scored picks are argued in their why",
+  "builder seat: dry-run and strict_check only; nothing applied or written to any playlist; no commit or push; budget direct-command round, daily cap ignored per Soheil 2026-12-13, .state/api_budget.json was 71/75 before the dry run and every call remains counted"
+ ],
+ "playlist_id": "0YdYdYdm6bUtWOIRhplZu",
+ "rationale": "Sad-adrenaline full refresh built from today's brief pool around a strong 138-139 closer (James Shinra's Blip) and a back-half crest at slot 7 (Umwelt's Synthetic Nightfall), with the lowest-valence opener available in the proven-loudness pool (Reptant's Ectoplastic, 0.05) announcing cold pressure without spending the peak. The body carries Drexciya's Drexcyen R.E.S.T. Principle as the lane's spine and Dopplereffekt's Speak & Spell for the hollow machine-voice turn, while Radioactive Man's Trespasser (top centroid score +0.60) leads into the crest. One record per lead artist, zero remix renderings, every numeric register value held (energy median 0.78, valence median 0.32, no record at/above 0.92, reach >=30k, tail reach holds), and the single loudness-unmeasured pick (Plains of Neptune) is stated plainly under the scored-mode trial rather than hidden. No live, cut, resting or rest-decay ids; ids from plans/broken-full-brief.md only.",
+ "tracks": [
+  {
+   "artists": ["Reptant"],
+   "bpm": 130.011,
+   "energy": 0.824,
+   "id": "4iBFh0tqdp8E1nW8nm1nwc",
+   "minutes": 6.9529,
+   "name": "Ectoplastic",
+   "popularity": 51679,
+   "valence": 0.0477,
+   "why": "Reptant opens cold and dry: clipped electro drums and a hollow low end announce the lane's pressure in the first bars, with valence 0.05 and energy 0.82 below the back-half peak; its lower centroid score (+0.41) is accepted for a thesis opener the proven-loudness pool can stand behind (preview -14.0 LUFS below the -12.8 cut)."
+  },
+  {
+   "artists": ["Conforce"],
+   "bpm": 131.039,
+   "energy": 0.713,
+   "id": "4i8qNWJJlcLYj1jsyk3HBi",
+   "minutes": 7.9864,
+   "name": "Quantum Phaser",
+   "popularity": 44946,
+   "valence": 0.44,
+   "why": "Conforce strips the groove to a dry minor-key synth figure and clipped hats, a cold, unimpressed downshift in the body that carries pressure without a lift; measured -10.7 dB and centroid +0.45."
+  },
+  {
+   "artists": ["Cignol"],
+   "bpm": 133.0,
+   "energy": 0.694,
+   "id": "06cK1qRR4NZpGwts1OKnwb",
+   "minutes": 6.1641,
+   "name": "Plains of Neptune",
+   "popularity": 192434,
+   "valence": 0.325,
+   "why": "Cignol's Plains of Neptune is hollow electro melancholy: sparse bass pulses, distant minor pads and a drum machine that never brightens, holding the highest reach in the body (192,434) and centroid +0.58; loudness is unmeasured in the cache and stated in notes under scored mode."
+  },
+  {
+   "artists": ["Drexciya"],
+   "bpm": 135.168,
+   "energy": 0.64,
+   "id": "1dSgzCVfBieddmwBN8PIml",
+   "minutes": 5.1553,
+   "name": "Drexcyen R.E.S.T. Principle",
+   "popularity": 57929,
+   "valence": 0.296,
+   "why": "Drexciya's underwater machine funk is the lane's spine sound: low-end throb, dry percussion and a mournful minor motif that stays submerged, carrying the body's midpoint at measured -10.7 dB and centroid +0.52."
+  },
+  {
+   "artists": ["Dopplereffekt"],
+   "bpm": 136.34,
+   "energy": 0.846,
+   "id": "3UMEJQTuNYYHQqct7FuoMA",
+   "minutes": 4.5311,
+   "name": "Speak & Spell",
+   "popularity": 62259,
+   "valence": 0.479,
+   "why": "Dopplereffekt's robotic voice fragments and cold electro pulse feel inhuman and unconsoled, the hard turn into the back half; its lower centroid score (+0.38) buys the machine-voice colour the set needs before the crest, measured -11.6 dB."
+  },
+  {
+   "artists": ["Radioactive Man"],
+   "bpm": 137.565,
+   "energy": 0.74,
+   "id": "1iTzckA5goBvgfPXIoIjxP",
+   "minutes": 6.108,
+   "name": "Trespasser",
+   "popularity": 48394,
+   "valence": 0.193,
+   "why": "Radioactive Man's Trespasser drives on a dirty, clipped electro bassline and restless breakbeats, urgent and shadowed rather than cheerful; the set's top centroid score (+0.60), with preview -15.0 LUFS below the -12.8 cut."
+  },
+  {
+   "artists": ["Umwelt"],
+   "bpm": 138.002,
+   "energy": 0.902,
+   "id": "3xvgznhutNDIoZGg8h8OJl",
+   "minutes": 6.3957,
+   "name": "Synthetic Nightfall",
+   "popularity": 37109,
+   "valence": 0.471,
+   "why": "Umwelt's Synthetic Nightfall is the set's crest: dense, relentless drums and a black minor synth line that push hardest without grinning, measured -9.2 dB; its lower centroid score (+0.40) is taken for the back-half peak the arc needs."
+  },
+  {
+   "artists": ["James Shinra"],
+   "bpm": 139.977,
+   "energy": 0.817,
+   "id": "07skNZ5IjAu15dLHYSSeuc",
+   "minutes": 2.9161,
+   "name": "Blip",
+   "popularity": 38150,
+   "valence": 0.316,
+   "why": "James Shinra's Blip closes sharp and cold: a short, dry electro jolt with clipped drums and no resolution into warmth; measured -8.2 dB and centroid +0.52, the strongest legal close in the 138-139 window under the 140 window rule."
+  }
+ ]
+}

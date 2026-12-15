@@ -1,1 +1,1 @@
-CLEAR
+BLOCK: slot 3 I Follow Rivers - The Magician Remix (4Jv7lweGIUOFQ7Oq2AtAh9) — title returned in another version: the original I Follow Rivers (Lykke Li, 336ZYcU6poBWi3s8yzRcAD) was served in Trip on 2026-12-11, breaching the plan §3/§4 full-rotation law (no title returned in another version) even though the remix id itself is registry-clean — replace slot 3 with a different-title legal record and re-dry

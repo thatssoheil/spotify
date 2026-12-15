@@ -1,0 +1,117 @@
+{
+ "lane": "Gilt",
+ "cycle": "20261215",
+ "playlist_id": "338FfSywmKSb1FBov53ali",
+ "notes": [
+  "designed 2026-12-15 (builder, round 1): full rotation — none of the 9 current live ids or the 2026-12-15 cut North Star appears; every id is an unserved 7-day-rest-eligible record from plans/gilt-full-brief.md (generated 2026-12-15 10:59, 134 candidates). One record per lead artist; every credited name at most twice.",
+  "arc: opener 0.622 (confident vocal-as-fragment LP Giobbi/Joseph Ashworth record), body 0.626/0.607/0.625, rise to the back half — crest 0.802 at slot 8 with 0.779 to follow — and a single tail descent to the closer 0.665; max energy jump 0.142 (cap 0.25), max fall 0.114 (cap 0.15).",
+  "POOL SHORT / corridor accounting, stated plainly: today's measure flags Gilt POOL SHORT (6 measured) over the 0.60-0.72 narrowed register. A 10-track set inside that narrowed corridor cannot also respect the 55-minute runtime cap: the ten shortest legal in-corridor records in the brief sum to 59.5 min. Per the 2026-12-15 scored trial the corridor is a reported score prior, not a validity wall; this set keeps the six front records inside 0.60-0.72, the opener in 0.60-0.64, the closer at 0.665, median 0.66, and spends exactly four back-half records above 0.72 (Martian 0.739, Reflected Wisdom 0.800, Destination Lost 0.802, Shadow Of Love 0.779) to hold runtime and the arc instead of padding with thin low-reach/quiet stock.",
+  "energy: opener 0.622 -> 0.626 -> 0.607 -> 0.625 -> 0.739 -> 0.658 -> 0.800 -> 0.802 (crest, slot 8) -> 0.779 -> 0.665 close; all >=0.60, median 0.66, one tail descent, no drop above 0.15.",
+  "tempo: 120.0-125.0 ascending on raw cache values, every step <=2.0 against the 2.5 cap; windows 120-121 / 122-123 / 124-125 only.",
+  "valence: max 0.462, none above 0.72 — brightness is not the axis. Note: loudness is unmeasured on the melodic-techno masters in the pool (apply_plan reports it as a scored WARN); the measured picks sit at -9.7 to -12.4 dB, under the -8.0 dB ceiling.",
+  "reach: median 247,671 over the scored picks (target 150,000); one scored pick under the 110,000 prior (I See Myself in You, 104,186 — -5.8k, a small score cost accepted for Mano Le Tough's minor melodic motif); two unscored bridges not exceeded (one: Lover - Jimi Jules Electro Remix).",
+  "10 records / 54.5 min against the 55-minute cap. Rejected by name this cycle: North Star and all never_again cuts, every live Gilt id, Respect Me (live title), Closer (cut title), Callisto live rendering, radio/Edit/Workout renderings, and every monitored avoid credit."
+ ],
+ "tracks": [
+  {
+   "id": "1IkPg6cCScDHqSbbq61IXA",
+   "name": "All In A Dream - Extended Mix",
+   "artists": "LP Giobbi, DJ Tennis, Joseph Ashworth",
+   "bpm": 120.012,
+   "energy": 0.622,
+   "valence": 0.462,
+   "minutes": 6.14,
+   "why": "LP Giobbi with DJ Tennis and Joseph Ashworth opens at 0.62 — a warm, rolling motif with a treated vocal fragment riding the groove; daylight/terrace confidence that announces Gilt without a drop."
+  },
+  {
+   "id": "5TKl0PjZyqUFocUWR3rQ7v",
+   "name": "I Don't Wanna Leave - Innellea Remix",
+   "artists": "RÜFÜS DU SOL, Innellea",
+   "bpm": 121.979,
+   "energy": 0.626,
+   "valence": 0.057,
+   "minutes": 6.39,
+   "why": "Innellea rebuilds RÜFÜS DU SOL around a patient minor-key arp — the vocal becomes texture over a long, expensive melodic arc, not a topline or a festival lift."
+  },
+  {
+   "id": "229h5RHIeGz83Wq3TtC2dw",
+   "name": "Lover - Jimi Jules Electro Remix",
+   "artists": "RY X, Howling, Frank Wiedemann, Jimi Jules",
+   "bpm": 122.002,
+   "energy": 0.607,
+   "valence": 0.422,
+   "minutes": 6.48,
+   "why": "Jimi Jules' electro-tinged rebuild of RY X and Howling keeps the voice as a ghosted instrument over a lean, patient bassline — the unscored bridge; world over reach."
+  },
+  {
+   "id": "1JASHNmZJE33YmshRRV5eI",
+   "name": "I See Myself in You",
+   "artists": "Mano Le Tough",
+   "bpm": 122.005,
+   "energy": 0.625,
+   "valence": 0.117,
+   "minutes": 6.4,
+   "why": "Mano Le Tough's own hand — a clipped, interior melodic-techno motif that widens the room without brightening it; costs -5.8k against the reach prior for the lane-roster name and minor-key focus."
+  },
+  {
+   "id": "1RGeDvetEUCGQBlGsBQHdq",
+   "name": "Martian",
+   "artists": "Colyn",
+   "bpm": 123.032,
+   "energy": 0.739,
+   "valence": 0.102,
+   "minutes": 4.26,
+   "why": "Colyn's Martian is a taut, glossy Afterlife-orbit motif — short, dark and propulsive, the first real back-half lift; at 0.74 it costs score against the 0.72 measure advice but stays far from a festival crest."
+  },
+  {
+   "id": "1mhQoHvJl0BGS0P61alj5k",
+   "name": "Home - Konstantin Sibold Remix",
+   "artists": "Adriatique, Marino Canal, Delhia De France, Konstantin Sibold",
+   "bpm": 123.953,
+   "energy": 0.658,
+   "valence": 0.071,
+   "minutes": 5.61,
+   "why": "Adriatique and Marino Canal's Home in Konstantin Sibold's remix — Zurich melodic weight, a patient bass motif and Delhia De France's voice used as an instrument, still minor and expensive."
+  },
+  {
+   "id": "7yU6xmRV36pHpsGTO9QMli",
+   "name": "Reflected Wisdom - Five Phases Project - 4 / 5",
+   "artists": "Innellea",
+   "bpm": 123.978,
+   "energy": 0.8,
+   "valence": 0.075,
+   "minutes": 4.99,
+   "why": "Innellea's Five Phases instalment is pure Afterlife-orbit invention — a restless arpeggiated motif that opens the back half; 0.80 is above the 0.72 prior and paid for in score, but its dark valence keeps it expensive rather than euphoric."
+  },
+  {
+   "id": "2YpD9Go9kzxCc325pgJTjM",
+   "name": "Destination Lost",
+   "artists": "Jan Blomqvist, Rodriguez Jr.",
+   "bpm": 124.93,
+   "energy": 0.802,
+   "valence": 0.232,
+   "minutes": 3.65,
+   "why": "The top of the scored table: Jan Blomqvist and Rodriguez Jr. at their most luxurious — an aching vocal fragment over a chrome-plated melodic groove; the crest at slot 8, short by design so it lifts rather than peaks."
+  },
+  {
+   "id": "5vpWgoN0ekCvFitRUw9cZO",
+   "name": "Shadow Of Love",
+   "artists": "Âme, Curses",
+   "bpm": 125.0,
+   "energy": 0.779,
+   "valence": 0.439,
+   "minutes": 3.65,
+   "why": "Âme with Curses — a tense, glossy melodic-techno motif that carries the crest into the close; 0.78 is the one step down, still minor-tinged and confident rather than bright."
+  },
+  {
+   "id": "6wIlFCtQHeC8UyljWYnMoI",
+   "name": "Ataraxia",
+   "artists": "Stephan Bodzin",
+   "bpm": 125.0,
+   "energy": 0.665,
+   "valence": 0.049,
+   "minutes": 7.32,
+   "why": "Stephan Bodzin closes a step under the crest at 0.665 — Ataraxia's long, patient synth motif stays intact to the last bar, dark (valence 0.05) and confident; one single descent at the tail, nothing after it."
+  }
+ ]
+}

@@ -49,6 +49,15 @@ tr = plan['tracks']
 
 lo, hi = cfg['bpm']
 floor = cfg.get('min_pop', 120_000)
+# Scored mode (2026-12-15 trial): taste breaches WARN, validity breaches FAIL.
+# Mirrors apply_plan.py SCORED — the two referees must agree or the builder
+# iterates against whichever is stricter and the trial measures nothing.
+SCORED = bool((cfg.get('scoring_v1') or {}).get('mode') == 'scored') or bool(cfg.get('discovery'))
+
+
+def taste(msg, bucket):
+    """Route a taste finding to warn in scored/discovery mode, else bucket."""
+    return warn if SCORED else bucket
 
 
 def eff(t):
@@ -80,21 +89,21 @@ for r in rows:
         d = r['bpm'] - rows[r['i'] - 2]['bpm']
         step = f'{d:+.2f}'
         if d < -0.001:
-            bad.append(f'slot {r["i"]}: descending {d:+.2f} BPM into {r["name"]}')
+            taste(flow := f'slot {r["i"]}: descending {d:+.2f} BPM into {r["name"]}', bad).append(flow)
         elif d > 2.5:
-            bad.append(f'slot {r["i"]}: step {d:+.2f} BPM over 2.5')
+            taste(flow := f'slot {r["i"]}: step {d:+.2f} BPM over 2.5', bad).append(flow)
     if not (lo <= r['bpm'] <= hi):
-        bad.append(f'slot {r["i"]}: {r["bpm"]:.1f} BPM outside {lo}-{hi}')
+        taste(flow := f'slot {r["i"]}: {r["bpm"]:.1f} BPM outside {lo}-{hi}', bad).append(flow)
     if r['pop'] is not None and r['pop'] < floor:
-        bad.append(f'slot {r["i"]}: reach {r["pop"]:,} under {floor:,} — {r["name"]}')
+        taste(flow := f'slot {r["i"]}: reach {r["pop"]:,} under {floor:,} — {r["name"]}', bad).append(flow)
     if cfg.get('max_valence') is not None and r['va'] is not None and r['va'] > cfg['max_valence']:
-        bad.append(f'slot {r["i"]}: valence {r["va"]:.2f} over {cfg["max_valence"]} — {r["name"]}')
+        taste(flow := f'slot {r["i"]}: valence {r["va"]:.2f} over {cfg["max_valence"]} — {r["name"]}', bad).append(flow)
     ceil = cfg.get('max_loudness')
     if ceil is not None:
         if r['lo'] is not None and r['lo'] > ceil:
-            bad.append(f'slot {r["i"]}: {r["lo"]:.1f} dB louder than {ceil} — {r["name"]}')
+            taste(flow := f'slot {r["i"]}: {r["lo"]:.1f} dB louder than {ceil} — {r["name"]}', bad).append(flow)
         elif r['lo'] is None and r['prv'] is not None and r['prv'] > ceil - 4.8:
-            bad.append(f'slot {r["i"]}: preview {r["prv"]:.1f} LUFS over the cut for {ceil} dB — {r["name"]}')
+            taste(flow := f'slot {r["i"]}: preview {r["prv"]:.1f} LUFS over the cut for {ceil} dB — {r["name"]}', bad).append(flow)
         elif r['lo'] is None and r['prv'] is None:
             warn.append(f'slot {r["i"]}: loudness unmeasured, ceiling unproven — {r["name"]}')
     en_s = f"{r['en']:.2f}" if r['en'] is not None else '-'
@@ -122,27 +131,27 @@ for r in rows:
 leads = {str(r['artists'][0]).strip() for r in rows if r['artists']}
 for a, n in tok.items():
     if n > cfg.get('max_per_artist', 2):
-        bad.append(f'{a}: {n} credits over {cfg.get("max_per_artist")}')
+        taste(flow := f'{a}: {n} credits over {cfg.get("max_per_artist")}', bad).append(flow)
 if len(rows) >= 10 and len(leads) < 7:
-    bad.append(f'only {len(leads)} distinct lead artists for {len(rows)} slots')
+    taste(flow := f'only {len(leads)} distinct lead artists for {len(rows)} slots', bad).append(flow)
 
 ens = [r['en'] for r in rows if r['en'] is not None]
 if cfg.get('register_band'):
     rlo, rhi = cfg['register_band']
     inb = [e for e in ens if rlo <= e <= rhi]
     if cfg.get('register_in_band_min') and len(inb) < cfg['register_in_band_min']:
-        bad.append(f'register: {len(inb)}/{len(ens)} inside {rlo}-{rhi}, need {cfg["register_in_band_min"]}')
+        taste(flow := f'register: {len(inb)}/{len(ens)} inside {rlo}-{rhi}, need {cfg["register_in_band_min"]}', bad).append(flow)
     if cfg.get('register_median_max') and ens and st.median(ens) > cfg['register_median_max']:
-        bad.append(f'register: median energy {st.median(ens):.2f} over {cfg["register_median_max"]}')
+        taste(flow := f'register: median energy {st.median(ens):.2f} over {cfg["register_median_max"]}', bad).append(flow)
 if cfg.get('max_high_energy') is not None and cfg.get('high_energy_above'):
     n = sum(1 for e in ens if e >= cfg['high_energy_above'])
     if n > cfg['max_high_energy']:
-        bad.append(f'{n} records at/above {cfg["high_energy_above"]} energy, cap {cfg["max_high_energy"]}')
+        taste(flow := f'{n} records at/above {cfg["high_energy_above"]} energy, cap {cfg["max_high_energy"]}', bad).append(flow)
 for a, b in zip(rows, rows[1:]):
     if a['en'] is not None and b['en'] is not None:
         d = b['en'] - a['en']
         if d > cfg.get('max_energy_jump', 9) or d < -abs(cfg.get('max_energy_fall', 9)):
-            bad.append(f'{a["name"]} -> {b["name"]}: energy {d:+.2f} outside the jump/fall limits')
+            taste(flow := f'{a["name"]} -> {b["name"]}: energy {d:+.2f} outside the jump/fall limits', bad).append(flow)
 
 # valence distribution: the lane may cap the median and how many bright records it tolerates
 vmed = arg('--valence-median-max')

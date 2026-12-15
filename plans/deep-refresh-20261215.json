@@ -1,0 +1,86 @@
+{
+  "lane": "Deep",
+  "playlist_id": "4Wa8OJMKtLtdZV28nP9ir2",
+  "rationale": "Full-rotation rebuild from today's brief pool with the 2026-12-13 measured correction applied: all ten records sit inside the 0.45-0.72 energy band (set median 0.58, nothing at or above 0.75, max 0.64), valence median 0.24 with no record inside the 0.35-0.45 band and only one above 0.45 (There's No Time at 0.462, reason stated in its why), two remix/edit renderings of ten, nine of ten records at five minutes or more with a set median of 8.3 minutes and 76.4 minutes total, reach median 213,037 against the 150,000 target, and the tail median reach 235,457 clears the head median 104,085. The arc opens in the lowest legal 120-121 window with Fur Coat's nine-minute There's No Time at E 0.60 rather than a hot opener, settles through Pachamama and How Can I Let Go, carries Menq's slow remix and Eulberg/Extrawelt's Not on a Map into Levo and Airplane Lesson, then closes on a strong back third: Lonely Raver, Riots and Harrison BDP's Dust settling at E 0.63 without a last-minute lift. One record per lead artist, no alternate versions, no live or cut ids, no rest-decay picks; the clean in-band pool leaves only five records at eight minutes or less, so the six over-eight picks are each argued in length_notes rather than padded or pushed off-band.",
+  "tracks": [
+    {
+      "id": "50S31EmFBfCgwWht3UwhpA",
+      "bpm": 121.012,
+      "name": "There's No Time",
+      "artist": "Fur Coat, Fur Coat",
+      "why": "Fur Coat's dry rolling bass and muted minor pad hold nine minutes of quiet pressure with no topline asking for attention, the thesis inside ten seconds at E 0.60 and not the set's peak; its 0.462 valence is the one record above 0.45, stated here because the warmth comes from the chords inside the groove rather than from a bright hook."
+    },
+    {
+      "id": "6dQqBZrWOzrQtTENStfHrH",
+      "bpm": 121.031,
+      "name": "Pachamama",
+      "artist": "YokoO, Retza",
+      "why": "YokoO and Retza bury a low sub-bass and earthy percussion beneath wordless vocal fragments, letting the groove recede under the threshold of attention for eight unhurried minutes; its measured valence is 0.349, below the 0.35-0.45 band the brief rounds it to."
+    },
+    {
+      "id": "1StFabgkE3HjyWzbCsS9fK",
+      "bpm": 121.974,
+      "name": "How Can I Let Go",
+      "artist": "Monkey Safari, Verboten Berlin",
+      "why": "Verboten Berlin's lingering voice rides a grieving minor bassline and a slow, unsentimental pulse that Monkey Safari keep spare instead of resolving into a release."
+    },
+    {
+      "id": "4uWFK5qbPLrwuoTZipEPmz",
+      "bpm": 122.004,
+      "name": "Menq - Nick Warren & Nicolas Rada Remix",
+      "artist": "Hraach, Nick Warren, Nicolas Rada, Armen Miran",
+      "why": "Hraach and Armen Miran's original is stretched by Nick Warren and Nicolas Rada into a slow, wordless floor groove whose ache sits in the low end, the first of the set's two remix/edit renderings and the remix already backed by a logged artist history."
+    },
+    {
+      "id": "5iRQdyNBnvPv2ypxwHyELf",
+      "bpm": 122.982,
+      "name": "Not on a Map",
+      "artist": "Dominik Eulberg, Extrawelt",
+      "why": "Eulberg and Extrawelt let a modular figure drift across an unhurried pulse, spaciously unhooked and heavy in the low end; its reach is unmeasured in the pool (one of two unscored picks), but the measured energy 0.53 and loudness -11.4 dB carry the world without leaning on a hook."
+    },
+    {
+      "id": "1oRWajDDMOomxjqyCEL4u1",
+      "bpm": 123.012,
+      "name": "Levo - (Club Edit)",
+      "artist": "Recondite, Recondite",
+      "why": "Recondite's club edit is dry kick, sub-bass and one minor-key figure; the six-minute loop is the song, with no topline carrying it, 361,939 reach keeping the body wide, and its edit rendering counted as the second of two under the cap."
+    },
+    {
+      "id": "2SxeNZphx2bH5kju5Ntu8P",
+      "bpm": 123.034,
+      "name": "Airplane Lesson",
+      "artist": "Stereoclip",
+      "why": "Stereoclip's airy, low-lit interlude is the set's one brief breath between long-form records; its 4'12\" length is stated as the single under-five pick because it is the pool's reach peak at 475,960 and a 0.45-energy, 0.13-valence release rather than a hot shortcut."
+    },
+    {
+      "id": "7cmnxZinUFs7jyjdHh9vY8",
+      "bpm": 123.997,
+      "name": "Lonely Raver",
+      "artist": "Viken Arman",
+      "why": "Viken Arman treats a half-whispered voice as texture over a deep, rolling bassline, so the wistfulness stays in the groove as the set enters its back third."
+    },
+    {
+      "id": "5Q52QwSNgvfHSH8LeUMxtH",
+      "bpm": 125.993,
+      "name": "Riots",
+      "artist": "Jeremy Olander",
+      "why": "Jeremy Olander builds tension by increment rather than release — a muted arpeggio, clean low end and steady pressure that never breaks into a drop, pushing the back half without grinning at the listener; unscored reach is the second of the two allowed unscored picks, with measured energy 0.64 and loudness -8.8 dB."
+    },
+    {
+      "id": "4q6GWOra2QtvBmTv2KsDl7",
+      "bpm": 126.998,
+      "name": "Dust",
+      "artist": "Harrison BDP",
+      "why": "Harrison BDP's swung closer settles the room with Rhodes chords and shuffling hats, warm and unhurried after the darker build at E 0.63, a step below the set's high point rather than a last-minute peak."
+    }
+  ],
+  "length_notes": {
+    "50S31EmFBfCgwWht3UwhpA": "9'03\" — Fur Coat's dry rolling groove and muted pad are built on slow persistence; the length is the record's character and the clean in-band pool has no shorter equivalent in the opener window.",
+    "6dQqBZrWOzrQtTENStfHrH": "8'25\" — Pachamama's wordless vocal fragments and earthy percussion need the long running order to recede below attention rather than announce themselves.",
+    "4uWFK5qbPLrwuoTZipEPmz": "8'34\" — the Warren/Rada remix unfolds Hraach's original slowly with the low end doing the work; an edit would turn it into a shortcut.",
+    "5iRQdyNBnvPv2ypxwHyELf": "8'39\" — Eulberg and Extrawelt's modular figure drifts across an unhurried pulse; the full length is what keeps the figure spaciously unhooked.",
+    "5Q52QwSNgvfHSH8LeUMxtH": "8'10\" — Olander's incremental pressure works at full length; cutting it would remove the slow build that makes the tension feel earned.",
+    "4q6GWOra2QtvBmTv2KsDl7": "9'25\" — Dust's Rhodes chords and shuffling hats settle gradually; the long close is the comedown the set is designed around and the pool's cleanest settled closer."
+  },
+  "notes": "Pool arithmetic: today's regenerated brief (289 candidates, after-rest) filtered to 0.45-0.72 energy, V<=0.50, loudness<=-8 dB measured, reach>=70,000 and 120-127 BPM gives 17 records; excluding Distant Shores (explicit old-register ban) and Far Behind (feat. Panama) - [Mixed] leaves 15, of which only five run eight minutes or less. Ten honest in-band records therefore require six over-eight picks, each argued in length_notes; no off-band, sub-floor or unmeasured-loudness record enters to dodge that. Total runtime 76.4 min <=80, median length 8.3 min, nine of ten at >=5 min (Airplane Lesson 4'12\" reasoned in why). Remix/edit count is exactly two: Menq - Nick Warren & Nicolas Rada Remix and Levo - (Club Edit); counted against the cap as rendering tags. Valence: Pachamama's measured valence is 0.349 (brief table rounds it to 0.35), so it sits below the 0.35-0.45 hot band; no record is in that band; There's No Time at 0.462 is the sole record above 0.45 and is reasoned in its why; set median 0.24. Scored-trial notes: median reach 213,037 (target 150,000); four scored picks sit under 150,000 but above the 70,000 prior anchor (How Can I Let Go 80,743; Menq 87,353; There's No Time 104,085; Dust 112,647); exactly two unscored picks (Not on a Map, Riots — both measured tempo, energy, loudness); no rest-decay picks; one record per lead artist and no repeated collaborator token; BPM span 121.012-126.998 ascending on raw cache values, max step 2.0 BPM; windows used are 120-121, 122-123, 124-125 and 126-127 (118-119 unused). No live ids, no cut ids, no alternate versions, no lossy/compilation renderings. Builder seat: dry-run and strict_check only; nothing applied or written to Spotify; no commit or push. Budget: direct-command round, daily cap ignored per Soheil 2026-12-13; .state/api_budget.json was 22/75 before the dry run and every call remains counted."
+}

@@ -198,13 +198,14 @@ They live in the scheduler, not in this repo; `bin/install.sh` prints the lines 
 Without a scheduler, run `bin/rotate.sh` and `bin/nightly.sh` from your own cron — they are plain
 scripts, and both stay silent when there is nothing to do.
 
-**The rotation job runs the model-routing deck (Soheil, 2026-12-13).** The rotation job is pinned to `muse-ember-1.1-free` on `opencode-go`
+**The rotation job runs the model-routing deck (Soheil, 2026-12-14).** The rotation job is pinned to `deepseek-v4.1-flash` on `opencode-go`
 (model and provider set on the job, not inherited from the scheduler default) and holds the
 `terminal` toolset only. It delegates nothing: its pre-agent script runs the planner → builder →
-critic loop as isolated one-shots pinned by `tools/deck.json` (planner re-seated to Muse Ember 1.1
-because the company planner seat is fenced to company work), looping until each DUE lane is CLEARed
-or the rounds run out. This is personal curation, not task development: no company ticket gate,
-review tier or kanban rides along, and a set the critic still blocks is left unrotated.
+critic loop as isolated one-shots pinned by `tools/deck.json` (all three seats on `deepseek-v4.1-flash`
+on `opencode-go`; the planner uses `max` because the company planner seat `gpt-6.2-sol` is fenced to
+company work), looping until each DUE lane is CLEARed or the rounds run out. This is personal
+curation, not task development: no company ticket gate, review tier or kanban rides along, and a set
+the critic still blocks is left unrotated.
 
 **A removal is feedback — and now the whole edit is (Soheil, 2026-12-06 / 2026-12-08).** Taking a
 track out of a collection is the clearest statement the system gets, so `bin/rotate.sh` refreshes

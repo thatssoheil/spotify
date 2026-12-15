@@ -1,0 +1,134 @@
+{
+ "lane": "Trip",
+ "cycle": "2026-12-14",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "notes": [
+  "NIGHT DRIVE 2026-12-14: late-night dark pop, sung, a real beat under it, brightness excluded — full rotation, none of the 12 live ids (2026-12-13 set) appears; every id clears the applier registry (archive + never_again + all historically served lanes) — 66 of the 244 pool ids are applier-legal today (78 yesterday minus the 12 just served). Built from lanes/trip_candidates.txt per the planner plan §3; the regenerated brief pool (features_cache minus 4-day rest) intersects the applier-legal curated pool in only 3 ids, so the planner's pool+registry law governs — no id outside lanes/trip_candidates.txt was used.",
+  "close designed first: Molly Nilsson 'We're Never Coming Home' at 0.462 / valence 0.777 / -7.8 dB — a low-energy night close, the drive ending without uplift; opener trentemoller 'Moan - Trentemoller Remix' is the same low shape at the other end (0.441 / -14.3 dB, the set's quietest master).",
+  "arc (measured energies): 0.441 -> 0.559 -> 0.700 -> 0.710 -> 0.773 -> 0.692 -> 0.512 valley -> 0.727 -> 0.865 -> 0.890 crest at slot 10 -> 0.831 -> 0.462 close; median 0.705, 9 of 12 inside the advisory 0.10-0.80 band, zero at 0.90+. 60.5 min against the 65-minute cap. 12 records, 12 lead artists, one each. Long records kept low: Moan remix (7.4 min) and Crossfade mix (7.6 min) sit at 0.44 and 0.51.",
+  "feedback (planner §1-2): yesterday's 12 came back whole (0 cut, 0 reorder, 9 plays, +3.06) and the graded 24-cut row separates on no axis (position 4/4/4, energy overlapping, valence identical, length unmeasured, 0 of 12 cuts remixes) — so no register number changes; this set repeats the validated shape (bare low open, sung body, one late crest, stripped low close) with fresh records. No like-lead enters the set.",
+  "strict_check disclosure (zero-call gate run verbatim in the builder report): VERDICT FAIL on advisory lines only, each proven unreachable for this lane/pool rather than fixed by padding: (1) register median 0.70 over the advisory 0.55 — no 12 distinct leads from the 66 applier-legal ids reach it (only 4 usable leads <=0.55 inside 60-130 BPM: Vivaldi classical, Moan remix, a valence-0.967 record, Crossfade mix; yesterday's delivered set itself measured 0.66, so the median is compass not law under discovery mode); (2) descending/step BPM lines and slot 12 at 143.3 BPM outside 60-130 — Trip is allow_untempoed and feel-sequenced (_tempo_note, lane-no-tempo.md), sequenced by the planner-ratified arc instead; (3) per-character artist-credit FAILs — strict_check iterates plan artists as a list while the mandated Trip shape (20261201/20261213) stores a string, so it counts letters; the applier reads artists from the pool and shows 12 distinct artists. Everything Trip law actually gates passes: 12 pool ids, registry-clean, 12 distinct leads, 60.5 min <= 65, all masters <=-4.0 dB, zero at 0.90+."
+ ],
+ "tracks": [
+  {
+   "id": "7a4BMX5kI8P2CqXZrwoyrC",
+   "name": "Moan - Trentemøller Remix",
+   "artists": "trentemøller",
+   "bpm": 120.016,
+   "energy": 0.441,
+   "valence": 0.338,
+   "minutes": 7.42,
+   "why": "trentemøller opens bare at 0.44 / -14.3 dB — the quietest master in the set, a sung moan stretched over a held pulse; the head of the drive, not a groove"
+  },
+  {
+   "id": "2TOVLyiF8yqUY5xMFK7pJo",
+   "name": "All the Pretty Pieces",
+   "artists": "Kaleida",
+   "bpm": 120.02,
+   "energy": 0.559,
+   "valence": 0.362,
+   "minutes": 4.31,
+   "why": "Kaleida at 0.56 — close voice over a clipped beat, still minor and bruised; the set settling into its lane"
+  },
+  {
+   "id": "4Jv7lweGIUOFQ7Oq2AtAh9",
+   "name": "I Follow Rivers - The Magician Remix",
+   "artists": "Lykke Li, The Magician",
+   "bpm": 122.031,
+   "energy": 0.7,
+   "valence": 0.296,
+   "minutes": 4.66,
+   "why": "Lykke Li rebuilt by The Magician at 0.70 / valence 0.30 — the vocal rides rather than announces, the beat arriving under her"
+  },
+  {
+   "id": "7CER4Ukov8PCsU4ylHIIDb",
+   "name": "goods",
+   "artists": "iamamiwhoami, ionnalee",
+   "bpm": 120.139,
+   "energy": 0.71,
+   "valence": 0.612,
+   "minutes": 5.15,
+   "why": "iamamiwhoami at 0.71 — vowelly suspension, voice as texture over a slow pulse; mid-set brightness kept minor-key and nocturnal"
+  },
+  {
+   "id": "2g2Sy0FDOM6B5O8qcGeVnU",
+   "name": "Samsara (with Sevdaliza)",
+   "artists": "Anyma, Sevdaliza",
+   "bpm": 123.951,
+   "energy": 0.773,
+   "valence": 0.033,
+   "minutes": 4.39,
+   "why": "Anyma with Sevdaliza at 0.77 / valence 0.03 — the darkest valence in the body, weight without brightness"
+  },
+  {
+   "id": "4G60BJTF32klpYbEl8XTDi",
+   "name": "Stolen Glances (feat. Låpsley) [Extended]",
+   "artists": "Franky Wah, Låpsley",
+   "bpm": 120.009,
+   "energy": 0.692,
+   "valence": 0.694,
+   "minutes": 6.17,
+   "why": "Franky Wah with Låpsley at 0.69 — an extended sway, her voice kept close over a held groove; length earning its patience"
+  },
+  {
+   "id": "2QsgqAZ4SwuipP30znNeof",
+   "name": "Crossfade - Maceo Plex Mix",
+   "artists": "GusGus, Maceo Plex",
+   "bpm": 124.003,
+   "energy": 0.512,
+   "valence": 0.194,
+   "minutes": 7.57,
+   "why": "GusGus through Maceo Plex at 0.51 / -10.3 dB — the long quiet valley before the crest, 7.6 min at the set's floor loudness"
+  },
+  {
+   "id": "5BAJDNTutBFJL27pKunac1",
+   "name": "Shadow (Maceo Plex Remix)",
+   "artists": "Maceo Plex, Chromatics",
+   "bpm": 126.01,
+   "energy": 0.727,
+   "valence": 0.776,
+   "minutes": 4.98,
+   "why": "Maceo Plex rebuilding Chromatics at 0.73 — a shadow mix, topline kept dark under the pulse; the climb resumes after the valley"
+  },
+  {
+   "id": "5PXZlm9dBDA8dBXxle5Da8",
+   "name": "Better Times (feat. Låpsley)",
+   "artists": "KC Lights, Låpsley",
+   "bpm": 126.996,
+   "energy": 0.865,
+   "valence": 0.509,
+   "minutes": 3.32,
+   "why": "KC Lights with Låpsley at 0.865 — short by design (3.3 min) so the build passes rather than peaks; the step before the crest"
+  },
+  {
+   "id": "6btlSd2RiI8TnHXOYkCs4L",
+   "name": "Running to the Sea",
+   "artists": "Röyksopp, Susanne Sundfør",
+   "bpm": 122.914,
+   "energy": 0.89,
+   "valence": 0.302,
+   "minutes": 4.91,
+   "why": "Röyksopp with Susanne Sundfør at 0.89 / valence 0.30 — the one late crest at slot 10, her sung line carrying the weight; no brightness, nothing at 0.90+"
+  },
+  {
+   "id": "0aWhxzFrP2Yyz3CetJe0xE",
+   "name": "Pass This On",
+   "artists": "The Knife",
+   "bpm": 129.968,
+   "energy": 0.831,
+   "valence": 0.702,
+   "minutes": 3.8,
+   "why": "The Knife at 0.83 — the crest releasing into the close, clipped and nocturnal rather than triumphant"
+  },
+  {
+   "id": "41ExyRHV6Yib5ZsqIroFMn",
+   "name": "We're Never Coming Home",
+   "artists": "Molly Nilsson",
+   "bpm": 143.275,
+   "energy": 0.462,
+   "valence": 0.777,
+   "minutes": 3.79,
+   "why": "Molly Nilsson closes low at 0.46 / -7.8 dB — a stripping-down ending, the title said plainly; the car stops, nothing after it"
+  }
+ ]
+}

@@ -1,25 +1,26 @@
 {
  "model_policy": {
-  "note": "Spotify deck (Soheil, 2026-12-13): the model-routing seat shape, planner re-seated to Muse Ember 1.1 because the company planner seat is fenced to company work ('that is only for company work'). One-shots pin --model/--provider/--reasoning explicitly; no delegate_task, so no company seat is ever resolved. Briefs name the seat, never the model that fills it — this file is the only place ids are pinned.",
+  "note": "Spotify deck (Soheil, 2026-12-14): the default model-routing seat shape on opencode-go/deepseek-v4.1-flash for all three seats; the planner runs on deepseek-v4.1-flash at max because the company planner seat gpt-6.2-sol is fenced to company work. One-shots pin --model/--provider/--reasoning explicitly; no delegate_task, so no company seat is ever resolved. Briefs name the seat, never the model that fills it — this file is the only place ids are pinned.",
   "provider": "opencode-go",
   "seats": {
    "planner": {
-    "model": "muse-ember-1.1-free",
-    "reasoning_effort": "xhigh"
+    "model": "deepseek-v4.1-flash",
+    "reasoning_effort": "max"
    },
    "builder": {
-    "model": "muse-ember-1.1-free",
+    "model": "deepseek-v4.1-flash",
     "reasoning_effort": "high"
    },
    "critic": {
-    "model": "muse-ember-1.1-free",
-    "reasoning_effort": "xhigh"
+    "model": "deepseek-v4.1-flash",
+    "reasoning_effort": "max"
    }
   },
   "loop": {
    "max_rounds": 2,
    "stopping_rule": "critic CLEAR -> apply. Rounds exhausted on a BLOCK -> the lane is left unrotated and the finding quoted; no third set is authored."
-  }
+  },
+  "lane_budget_default_s": 3000
  },
  "trigger": {
   "note": "bin/rotate.sh --measure measures (likes refresh, like-leads, verdict scan, due read) and writes nothing. bin/deck.sh then runs the loop per DUE lane. bin/rotate.sh without --measure is the old mechanical path, kept for manual use only.",
@@ -34,8 +35,9 @@
    "applier": "python3 tools/apply_plan.py plans/deep-refresh-<YYYYMMDD>.json --dry | python3 tools/apply_plan.py plans/deep-refresh-<YYYYMMDD>.json",
    "plan_artifact": "plans/deep-refresh-<YYYYMMDD>.json",
    "brief_source": "tools/lanes.json Deep._brief/_register_note_20261213/_register_note_20261130 + skill/references/lane-identity-and-worlds.md (Deep row + 'Design from the setup')",
-   "fix_rule": "On a critic BLOCK the builder edits the flagged tracks only (same ids elsewhere untouched), re-dries, and the critic re-reads. Bounded by loop.max_rounds. Mechanical build_lane.py remains a pool inspector only for Deep: its pool is thin under hard gates (15 strict / 44 loosened, measured 2026-12-13), and a farthest-point span over a thin pool manufactures elimination picks — the designer reads the world and states per pick what makes it expensive rather than clever.",
-   "hard_gates_note": "2026-12-13: discovery OFF for Deep. The designed path runs apply_plan.py (hard register/loudness/floor gates) and the parent runs skill/scripts/strict_check.py before any write. Nothing reaches Spotify before a critic CLEAR."
+   "fix_rule": "On a critic BLOCK the builder edits the flagged tracks only (same ids elsewhere untouched), re-dries, and the critic re-reads. Bounded by loop.max_rounds. Mechanical build_lane.py remains a pool inspector only for Deep: its pool is thin under hard gates (15 strict / 44 loosened, measured 2026-12-13), and a farthest-point span over a thin pool manufactures elimination picks — the designer reads the world and states per pick what makes it expensive rather than clever. 2026-12-15 SCARED TRIAL: this lane now runs scoring_v1.mode=scored — taste gates are reported scores (apply_plan/strict WARN), validity still hard-fails. Judge world + arc + centroid score, not gate arithmetic; a sub-floor or off-band pick with a stated score cost and a world reason is CLEAR-able. See plans/trial-charter-20261215.md.",
+   "hard_gates_note": "2026-12-13: discovery OFF for Deep. The designed path runs apply_plan.py (hard register/loudness/floor gates) and the parent runs skill/scripts/strict_check.py before any write. Nothing reaches Spotify before a critic CLEAR. 2026-12-15 SCARED TRIAL: this lane now runs scoring_v1.mode=scored — taste gates are reported scores (apply_plan/strict WARN), validity still hard-fails. Judge world + arc + centroid score, not gate arithmetic; a sub-floor or off-band pick with a stated score cost and a world reason is CLEAR-able. See plans/trial-charter-20261215.md.",
+   "lane_budget_s": 4200
   },
   "Broken": {
    "kind": "designed",
@@ -43,8 +45,9 @@
    "applier": "python3 tools/apply_plan.py plans/broken-refresh-<YYYYMMDD>.json --dry | python3 tools/apply_plan.py plans/broken-refresh-<YYYYMMDD>.json",
    "plan_artifact": "plans/broken-refresh-<YYYYMMDD>.json",
    "brief_source": "tools/lanes.json Broken._brief/_register_note/_hard_gate_note_20261213 + skill/references/lane-identity-and-worlds.md (Broken row)",
-   "fix_rule": "On a critic BLOCK the builder edits the flagged tracks only (same ids elsewhere untouched), re-dries with apply_plan.py --dry AND skill/scripts/strict_check.py, and the critic re-reads. Broken's register is the sad-adrenaline band (0.55-0.97 energy, median <=0.90, <=2 above 0.92, loudness <=-8 dB, valence <=0.50 with set median <=0.35): the critic blocks happy records (high valence however hard) and quiet records (low energy however sad) alike. Mechanical build_lane.py Broken is a pool inspector only.",
-   "fallback": "If the hard-gated pool cannot stand up 8 argued records, the lane stays unrotated under the stopping rule; harvest electro/Detroit names into the roster rather than relaxing the band."
+   "fix_rule": "On a critic BLOCK the builder edits the flagged tracks only (same ids elsewhere untouched), re-dries with apply_plan.py --dry AND skill/scripts/strict_check.py, and the critic re-reads. Broken's register is the sad-adrenaline band (0.55-0.97 energy, median <=0.90, <=2 above 0.92, loudness <=-8 dB, valence <=0.50 with set median <=0.35): the critic blocks happy records (high valence however hard) and quiet records (low energy however sad) alike. Mechanical build_lane.py Broken is a pool inspector only. 2026-12-15 SCARED TRIAL: this lane now runs scoring_v1.mode=scored — taste gates are reported scores (apply_plan/strict WARN), validity still hard-fails. Judge world + arc + centroid score, not gate arithmetic; a sub-floor or off-band pick with a stated score cost and a world reason is CLEAR-able. See plans/trial-charter-20261215.md.",
+   "fallback": "If the hard-gated pool cannot stand up 8 argued records, the lane stays unrotated under the stopping rule; harvest electro/Detroit names into the roster rather than relaxing the band.",
+   "lane_budget_s": 4200
   },
   "Trip": {
    "kind": "designed",
@@ -52,15 +55,17 @@
    "applier": "python3 tools/trip_colombia_apply.py plans/trip-refresh-<YYYYMMDD>.json --dry | python3 tools/trip_colombia_apply.py plans/trip-refresh-<YYYYMMDD>.json",
    "brief_source": "skill/SKILL.md + skill/references/lane-no-tempo.md + tools/lanes.json Trip._brief/_discovery_note/_opener_note; pool lanes/trip_candidates.txt",
    "fix_rule": "On a critic BLOCK the builder edits the flagged tracks only (same ids elsewhere untouched), re-dries, and the critic re-reads. Bounded by loop.max_rounds.",
-   "plan_artifact": "plans/trip-refresh-<YYYYMMDD>.json"
+   "plan_artifact": "plans/trip-refresh-<YYYYMMDD>.json",
+   "lane_budget_s": 2400
   },
   "Gilt": {
    "kind": "designed",
    "builder": "author plans/gilt-refresh-<YYYYMMDD>.json (shape: plans/gilt-refresh-20261208.json; reference sets: plans/gilt-refresh-20261212.json + plans/gilt-refresh-20261211-night.json)",
    "applier": "python3 tools/apply_plan.py plans/gilt-refresh-<YYYYMMDD>.json --dry | python3 tools/apply_plan.py plans/gilt-refresh-<YYYYMMDD>.json",
    "brief_source": "tools/lanes.json Gilt.brief/_setup_note/_register_note/_valence_note/_band_note/_register_note_20261213 + skill/references/lane-identity-and-worlds.md (Gilt row)",
-   "fix_rule": "On a critic BLOCK the builder edits the flagged tracks only (same ids elsewhere untouched), re-dries with apply_plan.py --dry AND skill/scripts/strict_check.py, and the critic re-reads. Gilt gained a hard register 2026-12-13 (band 0.60-0.90, median <=0.85, <=2 above 0.85, loudness <=-8 dB, valence <=0.80) — the designer picks by world (glossy, expensive, motif/hook not drop) inside that register; the critic blocks the festival crest and the cheap records the numbers pass.",
-   "plan_artifact": "plans/gilt-refresh-<YYYYMMDD>.json"
+   "fix_rule": "On a critic BLOCK the builder edits the flagged tracks only (same ids elsewhere untouched), re-dries with apply_plan.py --dry AND skill/scripts/strict_check.py, and the critic re-reads. Gilt gained a hard register 2026-12-13 (band 0.60-0.90, median <=0.85, <=2 above 0.85, loudness <=-8 dB, valence <=0.80) — the designer picks by world (glossy, expensive, motif/hook not drop) inside that register; the critic blocks the festival crest and the cheap records the numbers pass. 2026-12-15 SCARED TRIAL: this lane now runs scoring_v1.mode=scored — taste gates are reported scores (apply_plan/strict WARN), validity still hard-fails. Judge world + arc + centroid score, not gate arithmetic; a sub-floor or off-band pick with a stated score cost and a world reason is CLEAR-able. See plans/trial-charter-20261215.md.",
+   "plan_artifact": "plans/gilt-refresh-<YYYYMMDD>.json",
+   "lane_budget_s": 4200
   }
  },
  "inputs": {

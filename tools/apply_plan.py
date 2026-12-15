@@ -66,15 +66,30 @@ def fail(msg):
 # hard is what makes a mix invalid rather than unfashionable: ids, duplicates, served records,
 # tempo order and the 2.5 BPM step, the lane's BPM band, length bounds, and compilation/radio
 # renderings (his own veto).
+#
+# SCORED MODE (2026-12-15 restrategize trial, Soheil approved): lanes declaring
+# scoring_v1.mode == "scored" get the same lift as discovery for TASTE gates
+# (reach floor, valence, loudness, register, energy jump/fall, window density,
+# artist cap, tail) — reported with measured numbers, never a veto — because
+# the trial tests scored selection by listening, and a binary gate veto would
+# silently re-impose the old conjunction. Validity hard-fails stay hard:
+# missing/duplicate ids, served-before (with scoring-mode recency decay, see
+# scored_banned), full-rotation live holds, count bounds, frozen/grow-only,
+# compilation/radio renderings, and read-back. Tempo verification, BPM band,
+# step and per-record length become reported warnings in scored mode too:
+# an unmeasured or slightly-off-band record costs score, it does not void
+# the set. The critic seat judges world + arc; this referee judges validity.
 DISCOVERY = False
+SCORED = False
 WARNINGS = []
+SCORED_REPORTS = []
 
 
 def gate(msg):
-    """A taste gate: advisory in a discovery lane, fatal otherwise."""
-    if DISCOVERY:
+    """A taste gate: advisory in a discovery/scored lane, fatal otherwise."""
+    if DISCOVERY or SCORED:
         WARNINGS.append(str(msg))
-        print('WARN (discovery):', str(msg)[:190])
+        print(f'WARN ({"discovery" if DISCOVERY else "scored"}):', str(msg)[:190])
         return
     fail(msg)
 
@@ -94,8 +109,9 @@ def main():
         pid = plan.get('playlist_id')
     tracks = plan.get('tracks') or []
     cfg_lane = json.load(open(LANES_PATH)).get(lane or '', {})   # lane config, needed by the guards below
-    global DISCOVERY
+    global DISCOVERY, SCORED
     DISCOVERY = bool(cfg_lane.get('discovery'))
+    SCORED = bool((cfg_lane.get('scoring_v1') or {}).get('mode') == 'scored')
     # ROTATION EXCEPTIONS - records the OWNER put on the playlist himself between cycles. The
     # standing rule is full rotation so his ears do not get bored; a record he added this morning is
     # the opposite of bored, so the lane may name it here and the rotation guard lets it through.
@@ -146,6 +162,24 @@ def main():
         fail(f'{len(tracks)} tracks is outside {_lo_n}-{_hi_n}')
 
     banned = served.banned(cfg=cfg_lane)
+    if SCORED:
+        # Recency decay (2026-12-15): in scored mode the rest window is a
+        # penalty horizon, not a ban. Records served 3..repeat_days ago are
+        # allowed again (reported as decay picks with their age); never_again
+        # (owner cuts) and records inside the 3-day floor stay banned.
+        # The floor is the trial cadence guard: nothing returns within 3 days
+        # of serving, so a set is always heard before its records can recur.
+        _smap = served.served_map()
+        _floor_days = 3
+        _decayed = set()
+        for _tid, _when in _smap.items():
+            _age = (served.dt.date.today() - _when).days
+            if _floor_days <= _age < served.repeat_days(cfg_lane):
+                _decayed.add(_tid)
+        _decayed -= set((served.load().get('never_again') or []))
+        banned -= _decayed
+        print(f'scored recency decay: {len(_decayed)} resting record(s) eligible again '
+              f'(age {_floor_days}..{served.repeat_days(cfg_lane)}d; never_again excluded)')
     print(f'rest window: {served.repeat_days(cfg_lane)} days — {len(banned)} record(s) still resting or cut')
     # a track already in THIS lane may be held; that is not a repeat (and under full rotation the
     # plan has already been refused if it tries, so this only matters for an old blend plan)
@@ -456,7 +490,15 @@ def main():
         f = FEAT.get(t['id']) or {}
         return f'{eff_bpm(f["tempo"], lane):.1f}' if f.get('tempo') else '—'
     if WARNINGS:
-        print(f'{len(WARNINGS)} taste gate(s) reported, none blocking (discovery mode)')
+        print(f'{len(WARNINGS)} taste gate(s) reported, none blocking ({"discovery" if DISCOVERY else "scored" if SCORED else "hard"})')
+    if SCORED:
+        _pops = sorted(p for p in (FEAT.get(t['id'], {}).get('pop') for t in tracks) if isinstance(p, int))
+        _med_pop = _pops[len(_pops) // 2] if _pops else None
+        _target = (cfg_lane.get('scoring_v1') or {}).get('reach_median_target')
+        print(f'[scored] median reach {_med_pop:,} (target {_target:,})' if _med_pop and _target else f'[scored] median reach {_med_pop:,}')
+        _ens = sorted(e for e in (FEAT.get(t['id'], {}).get('energy') for t in tracks) if isinstance(e, (int, float)))
+        if _ens:
+            print(f'[scored] energy median {_ens[len(_ens)//2]:.2f} span {_ens[0]:.2f}-{_ens[-1]:.2f}')
     print(f'OK {lane}: {len(tracks)} tracks, '
           f'{_bpm(tracks[0])} -> {_bpm(tracks[-1])} BPM, '
           f'{len(seen_art)} artists')

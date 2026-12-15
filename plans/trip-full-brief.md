@@ -1,6 +1,6 @@
 # Design brief — Trip
 
-Lane file: `/home/thatssoheil/Music/spotify/plans/trip-20261214.json`
+Lane file: `/home/thatssoheil/Music/spotify/plans/trip-20261215.json`
 Playlist id: `08045rJHF7CwPDhNm6AoKe`
 Target length: **10 tracks**
 Working BPM window: 118.0–127.0
@@ -68,20 +68,20 @@ He enjoys the head of a set and not all the way along, and the reason is structu
 
 **Read the position, not just the play.** He runs a set from the top, so positions 0-1 are heard by default and a play there is routine, not preference. A play past the halfway point, or a repeat anywhere, is the real signal. A tail track with no plays says nothing about taste — he simply did not get that far.
 
-- 2026-12-14T08:34 — **Nite Eye** — Jimmy Whoo, Sabrina Bellaouel, Loubenski  
-- 2026-12-14T08:30 — **Mystified** — System Olympia  
-- 2026-12-14T08:25 — **City of Atlantis** — Molly Nilsson  [Trip #6] — deep play, strong signal
-- 2026-12-14T06:53 — **Freeway Crush** — Ruby Haunt  
-- 2026-12-14T06:47 — **Nite Eye** — Jimmy Whoo, Sabrina Bellaouel, Loubenski  
-- 2026-12-14T06:44 — **Mystified** — System Olympia  
-- 2026-12-14T06:39 — **City of Atlantis** — Molly Nilsson  [Trip #6] — deep play, strong signal
-- 2026-12-13T20:34 — **I Hope You Die** — Molly Nilsson  
-- 2026-12-13T20:30 — **Temps De Chaos** — Galatée  
-- 2026-12-13T20:27 — **One of the Girls** — Otha  
-- 2026-12-13T20:24 — **I'm Not Your Dog** — Baxter Dury  
-- 2026-12-13T20:21 — **This World Couldn’t See Us** — Nabihah Iqbal  
-- 2026-12-13T20:17 — **Mountain Time** — Molly Nilsson  
-- 2026-12-13T20:13 — **On Division St** — Nation of Language  
+- 2026-12-15T00:28 — **TST** — Yo Speed  
+- 2026-12-14T21:57 — **Muita** — Yo Speed  
+- 2026-12-14T21:52 — **San Junipero - Edmondson Remix** — Kassian, Edmondson  
+- 2026-12-14T21:47 — **Only Thing** — Debba  
+- 2026-12-14T21:37 — **Memento** — Saaren, Keymonkey  
+- 2026-12-14T21:34 — **Liquid Reflections** — Yo Speed  
+- 2026-12-14T21:27 — **City of Atlantis** — Molly Nilsson  [Trip #6] — deep play, strong signal
+- 2026-12-14T21:24 — **Zulu** — Stephan Bodzin  [Gilt #3]
+- 2026-12-14T21:16 — **Big Devil Energy** — Fonzo  
+- 2026-12-14T21:10 — **Zone 1 to 6000** — Nabihah Iqbal  
+- 2026-12-14T21:06 — **Freeway Crush** — Ruby Haunt  
+- 2026-12-14T21:01 — **Nite Eye** — Jimmy Whoo, Sabrina Bellaouel, Loubenski  
+- 2026-12-14T20:58 — **Mystified** — System Olympia  
+- 2026-12-14T20:53 — **City of Atlantis** — Molly Nilsson  [Trip #6] — deep play, strong signal
 
 ## Tracks he rejected (never design near these)
 
@@ -148,9 +148,9 @@ He enjoys the head of a set and not all the way along, and the reason is structu
 - ['Baril'] (23 plays)
 - ['YokoO', 'Retza'] (18 plays)
 - ['Rodriguez Jr.', 'Liset Alea', 'RJLA'] (17 plays)
+- Yo Speed (17 plays)
 - ['Nico Morano', 'Mewhy'] (16 plays)
 - ['Client_03'] (16 plays)
-- ['Harrison BDP'] (14 plays)
 
 ## What he did to the last set (delivered 2026-12-12, scanned 2026-12-13)
 
@@ -4172,7 +4172,7 @@ No new like reads like this lane today — design from the pool and the feedback
 
 `?` in energy/valence means the record has no trackify audio features — treat it as unproven on the register rule rather than as a safe pick, and never lean on one to satisfy `register_in_band_min`.
 ## Output contract
-Write this JSON to `/home/thatssoheil/Music/spotify/plans/trip-20261214.json` and print nothing else:
+Write this JSON to `/home/thatssoheil/Music/spotify/plans/trip-20261215.json` and print nothing else:
 ```json
 {
   "lane": "Trip",

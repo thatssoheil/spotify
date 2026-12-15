@@ -1,0 +1,134 @@
+{
+ "lane": "Trip",
+ "cycle": "2026-12-15",
+ "playlist_id": "08045rJHF7CwPDhNm6AoKe",
+ "notes": [
+  "NIGHT DRIVE 2026-12-15: late-night dark pop, sung, real beat under it, brightness excluded — full rotation, none of the 12 live 2026-12-13 ids, none of the 12 never_again cuts, zero base-title versions already served in Trip (all 8 colliding ids from planner §4 banned, including Lykke Li 'I Follow Rivers' remix).",
+  "Pool: lanes/trip_candidates.txt only (244 ids; 66 applier-legal today after archive/never_again/all-lane registry + live exclusion; 58 after the 8 title-version collisions and 2 over the -4.0 dB ceiling). The regenerated plans/trip-full-brief.md (features_cache, discovery pool 3965) intersects the applier's curated pool in only 3 legal ids, so the planner's pool+registry law in §3 governs as it did on 2026-12-14; no id outside lanes/trip_candidates.txt was used.",
+  "Arc (measured energies): 0.441 -> 0.689 -> 0.729 -> 0.858 -> 0.389 valley -> 0.512 -> 0.643 -> 0.784 -> 0.801 -> 0.890 crest at slot 10 -> 0.847 -> 0.311 close; median 0.709, 8 of 12 inside the advisory 0.10-0.80 band, one late crest at 0.89 and zero at 0.90+, masters all <= -4.0 dB (loudest -5.49 dB), 64.6 min against the 65-minute cap. 12 records, 12 distinct lead artists and 12 distinct credit tokens, one record per lead.",
+  "Valence: dark at both ends (opener 0.338, close 0.132) and in the body's weight (Crossfade 0.194, Long Division 0.234, Marble House 0.253), mid-set liftheld at 0.51-0.60 (Popcorn 0.587, Love 0.603, Lady 0.51), no bright valence.",
+  "close designed first: Kaleida '99 Luftballons' at 0.311 / valence 0.132 / -9.4 dB — a stripped, hollow cover ending in the quiet; opener trentemoller 'Moan - Trentemoller Remix' is the same bare shape at the head (0.441 / -14.3 dB, quietest master). No like-lead enters the set. Nothing written: dry-run only; API spend counted in .state/api_budget.json (direct-command round, cap ignored per 2026-12-13)."
+ ],
+ "tracks": [
+  {
+   "id": "7a4BMX5kI8P2CqXZrwoyrC",
+   "name": "Moan - Trentemøller Remix",
+   "artists": "trentemøller",
+   "bpm": 120.016,
+   "energy": 0.441,
+   "valence": 0.338,
+   "minutes": 7.42,
+   "why": "trentemøller opens bare: a sung moan stretched over a held pulse, the quietest master in the set — close voice and space, not a groove, so the drive starts with the room still dark."
+  },
+  {
+   "id": "6qrQYZD0Uac0ySdHtGpkv0",
+   "name": "kill",
+   "artists": "iamamiwhoami, ionnalee",
+   "bpm": 164.961,
+   "energy": 0.689,
+   "valence": 0.295,
+   "minutes": 6.45,
+   "why": "iamamiwhoami and ionnalee pick the pulse up with 'kill' — vowelly voice as texture over a clipped beat, still minor and unhurried, the first real motion under the vocal."
+  },
+  {
+   "id": "72oOVAyt2QyHSg7TezuI6G",
+   "name": "Popcorn (feat. Sylvie Kreusch)",
+   "artists": "Warhaus, Sylvie Kreusch",
+   "bpm": 159.962,
+   "energy": 0.729,
+   "valence": 0.587,
+   "minutes": 3.95,
+   "why": "Warhaus brings 'Popcorn' with Sylvie Kreusch — a smoky, close-miked duet with a strutting bass under it; the body finds its sway without brightening."
+  },
+  {
+   "id": "7hv8JqWqn3qa8Jd2zwC7i6",
+   "name": "Long Division",
+   "artists": "Drab Majesty",
+   "bpm": 95.995,
+   "energy": 0.858,
+   "valence": 0.234,
+   "minutes": 5.07,
+   "why": "Drab Majesty's 'Long Division' is the set's cold-wave shadow — Andrew Clinco's low, nearly motionless croon over a drum machine, a cold bass pulse and glassy guitar, the title's image of a love split apart, a sinister dark-pop pressure that darkens the middle of the drive before it drops into the valley."
+  },
+  {
+   "id": "7MRo5TOD0xHMHO5MbvAEVD",
+   "name": "I'm That Guy",
+   "artists": "Agar Agar",
+   "bpm": 182.093,
+   "energy": 0.389,
+   "valence": 0.376,
+   "minutes": 7.48,
+   "why": "Agar Agar pull the room down with 'I'm That Guy' — a long, low synth-and-voice sigh; the slow valley where the set breathes before climbing."
+  },
+  {
+   "id": "2QsgqAZ4SwuipP30znNeof",
+   "name": "Crossfade - Maceo Plex Mix",
+   "artists": "GusGus, Maceo Plex",
+   "bpm": 124.003,
+   "energy": 0.512,
+   "valence": 0.194,
+   "minutes": 7.57,
+   "why": "GusGus through Maceo Plex strip 'Crossfade' to a deep, patient groove — the extended quiet valley, voice kept far back under the bass."
+  },
+  {
+   "id": "7LFx31p9LQSHI4cMBmEVSM",
+   "name": "Marble House",
+   "artists": "The Knife",
+   "bpm": 179.58,
+   "energy": 0.643,
+   "valence": 0.253,
+   "minutes": 5.32,
+   "why": "The Knife's 'Marble House' climbs out of the valley — hollow steel-drum tintinnabulation and a cool vocal, dark and strange as the pulse returns."
+  },
+  {
+   "id": "1IesKcUWiQOO4yfZSwTerZ",
+   "name": "Love",
+   "artists": "Talisco",
+   "bpm": 130.045,
+   "energy": 0.784,
+   "valence": 0.603,
+   "minutes": 3.07,
+   "why": "Talisco's 'Love' turns the corner — a brooding, minor-key croon over a tight beat, the step where the set leans forward again."
+  },
+  {
+   "id": "6A0HCasA3wYWJUmpr76Q3u",
+   "name": "Lady",
+   "artists": "Chromatics",
+   "bpm": 101.202,
+   "energy": 0.801,
+   "valence": 0.51,
+   "minutes": 5.13,
+   "why": "Chromatics' 'Lady' is glossy midnight synth-pop — her flat close vocal riding a slow pulse, the last warm climb before the crest."
+  },
+  {
+   "id": "6btlSd2RiI8TnHXOYkCs4L",
+   "name": "Running to the Sea",
+   "artists": "Röyksopp, Susanne Sundfør",
+   "bpm": 122.914,
+   "energy": 0.89,
+   "valence": 0.302,
+   "minutes": 4.91,
+   "why": "Röyksopp with Susanne Sundfør deliver 'Running to the Sea' as the one late crest — her wide sung line over a rising, dark electronic swell; the hardest record of the set and nothing above it."
+  },
+  {
+   "id": "0OE0QajJObtUSqc3bySLSw",
+   "name": "NOT GUILTY",
+   "artists": "Minuit Machine",
+   "bpm": 131.976,
+   "energy": 0.847,
+   "valence": 0.369,
+   "minutes": 4.38,
+   "why": "Minuit Machine's 'NOT GUILTY' releases the crest into cold-wave pulse — stern close voice and a dry drum machine, leaving the room darker than it found it."
+  },
+  {
+   "id": "77niDecCp5SnrqVhhxYWqU",
+   "name": "99 Luftballons",
+   "artists": "Kaleida",
+   "bpm": 133.775,
+   "energy": 0.311,
+   "valence": 0.132,
+   "minutes": 3.91,
+   "why": "Kaleida close on '99 Luftballons' stripped to a slow, hollow synth-and-voice reading — low and bare, the car stopping in the quiet it started in."
+  }
+ ]
+}

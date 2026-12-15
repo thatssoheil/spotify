@@ -3,11 +3,12 @@
 #
 # Called by the 08:00 job (spotify-daily-rotation) AFTER bin/rotate.sh --measure
 # has measured (its output is saved at plans/deck-measure-<date>.txt, which the
-# planner reads). The deck is the model-routing seat shape with the planner
-# re-seated (Soheil, 2026-12-13): the company planner seat is fenced to company
-# work, so every seat here pins its own model on the command line and no company
-# seat is ever resolved. tools/deck.json is the map; this script reads it, never
-# hardcodes ids twice. Seats run as isolated one-shots (the proven A/B shape).
+# planner reads). The deck is the default model-routing seat shape on
+# opencode-go/deepseek-v4.1-flash for all three seats (Soheil, 2026-12-14); the
+# company planner seat gpt-6.2-sol is fenced to company work, so the planner here
+# also runs deepseek-v4.1-flash. Every seat pins its own model on the command line
+# and no company seat is ever resolved. tools/deck.json is the map; this script
+# reads it, never hardcodes ids twice. Seats run as isolated one-shots.
 #
 #   bin/deck.sh            run the loop for each DUE lane
 #   bin/deck.sh Deep       run the loop for one lane (manual / forced rounds)
@@ -53,13 +54,36 @@ P_MODEL="$(cfg model_policy.seats.planner.model)";  P_EFF="$(cfg model_policy.se
 B_MODEL="$(cfg model_policy.seats.builder.model)";  B_EFF="$(cfg model_policy.seats.builder.reasoning_effort)"
 C_MODEL="$(cfg model_policy.seats.critic.model)";   C_EFF="$(cfg model_policy.seats.critic.reasoning_effort)"
 MEASURE="plans/deck-measure-${TODAY}.txt"
+# Per-lane wall-clock budget (2026-12-15 restrategize trial): one lane's two
+# rounds must not starve the rest of the day — the 2026-12-15 08:00 run hit
+# the 3600s job timeout after Deep alone (08:00-09:02) and Broken/Trip never
+# ran. Each lane gets LANE_BUDGET_S seconds across all its arms; on expiry
+# the lane parks (.blocked / untouched) and the loop moves on.
+LANE_BUDGET_DEFAULT_S="${LANE_BUDGET_DEFAULT_S:-1800}"
+LANE_BUDGET_S=0
+LANE_DEADLINE=0
 
 # One seat arm. $1=model $2=effort $3=brief-file. Final text on stdout; the
 # session id rides stderr (log file kept for the usage join).
+# Bounded by the per-lane deadline: an arm that would overrun the lane
+# budget is killed at the deadline and returns failure, so the loop parks
+# the lane and moves to the next DUE lane instead of eating the day.
 arm() {
-  timeout 2400 "$HERMES" chat --oneshot -Q --yolo --accept-hooks \
-    --provider "$PROVIDER" -m "$1" --reasoning "$2" --source tool \
-    --query-file "$3" --in "$ROOT" 2>"/tmp/deck-$$.log"
+  local model="$1" effort="$2" brief="$3" seat_cap="${4:-0}"
+  local now_left=$(( LANE_DEADLINE - $(date +%s) ))
+  if [ "$now_left" -le 0 ]; then
+    return 124
+  fi
+  # Seat caps (2026-12-15): planner+builder used to eat the whole lane budget and
+  # the critic was killed mid-read ("critic arm returned no verdict") on both Deep
+  # and Trip. Each seat now has a slice of the lane budget so the critic always
+  # has room to finish its blind read.
+  local tmo=$now_left
+  if [ "$seat_cap" -gt 0 ] && [ "$seat_cap" -lt "$tmo" ]; then tmo=$seat_cap; fi
+  if [ "$tmo" -gt 2400 ]; then tmo=2400; fi
+  timeout "$tmo" "$HERMES" chat --oneshot -Q --yolo --accept-hooks \
+    --provider "$PROVIDER" -m "$model" --reasoning "$effort" --source tool \
+    --query-file "$brief" --in "$ROOT" 2>"/tmp/deck-$$.log"
 }
 
 lane_kind() { python3 -c "
@@ -122,6 +146,25 @@ for LNAME in "${LANES[@]}"; do
 
   echo "== deck: $L ($KIND) =="
 
+  # per-lane budget from deck.json (designed lanes need planner+builder+critic);
+  # the 2026-12-15 11:00 Deep run starved its critic with a flat 1500s.
+  if [ -z "${LANE_BUDGET_S:-}" ] || [ "${LANE_BUDGET_OVERRIDE:-0}" != "1" ]; then
+    LANE_BUDGET_S="$(python3 -c "
+import json
+d = json.load(open('$ROOT/tools/deck.json'))
+print(int((d.get('lanes', {}).get('$L', {}) or {}).get('lane_budget_s') or d.get('model_policy', {}).get('lane_budget_default_s') or 1800))" 2>/dev/null || echo 1800)"
+  fi
+  LANE_DEADLINE=$(( $(date +%s) + LANE_BUDGET_S ))
+  # measured 2026-12-15: planner 10-16 min, builder 9-11 min, critic 5-8 min.
+  # A 30% builder cap (540s at 1800s) killed both Broken and Gilt builders.
+  # observed 2026-12-15: planner 10-16 min, builder 10-20+ min (Broken/Gilt hit
+  # an 18-min cap), critic 5-8 min. Caps only bound an arm; LANE_DEADLINE is the
+  # real total. Give the builder the room it actually uses.
+  SEAT_CAP_P=$(( LANE_BUDGET_S * 30 / 100 ))
+  SEAT_CAP_B=$(( LANE_BUDGET_S * 55 / 100 ))
+  SEAT_CAP_C=$(( LANE_BUDGET_S * 35 / 100 ))
+  echo "deck: $L — lane budget ${LANE_BUDGET_S}s (planner≤${SEAT_CAP_P}s builder≤${SEAT_CAP_B}s critic≤${SEAT_CAP_C}s)"
+
   # Snapshot the artifact so a BLOCK-exhausted lane can be left exactly as found
   # (a mechanical --dry overwrites lanes/<lane>.json; a designed plan is new).
   BACKUP=""
@@ -170,7 +213,7 @@ $BUILD_LINES
 Reply with exactly:
 DECK_PLAN_OK $L <set size>
 EOF
-  POUT="$(arm "$P_MODEL" "$P_EFF" "$PBRIEF")" || POUT=""
+  POUT="$(arm "$P_MODEL" "$P_EFF" "$PBRIEF" "$SEAT_CAP_P")" || POUT=""
   rm -f "$PBRIEF"
   if ! printf '%s' "$POUT" | grep -q "DECK_PLAN_OK"; then
     echo "deck: $L — planner arm failed (no DECK_PLAN_OK); lane left alone"
@@ -214,7 +257,7 @@ Report: the dry-run output VERBATIM (every line, including any refusal you
 fixed and the final clean run). Reply ends with exactly:
 DECK_DRY_OK $L
 EOF
-    BOUT="$(arm "$B_MODEL" "$B_EFF" "$BBRIEF")" || BOUT=""
+    BOUT="$(arm "$B_MODEL" "$B_EFF" "$BBRIEF" "$SEAT_CAP_B")" || BOUT=""
     rm -f "$BBRIEF"
     if ! printf '%s' "$BOUT" | grep -q "DECK_DRY_OK"; then
       echo "deck: $L — builder dry arm failed; lane left alone"
@@ -265,7 +308,7 @@ Write $CRIT with exactly one verdict line, then stop:
 
 Stop at the first BLOCK; do not hunt for more. Reply with that same verdict line.
 EOF
-    COUT="$(arm "$C_MODEL" "$C_EFF" "$CBRIEF")" || COUT=""
+    COUT="$(arm "$C_MODEL" "$C_EFF" "$CBRIEF" "$SEAT_CAP_C")" || COUT=""
     rm -f "$CBRIEF"
     if printf '%s' "$COUT" | grep -q "^CLEAR"; then
       VERDICT="clear"
@@ -323,7 +366,7 @@ Report: the apply output verbatim (including the read-back line) and the
 rotate.py line proving the clock. Reply ends with exactly:
 DECK_BUILD_OK $L
 EOF
-    AOUT="$(arm "$B_MODEL" "$B_EFF" "$ABRIEF")" || AOUT=""
+    AOUT="$(arm "$B_MODEL" "$B_EFF" "$ABRIEF" "$SEAT_CAP_B")" || AOUT=""
     rm -f "$ABRIEF"
     if printf '%s' "$AOUT" | grep -q "DECK_BUILD_OK"; then
       echo "deck: $L — applied (round $ROUND)"

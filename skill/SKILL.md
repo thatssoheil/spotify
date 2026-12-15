@@ -56,16 +56,17 @@ every day.
 `tools/rotation.json` is the authority on which lanes run themselves. Every other lane is manual:
 the job measures it and reports it, and must never write to it.
 
-**The rotation job runs the model-routing deck (Soheil, 2026-12-13).** `spotify-daily-rotation`
-carries an explicit model pin — `muse-ember-1.1-free` on `opencode-go`, effort `high` — and the
+**The rotation job runs the model-routing deck (Soheil, 2026-12-14).** `spotify-daily-rotation`
+carries an explicit model pin — `deepseek-v4.1-flash` on `opencode-go`, effort `high` — and the
 `terminal` toolset alone; the paused `spotify-daily-lanes` still carries its old
 `deepseek-v4.1-flash` pin. The job delegates nothing: its pre-agent script
 (`spotify-deck.sh` → `bin/rotate.sh --measure` → `bin/deck.sh`) runs the planner → builder →
 critic loop as isolated one-shots pinned by `tools/deck.json`, looping until each DUE lane is
-CLEARed or the rounds run out. The planner seat is re-seated to Muse Ember 1.1 because the
-company planner seat is fenced to company work and is never resolved for this repo; the loop
-carries no company ticket gate, review tier or kanban. A set the critic still blocks after the
-last round is left unrotated and the finding is reported, not escalated to another model.
+CLEARed or the rounds run out. All three seats run `deepseek-v4.1-flash` on `opencode-go`
+(planner `max`, builder `high`, critic `max`) because the company planner seat `gpt-6.2-sol`
+is fenced to company work and is never resolved for this repo; the loop carries no company
+ticket gate, review tier or kanban. A set the critic still blocks after the last round is left
+unrotated and the finding is reported, not escalated to another model.
 
 **A removal is a verdict, and the rest of his edit is read too (Soheil, 2026-12-06 / 2026-12-08).**
 When he takes a track out of a lane, that is the system's strongest taste signal, and it is read
