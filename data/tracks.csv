@@ -570,7 +570,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 0T4WucSjECHrQKzsuaXCUd,"Mozart: String Quartet No. 19 in C Major, Op. 10 No. 6, K. 465 ""Dissonance"": II. Andante cantabile","['Wolfgang Amadeus Mozart', 'Alban Berg Quartett']",,,,466106,2026-11-18T15:18:38
 0T5TOmR4kSYHWioYmU72bH,In the Eastern Wild,"['Abul Mogard', 'Rafael Anton Irisarri']",,,,376040,2026-11-12T20:52:06
 0TBBdMFa0pr4nV3adpdQ9T,Crree Galaxy Jam,"Mr. Blix, Blixaboy",,,,296901,2026-11-12T21:15:09
-0TFrtmuoWyGdqP6c5pL6Bg,1310Clap,['James Shinra'],,,,178248,2026-11-07T01:58:59
+0TFrtmuoWyGdqP6c5pL6Bg,1310Clap,James Shinra,,,,178248,2026-11-07T01:58:59
 0TNsbNASKxYwkZZ9RlEMA7,"The Well-Tempered Clavier, Book 1: Prelude No. 1 in C Major, BWV 846/1 - Recorded 2008","['Johann Sebastian Bach', 'Angela Hewitt']",,,,140569,2026-11-18T15:18:38
 0TS5b5bVfUtGi2VOimdjIH,Todos tenemos hogar,['Los Pirañas'],,,,223488,2026-11-16T12:53:00
 0TTeoiKIIqbPWkW8a2NrTh,Sleepwalk,['Henry Saiz'],,,,333925,2026-11-16T15:23:32
@@ -1214,7 +1214,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 0zoxJVYrOa1a8GyOn7rayI,Otium,['Zzzzra'],,,,295269,2026-11-16T12:53:00
 104n46NrvCQ2qXoBWY35ch,Possibly Maybe,Björk,,,,306773,2026-12-19T11:33:50+03:30
 105S6tchSA8ESwPviMJNls,Floral Rhythm - Original Mix,['A Vision of Panorama'],,,,270947,2026-11-03T16:58:32
-105oUt7CKsq7mPR9rvsmJb,Extincion Humana - Larry McCormick Remix,['Boris Divider'],,,,364053,2026-11-03T15:49:23
+105oUt7CKsq7mPR9rvsmJb,Extincion Humana - Larry McCormick Remix,Boris Divider,,,,364053,2026-11-03T15:49:23
 105sSrcdsoN7Pj5NhIDUXx,Amarte Mas No Pude,"['Diomedes Diaz', 'Juancho Rois']",,,,289386,2026-11-16T12:53:14
 107dsC2GDls9Yc3roCakzj,Falling Water Lullaby,['Ulla'],,,,400248,2026-11-03T16:18:02
 10DQJX3VFBR8Y6gY7o5aUd,Asturias,"['Isaac Albéniz', 'John C. Williams']",Spanish Guitar Music,1990-10-25,,376333,2024-11-20T21:44:46Z
@@ -1461,7 +1461,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 1BJyVpblYEmeYberEVmOWM,Everything,['Luuk Van Dijk'],,,,285786,2026-11-03T15:49:23
 1BWAF8bpBf7gWEdme71dkS,I Don't Think I Can Stay,['Adult Books'],,,,156960,2026-11-10T13:42:29
 1BXjDljc0orjQtbfMU3a28,Not Human - Client_03 Remix,"CYRK, Client_03",,,,342461,2026-11-07T01:58:59
-1BZu2lxjwVKS4usBtIaJIn,Collapse of Simultaneity,['Dopplereffekt'],,,,400135,2026-11-07T01:58:59
+1BZu2lxjwVKS4usBtIaJIn,Collapse of Simultaneity,Dopplereffekt,,,,400135,2026-11-07T01:58:59
 1Bau7jhyQgRDnNKRR3FYk8,Strange Behaviour,Roots Manuva,,,,232346,2026-12-12T16:05:03
 1BbZJplex0pifLjhuhoaK5,Patricia,['Pérez Prado'],,,,139840,2026-11-18T15:18:38
 1BfWOZfL4pyJv7hnXYtNeH,Signum Ex Auro,['Vril'],,,,354561,2026-11-07T01:58:59
@@ -1533,7 +1533,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 1FB1XT2XzQm81ULZ99bOsO,Are You There?,['Luke Slater'],,,,292066,2026-11-12T20:52:06
 1FBJbDjXg2rfih1ITZoqUP,Tanz Mit Mir,['Datassette'],,,,343158,2026-11-03T15:49:23
 1FDMJ0sheMse5ELss1p7s0,Symphony No. 5: IV. Adagietto. Sehr langsam,"Gustav Mahler, Wiener Philharmoniker, Pierre Boulez",,,,659000,2026-11-15T21:30:04
-1FH9P0p3crNYiav02r6ubL,Tunnel Chase,['The Exaltics'],,,,231632,2026-11-10T13:42:29
+1FH9P0p3crNYiav02r6ubL,Tunnel Chase,The Exaltics,,,,231632,2026-11-10T13:42:29
 1FN6rwPO1KY5pjGpygSnoz,Tu Fracaso,['Sexteto Miramar'],,,,163733,2026-11-16T12:53:00
 1FOFtGX9AOSVWYE2eSj53Z,Moina Ya Mokili - Jaso Remix,"['Boddhi Satva', 'Abel Tabu']",,,,323186,2026-11-03T16:18:02
 1FP8vyefRRmWchnsrd9g3w,Getaway - Henrik Schwarz Dub,"['Agoria', 'Henrik Schwarz']",,,,315054,2026-11-16T15:23:32
@@ -2720,6 +2720,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 2DREL16YC2daipUCkfQy3s,City Living,"['Pacific Coliseum', 'Teen Daze', 'Ruf Dug']",,,,153761,2026-11-03T16:58:32
 2DRvO5RgvQbSYxQv3aWUEN,Ignition,"HAAi, Echonomist",,,,319398,2026-11-12T21:15:09
 2DVVtijAyTtbOmxLmcEJuF,DL UNDERGROUND - Jossy Mitsu Remix,"['DJ ADHD', 'Jossy Mitsu']",,,,258090,2026-11-07T01:58:59
+2DWUf4OrZnfspQHTFlmjRl,Luminous Black,Brian Cid,,,,481983,2026-12-19T19:04:22
 2DYGS6lBV7lId0oviQaeJL,Endless Summer,['Fennesz'],,,,509666,2026-11-03T16:58:32
 2Db3z2nvGTPTX08tH6b4yP,Opening Pattern Four,Peter Van Hoesen,,,,241663,2026-11-12T21:15:09
 2DcMa4J8kZ3NYuSXz9BXAV,追憶,['吉村 宏'],,,,263267,2026-11-03T16:58:32
@@ -6070,7 +6071,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 50x40qWvHlzwK5u5tEm1Ah,Hi-Tide,['Drexciya'],,,,241256,2026-11-18T10:52:40
 50y1d4HIhB2giP0mdE6gAy,Druid Dance,"['Khotin', 'Nik 7']",,,,466999,2026-11-03T15:49:23
 514joG57v4yKTsfQmz7stz,Janice STFU,Drake,,,,237344,2026-11-08T10:30:15
-517pUobOwR2qPgUgk0ZbUM,Kik It (Original Mix),['Scanone'],,,,333440,2026-11-03T15:49:23
+517pUobOwR2qPgUgk0ZbUM,Kik It (Original Mix),Scanone,,,,333440,2026-11-03T15:49:23
 51FpzuGkRYXFgsE2zXt9av,When a Man Loves a Woman,['Percy Sledge'],,,,173866,2026-11-03T15:58:30
 51GeVCFJp2SoNXh4zyFOOR,Touge,['Atheus'],,,,175882,2026-11-16T12:53:00
 51If6NH8x46S69BiDb62ya,Mazes,"['Fantastic Man', 'Memphis LK']",,,,273134,2026-11-03T15:49:23
@@ -6301,6 +6302,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 5Cc7P1f3WRSFFP6iBencng,Los Guasangú - (Cerrero Remix),"['Cerrero', 'Semblanzas del Rio Guapi']",,,,311554,2026-11-16T12:53:00
 5CcLGhsAYf8gj06bVmyXeQ,La Copa Rota - En Vivo,['Alci Acosta'],,,,248001,2026-11-18T15:18:38
 5CdM92zgXow0YpqsVhgcuJ,In Pure Form 07,['Developer'],,,,386744,2026-11-03T16:31:23
+5CocmWHzeKni18jTcUUnrK,Disintergrate,ARA-U,,,,436999,2026-12-19T19:04:22
 5Cr2GJ4ATZ3L4zp42OpN1S,"Johannes-Passion, BWV 245: Zweiter Teil: 39. Chorus. Ruht wohl, ihr heiligen Gebeine","['Johann Sebastian Bach', 'Traditional', 'Jordi Savall', 'Le Concert Des Nations']",,,,416213,2026-11-18T15:18:38
 5CwBAHXIn79nQ8TscILMaG,O-Ton Reassembled 1,['Luke Slater'],,,,465566,2026-11-12T20:52:06
 5CxHIEQhvgc5n33LVTi1iy,Food Of Love (DJ Sprinkles Grub Dub) - 2021 Version,"['Hard Ton', 'DJ Sprinkles']",,,,216687,2026-11-16T12:53:00
@@ -6601,7 +6603,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 5SeonuFi58RyGdsGUhF2RW,"String Quartet No. 8 in C Minor, Op. 110: IV. Largo - Live","['Dmitri Shostakovich', 'Emerson String Quartet']",,,,285640,2026-11-18T15:18:38
 5SjLRpgI7LWFzy9ggSqlkO,Eulogy,['Kyle Dixon & Michael Stein'],,,,219893,2026-11-21T02:11:38
 5SkRLpaGtvYPhw02vZhQQ9,All Falls Down,"['Kanye West', 'Syleena Johnson']",The College Dropout,2004-02-10,,223506,2022-10-11T20:17:35Z
-5SknLPSOaepdHK4hUbiL43,Sycophantic Romantic,['Nite Fleit'],,,,287184,2026-11-03T15:49:23
+5SknLPSOaepdHK4hUbiL43,Sycophantic Romantic,Nite Fleit,,,,287184,2026-11-03T15:49:23
 5SpQc9ByjLPrycqSBdPRKU,On Plateau,"['Suso Saiz', 'Suzanne Kraft']",,,,235717,2026-11-03T16:58:32
 5SqLQsNZRiDMt3jDsikUGV,Turn,['Jesse Kendal'],,,,324965,2026-11-03T15:49:23
 5SrlmQ3ZBLJKcr0OVlRt5q,Eos - Mixed,['Voices from The Lake'],,,,261813,2026-11-07T01:58:59
@@ -8053,6 +8055,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 6f9wNWLVMRX9QbsStbaI4Q,Si Tu Amor No Vuelve,['Binomio de Oro de América'],,,,294640,2026-11-16T12:53:00
 6fBgSBz9MlKC8ZLkLguTDe,Al-bint el shalabiyya - Live,"['Traditional', 'Jordi Savall', 'Waed Bouhassoum', 'Moslem Rahal', 'Hespèrion XXI']",,,,189093,2026-11-18T15:18:38
 6fDRJVZeoamxgbzP0JpiTv,low high - Roe Deers Remix,"['Roe Deers', 'AFAR']",,,,318526,2026-11-03T15:49:23
+6fFCcACd4Qga3Aq33EopDt,Ellipsism,Rodriguez Jr.,,,,477951,2026-12-19T19:04:22
 6fJnlY8rYqC37J2u2OeEMf,Mambo No 5,['Pérez Prado'],,,,162213,2026-11-18T15:18:38
 6fLoatWbAn6nn02VIVuU4r,My Dream,"Black Coffee, Thiwe",,,,460800,2026-11-27T22:05:05
 6fN5DjqJ3hcLMQafJ2YPcr,Time - Svreca Remix,"Na Nich, Vero, Svreca",,,,465846,2026-11-12T21:15:09
@@ -8175,7 +8178,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 6kkKmXPMYBXUkzH381H7wq,"Good Morning (feat. Pusha T, Swizz Beatz & Killer Mike)","['Killer Mike', 'Pusha T', 'Black Thought', 'Swizz Beatz', 'Killer Mike', 'Pusha T', 'Black Thought', 'Swizz Beatz']",,,,200130,2026-11-18T10:52:40
 6klENG6LMvpbMxxVJzfDVy,"Goldberg Variations, BWV 988: Aria - Live","['Johann Sebastian Bach', 'András Schiff']",,,,218266,2026-11-18T15:18:38
 6kpoN7Z1mahkMePKztQdHt,Space 8,['Nala Sinephro'],,,,1052000,2026-11-03T16:58:32
-6kqa34UdMHBvR2VOBLSxE0,Unknown Journey IV,['Drexciya'],,,,204331,2026-11-18T10:52:40
+6kqa34UdMHBvR2VOBLSxE0,Unknown Journey IV,Drexciya,,,,204331,2026-11-18T10:52:40
 6ktObb5d31xpNDXHKpgq9s,Que Nadie Sepa Mi Sufrir,"['La Sonora Dinamita', 'Margarita']",,,,246653,2026-11-16T12:53:00
 6kueEZqOKLnPWNr8muyWwn,Pyramid Of The Moon,['Guy Gerber'],,,,452522,2026-11-18T11:47:41
 6kvjzDjx2Z3z23xRq13xMu,Donkers,"['Gonzi', 'Creeds']",Donkers,2023-06-28,,304500,2024-01-20T18:29:31Z
@@ -9028,7 +9031,7 @@ id,name,artists,album,release,popularity,duration_ms,first_seen
 7fnIaCGIopLg4YA9uwb4FN,Feathers,['Andrew Weatherall'],,,,370386,2026-11-03T15:49:23
 7foFfAglB30APDdgVy4ePC,The Tunnel Dreams,['Wata Igarashi'],,,,369215,2026-11-07T01:58:59
 7foxlOFxYo9H8LrDlr4J3r,"Silent Songs / 5 Songs: No. 1, Song Can Heal the Ailing Spirit","['Valentin Silvestrov', 'Hélène Grimaud', 'Konstantin Krimmel']",,,,216613,2026-11-18T15:18:38
-7fr2HovJJNoKghyCyqHEFt,Overdrive,['Illektrolab'],,,,330506,2026-11-18T13:07:12
+7fr2HovJJNoKghyCyqHEFt,Overdrive,Illektrolab,,,,330506,2026-11-18T13:07:12
 7fx2FmH0hReZ6KspzSv1kQ,never perfect,Dez Williams,,,,203898,2026-11-12T21:15:09
 7g9OpKt1oTZAhjmnxFPkTR,Desert Track 28,['Anatolian Weapons'],,,,555164,2026-11-03T15:49:23
 7gCOqnPuOzp5jEGDzT8yco,Star of the Story,"['DJ Swisha', 'Kush Jones']",,,,220125,2026-11-03T15:49:23
