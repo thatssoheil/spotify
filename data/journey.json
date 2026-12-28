@@ -1,0 +1,10346 @@
+{
+ "decisions": [
+  [
+   "2026-12-16",
+   "All",
+   "discovery",
+   "unfamiliar recordings",
+   null
+  ],
+  [
+   "2026-12-19",
+   "Broken",
+   "extended",
+   "pulse",
+   null
+  ],
+  [
+   "2026-12-21",
+   "Klangkörper",
+   "daily",
+   "tension",
+   null
+  ],
+  [
+   "2026-12-26",
+   "All",
+   "preference",
+   "wandering attention",
+   null
+  ],
+  [
+   "2026-12-26",
+   "All",
+   "preference",
+   "anticipation",
+   null
+  ],
+  [
+   "2026-12-26",
+   "Afterimage",
+   "liked",
+   "unspecified",
+   "5kadOt1O3LrIV46dns9v7u"
+  ],
+  [
+   "2026-12-26",
+   "Afterimage",
+   "loved",
+   "unspecified",
+   "14gYIWhaZ3kKQiwr7kI4JQ"
+  ],
+  [
+   "2026-12-26",
+   "Umber",
+   "loved",
+   "occasional listening",
+   "4YKSJHezbvr4e0026rz8Zo"
+  ],
+  [
+   "2026-12-26",
+   "Umber",
+   "mixed",
+   "missing pull",
+   "3sXAAkkejrZAs57QHjnuZf"
+  ],
+  [
+   "2026-12-26",
+   "Deep",
+   "liked",
+   "focused listening",
+   null
+  ],
+  [
+   "2026-12-27",
+   "All",
+   "preference",
+   "quiet luxury",
+   null
+  ],
+  [
+   "2026-12-27",
+   "All",
+   "preference",
+   "underground production",
+   null
+  ],
+  [
+   "2026-12-27",
+   "All",
+   "preference",
+   "controlled distortion",
+   null
+  ],
+  [
+   "2026-12-28",
+   "Afterimage",
+   "daily",
+   "returning motif",
+   null
+  ]
+ ],
+ "format": 1,
+ "guide": [
+  "Decisions list date, collection, verdict, cue and optional track ID.",
+  "Orders list track IDs in sequence and keyword cues from written rationale.",
+  "Look up IDs in tracks.csv. Cues are not listener ratings."
+ ],
+ "last_served": {
+  "001BhZ1srI6lKs8SxI255R": "2026-12-13",
+  "008b4ht7djFxqqZWUGZZ7D": "2026-12-21",
+  "00yi1AfNw6ecr0smdSkdQW": "2026-12-22",
+  "02QTbDphw88yuDpYRiX6yu": "2026-12-28",
+  "02f2n3usAnFXyRejWROsHs": "2026-12-13",
+  "03jztaly5BSOC3pCY5XMxS": "2026-12-27",
+  "0439DZVsZ4wBTrCUmTPIlI": "2026-12-19",
+  "04W6LcbcR35cBYZxpFXlvT": "2026-12-28",
+  "04bdy9h9LXPBiMARxGFhcb": "2026-12-24",
+  "04cEzo6rKcS8tITiRpayD1": "2026-12-06",
+  "053Ewopea6DgRM2EB1PLEs": "2026-12-21",
+  "05rne9cCOpLnUK8Qu6Nca9": "2026-12-26",
+  "05xUyK76yHvgNhqzajp5Ck": "2026-12-26",
+  "06SUVGqplyySIqWCweU7Io": "2026-12-26",
+  "06cK1qRR4NZpGwts1OKnwb": "2026-12-10",
+  "06lUNKFTFL1pU63KrZEiKU": "2026-12-16",
+  "0720bxZxj5x9JJkNh5BTKh": "2026-12-25",
+  "074QcaL1dOTcTWBUjybynd": "2026-12-16",
+  "07skNZ5IjAu15dLHYSSeuc": "2026-12-22",
+  "08gTdspL31q1fRmWZPQCYj": "2026-12-23",
+  "099f1Jx8I4SRsGhrNioic1": "2026-12-24",
+  "09a0g18Z1CTgr8HdcJ4W8W": "2026-12-05",
+  "09eWLCCXXypdgrlfLAMy3n": "2026-12-25",
+  "09hMhn3g1zJd8LBxcmjQp5": "2026-12-13",
+  "0AO80Js6EdjP87Jr1RhoOD": "2026-12-22",
+  "0BNJ3ih7UfXag9J3O8fzfA": "2026-12-21",
+  "0BafCWKOVsG8qBisugCK82": "2026-12-21",
+  "0C4xXnehUDeuOHsQUf7r9X": "2026-12-23",
+  "0CMKTLnZYIt1qghPGiEumJ": "2026-12-28",
+  "0CPEvRFKdvpK0veEeY56T6": "2026-12-27",
+  "0CkygKJcfPkOIDsSZnBUMp": "2026-12-21",
+  "0DRsOtPcsQwU5PqDTpTQRi": "2026-12-25",
+  "0DfZuMDWCiDufGCyO83vcG": "2026-12-16",
+  "0DxTEuqiERU7W4Cfy6IeLa": "2026-12-27",
+  "0EoXqDmWtaAWUBsa2bYxrk": "2026-12-28",
+  "0EuwSjXlnu6gisdne0vY1A": "2026-12-17",
+  "0FMMLKHb74VB0H5u2fP6xo": "2026-12-16",
+  "0Fbrzh7TmUG1CEQ5XLzaOP": "2026-12-23",
+  "0FibDOltyBD3ACAcpOJFbF": "2026-12-28",
+  "0FkUgUcYhBeoWcnWxkHgq2": "2026-12-19",
+  "0FtU0WoHUGjNPvnQGKXqO2": "2026-12-26",
+  "0G1Lnbm8oXN5Wzn9e729gK": "2026-12-23",
+  "0G2Zh6wvKw2553snGtWYu5": "2026-12-23",
+  "0G3l6OIwaz0NLe7cz7iuum": "2026-12-23",
+  "0HADhMmMkB2BMPV0K2Hazp": "2026-12-24",
+  "0I5kavrL6aUxqMVYdtrReQ": "2026-12-10",
+  "0IA4IUq0n5QuIdDnLDLmum": "2026-12-22",
+  "0IS1suFcLRha4dotjSltIJ": "2026-12-23",
+  "0Ia3ltPsp0amOXCa4TaHin": "2026-12-28",
+  "0IrrY7K6VwEjuhQTogbIAy": "2026-12-24",
+  "0JZPCAusTESfsGT9oKbr2t": "2026-12-11",
+  "0JgjdmBcylKDChfB1lKmLZ": "2026-12-24",
+  "0KEblemOrtcIV7NLW9d3PT": "2026-12-27",
+  "0KKp7xeQXELarzMXLBDtmy": "2026-12-16",
+  "0KOgmHoxljZpdq9iTRXRBM": "2026-12-17",
+  "0KT4jWQ68bVGWIYyJnuu2r": "2026-12-28",
+  "0KVNBXWdsyZs5dicoOTUyq": "2026-12-26",
+  "0LdUEe1iAVklYWgYAKBi5t": "2026-12-26",
+  "0LpPhbUeBxuPlw02CLh0k0": "2026-12-16",
+  "0Lu3aE79Tb0zIVMe6oKOYo": "2026-12-14",
+  "0MwRY3dFYXyvKHdROjCEJI": "2026-12-23",
+  "0MwZ8Tu0oFIbm85sq8I7Tr": "2026-12-11",
+  "0NSYVDo4ryxNWln7TfEyex": "2026-12-23",
+  "0OHEgl26njhrxDYsy9AM4C": "2026-12-13",
+  "0P6Q4maWS41Q9aw1H5p3EE": "2026-12-05",
+  "0P938bjeXplys5LdpI70Nb": "2026-12-25",
+  "0Pf03NLVqgqT223UEdeWQM": "2026-12-23",
+  "0Q2uvPNXHGIi6cHAcfuJkj": "2026-12-23",
+  "0Q6sQi09tdlI036kmbC0FL": "2026-12-08",
+  "0QWg9GVhRxE2r72Tw7PIzF": "2026-12-21",
+  "0QeQS6CZt5fk9I8F6UpJLg": "2026-12-22",
+  "0QlvUG5rEnYgBxQKfP5YkZ": "2026-12-28",
+  "0RIw8KOynMvuJkx21EWwHZ": "2026-12-27",
+  "0SPOBDQDwcLFC3hFjqZX5V": "2026-12-27",
+  "0SSnMauqGYhmbc4eQl2wCT": "2026-12-28",
+  "0Sx3eaWAyyVtGYAnURyVzC": "2026-12-26",
+  "0T5TOmR4kSYHWioYmU72bH": "2026-12-24",
+  "0TFrtmuoWyGdqP6c5pL6Bg": "2026-12-19",
+  "0TeybZKbODYrRTYMTNkTHb": "2026-12-17",
+  "0TgjUpA2VGAol8qZvoBJQg": "2026-12-26",
+  "0TxQOJfZ8GgotoZWbhqi5Y": "2026-12-27",
+  "0Uc1kywLKWHjqRbuY6OJvK": "2026-12-28",
+  "0VxEto6wImGHsovJJsbPTb": "2026-12-11",
+  "0WbxDRY4uF8KKoRn1vqtRv": "2026-12-21",
+  "0WyXnp18jjXG5LUpYRlgRl": "2026-12-28",
+  "0XBjuhpiYKYObByQrud95Z": "2026-12-21",
+  "0XKCsKLJ7UJKsVIMrefKAG": "2026-12-26",
+  "0XSfovDbAxQ2xL07T6qlSN": "2026-12-16",
+  "0XgpiStoxq1IJncYlPrvZ5": "2026-12-19",
+  "0XoxOVnoNGVEwZFf5n98vn": "2026-12-26",
+  "0XtcvtK0d2dbBZSBQIP7XU": "2026-12-27",
+  "0YX34LfBKvdDHSwvKg5jyW": "2026-12-16",
+  "0YnzjsSielm8brTULR71Zp": "2026-12-01",
+  "0Yq1ytP1gWashCLP5bLgyH": "2026-12-02",
+  "0ZG5EiTjLZJRAEr05efBUS": "2026-12-21",
+  "0Zaq26GPf2emAuRPsMXKGC": "2026-12-27",
+  "0aIGrY4Gy2moSOMOupucef": "2026-12-22",
+  "0aKwL27ihyHJrmfAYKqB84": "2026-12-13",
+  "0aUtp8tTfNMwSJlFdaL2HB": "2026-12-22",
+  "0aWhxzFrP2Yyz3CetJe0xE": "2026-12-16",
+  "0admeoEN6WeEuIfQtwWf9u": "2026-12-22",
+  "0bOmdhkHHfYBiTjPaEexwR": "2026-12-28",
+  "0bU7RBZ1tkm8XXZzDrdsMC": "2026-12-11",
+  "0cVZ8uxj8aBvSaAODQ9mQt": "2026-12-26",
+  "0ca5zBdQxQVLVnPRArtP66": "2026-12-28",
+  "0ccyXEKie4wSZ9ymCpZ1Iy": "2026-12-22",
+  "0cqLlnUEhPavMiGY8vabfH": "2026-12-10",
+  "0cyEpt2426ShSAPVM5uqYf": "2026-12-25",
+  "0dEltPN4zAHEKiARt0gdMC": "2026-12-05",
+  "0e7JG6DL6edqrAlPMMmQAw": "2026-12-26",
+  "0eDhzKTaVZRzAIYedh8vXH": "2026-12-13",
+  "0eNz0AKsQTVDIwW0VnJT5s": "2026-12-26",
+  "0eTCzX1GD26oRixREZSz96": "2026-12-03",
+  "0eaoKou0RaLQEOrf7vV9Zu": "2026-12-09",
+  "0f69kmykZGERLzywXJQ983": "2026-12-10",
+  "0fEc4egKNQsYff5XwfV8N9": "2026-12-12",
+  "0fHBv8LzASwiUBs38mpkkv": "2026-12-25",
+  "0fJHimebZEeYOtFNT5vu7W": "2026-12-27",
+  "0fTyEzi3tnz8z6VwNs7Mpf": "2026-12-12",
+  "0fiTN2N5HEIefAHtm00vYG": "2026-12-27",
+  "0fykbZadW4o9fXPxtk8A97": "2026-12-22",
+  "0gStxHdYgIltErKUq9sI6b": "2026-12-01",
+  "0gmR9uKfKvpYwEJErCs3gU": "2026-12-17",
+  "0gpsp7PWYe2bdR3mkv9WHw": "2026-12-19",
+  "0h467C8iLWdgfW58aj0X0o": "2026-12-16",
+  "0hQN3fUP4zLuRFsLtCL0Ep": "2026-12-27",
+  "0hZBK2IS2uKdWVwEWXX1vB": "2026-12-21",
+  "0hcdchr8aZrtMEp27E8uyg": "2026-12-28",
+  "0hxj4nkh5xfPvLd62zyIZy": "2026-12-09",
+  "0jJKq0P4nuqgG459AE13UM": "2026-12-13",
+  "0jPXe6rFZ3xs2hEIBop134": "2026-12-26",
+  "0jqrMvtKgZ3RrddEngSfUd": "2026-12-28",
+  "0k0bjv26mAbL4YEZ2UTQPp": "2026-12-09",
+  "0k1l243shjamayJ5s8EtTy": "2026-12-28",
+  "0kIk64JIblLWwNpxl6ozbN": "2026-12-21",
+  "0kZEU0AeyhyVLoe1V6Gauj": "2026-12-23",
+  "0kmBjC3lWvVzVUGktd95vV": "2026-12-27",
+  "0kt4gOQahZxBAJnPbjLbc5": "2026-12-21",
+  "0lqmrHlyKP3CUwAb0GChdN": "2026-12-28",
+  "0mILNrJIRsv5Zby7PNfobw": "2026-12-26",
+  "0mlPb5OIEHIFhYLO9XfA6D": "2026-12-27",
+  "0msneWUDfYKAGrifwEDhtl": "2026-12-23",
+  "0nJ2XPnBmcJaTgkBspKJHj": "2026-12-27",
+  "0nMVtLxgC3NdnhGamj6cS5": "2026-12-27",
+  "0nlHn9kzk2xxhcI2X7WbUz": "2026-12-27",
+  "0nsncaknBg9eWke0e7FPZJ": "2026-12-12",
+  "0oGzdzQ8v91ppdUskuzOxM": "2026-12-24",
+  "0oO9K2r1088lMSABTKMRRh": "2026-12-25",
+  "0oeEqyEAavgPfFxDYvjAP6": "2026-12-17",
+  "0ohevmkspqkIe3gd4JXVPi": "2026-12-27",
+  "0pAiyIHt9DyHOjWgF41kp6": "2026-12-28",
+  "0pAm6ZzjWmwmxNUPPepV1R": "2026-12-23",
+  "0pkJaytE8r2ocz9QNOgoc7": "2026-12-17",
+  "0qXdfatxUjbo1BsgPnoDqt": "2026-12-23",
+  "0qYeoxeiLsPfSD3KEfF9gv": "2026-12-26",
+  "0rbJVTAjQBzLKpPkMRsz8C": "2026-12-16",
+  "0rbvjJu9ws4Ye1vurZM2fW": "2026-12-19",
+  "0reCzcvOzjHMH0aYqwOQiW": "2026-12-26",
+  "0rfLJGjPdvqHXgvDCTdGc6": "2026-12-11",
+  "0s1nGaLTeCvTl3if7sllIG": "2026-12-24",
+  "0sI829c7BjI69iQI4EjR0l": "2026-12-16",
+  "0sJOKfENvWDSLrgOj19Uxw": "2026-12-23",
+  "0sJjrH6kQRbSilg4IO2itn": "2026-12-26",
+  "0sWx8MfpDDYDNqUEP1qc2s": "2026-12-23",
+  "0sixK2hnyZuZAkVw6uxP4Y": "2026-12-26",
+  "0t4973wJdeftKuXaONaR4t": "2026-12-28",
+  "0t95UfnwWVuQ1WBvgQqJ5j": "2026-12-17",
+  "0tOdCIqyux2HIZF1v55Xi1": "2026-12-27",
+  "0tP5zFnTaXEAvsEvSdLbsz": "2026-12-24",
+  "0tYEsmdrsv5Fi3UOn58bou": "2026-12-22",
+  "0u9ampCt6WxtQVI6KbAiCJ": "2026-12-27",
+  "0uHS1MKITY16y53E7FOgWL": "2026-12-23",
+  "0v5PIy22vY76r9qUEVCEMc": "2026-12-11",
+  "0vBujj9O6f5ZYJbfWiqAoR": "2026-12-25",
+  "0vT7fkRnp7y7qiEmYHVKUz": "2026-12-17",
+  "0vTRzQ8v0ma3FUaHPFllKO": "2026-12-26",
+  "0vduvDIA5KjiidpVFRJfpG": "2026-12-27",
+  "0wDp4ImQsQwOHU0emcAE6F": "2026-12-11",
+  "0wMSn5EBtXiNHrqwZtZR8c": "2026-12-06",
+  "0wS84KJ0rn0hfBK2yDZJRn": "2026-12-12",
+  "0wiUvfYaazZAhCNjJZ3TXZ": "2026-12-21",
+  "0xjkgYSzHjBZNvyUaC9cXX": "2026-12-27",
+  "0yYoKlMGObYCS9FErMq6iz": "2026-12-28",
+  "0ycTj4BB8FFmFL6tWw7m6N": "2026-12-13",
+  "0yf6ORR6kV4iEn6T78XKbZ": "2026-12-22",
+  "0ygdstmtus7t8xkRbO737t": "2026-12-25",
+  "0yploXpGrjABP1my5oyV8O": "2026-12-12",
+  "0ytLO9sVjY5ex6sk0wEVtP": "2026-12-26",
+  "0zLZgoFMC57buXBJ6KgnjH": "2026-12-25",
+  "0zLmmSHWRQOZ8TVFPeoCHF": "2026-12-24",
+  "0zY8KWRIQNMW6X6galwOx8": "2026-12-28",
+  "104n46NrvCQ2qXoBWY35ch": "2026-12-19",
+  "105oUt7CKsq7mPR9rvsmJb": "2026-12-19",
+  "1070RoiVhquYhjPf7yJRhq": "2026-12-25",
+  "10HBrYFMGLZtS26YR8ERjl": "2026-12-22",
+  "10PQft8rchXDCw5UNu91Di": "2026-12-25",
+  "117HarF3xqK0JxpcenZyv5": "2026-12-04",
+  "11EKqwTjmJJuvIIbtJzIyh": "2026-12-21",
+  "11wWtPBQl4ExG2hvjUe0Al": "2026-12-24",
+  "12GatvPiorJFRxqwyr5NBM": "2026-12-23",
+  "12OGDOFXnFjglpMNlUXw7r": "2026-12-27",
+  "12W6ykZdXtGPmNfgJzJmEP": "2026-12-07",
+  "12cknKcAEanf3PlwPOYvg5": "2026-12-17",
+  "12mJb0uSofmtzTcqbad1bk": "2026-12-24",
+  "12pjGZHDyQxuROgK2gZ4My": "2026-12-26",
+  "131U89GavgzmxIQ6F2KXSP": "2026-12-28",
+  "1358TlzG0KrzARmA2LUYxg": "2026-12-21",
+  "13KHM37DXfWlEDVsaOiCQO": "2026-12-05",
+  "13UfEgpxDANje89IrFESY2": "2026-12-24",
+  "145xZcFMv1ccyKBgEMtV3y": "2026-12-26",
+  "14PiRPmkNgbxq3RbQzTaKO": "2026-12-12",
+  "14gYIWhaZ3kKQiwr7kI4JQ": "2026-12-26",
+  "14nUTHoq6kIzWaoKuhPQG9": "2026-12-21",
+  "152KGlWI6CphcTY57o4NGY": "2026-12-22",
+  "15KUg83wL4TzfJUl75O4YI": "2026-12-12",
+  "15QxVy6d8RrbPKmsYyuVbT": "2026-12-26",
+  "16CMp2RKshLATGZnpjPPgB": "2026-12-23",
+  "16gPkzO59TtYNAfqnyIyaP": "2026-12-21",
+  "16h1oek8xjdszxudIyjFg3": "2026-12-27",
+  "17IhCy8uqksemcCYebwPiB": "2026-12-25",
+  "17R5gnmuGGgSaUVGaOdVPC": "2026-12-22",
+  "17c3HPIGv3zFu5N1ow7EPT": "2026-12-21",
+  "18JxYMTSFKZlxqdNFrOs1r": "2026-12-24",
+  "18jBaFUwyhKymDDDVHX6l6": "2026-12-12",
+  "18pRut9oDmBSr0Vh6QFLo9": "2026-12-24",
+  "1962ZwEY7WNQLcmYFn3eR9": "2026-12-26",
+  "19YdOKzHMlIabIrL0IussA": "2026-12-28",
+  "19pZBVcKIpZe6DqpzTEPCM": "2026-12-04",
+  "1B53Y95tPd4ah4FExO0egE": "2026-12-16",
+  "1B7fAlgbTEp1vvezBHQ0jI": "2026-12-28",
+  "1BFGIaYghEYMioJy9Uva0g": "2026-12-17",
+  "1BXjDljc0orjQtbfMU3a28": "2026-12-13",
+  "1BZu2lxjwVKS4usBtIaJIn": "2026-12-19",
+  "1C1UpaKtlzAUpcFkFnI59Y": "2026-12-21",
+  "1C89fn3M9QZUdMWnANYem4": "2026-12-13",
+  "1C8JLFbJ59YxIqK6A5W6gI": "2026-12-12",
+  "1CgZ0pKxdBB9trUYULmKSs": "2026-12-12",
+  "1CzfZY7lXaysy84x3a2jix": "2026-12-23",
+  "1D2hF6h1ykvYx1NIsNF5F0": "2026-12-28",
+  "1D5UoGL7dwoOTDvyBOHjAN": "2026-12-28",
+  "1D6F7vYMlHW3Zm7c8RVsq1": "2026-12-19",
+  "1DGJVIfaCJYiWNi8eOdPDR": "2026-12-12",
+  "1DcBU8x5d7BrCIcgTfIRzk": "2026-12-03",
+  "1EHrAebnd7VbIyS0nA4wDy": "2026-12-21",
+  "1EiLrPd8JMTcQUr1aLEUKi": "2026-12-22",
+  "1EmIQ5vvhrOzvIubrjiMbv": "2026-12-19",
+  "1FA0Adwe8FnRNpja1KYyT5": "2026-12-16",
+  "1FH9P0p3crNYiav02r6ubL": "2026-12-19",
+  "1FKSpdecDK5svKHJ1lXFmt": "2026-12-25",
+  "1FSAicgrLLyE6yHgoAOauO": "2026-12-16",
+  "1FcWbPjfy4pg7OTbXqaa4V": "2026-12-21",
+  "1FpGZT5rvTjPIbYeYpfckR": "2026-12-25",
+  "1FpND8kNtomHEDPAU1mszS": "2026-12-23",
+  "1Fs3DEJsYoT1jsK9sNGRaK": "2026-12-24",
+  "1G3QPQkoXvpChjNUhd6Tfs": "2026-12-19",
+  "1GZJu6ciZ55S8Kp1s8Z5ex": "2026-12-08",
+  "1H1SlXdlBLb47jyATJw2yo": "2026-12-21",
+  "1HDNcD0s6lqt7pVurm0neZ": "2026-12-04",
+  "1HTKQGlzVB7XfyVoT80spT": "2026-12-09",
+  "1IJxQBIv6UlgVVrBOm7NnY": "2026-12-27",
+  "1IPrjsTNfq2sMuMrDuiGBP": "2026-12-04",
+  "1IbO6gnssVeQ6wKTpGCw7j": "2026-12-25",
+  "1IesKcUWiQOO4yfZSwTerZ": "2026-12-15",
+  "1IkPg6cCScDHqSbbq61IXA": "2026-12-15",
+  "1JbOPs3cUNseKh4hiUj3PJ": "2026-12-23",
+  "1KhiXD8SDMXTdjaFZpYj6x": "2026-12-13",
+  "1LJP0CBP64Ve7NYun2kKNt": "2026-12-19",
+  "1LQH4gr8HpQpSbSLoiGRkD": "2026-12-19",
+  "1LTXj4yruyQj9x7G2ZsJnY": "2026-12-09",
+  "1Ll09EiN5ffeFl1xNZB2Uk": "2026-12-25",
+  "1M1B39uXtePV8rB47HW6qB": "2026-12-23",
+  "1M8OIuvHtmLf7qeinxrwAj": "2026-12-22",
+  "1MVOC493IYDo0oUKelRCN2": "2026-12-21",
+  "1MpCGpXC1IXBRUsJBRcA1Q": "2026-12-19",
+  "1MpciNHGaGjEpdto0sk9Oq": "2026-12-22",
+  "1Mxat2LxVXooG1L2C3BxfQ": "2026-12-22",
+  "1MxeXqqsCYq6wnWHEriBGn": "2026-12-17",
+  "1NKjc6bRHutPoaVtYclFC3": "2026-12-09",
+  "1NlERAAQeQOT0H9nNTJ0sE": "2026-12-21",
+  "1OaQjzWeSvEswHJ5JkP9S3": "2026-12-23",
+  "1Ou1g6tCGdwp2SFnNyfZXw": "2026-12-15",
+  "1Pco2829dmZtQgJfJwnCEi": "2026-12-25",
+  "1Q8llZhuKOb5oZTpKla4GS": "2026-12-19",
+  "1R10YWIc3qGjBNlsqAYo5k": "2026-12-03",
+  "1RGeDvetEUCGQBlGsBQHdq": "2026-12-08",
+  "1RU86zP9rjDtmrOZ2DSJ8H": "2026-12-11",
+  "1Rezzt36ybaT2ZbDZpv83D": "2026-12-19",
+  "1RsmUVfFi8PGR8OzC048pz": "2026-12-16",
+  "1S1TaFrOt09CPWdJUFIoGp": "2026-12-27",
+  "1Sc2RHxyKHMeyCChQTWTnp": "2026-12-26",
+  "1StFabgkE3HjyWzbCsS9fK": "2026-12-15",
+  "1TLbo5g8bNTqKRjYjUqDSO": "2026-12-10",
+  "1TXoSECH3IFtIqb1niKvSJ": "2026-12-27",
+  "1Tfz89SV820E3ElP1fTeSZ": "2026-12-27",
+  "1URKZCF0l4pzwj61q0MukM": "2026-12-21",
+  "1Ul5tjUFE0gPOVbZuKgsgg": "2026-12-21",
+  "1UzgPUXCW1YkdKTa2U2fpT": "2026-12-22",
+  "1VCoybYCipmP5K22gu1S8y": "2026-12-17",
+  "1VeLaEjEn90XovPGJYbXiI": "2026-12-24",
+  "1VzhfMEGIIkn5hFITMJzW1": "2026-12-26",
+  "1WaiCFnNlnpy6NFf3Ga00R": "2026-12-03",
+  "1Wuv7cIGZSuMbGiZnOn2cw": "2026-12-28",
+  "1XcqcFqbGS27KDskh8UJ1T": "2026-12-26",
+  "1XoYwaLh96iYCzhfzNBG7X": "2026-12-19",
+  "1XuHUsjHjrIUhclJGxRiwI": "2026-12-24",
+  "1Xz9c57i5GtIzsdovuJW4e": "2026-12-19",
+  "1Y8H5rovFUs2RMk7bLWhce": "2026-12-09",
+  "1YKNNhIys3VyjLGkLz8Ij5": "2026-12-22",
+  "1YN0mPPnVPtLc5PCSjwAqA": "2026-12-28",
+  "1ZnghCVtXCrtmKJH32z4UK": "2026-12-27",
+  "1a3nACS1x7bfVVxOWofZsg": "2026-12-28",
+  "1ahpxfLY1i2tHreocYIZFy": "2026-12-26",
+  "1aiFOWKIFMFh4QZxgAAZH2": "2026-12-27",
+  "1b6fmULpHj08RMmHfARJ4e": "2026-12-25",
+  "1bqqhCrqjjLLl4B7APrIIE": "2026-12-24",
+  "1cJmgV9NhvQCBjYAtYobPN": "2026-12-23",
+  "1cpnpMvnvmdy3hzYgd5oo9": "2026-12-21",
+  "1cra7nJ9pJSZLHOiJUQtwc": "2026-12-26",
+  "1dzRxBKZiE1ka8hJDzBQSg": "2026-12-24",
+  "1eRLJrFULJt7eoJCjm1KZE": "2026-12-22",
+  "1ejSu9ayUmJ0WKJT8dhaVN": "2026-12-26",
+  "1emrbX7VzHRaboMeQ1INyw": "2026-12-10",
+  "1etY9iz6nBJbBI06CdgiPy": "2026-12-23",
+  "1fETECH6hbkVzZUzyJtZKY": "2026-12-21",
+  "1fJYAyzLaFspfxpt5TXO2E": "2026-12-24",
+  "1fUaHDlXA4L8zoX9YcqeVK": "2026-12-22",
+  "1fdDasmoFSBRdsuCLL3ger": "2026-12-10",
+  "1fiGSw5tkZcSAszDwHq02G": "2026-12-25",
+  "1fmoCZ6mtMiqA5GHWPcZz9": "2026-12-12",
+  "1fvHJJ7Ai2obOE36aKPcgQ": "2026-12-21",
+  "1g0hYNGaOzsqpIWY4Khlzm": "2026-12-28",
+  "1g44A83UZPDzuiqvds59j6": "2026-12-23",
+  "1gGR1vc9aFMDEhiO3SvHM4": "2026-12-27",
+  "1gPVr558E2qmEHR5hf4Lz2": "2026-12-21",
+  "1h20yRsf5WeuHbohrlfcCt": "2026-12-19",
+  "1hchcXyOsDcLOM6AA0nFsx": "2026-12-07",
+  "1iTzckA5goBvgfPXIoIjxP": "2026-12-08",
+  "1ieouFxB2A3JjKEt1OoEiB": "2026-12-11",
+  "1ivz7icSlv0RvYQJR9lHiV": "2026-12-26",
+  "1jEZgf3kKjpeDepBEGSTS8": "2026-12-11",
+  "1kcwlTENoOeJbpqdaeOlVn": "2026-12-12",
+  "1kjaDbJzIBjuKxF2hk6ACj": "2026-12-01",
+  "1l32kez2302xH4qgnpBHpQ": "2026-12-12",
+  "1l7xvA5XajmKQDo1h8Vc3K": "2026-12-19",
+  "1lOVilzLQuYY2fnFrQ76DK": "2026-12-24",
+  "1lSBdNr8PLbF0tzA6ig4bO": "2026-12-24",
+  "1lftkpNYXFdB5R04LfXsL3": "2026-12-22",
+  "1lnGZiCBcjmIqk1VWFjDG6": "2026-12-23",
+  "1mMMpiuaPQe9I6RIqtFWql": "2026-12-22",
+  "1mhQoHvJl0BGS0P61alj5k": "2026-12-15",
+  "1mqrmE1SeH3O97Pr0IuLni": "2026-12-22",
+  "1nbDAvk3u03efirEfYtnwI": "2026-12-25",
+  "1nzut4USzei148WgwHmPxH": "2026-12-19",
+  "1oCHMNWzKJdwdwjsPMjXf3": "2026-12-26",
+  "1oFjDjMtZCbcwmBrnD7PUg": "2026-12-09",
+  "1oRWajDDMOomxjqyCEL4u1": "2026-12-15",
+  "1p12NpCtqLKHZYhD4iXC3E": "2026-12-02",
+  "1p20W6r8q2AigkadJVyVQe": "2026-12-27",
+  "1p2460gsFzAH46mPneG0uL": "2026-12-16",
+  "1phAamfbuHtTx7NsxFwArx": "2026-12-22",
+  "1pxn9vFQkHsVutQKoEcAzd": "2026-12-28",
+  "1qX3kSjUNJkUlVSPDXGGP1": "2026-12-19",
+  "1qlUkYNrsRjabmUnTRAE0n": "2026-12-11",
+  "1rGnpPG0QHfqjDgM8cIf4A": "2026-12-04",
+  "1rV54Y5IS05R2aASdd4lSF": "2026-12-25",
+  "1sY6G7vvQeJZ5GEc1TsN6T": "2026-12-24",
+  "1saCKTst3kjchoiNkwt3el": "2026-12-19",
+  "1t41tkfkwjVzozdbs246Tu": "2026-12-17",
+  "1t8Mp9MJiqZNnFuOncaVCM": "2026-12-09",
+  "1tYqCn1chXLkb0iCYKguPW": "2026-12-26",
+  "1tZMhhllqKYTMku8O2FTgS": "2026-12-12",
+  "1th6fqfR5KFXbXgYzqxbIy": "2026-12-24",
+  "1trLI0S0vx58WgYa4CX8ef": "2026-12-27",
+  "1tsoKfM2I3a1VGpkjhzFTw": "2026-12-26",
+  "1tzXb0kRm7DA45EUen0TqM": "2026-12-19",
+  "1u3JDrB6aWtckipUyTN2Cz": "2026-12-28",
+  "1u3gt8ujPwrnf6VKtYVf5l": "2026-12-26",
+  "1uQeuV5VG4PKalJQyJxRzo": "2026-12-27",
+  "1vRDKkxMscAH1o8emcDbcw": "2026-12-28",
+  "1vURPjO77768wcWRvUtiTC": "2026-12-26",
+  "1vpgscDGpNb8VQJASXwCHW": "2026-12-27",
+  "1vsnAZGVWcy5OSthCvUoim": "2026-12-23",
+  "1wcDHqk4YbAvfKuSmKUfMX": "2026-12-25",
+  "1wtKJIeSFgRvyMNjWJSG9E": "2026-12-27",
+  "1yZBuUYcA0Ug7Y7ImNdhwt": "2026-12-12",
+  "1ydSSd3qrfhef9cmoB5j7p": "2026-12-23",
+  "1zCYEn1bfT4ZcAj36lgqsq": "2026-12-26",
+  "1zLg0RtzhXJV7aWSb1wC4A": "2026-12-23",
+  "1zkg1Iy9lFRF5ZQHMEiR9y": "2026-12-21",
+  "20106hEbZRoRKCjRjQ9zAJ": "2026-12-27",
+  "20DcrlNK0NcRknbX4wcEO4": "2026-12-22",
+  "20HjoBT4aiWPnRC8RaNLZj": "2026-12-25",
+  "20IVeNmEXUcDdU87f2FblK": "2026-12-25",
+  "20gKABAypQi1rOYTtoS0ca": "2026-12-23",
+  "20wevAQgxdWGDLiabzxMtB": "2026-12-25",
+  "215z00CrTsmjBop1O4kbWz": "2026-12-12",
+  "21LyMYrk6aJTCskpQ5Vd77": "2026-12-24",
+  "21fKxwvy0G2pXaZvGww9oO": "2026-12-22",
+  "21lrMVzxVDmDJ3bvyriGVW": "2026-12-19",
+  "21p0s087ZsnNbdqeeC1kRL": "2026-12-24",
+  "229h5RHIeGz83Wq3TtC2dw": "2026-12-15",
+  "22uFagCnhvRwZ0zM1OtYbO": "2026-12-08",
+  "24VEUvUO29kl6DgdmgvFNs": "2026-12-13",
+  "24tY5ITJAaXPERB4DWf2UI": "2026-12-28",
+  "25FF5pOnPLbSvipr0Z8UZc": "2026-12-19",
+  "25G1w3E4OMrovtPE5F510g": "2026-12-24",
+  "25VHQADMwrk2fiEUZ3BqqL": "2026-12-28",
+  "25rY3GbeeHIBRwyouz9jZT": "2026-12-13",
+  "263Ecah3YA4hVZHxR2Ex9p": "2026-12-10",
+  "26CbOaU48hRjpyDmRnapQZ": "2026-12-22",
+  "26GaafCq5fOfFnGEk2wT2k": "2026-12-24",
+  "26a6ECnX9wEaLgHoUFdfWe": "2026-12-11",
+  "26rhEXorKwM1jH9GEbZpFw": "2026-12-13",
+  "2746pcTPaE9FBHkvUivCsg": "2026-12-24",
+  "279LczresTWVkCsdLwgJSZ": "2026-12-12",
+  "27aktQ41pdU3OxG0M2p79V": "2026-12-28",
+  "27g6tNKQ7sVUpiO1yYZ6iZ": "2026-12-28",
+  "27mT3JdR3sRJyiMBFHdhB4": "2026-12-16",
+  "28JjujCG37W53gg1RFMN0G": "2026-12-19",
+  "28KIBEcvct9uCQ2gm5SEWw": "2026-12-05",
+  "28OWvFUrRAElcHXsm5mZ3w": "2026-12-23",
+  "28cA6WKdOIrJB6wqTkgtLi": "2026-12-17",
+  "28nwinMYKqgReQywFElhPJ": "2026-12-25",
+  "29Bx7ullHh1OeH0lpNS0X7": "2026-12-19",
+  "29cFQgGtO9EjEVPS24KVac": "2026-12-25",
+  "2AFtfheEQwKT3d4CYKO9Ix": "2026-12-14",
+  "2AayHtTVZkkQz2Ng4YXqVr": "2026-12-24",
+  "2Bho3UG1kVVUIc0q2MaVfx": "2026-12-23",
+  "2BndJYJQ17UcEeUFJP5JmY": "2026-12-16",
+  "2BuO0LrrtcGVBe8pJJKg6m": "2026-12-24",
+  "2CBC3KJXiPi88JZGY4KoP1": "2026-12-19",
+  "2CHZ1uU6pcuuO3WLmRVED8": "2026-12-25",
+  "2ClYwWJs6wnCRH9qAnCsWW": "2026-12-13",
+  "2DeV4SryfbbEM1YgedzKP4": "2026-12-28",
+  "2DnEfGLI7hIzKfnBaxfM9Y": "2026-12-27",
+  "2ELSoWMfDEQPG2FYUVKOkR": "2026-12-23",
+  "2EU5ZbtMNdMEdrS3aFyv4J": "2026-12-26",
+  "2EbuP3BqLCT1jkaP0GnfpR": "2026-12-23",
+  "2EsBCpGIwi0GqhaFmNOPIS": "2026-12-26",
+  "2FD937djLjwwCYJPu7pcxa": "2026-12-28",
+  "2FxtIQg7J4PEtrRPLiscBR": "2026-12-23",
+  "2G2xPagxfid41ngZD9ySi2": "2026-12-02",
+  "2GPMiGUblJN7TV9ZIkLBJN": "2026-12-08",
+  "2GarBn8CKx3UWwnw1EpJfj": "2026-12-28",
+  "2GasSRXAul8ufrazCVZveL": "2026-12-25",
+  "2H3Ee8gYFvCZ2ivuOl5wwI": "2026-12-28",
+  "2HrEXKUSICBr1Iha05Qd54": "2026-12-25",
+  "2HrxuIQLaHHaDV74oPq0oB": "2026-12-22",
+  "2Hslrcg7tm6YRP4f7ohSHG": "2026-12-12",
+  "2Ih217RCGAmyQR68Nn7Cqo": "2026-12-21",
+  "2Iq6DfOHiZ4njiAFsxyUz1": "2026-12-28",
+  "2IqjKEBiz0CdLKdkXhxw84": "2026-12-22",
+  "2IxPD80hhWrq9mwYYW8ge7": "2026-12-04",
+  "2JBGSWxVKA5axvZOorOOBl": "2026-12-21",
+  "2JHjXoX84Qwt89OmKcgZYS": "2026-12-25",
+  "2JZ5v61ewoKEi2csUbn9yd": "2026-12-21",
+  "2K7qpI7rrThrlDgICtPRMc": "2026-12-19",
+  "2KU6gFjtZCICVN9cmVj7Vg": "2026-12-19",
+  "2KZSFNDGZja4bvGS2NP36Q": "2026-12-24",
+  "2KlceNytPzYWN0sjGwmi4Y": "2026-12-09",
+  "2KtdpknATn8dwPif12hNvU": "2026-12-19",
+  "2KyXtMnbXRGa1nO1gSP2UO": "2026-12-25",
+  "2LAgN5956cEbkUARGV4xaE": "2026-12-11",
+  "2Lio4KTzsA8BPLhXmyo4CQ": "2026-12-21",
+  "2MRGDwMYSdBFRHEQZj9Ua9": "2026-12-26",
+  "2MftV9RtfDEOBMu2lPygIR": "2026-12-24",
+  "2NLRdSwQu7Gee5HTcnuXWd": "2026-12-24",
+  "2NrB8pGPxThO478wdIG5Np": "2026-12-26",
+  "2O14onb1HOBuF0OEqjOo9N": "2026-12-24",
+  "2OXhSDdsshj59qzUCUSo9t": "2026-12-19",
+  "2OhIkkN4ozg7955pCSZjCV": "2026-12-24",
+  "2OmFoGiKQhaDddkxIyb4LI": "2026-12-21",
+  "2P6RQguS7aEMz5wfJupyzQ": "2026-12-12",
+  "2QBMxByChhXHhlzFLz58Ys": "2026-12-08",
+  "2Qwppp9nCGoyVRNF3NPx5Y": "2026-12-24",
+  "2R0MySb9tgrWIv2mttYAYR": "2026-12-26",
+  "2R5eXInJs150NlbnW8kEo8": "2026-12-10",
+  "2RAXAF7qjvn0FsRuMMTlBx": "2026-12-26",
+  "2RNk8qvbrl7CnvPJJyRwMT": "2026-12-24",
+  "2ROhi2EHKwlBcHWyylPJa4": "2026-12-05",
+  "2RgZyBsD8UKBfywWFJ0Mtt": "2026-12-15",
+  "2RitHzVqdyfdU6TUsxnXDE": "2026-12-24",
+  "2SS7ok6zUz7t5ZCwtET4tX": "2026-12-28",
+  "2Spjer6kxlvDuRQZZoE48W": "2026-12-21",
+  "2Sv9T375D6IzJ1ymGHAZjx": "2026-12-23",
+  "2SxeNZphx2bH5kju5Ntu8P": "2026-12-15",
+  "2U6Vg3VwADQFxZbVvY0Hln": "2026-12-23",
+  "2UMVukG9i4xl1vwyprFF5b": "2026-12-16",
+  "2Uy2p6tkVLj6vaVznKpNCs": "2026-12-19",
+  "2VDjRvz0igYJln9rjq5m7I": "2026-12-25",
+  "2VI5o8Jvk37pQ7qvJMnU5i": "2026-12-12",
+  "2VnPtz0mVbQSRNhTk5Pimp": "2026-12-28",
+  "2W58HMaCbjcUfZnZaeHtcC": "2026-12-19",
+  "2WMCZV7hceXdzwSo075WqI": "2026-12-27",
+  "2WrxJ6w8SWXFtCRs14cpso": "2026-12-13",
+  "2WwDhGpN1EQNrxq4Xu4wMw": "2026-12-23",
+  "2X2kviHQUtSDG5WlXhzXjd": "2026-12-26",
+  "2XDl246r1e0JyBXHsP8zM5": "2026-12-21",
+  "2XYEu7Deyz20WeL6Py3XLc": "2026-12-21",
+  "2XbNH69E98h0vBumtI0em4": "2026-12-25",
+  "2Yf9B8lnLfZ4cLMuae38CG": "2026-12-22",
+  "2YgoqabVqFY4BhOBsBQ7zs": "2026-12-16",
+  "2YpD9Go9kzxCc325pgJTjM": "2026-12-15",
+  "2Yuy2DI5jeMzYjpwDu7J0E": "2026-12-25",
+  "2ZkODU4orraEj9QP0wUNy8": "2026-12-16",
+  "2ZoSiPSkWqz36Qqtl940zr": "2026-12-21",
+  "2a9njN8l4fNKX2pO47wPkC": "2026-12-28",
+  "2aaCFkiwqZeDBJapX7qyNw": "2026-12-12",
+  "2aiog3jkiKKI6G91SLUWaQ": "2026-12-24",
+  "2avmI53DtuX5r32jnx3rxt": "2026-12-26",
+  "2ayBzO5ksnFYcRiGttHNfL": "2026-12-27",
+  "2bRrS14BvmAjjM0vpx1cEJ": "2026-12-28",
+  "2bwWLGTNn4sCh6G02HEoww": "2026-12-24",
+  "2cRz2BlpnJYQzNknHn11uZ": "2026-12-07",
+  "2cSRuejq6DU9U6OkSmUw17": "2026-12-19",
+  "2cVGCUx6xnmcdIz2Ns9OLw": "2026-12-12",
+  "2ceAES8GVnawE9qylOXKsT": "2026-12-11",
+  "2dlgYSIDsskzOmqU073j1y": "2026-12-28",
+  "2eA1lj8WhvU5nKmJl1BvXT": "2026-12-26",
+  "2fEMGsxbomxvcIV4bLI8Lh": "2026-12-26",
+  "2faQhjDAhyh12jdV7sdWtQ": "2026-12-25",
+  "2fczhPC8VXDGpDJDzesG3e": "2026-12-11",
+  "2gRn9FpbPoGPzVZhalx6xQ": "2026-12-26",
+  "2gTrrcvyY6Juc2T4MgOIf2": "2026-12-27",
+  "2h8rBNuhRrt5WGsiTW80X1": "2026-12-25",
+  "2hM018N10PBVAfWKOnKY6K": "2026-12-04",
+  "2i2jrx6EIQCSQx1SquJ2l0": "2026-12-10",
+  "2iJErKcrRFyRwDGryPFhPE": "2026-12-28",
+  "2j9LkYpcExkrmmfHKzVOGy": "2026-12-11",
+  "2jcUY91lEoh1eYA2jDGJw4": "2026-12-09",
+  "2jhNFsCzqbgxFzg2ogvjFk": "2026-12-24",
+  "2jzdxxtPk8hI5AlVJMI1dh": "2026-12-24",
+  "2kvBgJ3J2B3PMhsmcJgasc": "2026-12-21",
+  "2l8B9ppQORprzBRf3wMNU7": "2026-12-22",
+  "2l8DHlAVd5LVYs7fct0PDG": "2026-12-21",
+  "2lAzUbKLpCrMVxsuXtkhRG": "2026-12-22",
+  "2lTRH2krr96RS1yR7P8Vjn": "2026-12-27",
+  "2lYxJyemy6xyccCLknXMcY": "2026-12-22",
+  "2m2Si8RtoOGPfbIjDx9Ug7": "2026-12-28",
+  "2m5IsJSy0FnmMtKE0680qB": "2026-12-13",
+  "2m8sGzJCmXOgPJwrnTU4LO": "2026-12-28",
+  "2nAKA9wX0jtG4K4jW37Cas": "2026-12-27",
+  "2nGDfVEff1xisrxeERQkwT": "2026-12-25",
+  "2ncwkPlvdbLpgd3d1Kvlo6": "2026-12-07",
+  "2nfHtKszA0Ae7vQJXbARp7": "2026-12-28",
+  "2nh7EgCBZOQD4dbeWRK1VO": "2026-12-21",
+  "2o9XDwndOF3b3uQqoI6N53": "2026-12-27",
+  "2o9fz1ALwGI65oMzueYMUI": "2026-12-27",
+  "2oGYxgu2ztDaf64of4edww": "2026-12-22",
+  "2ouFrmMwYik8nQX2n9SeZu": "2026-12-10",
+  "2pbpXNltcgS4dVWEHjNr8e": "2026-12-26",
+  "2pomRfi7JllgPiKg4PEt42": "2026-12-21",
+  "2pwlVdMGPKB23qWzjX63mq": "2026-12-16",
+  "2pzBZpi7Z5QbQo3tMx5D6d": "2026-12-25",
+  "2qA6PwbkqRPk3rNTp0MHqQ": "2026-12-12",
+  "2qkLDgsFCECHvDrqGlh9wG": "2026-12-23",
+  "2qvbCWmTZLjFrwbMxFaTR6": "2026-12-17",
+  "2r9YISB3SpXkEsNF1iceu6": "2026-12-11",
+  "2rD1f87nJi5m4Ui86mSmZp": "2026-12-19",
+  "2rqXHaTS4Em23cfPCLBYyo": "2026-12-23",
+  "2s7hK5CjZ6mGhUn4zy9Nz2": "2026-12-21",
+  "2sW8fmnISifQTRgnRrQTYW": "2026-12-17",
+  "2tDlLmAadEtCcMEqNhGl0y": "2026-12-27",
+  "2tSyI5vd1WVpCLjJYGf3Iq": "2026-12-24",
+  "2tYKnmwiOrpbgtMNelF4vA": "2026-12-12",
+  "2tn6Dw6kCg4wyl4E39feNt": "2026-12-12",
+  "2u6XGGc6mcMeRbZlnu2ZvC": "2026-12-26",
+  "2uQmCKsDAOH9d5O5id7gXI": "2026-12-22",
+  "2v2Br2dgPgJ9LuRVXR4bk8": "2026-12-28",
+  "2vXLAk4PXwX6MFdyaiZ3Xg": "2026-12-12",
+  "2veLnenW3fky3BBOKWFfwH": "2026-12-26",
+  "2vqUId1biRXkaxKejxXnKQ": "2026-12-24",
+  "2vyj0VvrDqhKVjcDXTdDgC": "2026-12-23",
+  "2wC0qK8JN6gblb0ZJzE2d9": "2026-12-21",
+  "2wGwNMirSo326drCxmx42v": "2026-12-27",
+  "2wUujeRMhcXXettDljS5Hl": "2026-12-22",
+  "2wYFYm4fxT4367bc4XYTMc": "2026-12-22",
+  "2x6LKi1fNxcccIBpJqyqx6": "2026-12-03",
+  "2xbcexFbubTa7mpSYgXRZF": "2026-12-25",
+  "2xxgOj48O3qC4Aw8Xgr5fG": "2026-12-21",
+  "2yJEXuseBBFIJ8f1yVdfjP": "2026-12-13",
+  "2z3yusFTUqBSSmxRPk9Bzn": "2026-12-25",
+  "2zk7IoOyTJkJ4FexIzO99W": "2026-12-24",
+  "301WC3NBZmlsJltREjxOVT": "2026-12-28",
+  "305UYS4pfLTwYvw6m79RMc": "2026-12-19",
+  "308ht8jmkm9XE1Hh0aotnI": "2026-12-28",
+  "30drdNUCXGZGRMsa4m8AdJ": "2026-12-27",
+  "30oh6ztGl5QkIUVCyaKNH4": "2026-12-28",
+  "30tJgmNHCen9Ue04E5KCUJ": "2026-12-28",
+  "30xcrS4CWWFuYtVOgqgkYV": "2026-12-27",
+  "31zTeINz22W9ttYsWqnng1": "2026-12-08",
+  "32CFVYfYT4wE1MTNWj66Rt": "2026-12-28",
+  "32FOR8COACgMbAg8M5G5AY": "2026-12-21",
+  "32JpzAxaRAnhyEqJ0l3HTY": "2026-12-19",
+  "32LgooLCkPuizz73EeERaz": "2026-12-24",
+  "32fdWZrgtAX2VRqCGkIuaF": "2026-12-08",
+  "33cwanZqoTSRn0k4tSYkrF": "2026-12-22",
+  "346XbCvGztd2kQ59LFCquh": "2026-12-28",
+  "34znZJZIAe7jDjqfU0ORdv": "2026-12-23",
+  "35GVPGcBR7pcBXOHpQz4Wh": "2026-12-13",
+  "35d13DSF2nu9rO3xSfyIIS": "2026-12-28",
+  "36BGk42n6upPWiMCWpBQKL": "2026-12-28",
+  "36i2NckUKCHdpJzrvgukx6": "2026-12-09",
+  "37w68HoPKVnKdzmODQM9XJ": "2026-12-25",
+  "37zbBlbOAzWgFDCyP99dfq": "2026-12-27",
+  "385poZDk3lEmonwvCr5XUl": "2026-12-21",
+  "38AQsCtT6RScepHqFA43ds": "2026-12-12",
+  "38CcKXqgvCECLdfpbyHOHW": "2026-12-03",
+  "38igN6VW7c9pEvmYeX9usD": "2026-12-22",
+  "391mvKww8maKnSXlwm20BL": "2026-12-26",
+  "395Q0boRmhhBENbU1R8wNh": "2026-12-28",
+  "39778qR7S0E5lSKX141o1G": "2026-12-25",
+  "3AmxXtFySiFDQJblJmaGjx": "2026-12-26",
+  "3BEGSRPgeIOUKdMXzJL84R": "2026-12-27",
+  "3BaMyHpR3DJNj116GaZXaa": "2026-12-22",
+  "3BhPcVp2yFGF7O5hrm31rc": "2026-12-12",
+  "3ByifUh9N4lbzrC87JRpKp": "2026-12-26",
+  "3CKtuzQRKk4KDhaIRFHH56": "2026-12-28",
+  "3CSn2AqNs0SvOFUdNtaAcA": "2026-12-10",
+  "3Cmel92VSiZQiOmZzENWUb": "2026-12-23",
+  "3Cn6clPw1B4Vgjvy8XfXTB": "2026-12-24",
+  "3CoXzpJExs6A23Y9r8WM4c": "2026-12-21",
+  "3CuZD2maWsyM00rBiTDNuW": "2026-12-13",
+  "3D2z5t946Ykvge7hgJYiAW": "2026-12-24",
+  "3DC6AWwtPhlhsBOm4pFkt1": "2026-12-16",
+  "3Dh10QBwBWVQAMJNNhLRq4": "2026-12-27",
+  "3DjOxoBpdAzhEcScImts3H": "2026-12-26",
+  "3F0faokDPlKUrTdkUefvZx": "2026-12-27",
+  "3FLkS2oPHsvaQUBRCU7pFc": "2026-12-09",
+  "3FMv5IC5wxQbPp8UPfUS2f": "2026-12-26",
+  "3FdqgbNEw2MUGesetge7L5": "2026-12-03",
+  "3GQ9HJj1KlkGGpzlviUwIP": "2026-12-22",
+  "3HFRKpX0j21tDY97ZMLnQs": "2026-12-06",
+  "3HFoyo49A7aEDwvCVJN9Vm": "2026-12-12",
+  "3Hxf0dKJNKVArzOhaByqbJ": "2026-12-02",
+  "3I6J7zLXCGDwqm0PaNKqWI": "2026-12-22",
+  "3J0OszMlEDocWzllz5SnGQ": "2026-12-24",
+  "3JHqqinoS526oIA8Rfpood": "2026-12-28",
+  "3JNIFJ0WLJKE0iNE6m6mRL": "2026-12-25",
+  "3JQDrQiKdQHKP4c65rR6GC": "2026-12-22",
+  "3JdTG2onivSd4Aupw9hnRQ": "2026-12-07",
+  "3K6ms1vFgFiT8jJiRxNoB7": "2026-12-12",
+  "3KLfMMx6Db6C9VKgagHaZV": "2026-12-23",
+  "3KRTlHHqU5m5sJpHaCvhl7": "2026-12-27",
+  "3KSQ7Qu7094gKAJayYciII": "2026-12-07",
+  "3Kc6w3LQ9V7kS5ofTJJidm": "2026-12-26",
+  "3Kqal9UQe2cgDKpox4uAiG": "2026-12-28",
+  "3MDEbfPekrI2EzxFTUzu5m": "2026-12-13",
+  "3N2UhXZI4Gf64Ku3cCjz2g": "2026-12-24",
+  "3N7GpFlh7BkEftNaEmJjnU": "2026-12-19",
+  "3NG22KKplOm5AjObTLluIW": "2026-12-22",
+  "3NGPRUuBOfGJx7PVT68sEg": "2026-12-23",
+  "3NITGXvCFGjl064NCz7SDZ": "2026-12-09",
+  "3NN6YXqfnhqrzyTM2idZdo": "2026-12-19",
+  "3O653RHGQsMRVRj6lXR7p7": "2026-12-06",
+  "3Oh5AwYc1V3KC4BlSTFt3R": "2026-12-28",
+  "3OiIlQHfvw4cwTYzNH7O6m": "2026-12-07",
+  "3PGwNzt7sph4PFuTgMYZH2": "2026-12-21",
+  "3PjRV95sT0mJueW41N8Atx": "2026-12-19",
+  "3Q6mwJseOFYBJ10d5CXp4o": "2026-12-22",
+  "3QGLr4Fn3Zup0iz0SYc8nX": "2026-12-25",
+  "3Qpu1wWIAot60NJc2gbUUW": "2026-12-12",
+  "3QqMTNRZcsvSImAGj90vdP": "2026-12-12",
+  "3Qr2CEtfH60Mt0qxdZUqb0": "2026-12-25",
+  "3R0PBZGBL7YSTgmSYG1anY": "2026-12-17",
+  "3RSEk8vMSQK73oKbak3f2c": "2026-12-24",
+  "3RoFl6FKPkxQy3mcpLvDCI": "2026-12-19",
+  "3SEELECyGF6MnYFvxA20sj": "2026-12-19",
+  "3SvZ4re22GdLKna9jdZtHY": "2026-12-28",
+  "3Sy6wgTNEp6vSgLs4EyXAf": "2026-12-27",
+  "3Ty7OTBNSigGEpeW2PqcsC": "2026-12-22",
+  "3TzdAptrboz9BXmJrd1hKk": "2026-12-19",
+  "3U7uR1jCwIdzDa1o4Z0oPY": "2026-12-17",
+  "3UFnBcMSsdnyDFr1xpXnQq": "2026-12-12",
+  "3UKxhBKhjnLriNJsnVbRY4": "2026-12-09",
+  "3UMEJQTuNYYHQqct7FuoMA": "2026-12-10",
+  "3UTX0VYZG922d8k6c6AypU": "2026-12-24",
+  "3UZfkCudjLVX74uQZrLEUa": "2026-12-24",
+  "3V1K26ZmGSXDM9BZhokrK5": "2026-12-28",
+  "3VA5Ba50BV9teYFJdgrPGG": "2026-12-19",
+  "3VHBZMtsbyx8siEUQZjCn1": "2026-12-09",
+  "3Vh1HcmPj5cyZngT4oizF2": "2026-12-27",
+  "3VmMBdfvvTdcNFU9pcSSkJ": "2026-12-27",
+  "3WCs1E3wOYzpMrSHMrOywJ": "2026-12-25",
+  "3WPATcJqdkzVt9rZHmCTZT": "2026-12-22",
+  "3Y1p3HnhMXLYyoxJs15w7V": "2026-12-26",
+  "3Y3wN1aaMm3MXaBjpbRdBu": "2026-12-08",
+  "3Z2DU1Dy4u9HxCwcXnJ0j0": "2026-12-21",
+  "3ZfDn0vR0R83XIXsGN5Tkj": "2026-12-19",
+  "3Zqb7PKdnTZ8vxKlOyUBfg": "2026-12-15",
+  "3Zt4crN1Fae0z75wt0EulH": "2026-12-25",
+  "3aBIGzDlzBpYj9dPPBn9yj": "2026-12-19",
+  "3aVW4PFviqBpEXj6596brG": "2026-12-24",
+  "3aauaXWRgwCMoykMbI0Jq1": "2026-12-09",
+  "3b1mVAKBglJdwsmA9DT00c": "2026-12-25",
+  "3bI2DKFTv8WN67yh5wvA2y": "2026-12-25",
+  "3bTVsFl49czonx8Gb6alyT": "2026-12-09",
+  "3bWGWA6EGpZKKfO10nTjxD": "2026-12-10",
+  "3bw9Epk1Dw4J4DOvQXWLgW": "2026-12-08",
+  "3c58ZVEbMUjWsmy4N84kPv": "2026-12-23",
+  "3c7CEnNLplZu4C11H6xBkl": "2026-12-26",
+  "3cpl51fqhfIo7ci1hwP2DF": "2026-12-28",
+  "3dIe30jEg2c3u4cIX8CcYv": "2026-12-12",
+  "3dyfZh1vGxN2hOhM4jr7E7": "2026-12-26",
+  "3eEdbkAYt1mYKDoHYzc4Ig": "2026-12-05",
+  "3eGE5o9pzEGgIahB4lrqvX": "2026-12-25",
+  "3eJyXwiYepWvEDKABhm7lL": "2026-12-21",
+  "3enFTlwkCRF5HUM8xX6FKB": "2026-12-24",
+  "3fDv3H85PgOOg65JZZP6ki": "2026-12-23",
+  "3fS3LM344MRvONggObgYW0": "2026-12-27",
+  "3fTRGq6rxBwidgtZnzpu6K": "2026-12-13",
+  "3fmcUdEviDS838lC5rNRGi": "2026-12-24",
+  "3gA3UvnTI1r7p37pCWQrLM": "2026-12-27",
+  "3gAxKrBOs7wfopovDLqDtp": "2026-12-28",
+  "3gCurfVJRI2d5vov0eF6ka": "2026-12-28",
+  "3gRlmtdCyNoKiyozn2pqc9": "2026-12-23",
+  "3gVWGSR3lVN0hQFySNMMX8": "2026-12-19",
+  "3gpTmtwDhuWAJhqzZnmmUT": "2026-12-23",
+  "3gviotIG0pkbYqBC7l1ZGf": "2026-12-12",
+  "3hAfmM8O1VgtFmSfbm5FSc": "2026-12-11",
+  "3hLynaOFj7Pj8rYUj5ujpP": "2026-12-10",
+  "3iC3Ih4Z4zok0iak2IxYZQ": "2026-12-13",
+  "3iL8CAqNobV1Bp0NFR86Zi": "2026-12-22",
+  "3iMHAIB5c9vZexrGLNpryG": "2026-12-21",
+  "3iRdHzqddEUBqCcFhlIaik": "2026-12-27",
+  "3idzZymcIlk0Icn8zeq5pX": "2026-12-13",
+  "3ikMDllLbnYs6koDICrMgy": "2026-12-23",
+  "3iyYkvYTaPTCK4NEKZxcci": "2026-12-21",
+  "3j7U2y33ImH6JTpenn2sXt": "2026-12-24",
+  "3knjH2NQ4OC9pgXnoHKkmh": "2026-12-24",
+  "3l2cGeI9PMuURRkbgwyMqa": "2026-12-27",
+  "3lTE4JqzjyE6vHNkFrECGE": "2026-12-25",
+  "3lxMUurlrWmJi4oe7RHUNp": "2026-12-27",
+  "3mJSYWBMTMkeKhc3dztimX": "2026-12-13",
+  "3mZ2RvcTuBxe7O1y7EMl4d": "2026-12-26",
+  "3nZgoaaTq9Y79gsZsGoqEh": "2026-12-26",
+  "3ns3k6Kc7Q1U7ek0EqbyGR": "2026-12-19",
+  "3nvbuSK7WPDwpyXNAv5sYO": "2026-12-06",
+  "3o2AbXkYExiWOkAawtsrrR": "2026-12-03",
+  "3ohYAC4qiN3DwpYzain1gu": "2026-12-21",
+  "3opxRoiuQuyDrkdnfTAPlH": "2026-12-23",
+  "3pCnL6BOtSueW8XaF63gDN": "2026-12-12",
+  "3pOnjFb8q7itcxMfyvOIuP": "2026-12-27",
+  "3q7kZXtFYQHfZ6kuiXLvRG": "2026-12-24",
+  "3qAElDyuiy12mNq441pRRk": "2026-12-11",
+  "3r7WTNjlxxTXParQCQeGZ8": "2026-12-24",
+  "3rHiCp6kDv1BoFBIgzyZgt": "2026-12-28",
+  "3rJvQb0Msq7sEorMowlQ7j": "2026-12-28",
+  "3rZK9LQ3YxLgGOfc35D3Xn": "2026-12-22",
+  "3ry8o4KQrq9fuI1hGxBMK2": "2026-12-26",
+  "3s1wgSgvqgl3Cwt4sZ7BJ8": "2026-12-27",
+  "3sLgMuBTIEp761Zi7bl5im": "2026-12-25",
+  "3sXAAkkejrZAs57QHjnuZf": "2026-12-26",
+  "3sYxdBHuVJKPabo75YxgNX": "2026-12-23",
+  "3so70hAlmiYsFhAcbLjIfc": "2026-12-09",
+  "3tSlhSUwbdmotHs9WphSEL": "2026-12-25",
+  "3u3IGWIu876rwYC8pQZh6l": "2026-12-28",
+  "3u5Imfbf87QIaaNttacLpJ": "2026-12-12",
+  "3ueun9UnHNbrb1Y5WgrImb": "2026-12-25",
+  "3v7Kd2QFu1dPboRb8BGYeO": "2026-12-11",
+  "3vdfXbnOa3rhDd0Quq4p4y": "2026-12-22",
+  "3vwMCcNAiWyF2z4lmPx0yj": "2026-12-25",
+  "3wB0FPg7QFDEkvRBam0qKg": "2026-12-16",
+  "3wL1bXT9qjQrdGcbWA38cl": "2026-12-27",
+  "3xe8P71ZbZ7fc6UQbb8lfh": "2026-12-19",
+  "3xtJiTwghSqFSWqcenrth8": "2026-12-06",
+  "3xvgznhutNDIoZGg8h8OJl": "2026-12-22",
+  "3y1EzRl5UEQxxd1f6Bv2aN": "2026-12-09",
+  "3yMmxpT2GmDzPZ4ygvjVyt": "2026-12-27",
+  "3yUJ9gOvw1bGFiVhAyta1P": "2026-12-25",
+  "3yZwXJlTzN7mMoiqOSVZTz": "2026-12-21",
+  "3z0t1g7utTn732hVEBgOoT": "2026-12-12",
+  "3zDSNlxD62sMA7ymMy5SPM": "2026-12-21",
+  "3zIBoyqzG3S8UobIPt0wY3": "2026-12-21",
+  "3zId5kEMBeuJ9OlBSDb2Zu": "2026-12-23",
+  "3zOmX6jiTzvCbmgeH1EPRU": "2026-12-13",
+  "3zUMbNzbCix8BiBoIhTjM4": "2026-12-19",
+  "3zZ6nBltQxzvgUH7iZYlXz": "2026-12-22",
+  "3zkPvQZx6ZflYZtw6PZ82X": "2026-12-26",
+  "3zsRP8rH1kaIAo9fmiP4El": "2026-12-19",
+  "400CvG5y0hW3kem5bCv8OM": "2026-12-24",
+  "409j0jAf8cRR77PAmFS7zv": "2026-12-13",
+  "40AbVw7NEu78pgafTWKZxJ": "2026-12-23",
+  "40Gp0YR5kj8vT7Z55YzTFM": "2026-12-17",
+  "415Nm7jpf92f7sUm0xhUE8": "2026-12-06",
+  "41LflMrHRumXjTMgmT8ATy": "2026-12-17",
+  "41MWmJpGqByZHD1WzV1mp7": "2026-12-23",
+  "41fJh00ZsMhshHonFDS9ST": "2026-12-06",
+  "42dFL1w9kTKqzPriRwv0dd": "2026-12-04",
+  "432wVZnpi6ZWQI4ak714On": "2026-12-21",
+  "43i5luUdQbSG2EIML3gB0O": "2026-12-19",
+  "43pfwZjgh4ehc12kwgu3Yd": "2026-12-23",
+  "447hIum9e6lQ5tLfa35a4y": "2026-12-17",
+  "44COSTXHkxPVGfeyA038Qq": "2026-12-05",
+  "44OBsxo39KQWjT2Esg7oih": "2026-12-25",
+  "44TBZU6m4dh3HfJGP0r09d": "2026-12-23",
+  "44iufXOjxY3uYZf1ZvbDkJ": "2026-12-23",
+  "45TasNnzq9fKFAnlqBSQTh": "2026-12-25",
+  "45tvwhiwD9ADDxz8c4VnuE": "2026-12-17",
+  "45ueaBF3PKVpDI4h04r4yk": "2026-12-04",
+  "46G2fCUlbr31DbzhhXehrR": "2026-12-09",
+  "46W9myny3qIz4u6AMOBNYL": "2026-12-22",
+  "46b09xLBljdav3EfWH909F": "2026-12-21",
+  "47JKSnbM992KC8rZ2wph0e": "2026-12-22",
+  "47LQdgE7ILX4dZDvM8BGZc": "2026-12-23",
+  "4820SC1xnUaabzzYQTDkP2": "2026-12-19",
+  "48U6cp1sssGQCsi6ElhqVs": "2026-12-02",
+  "48ka9HjNzpE9DOTNNPLjG7": "2026-12-24",
+  "49H5ykS1l9mrVL48t0POiE": "2026-12-13",
+  "49OdWCAgYQEsEqZjjXK6vU": "2026-12-25",
+  "49T4tjyFAyzi1CxRNeja89": "2026-12-19",
+  "49ko2Zmn9Od0nmds5UpZel": "2026-12-23",
+  "4A4Q7oe9jOpRdXM8dTqBxh": "2026-12-08",
+  "4AFpvq7RIoky0hxjn1fKoO": "2026-12-26",
+  "4AZ8Wgw7OZnVo8LOvTnKpm": "2026-12-25",
+  "4AhOCTJYtVcCkftroo64VF": "2026-12-03",
+  "4BeKfUBIUn8Jp8JDgLKS2f": "2026-12-24",
+  "4BwXgzTLlA1Bvws64X4E4K": "2026-12-26",
+  "4C7Ss9bTPOWJMh3rarF1mN": "2026-12-27",
+  "4Cmd1VtINcoXtXjlrie0TG": "2026-12-23",
+  "4DGEKJlGKqGTP2njETIOtA": "2026-12-25",
+  "4Dl3Q7oz5wfIq0hdYT37LE": "2026-12-12",
+  "4E5ROmvLQIT8PkNNaQhLEl": "2026-12-12",
+  "4EDj8GXOlI45vG4SOfswK3": "2026-12-21",
+  "4EVrPksbQEneWN3VWK1K9t": "2026-12-21",
+  "4ExtqIKNZLLmatRTVzlzFu": "2026-12-23",
+  "4F6dlpCLyi8jWWFEjdxCQ0": "2026-12-07",
+  "4Fjv84kmmnz02yCyAsHYxb": "2026-12-27",
+  "4Fyx4oIUF8egXSYIZ8cWab": "2026-12-22",
+  "4G60BJTF32klpYbEl8XTDi": "2026-12-16",
+  "4GTvZzgcjMrMdJj3UwX4Q4": "2026-12-25",
+  "4HGjWiStSdlinW8khbK5ju": "2026-12-25",
+  "4HNn8txPba0KsEND4YWhhG": "2026-12-01",
+  "4HfxDJ0uLHTLe0fZrx0MbQ": "2026-12-21",
+  "4IFeorc3giRvV4J5HrvCGQ": "2026-12-10",
+  "4IPuAWf9lGjzdthmfqpKJq": "2026-12-21",
+  "4Il4fFhZyKZZCo1yAGuHcf": "2026-12-25",
+  "4IpaKRrQMDoFC3Uhu8OPdk": "2026-12-27",
+  "4IwrYj9eqq6IFjmXqttipX": "2026-12-16",
+  "4J0gDIw2chzeWkzkOZphHX": "2026-12-12",
+  "4J9X8X9LA10qwcgqm1HS7l": "2026-12-23",
+  "4JS2cv7AXUUbHujLvN7YrC": "2026-12-10",
+  "4JaCQuCXKEMo3jVDql5pqY": "2026-12-19",
+  "4JtyhaCvPL7fSXuUoQ1Xsj": "2026-12-19",
+  "4K4kedXFAuW6gn8iwgGFTw": "2026-12-21",
+  "4KYxazq96k4YnJbyJnARQ2": "2026-12-26",
+  "4KjNEsQ4jkqXwCmsn71a9p": "2026-12-26",
+  "4Kno4YoUHnuil25r5IFAxn": "2026-12-13",
+  "4Ks5b3LBaoZbX6AQtuQQGI": "2026-12-24",
+  "4L1wWr8E0GYeJ5h8tWZLxp": "2026-12-13",
+  "4LLpiFfpE2N88GXETASspt": "2026-12-15",
+  "4LmH6inyhNTxrEJvRxvXw8": "2026-12-16",
+  "4MbV8zrWudQflnbiIzp29t": "2026-12-22",
+  "4MdEYuoGhG2RTG3erOiu2H": "2026-12-27",
+  "4NVV0HBWBpP5cBPfmfLxNk": "2026-12-26",
+  "4Napz68rNFSuAovM68yddA": "2026-12-24",
+  "4O2xx1GL1WIhqZIwIJauPY": "2026-12-17",
+  "4O8tFhMc0Al9qmfxWiEe9K": "2026-12-24",
+  "4Oz9xYb1Vbq588ulcBnDGd": "2026-12-21",
+  "4PKp0KbO2W70oAXc43O3RG": "2026-12-10",
+  "4PtG51prdF81wQ8G1CY97o": "2026-12-28",
+  "4PxGz2rLQ1jN1gZHjuoxOL": "2026-12-19",
+  "4QKmww8tGJNvBxhdmmY8Po": "2026-12-26",
+  "4RE5ydfoQRy2CKj9GOC8E9": "2026-12-13",
+  "4RK3K3tMjzyLbszKzqyAsi": "2026-12-06",
+  "4RQc9qX2xu0mnR30aGcyjO": "2026-12-25",
+  "4RWPfyAtyDtA0zebsL2pqc": "2026-12-26",
+  "4Rzurxc7j13fhCLnyu7ns8": "2026-12-24",
+  "4SQsOPbodBtlSHc7KtafSu": "2026-12-19",
+  "4StyBcYOxmeXSVHNxqLLFO": "2026-12-23",
+  "4TIaZQlv6wM07hTc3uHSVV": "2026-12-26",
+  "4TlYG3mKosVWfGbb9VfDh3": "2026-12-24",
+  "4UZlEcQmkAeh4mYokk8TNs": "2026-12-22",
+  "4V5CI7i0zZJxXUgwzfjuDI": "2026-12-08",
+  "4VAdq9M22v99JHIXNv8TZ6": "2026-12-27",
+  "4VEzfo8GKXvW1f5oviqM1c": "2026-12-13",
+  "4VF4VRWf2ahT9EV4GQFeQO": "2026-12-23",
+  "4VS48oZoNDqFAw8m8uKbpq": "2026-12-24",
+  "4VSV8oyD0wSDWZ36IcaP0i": "2026-12-27",
+  "4VSwlWkPZmxb1A8AJaEEZB": "2026-12-24",
+  "4VxaUj96W2jw9UOtKHu51p": "2026-12-22",
+  "4WJDGPjU9iHEBNeJ2RStKA": "2026-12-19",
+  "4WOmFmr0FVQyhVji655Io5": "2026-12-19",
+  "4WiPFfmc0Tj20xBnCA2ndZ": "2026-12-22",
+  "4WtGL6AylotJWefqknzn5Q": "2026-12-28",
+  "4WtRZcg0O6TqxXvnzuBycM": "2026-12-26",
+  "4XmgcfoPotycybuYhv3eFk": "2026-12-22",
+  "4XxEZECwEarUIfii3Qt5w2": "2026-12-26",
+  "4YCpEzUJ9E4tLllcG5Lo7u": "2026-12-26",
+  "4YKSJHezbvr4e0026rz8Zo": "2026-12-26",
+  "4ZIMJvY5y0OAxuNTBgSGbE": "2026-12-24",
+  "4ZNNJqTWE4hxLkSSpMqjxr": "2026-12-21",
+  "4ZW7w36xfKuH5KndE37s5C": "2026-12-28",
+  "4ZeHfbdVPTdU481pefkbTd": "2026-12-06",
+  "4Zj2LMXmr4k3LOZmPTYI4T": "2026-12-19",
+  "4aGxw5PdLT2JSuUodNtDGB": "2026-12-25",
+  "4aJo4L06xodly3Gam3MSoP": "2026-12-17",
+  "4aL8tikYrTisTM4hVpU7qD": "2026-12-27",
+  "4b59u2E74KcDuyHCRBkf5v": "2026-12-24",
+  "4bGr8OqIy8bpi0Z670bH06": "2026-12-16",
+  "4bPXeyETDREX5DiU1zMoes": "2026-12-13",
+  "4bakznhqCKWR9FHiGuk0n6": "2026-12-23",
+  "4c6JgEzcCkAxEhjw0WwLXX": "2026-12-25",
+  "4cNzR9qeeTLUYpG4KMHEmT": "2026-12-22",
+  "4cZOwKSKDeX537CySUEzwz": "2026-12-28",
+  "4d2Gndzn9dnmUC8jIzI9d4": "2026-12-09",
+  "4dDoIid58lgImNuYAxTRyM": "2026-12-21",
+  "4dYuVL4pcOPcesDnVqWBFS": "2026-12-27",
+  "4dpI5ZCEC7HUyUqgVMMBVW": "2026-12-01",
+  "4eX2iblV5U60rzTikKkyrN": "2026-12-23",
+  "4fBqGaGJfEqTQDX4d7Hcil": "2026-12-19",
+  "4fHBDvQjpnnnPnY1jXknoz": "2026-12-28",
+  "4fJj5d2sms5UUsFyvrNjwr": "2026-12-12",
+  "4flnchHcYfFtZMWuikP7zk": "2026-12-19",
+  "4g4OWGH9Ot5ADifs7ikCMl": "2026-12-28",
+  "4h9vlseGdTyZnGikwQGRYz": "2026-12-25",
+  "4hcrAC7GCb5mshlhsSfYZA": "2026-12-13",
+  "4hi6JgetyXJ8HJ6DdQ2NO4": "2026-12-13",
+  "4hi7S6UIzOYCiK1cavCNBc": "2026-12-27",
+  "4hlGtdhAGMZ6V1PSYfV52g": "2026-12-26",
+  "4hm9lNOG1bYLmWs3Bosow6": "2026-12-21",
+  "4iBFh0tqdp8E1nW8nm1nwc": "2026-12-17",
+  "4iSvaHHAQhOTPdZWyTpTeM": "2026-12-24",
+  "4jbcLHbQOYycRFTZQGaSH3": "2026-12-23",
+  "4jfomGp5fjammnSymVhttF": "2026-12-19",
+  "4jrciexTOEPdT1mifigVzx": "2026-12-27",
+  "4k9EkhkFZY8Bk41Qi0Ob7P": "2026-12-21",
+  "4kdqFeIUFfieNIjnsuExS5": "2026-12-22",
+  "4km48etH1GAlDCVa6Lli37": "2026-12-19",
+  "4ktiNowV2inYBmjNCsm7XI": "2026-12-25",
+  "4lKyRS8q88ibG5Dqa7hP4Q": "2026-12-26",
+  "4mRd7U4Njuy4FLx0rLZWb7": "2026-12-27",
+  "4mYDWmlkTTZ2jmHukYppym": "2026-12-27",
+  "4nT9x3zgwomLhyuc6ZXPeD": "2026-12-27",
+  "4nV33v6QAUUtFX3kXQAAie": "2026-12-10",
+  "4nfFMIApEfEfvPbVB7RyH5": "2026-12-16",
+  "4o8zLuWFHCYVC2aH0CxRmj": "2026-12-08",
+  "4o9XrRSQhyCi8O3jglCaIg": "2026-12-27",
+  "4oHAI2kmcxaSezwqyc2iw2": "2026-12-24",
+  "4oPSYpWsIeoE63CCIC9Jul": "2026-12-12",
+  "4ohW8XSrmkoU15UMEJZZef": "2026-12-26",
+  "4omO3Xwm4REEK5HGT6e6yY": "2026-12-16",
+  "4p3ZtwNmJ3oWS4GQREEX4N": "2026-12-24",
+  "4pNlEl7y5pT9f9zFy0oxXb": "2026-12-25",
+  "4paRDS0LDHtb5WvwJ1Ahwb": "2026-12-26",
+  "4pdLZsxq0y5oJDb6Cxlokw": "2026-12-26",
+  "4q6GWOra2QtvBmTv2KsDl7": "2026-12-15",
+  "4qKMpKiVp4dnpkQKThNMjE": "2026-12-17",
+  "4qNEq8TIbsYAyLmJQ4Gr5V": "2026-12-26",
+  "4qfK8HvJNmZSrdN8jDHsRt": "2026-12-25",
+  "4qoOy1JM2jsd6l1vs8DRuq": "2026-12-07",
+  "4r8CKFeQ35wpP2nMvToOGH": "2026-12-12",
+  "4rKjc7imRb8G7DWHuUcccH": "2026-12-26",
+  "4rYEz24HCr8xhIKxDrZgxU": "2026-12-19",
+  "4sLqcpvMrIJUyOs7x6fl5m": "2026-12-28",
+  "4sMZRdsxNpAN5zmUOmYFXd": "2026-12-23",
+  "4sRmzVSedvFkENbSJ342Ex": "2026-12-16",
+  "4sk6hDeVfL3nBLCnCyfqhm": "2026-12-17",
+  "4sm8VExBOkWbqwygAXnO4z": "2026-12-16",
+  "4tG64TPxTY7Ke2qKJc4yAk": "2026-12-19",
+  "4tPq3kRdzptdKlq8pmViPr": "2026-12-28",
+  "4tw10EXA9KL9xM9LG0eK8J": "2026-12-25",
+  "4u7hiFNXUeTG3A4dqQrkcd": "2026-12-27",
+  "4uEgNznLaLZAfkHn36s7cC": "2026-12-19",
+  "4uRXAyNL5T4KY7iawdfJBZ": "2026-12-12",
+  "4uWFK5qbPLrwuoTZipEPmz": "2026-12-15",
+  "4v6sh0roVtsDwDLCCRIFeV": "2026-12-22",
+  "4v6tUYejx48ZyOlXO3mOqn": "2026-12-23",
+  "4w1cIoPF3rc9tJrE0pQ0qe": "2026-12-21",
+  "4wB9H3ZmyGhPnLy8wJlzlv": "2026-12-12",
+  "4wVejTBvDXbnAA7cvlC4rU": "2026-12-23",
+  "4wmtjVvJE2EkHfJDa5IILU": "2026-12-08",
+  "4x0JmMnNWwdF01latFGxJe": "2026-12-11",
+  "4xLZnZ2uewP67g0cOvu1iZ": "2026-12-22",
+  "4xYfJxKXlPklmenVQc3OZR": "2026-12-24",
+  "4xmG3sTytCISzGQHnN9goo": "2026-12-13",
+  "4y4NBmnV3QWygYpjLNDWOw": "2026-12-23",
+  "4yaMxpixIRN5S7UrNBOCny": "2026-12-24",
+  "4ymeWQSBEUT0u8c7TWNz7A": "2026-12-27",
+  "4zXZ5Mq2L6jnsOsTssgRh8": "2026-12-22",
+  "4zqhOP61XrwwFtJhRJUfpA": "2026-12-25",
+  "4zvvaeK1lKZ7m4iUE1E6i6": "2026-12-08",
+  "504wsV4Br1jy9xUvWzpAog": "2026-12-28",
+  "50AwyRWFaTJ5yNHSRraWB0": "2026-12-23",
+  "50MQNenAEkztyzMrBE78s7": "2026-12-16",
+  "50MnmucGmvG6uhawvgSrYt": "2026-12-28",
+  "50PEMu59qndogCugIZVIik": "2026-12-21",
+  "50QQFc6NQkMHjR59ByTr8P": "2026-12-23",
+  "50S31EmFBfCgwWht3UwhpA": "2026-12-15",
+  "50WESf8OFSgOZu4bEs9KTz": "2026-12-27",
+  "50eIPS9VKa5muQlPm6gXiq": "2026-12-22",
+  "517pUobOwR2qPgUgk0ZbUM": "2026-12-19",
+  "51BNtB8pe00pzc6oa36G3C": "2026-12-25",
+  "51FrgYhmmI1I5Cje1Ub0zC": "2026-12-21",
+  "51xZPwWfHZGav7v9gY3Zuu": "2026-12-16",
+  "523wSycZHBw4R3qjCZl9qM": "2026-12-12",
+  "526xkQdAzOiTmvIBHXMIMn": "2026-12-24",
+  "52A0NxdyvaARyppXbos6XA": "2026-12-22",
+  "52MtEXiPQYAWwFFJuK4Ydi": "2026-12-17",
+  "52h4gBemygTJwwPfVcASsr": "2026-12-21",
+  "53NV6WwHWFVZVtrFd8Awb5": "2026-12-23",
+  "53S7s83fJczn01tYo4aJCs": "2026-12-23",
+  "53WnMsDx4FY9ozO8u8Rr4d": "2026-12-28",
+  "53pGJNOTQbGhDSgETn8h1K": "2026-12-11",
+  "543rnl651yHWLNP41A5D1t": "2026-12-21",
+  "54gRc762s28jxDX4x0ulZA": "2026-12-09",
+  "54jfKURsR06QUOHaGUsuIk": "2026-12-25",
+  "551nBhuW8stts7DyY5zeaL": "2026-12-21",
+  "556LqP9C6AFSi8XAahs6bD": "2026-12-28",
+  "56DJ3LbdAjY9MgO7nkJd7w": "2026-12-27",
+  "56VBTfWgZfGerTmQbgXiXk": "2026-12-09",
+  "56blK4wrfSASmWtoQJoDaH": "2026-12-22",
+  "56nFpXKO3fQRd2fQHTT9RI": "2026-12-26",
+  "56sgFLEpybDF9AbXujAqse": "2026-12-21",
+  "57A4FadRwIa41JsdGxh0w3": "2026-12-25",
+  "57QlZU1KYXnoDNZLuvFK4e": "2026-12-22",
+  "57p1UwuJ19XMaC7gF9B52h": "2026-12-26",
+  "57zfFaJ138U8Y4YSxfVl3R": "2026-12-21",
+  "58YFmCgDBp0cP9DafwUcsK": "2026-12-21",
+  "58eWUMFPVu4aCl1sEoNa8a": "2026-12-27",
+  "58u2ioRiKOWieJCjix01BE": "2026-12-19",
+  "58zYpJ1sE0nuSZgtwRjRTa": "2026-12-12",
+  "5AC06ZbD3BWi8gYdIijDXp": "2026-12-21",
+  "5AOuy4P24oD7quMlBswsGF": "2026-12-21",
+  "5AZmRHXjWKGWMlAf8cz8T2": "2026-12-27",
+  "5BU2xQh5hTf2hvs3MF1vcD": "2026-12-24",
+  "5BbnrO364L4mMCp5zSbTKc": "2026-12-11",
+  "5BrwxI9AW4hnPBMshABftQ": "2026-12-12",
+  "5Bw4Yuk88dpRkFdiVSoJ7M": "2026-12-11",
+  "5C0XqIOYARJjsTudtGD0fe": "2026-12-12",
+  "5CRQfrehCe9D1xmdOGWF0I": "2026-12-10",
+  "5D8OKYxxSUs6PNGO2obgDr": "2026-12-23",
+  "5DLMmdgn5VTl65HReOC0Hm": "2026-12-24",
+  "5DleOS6sc6C4xVUphyihK1": "2026-12-25",
+  "5DsrE8bJhyk5Gxo4q0ZKW1": "2026-12-08",
+  "5EAIvJhrfTJJEc0JH5q8m7": "2026-12-23",
+  "5EGaUEnzZjoNiIlFzbyNK1": "2026-12-07",
+  "5EvrR8bCuyCRZtvcVcXsRg": "2026-12-26",
+  "5FkHBxNOl2ajTrnAIUv8g7": "2026-12-06",
+  "5FqkzIYfV8lCZzO61wou0D": "2026-12-16",
+  "5FvDi7pnXcsTGxyzIEcpl1": "2026-12-22",
+  "5GD884euAuIni7OGc4KOV1": "2026-12-13",
+  "5GozfZdVsrFrv9p8XeLr74": "2026-12-27",
+  "5H5wa2EQJyOkR0ghHZDcNI": "2026-12-17",
+  "5HG6r7VZTrPq5AHHI9qIt7": "2026-12-22",
+  "5HIMbg9zpha87nd5nJEFpF": "2026-12-25",
+  "5HWe3SQt84D5jBbFQP73Dx": "2026-12-28",
+  "5HxjgK6uucceOzSVI1IkRR": "2026-12-26",
+  "5HzGKiPXvj8E5bUkbi3H09": "2026-12-25",
+  "5I72UJwBH4DM6CLAj15As3": "2026-12-25",
+  "5IpTvvTopPoAhJLbtQ798i": "2026-12-24",
+  "5J8yBFCicjmQfD8Y4p3ZYS": "2026-12-25",
+  "5JIC3AqDuyFtva4oExpNcx": "2026-12-10",
+  "5JvrByzyTI9lfwHWunaXkx": "2026-12-27",
+  "5KX2DSPC6aCA0pdDidTmBC": "2026-12-27",
+  "5KkRMv91vbi3rJ44HDpeih": "2026-12-05",
+  "5KoutNJZAGGihrevphv86g": "2026-12-06",
+  "5LGbUZo4ImrU5ecxCJBnf3": "2026-12-24",
+  "5LN1B9uVAVleCZ2euGarvi": "2026-12-23",
+  "5LaFLRPrb7yhc3x46Ktn6B": "2026-12-26",
+  "5LcTOXeYTSMnHbIxNbkgnS": "2026-12-26",
+  "5LetYRHnZK8T7SPgNAO2tz": "2026-12-13",
+  "5MD3DAoDDAYi3L4XaLRrGv": "2026-12-27",
+  "5MmDAFQa8SP9bA5J3f5vYc": "2026-12-08",
+  "5MpfKZh2pjNkCkaDlvPWAv": "2026-12-14",
+  "5NIh6RvA8hOV31OnQGdk4d": "2026-12-09",
+  "5O2hS75kNiRorTT6o6PrmP": "2026-12-24",
+  "5OJKQ0XxzySUWxI0cHykP9": "2026-12-25",
+  "5OTWj9xWyluwTYjUe9fSZF": "2026-12-12",
+  "5OVVlhgtTUljPp8v0IRt21": "2026-12-28",
+  "5PmtkO6wsY7Xj2cMm8c9dY": "2026-12-09",
+  "5Q427qiOu3zUMjgUrTdIR9": "2026-12-27",
+  "5Q52QwSNgvfHSH8LeUMxtH": "2026-12-15",
+  "5Q8vA0zrnJaShtvqdrT0CR": "2026-12-13",
+  "5QMwjXSRfhHm7l7DNC2pJC": "2026-12-24",
+  "5QZfSMiK0ltDWxK0jr2XZd": "2026-12-26",
+  "5QxTm2jeDnx1dotrO7YuYZ": "2026-12-26",
+  "5R8sdsSEMTHnBpHHcMdBC1": "2026-12-22",
+  "5RFkE7ft6raJIzIhJCZ6yx": "2026-12-25",
+  "5RmxfYeyheGn4ExexjnKuy": "2026-12-28",
+  "5SBERonheeqbIhNqPTctU6": "2026-12-22",
+  "5SJ7mZ4HZWbhFcHpBvHU55": "2026-12-17",
+  "5Sbde5cV6XOAqMc8x0LHIm": "2026-12-25",
+  "5SknLPSOaepdHK4hUbiL43": "2026-12-19",
+  "5TKl0PjZyqUFocUWR3rQ7v": "2026-12-15",
+  "5TMmTwtc177hoT6AxYDJDK": "2026-12-25",
+  "5Td9pB0LDRLMs1kio8wQXB": "2026-12-11",
+  "5UBBJnFxsfjFxfrtvErQoH": "2026-12-21",
+  "5Ujk80wRUoo8a8JmwhU8bs": "2026-12-12",
+  "5VRkJsYcf9z4Wni19FxICi": "2026-12-23",
+  "5Vj0EXGmRUN2zbEkKX3eu2": "2026-12-21",
+  "5VmAXABwtmOPa032hwPzFc": "2026-12-13",
+  "5XvNX0RDgDZ3OmMM6fbLxd": "2026-12-04",
+  "5Y1wxlzOn26L6ctjYMdFhb": "2026-12-23",
+  "5Y8wnxTidCwRnvrB7YbUcg": "2026-12-22",
+  "5YYCHaV376XJq5qD6q0kxA": "2026-12-28",
+  "5YzartgHqkwB5qWC14bEvj": "2026-12-22",
+  "5Z6XH2ti6sAucDhFv8xx1G": "2026-12-19",
+  "5Z8xJ8H58K3IirpmEFEpTX": "2026-12-28",
+  "5ZV9CpFAbrsCOpXXFi4GMQ": "2026-12-15",
+  "5Zjr140cKPiatKEne93WKk": "2026-12-04",
+  "5ZpBbz1lZ8dYi7zO8PNsP6": "2026-12-23",
+  "5aJmSzmuhLI6fr1Rm0EnkS": "2026-12-23",
+  "5aZ4Ndbyho3fbuoShwh28T": "2026-12-26",
+  "5abgPE5SEDMWjauaRzHrxH": "2026-12-26",
+  "5aoxYe3QNoWwwdodeJi7Qt": "2026-12-21",
+  "5b8yttQjXgh03MjFQDxO1c": "2026-12-26",
+  "5bBrbeCtAntjU0SOUXnIC8": "2026-12-25",
+  "5bvHQZlEKjOaMGiziCSz3j": "2026-12-14",
+  "5c9QOZ23T5jyaPe0qdXDNx": "2026-12-25",
+  "5cfG8t3fouDJbeNEdar7vN": "2026-12-05",
+  "5cqnF2ZnMMvlqnghj2LP0m": "2026-12-16",
+  "5d3qZ4xZv0inQK292Mmnhh": "2026-12-28",
+  "5dIsgh4d38CD02jYCzVLF2": "2026-12-26",
+  "5dgerugXxQVbgL6MimnLZk": "2026-12-06",
+  "5drK2kTE2mrUdV33iHWyrx": "2026-12-21",
+  "5dxVa2HfMjJ6UNCPsXJOdD": "2026-12-17",
+  "5dyVrDue2N9ArxW34JyeO4": "2026-12-02",
+  "5eQV0AvbqNHJnpcjCwMRfx": "2026-12-23",
+  "5eWj4hoqE9cf8mCE1pkB7M": "2026-12-21",
+  "5eXZE17efbLzcdakBMEb4j": "2026-12-17",
+  "5erTWXdADowSkh825UUOho": "2026-12-25",
+  "5esVkhazOeanQVdlJUkNpY": "2026-12-22",
+  "5ezrRG0rU9dL3zCQQFMW8X": "2026-12-24",
+  "5f6YiV5aMvRKtIjvXtPiBX": "2026-12-25",
+  "5fdzPMOxUqVJYSzTP5cFP7": "2026-12-24",
+  "5ffs3eqRqJGAcQan1Mk0jB": "2026-12-09",
+  "5fyN2HN5aDGNmx5NIEo5di": "2026-12-16",
+  "5gAWrtAMj4SGiu5eLJyTLd": "2026-12-12",
+  "5gEEWc3VWt4PoNhj0tE8Ek": "2026-12-12",
+  "5gJOdVKBXmyXLHQzLxNDbD": "2026-12-27",
+  "5gmXnGeozKOzIglwa8FVyX": "2026-12-24",
+  "5huAmsYWJiJ1q24lb4eqzZ": "2026-12-23",
+  "5hyEQ6BNYKYrsRNiUxrXT4": "2026-12-13",
+  "5iFW2iWkRnjwfGtJlCB8P5": "2026-12-10",
+  "5iRQdyNBnvPv2ypxwHyELf": "2026-12-15",
+  "5jlufHkY4ik6pSRizBV7BE": "2026-12-23",
+  "5k1S9YYZUlxD8R57KFjh8p": "2026-12-08",
+  "5kJK3IcbcLaXcuOnwfHdAV": "2026-12-24",
+  "5kOsuc4JgtYomC3KuPibZD": "2026-12-23",
+  "5kWbmJzK2LYNLhcs7DKR9e": "2026-12-09",
+  "5kadOt1O3LrIV46dns9v7u": "2026-12-26",
+  "5kua8KlgGDC38pnLB5GYZ1": "2026-12-12",
+  "5l3TZLe5uEk7vdXbHghZZW": "2026-12-19",
+  "5lv8FjabZC7IgQs243xY8z": "2026-12-09",
+  "5m1QVDrXOH3mfM2SrvHBFE": "2026-12-22",
+  "5mIt4PMYh6CTfDKktaROYH": "2026-12-24",
+  "5mJHRZWDywaS3UYUGUGs3A": "2026-12-05",
+  "5mMv7uoBn2u2z1c7DOEPsl": "2026-12-11",
+  "5mT9hEnaAKdTElPcCZ9IFu": "2026-12-28",
+  "5mZKv22ul72uhdfPAx9lEC": "2026-12-22",
+  "5mxVKAuunOKqcBfR5ivbRf": "2026-12-22",
+  "5nFk84BnSMagKAS1exyWsd": "2026-12-27",
+  "5naPQFvHKRHo2iNgUOgMX1": "2026-12-05",
+  "5nuh0PXwSJ2rPjsRAI8Zfv": "2026-12-27",
+  "5oGEygNkh7URfLjq8IfW7H": "2026-12-27",
+  "5pNQpkL9IkTIlXrdWKqsUz": "2026-12-16",
+  "5pddbeherx0XwwsDxLohyL": "2026-12-03",
+  "5plDcIUqvmCsbc1rvJRfk1": "2026-12-24",
+  "5qBtQLg06D5Focn3hKzmmJ": "2026-12-28",
+  "5qkyxuFsAbxYq6m13Dej5W": "2026-12-24",
+  "5reVzrX7DYn3v3Db6OmtYE": "2026-12-26",
+  "5sFGw5RFZshnmpC1tpSSK6": "2026-12-16",
+  "5sFx6SyVsHpumNO83hqDvX": "2026-12-16",
+  "5sPQZv8GaaGrRFLa5dDzRK": "2026-12-28",
+  "5sbNHhj1pwmG58r6iWzFBi": "2026-12-26",
+  "5sfXK6yQlY9vSzuR3f3oD8": "2026-12-23",
+  "5sjsIBzfE5cfRj8XBkk5B8": "2026-12-13",
+  "5tDhgsIJX2LZNoEXdcuymr": "2026-12-22",
+  "5u7eoTEoObJIjI6PqRcWHK": "2026-12-24",
+  "5uE7CpImPBnxvseuMcFEHh": "2026-12-22",
+  "5uHpGAaIgwHrqsi7iHvnbp": "2026-12-23",
+  "5uTjNzGKCQ50synrf9dWmT": "2026-12-23",
+  "5usWGgD3RfyUwPLXy6vgwm": "2026-12-23",
+  "5v62yYE9oyTpnjgHpECtN2": "2026-12-27",
+  "5v6eZ0jEqgmffx0qGha0yr": "2026-12-03",
+  "5vZFFeR5TC8SNFicU0TPI8": "2026-12-16",
+  "5vh0YQHjuYwAjPuzvgAYFC": "2026-12-13",
+  "5vpWgoN0ekCvFitRUw9cZO": "2026-12-15",
+  "5vxII6AxXbPsAJE5dAdBo9": "2026-12-19",
+  "5wyoe5LQ6qQdb3PJoJbvau": "2026-12-22",
+  "5x65WhmiFDbY6ix6fm1u5H": "2026-12-09",
+  "5xDG76yP96AWoBMaX9Hfbs": "2026-12-21",
+  "5xYR2G6YOEzX2X9asFUrOE": "2026-12-25",
+  "5xn9O2C3C9f1fYKfaE74so": "2026-12-24",
+  "5ydSuyvMIS3FAA53Fhhf0L": "2026-12-17",
+  "5yt5EtQsHHFhlwv72SYAeK": "2026-12-23",
+  "5z4rXPO6B5SSMVnRfPWb61": "2026-12-12",
+  "5zcRPNrvp8agDQbBMewzRt": "2026-12-25",
+  "60aqC0tBKnktyYZH2cm8jn": "2026-12-27",
+  "61V9pwmCiikTyZ5xEDfEkz": "2026-12-19",
+  "622fSIVOm6SPcLPNOoYeJn": "2026-12-28",
+  "62b1FMnxp03vQsS2dYAAWa": "2026-12-19",
+  "63G26wyRVzWcfCIUa8WUUM": "2026-12-04",
+  "63VLs2wpZCPYHhoNjVJao2": "2026-12-28",
+  "63XQAKlZDwweHUzoLeEibo": "2026-12-08",
+  "648Mm61Clktn0Hlzkgstp6": "2026-12-05",
+  "64I9byMYBlS1ARsC3vtpgW": "2026-12-27",
+  "64KCwFySziL8WAD5gvvSq9": "2026-12-24",
+  "64R5nizEfE6iDvt6lQj27v": "2026-12-16",
+  "64TNpXsQO1uX6E1aY4OuWd": "2026-12-16",
+  "64vNKBA9dpXgQhQfuMocSG": "2026-12-19",
+  "65UtOogCq1xANLheeo208U": "2026-12-21",
+  "65vz0DIT9due1KWYaVmNim": "2026-12-28",
+  "66QRzzefs9WxKEEaZ8Oiq5": "2026-12-21",
+  "66R7GUwSlUDNYjzeAQhPYK": "2026-12-28",
+  "66hmFhdoI5YyDtNQYF2LoW": "2026-12-27",
+  "66vv7zJWgrSgteTJw53zVY": "2026-12-21",
+  "67CNvpfsRqeO1NZ1vxd40A": "2026-12-27",
+  "67F9o4pmEbG1HSA5A4Gysq": "2026-12-24",
+  "67Hna13dNDkZvBpTXRIaOJ": "2026-12-21",
+  "67N2IvstYvCgJub1SrixLd": "2026-12-21",
+  "67VcJJtlGtY5uOPvMmdGWW": "2026-12-22",
+  "67Y637t7ss6VuuEVEAFs37": "2026-12-09",
+  "67f07fNst1iq3wxhlAF4A9": "2026-12-02",
+  "67pklsrPkjGQkCgcFV6gPg": "2026-12-10",
+  "67wpgNP46NIoSSTAk6dBWF": "2026-12-23",
+  "688DZF6e1MH5Uf409dwaHm": "2026-12-28",
+  "68VecvXC4K2nljAi39Pl9m": "2026-12-26",
+  "692idgjq1NnU7mrB51GEFP": "2026-12-15",
+  "69CDqUSbInrIg3UBqTNh0o": "2026-12-24",
+  "69hLdzC1eKDLHibDgIeq0J": "2026-12-26",
+  "69kphnroqCZIwmHZq3qnIB": "2026-12-27",
+  "69uPNh3b6VKdMZMbIKYQ1l": "2026-12-26",
+  "6AD9CfUxQscQJFA6cWIBfZ": "2026-12-27",
+  "6AZ1PKVFkvcYIbETLjsK2H": "2026-12-22",
+  "6Ags4Ckg8RmY9D8gNSMJ5o": "2026-12-13",
+  "6BKOKeqouDs496WU4tXb5v": "2026-12-21",
+  "6CJ4hBy0vlcW3vS7msEUUK": "2026-12-22",
+  "6CWr1idsezAPaeAmdBwII3": "2026-12-21",
+  "6CX5LVdOBZQrxn8y9Pdwli": "2026-12-26",
+  "6ClK9UBoKzhPC9BJ0L6Bcg": "2026-12-21",
+  "6D5BfttjyN5O3Yr1IBIvky": "2026-12-28",
+  "6DAHXd8wn5VagzVTDG9pvq": "2026-12-15",
+  "6DToNuNUNCnksssin8KomZ": "2026-12-12",
+  "6DzqY2uwUuI40hwC8J5QeI": "2026-12-26",
+  "6EISSBMKpELkAyMLNoA1Fs": "2026-12-28",
+  "6EOJjwcPgGWe98IDyCsBmY": "2026-12-25",
+  "6Ea9EY7aoNSz3QlpG3ORPT": "2026-12-25",
+  "6FEDMxhIewYQdzxFuB5640": "2026-12-12",
+  "6FM7prTIgZCPVNAIfIaERA": "2026-12-13",
+  "6FjOAo8EbgWNDFR8Qd2IvA": "2026-12-23",
+  "6Foln5Lsw0LVzoMdsj5ty8": "2026-12-19",
+  "6GbWNeR3P9MTCmSyPVHgb1": "2026-12-22",
+  "6Gf2VpQMbUhOUBWXfzrbeV": "2026-12-28",
+  "6Gi53jMV1JLVFYOS2iywxA": "2026-12-12",
+  "6Gkdq550XBZoACE78rYD6g": "2026-12-28",
+  "6HeccrcTWgYZVpuTSS7mT5": "2026-12-24",
+  "6JJK3kv0L41Y61ZH7tUh9g": "2026-12-27",
+  "6JTGUbwGRhzGezRLgA0aOY": "2026-12-17",
+  "6JW0vdIv3xx00CxbEKgsED": "2026-12-05",
+  "6Jg3CGUHB9nt9N0SOBj6Fs": "2026-12-22",
+  "6K5eGdrTXazR2e98hDkcw0": "2026-12-26",
+  "6KCuQs760UZC3Y0sh2K8SQ": "2026-12-25",
+  "6KKPbGWsziQI0VWguAymEN": "2026-12-23",
+  "6L5RI9isQPvFyl1yCxnFFb": "2026-12-24",
+  "6Le1Cc6RGvSJjOcqNmrVL0": "2026-12-23",
+  "6LlRSV2uUiNEHhyPAnMeah": "2026-12-24",
+  "6M1pzGOOqnRye8SKe3pn9V": "2026-12-21",
+  "6MC5NV7ihoyyauUukya1mr": "2026-12-19",
+  "6MFewCIrcIej0wcVj7iVIH": "2026-12-11",
+  "6MH5a7SRJnZcrsIB2OoUFV": "2026-12-27",
+  "6MeDBklhnhAE1CuY7cClaz": "2026-12-19",
+  "6Mx1BuRjrYZeKqEDkEG6wX": "2026-12-13",
+  "6NCxXrSTFtupZRDuA5JeYw": "2026-12-08",
+  "6NPAdr7Kc9Dy0tTdGkNwLL": "2026-12-26",
+  "6NSQ95iEEVzHaAirFG1uoE": "2026-12-25",
+  "6OAxSbsA6vvxv5SFfnBWjB": "2026-12-27",
+  "6OfoClXtwp8U4tvHh9nQXU": "2026-12-22",
+  "6Oj89UHfmYp9yR4t0t1q8F": "2026-12-10",
+  "6OxBIH2h7kQDV0bilRbvoX": "2026-12-27",
+  "6PKGtCqGQAPebTu7SsZI9V": "2026-12-28",
+  "6PMfJ0NoZAlEwlAnxGcihD": "2026-12-26",
+  "6PdrgQTQBMuFkjYqBF3xWh": "2026-12-05",
+  "6PitxWTqmMuEAHVJI6REky": "2026-12-15",
+  "6PxZki5DK3aUXObAvw8Csh": "2026-12-15",
+  "6Py6ERVoAbMCwQhTatlluh": "2026-12-28",
+  "6Q5uDNuuFYa8ToL3CCoHPC": "2026-12-19",
+  "6QcU4iwfLjjsrW7zsqyc1D": "2026-12-13",
+  "6QgHszGtM7odHsJ0UhaH9m": "2026-12-26",
+  "6RgREJANWTC4pJBLhdeTSD": "2026-12-21",
+  "6RuXSWAJPH03M7CVzU2V2k": "2026-12-21",
+  "6S9fwblHAkALIrnlqOn5kh": "2026-12-07",
+  "6T4lVEiHrcqASYXOg0nPrN": "2026-12-23",
+  "6T5LLHTZYBRalbXSsJVK93": "2026-12-28",
+  "6TeKbncyK62smlAvPy1dNa": "2026-12-22",
+  "6V0LX0hP1S0qH513CChAKt": "2026-12-21",
+  "6VgC7VWTfOJauZRjkwA6ZU": "2026-12-07",
+  "6XEOi9vdDVWdDybzRgd2bQ": "2026-12-22",
+  "6XPrRywSWoUrfbZskQFGm8": "2026-12-23",
+  "6XpwX0JJ1GXLgJaAUA7Tbb": "2026-12-28",
+  "6YRZngBVAy2FgUQWk3lwL1": "2026-12-25",
+  "6YmwZSqj8zbBabaTmYGLPu": "2026-12-12",
+  "6Yr8XXRxBU0LiFU3AnAP8y": "2026-12-21",
+  "6aV7zhWqZKrbLNDIxbih51": "2026-12-09",
+  "6bIw63QT4jb3yBnKmaLzv1": "2026-12-19",
+  "6bLsZ8CqJ51sfXEbivRzCy": "2026-12-01",
+  "6bM8DrDD0hOuU0e06LKehN": "2026-12-13",
+  "6brXmrMbY4TdC6vQTxyLNW": "2026-12-16",
+  "6bsaqjuk7KIxAU8CNXc26t": "2026-12-19",
+  "6c9yXB9hRWVufHBAzZAqcR": "2026-12-22",
+  "6cVbylnc94N36hdr0wy4rP": "2026-12-26",
+  "6cwFDG3zFru9eCZgqMLAx3": "2026-12-17",
+  "6dQqBZrWOzrQtTENStfHrH": "2026-12-15",
+  "6dWn6JNLa3CtKleAy5d15u": "2026-12-22",
+  "6dZSrp9vxe8J3hOzYAdbTE": "2026-12-28",
+  "6dnLArPG5UbrhIfQw7RDsz": "2026-12-23",
+  "6ds0x30rudFBtBRA0G7tNT": "2026-12-22",
+  "6eALRFRrtNNC9RdEOhs2ma": "2026-12-15",
+  "6eHm8kpxPwQfYhaZ6FbVvY": "2026-12-07",
+  "6f6TFpPvPzjeYSnSn3jt1e": "2026-12-28",
+  "6fbVEr7GDlQJybegYNivik": "2026-12-24",
+  "6fnrZPSJdI8fULqAcuJazs": "2026-12-22",
+  "6gHmpuWHqlIlcgTOrBestP": "2026-12-27",
+  "6gTYVyxZqpIQzUA2s8jMYb": "2026-12-15",
+  "6gWwDlXoYPFqrIdEjivBh5": "2026-12-23",
+  "6h0UKzcHd8s5xjFIghKOHK": "2026-12-25",
+  "6hXp7Zx16FaDAMDXg4DQxC": "2026-12-16",
+  "6hu6bSo7Vsu4iv1zKvlCxJ": "2026-12-10",
+  "6iDHlX4mf9m7AJOXVBvRI9": "2026-12-24",
+  "6iGNMNHHbsdSh0f14q3jcS": "2026-12-28",
+  "6iMYojFXR1xReBoWHHKbCk": "2026-12-19",
+  "6iOaNplcmJNuQVAyF8vttn": "2026-12-28",
+  "6jYXP1jrYIHkEYglFgeL2Q": "2026-12-05",
+  "6jZ1SNPuYqCqJsZhJlSGe1": "2026-12-19",
+  "6jZj45D2jdR6fMEb58TlSc": "2026-12-23",
+  "6jdTPxT1szOGXm3TQn6lLZ": "2026-12-03",
+  "6jwSCpciVspEMv5orf5mYG": "2026-12-24",
+  "6kmiO9bhzrCLklb3lwpU0U": "2026-12-27",
+  "6kpQMGYt2JijlUapbK7MdE": "2026-12-28",
+  "6kqa34UdMHBvR2VOBLSxE0": "2026-12-19",
+  "6lS5nn9rEmbcT0gFeVxPJM": "2026-12-27",
+  "6lxkSyeW0uTFTrIx4CkmrJ": "2026-12-06",
+  "6mB2F14ELNQqRKT1EifO1r": "2026-12-26",
+  "6mDd3RgbVydn3da0pd3uq7": "2026-12-25",
+  "6mL7QPwNJg6INkpY0ksRcM": "2026-12-12",
+  "6nI1FAfYETS7qtrPpyg3d7": "2026-12-24",
+  "6njp5m0fyIGQo5QRH3WtD6": "2026-12-14",
+  "6nnLUzmXArmWvtEEzfkqk5": "2026-12-08",
+  "6nuMagDC2BNpAWzUg1GYOY": "2026-12-06",
+  "6o6LRX4HHHGKgH7NuMxw6u": "2026-12-17",
+  "6o8CBBLC1azyOEaerBAvGL": "2026-12-19",
+  "6o9QEH3TZBb1POBPF3NUco": "2026-12-25",
+  "6oX4vqQlAiDaMhLSuVPlBi": "2026-12-27",
+  "6oZO7D7f4An8z6cb9tO62J": "2026-12-25",
+  "6ozDVG93VTQBuBKA2SmgRe": "2026-12-22",
+  "6pCsB5Jk6po7ugv8Zr1OCJ": "2026-12-28",
+  "6pJ7aIum1zU5MsrC5GI0JK": "2026-12-12",
+  "6pV7JO7Fx7dF1M826nVu7l": "2026-12-12",
+  "6pYthXH3mAEwbS4GhfqBb6": "2026-12-26",
+  "6pav0iCuiavJDmWS76Jxin": "2026-12-19",
+  "6pxGh4VRJmkswOKKpmepbs": "2026-12-13",
+  "6qB3U3IsEQvYiRCA6klIKr": "2026-12-04",
+  "6qIPPbbUK9PtEVJP6xmnvC": "2026-12-27",
+  "6qV1QJJN8kZAofeUmMfGvd": "2026-12-27",
+  "6qtYg4sxsAXV4qcET5udIS": "2026-12-26",
+  "6r9w4SQ3FpsYlUsUZi2ouM": "2026-12-12",
+  "6stWd5rdc9qUSyzTVx3ggL": "2026-12-13",
+  "6tamXpltlhJRMfyI4sQwFD": "2026-12-13",
+  "6tmzIxHREnZzKSDMm6CNNS": "2026-12-19",
+  "6u4O8qYi83mw1ECH8UkDjD": "2026-12-12",
+  "6uDu0t0qcg2lIhCYBJdXFy": "2026-12-28",
+  "6uLDs1gQpuYxzoOjzV6hp6": "2026-12-22",
+  "6uMHEPcwP1wKSucfD62grz": "2026-12-21",
+  "6vThtIilRWGUJosLDHX7hO": "2026-12-22",
+  "6vTtCOimcPs5H1Jr9d0Aep": "2026-12-23",
+  "6vcd0sKmiioXQKbcZPr7gq": "2026-12-27",
+  "6wBtOYP6IpTKstJuIBwrJV": "2026-12-22",
+  "6wIlFCtQHeC8UyljWYnMoI": "2026-12-16",
+  "6wTja2UORayGZxVJMWLM2m": "2026-12-13",
+  "6wXnz6589mpY25ssWZ0P93": "2026-12-23",
+  "6wZN2v80jyhx8KNIh1iITa": "2026-12-13",
+  "6wq1rfTnR40WWwk9YmfLmN": "2026-12-13",
+  "6x7IsH95sCnSGcInOw3orI": "2026-12-26",
+  "6xP9DPvBHvyNGlARsRs0Vg": "2026-12-03",
+  "6xQ8drnnljrgBscmT5ZqBw": "2026-12-22",
+  "6xeNylT64WNYW4PyV6BFOk": "2026-12-28",
+  "6xgVaSbbOXwoiiCvbLz8dw": "2026-12-26",
+  "6yZAdQyPJtXjATvAT8ERQg": "2026-12-23",
+  "6zQnJ8yHqFpvlwXqrQKZkB": "2026-12-10",
+  "6zXEQFLdQNssVve8ce98sx": "2026-12-27",
+  "6zrtRfHvmi7KaLFRQ4zIPS": "2026-12-25",
+  "6zvTlQOx8nm8PGVFOVkCuB": "2026-12-28",
+  "70TgmL8FnojcKT7NmJV7at": "2026-12-22",
+  "70ofkwt6aIb4bPQ51OQMQO": "2026-12-13",
+  "71XhXay6rKPZCVAaDtFlSR": "2026-12-24",
+  "71gMh2YxeEnvlCoEXlIm40": "2026-12-26",
+  "71hXKEDaKHgYrn7kdLFpOx": "2026-12-24",
+  "71zylRWfB5UP5O4t6RX5vf": "2026-12-27",
+  "727wYwHcq5pXeN9GNyWJUk": "2026-12-21",
+  "72A0okGwGlwc9cKSgmjKV1": "2026-12-21",
+  "72TEUKkFT1sBWGG4jw5QTD": "2026-12-09",
+  "72oOVAyt2QyHSg7TezuI6G": "2026-12-15",
+  "73AKSCc1nH9M6klhdbR8Mm": "2026-12-28",
+  "73C8W2PBSEbfoNIi1J93MN": "2026-12-24",
+  "73I1KKAUf5yMqxXcLTaDI4": "2026-12-25",
+  "73IwbqCjmJjRihiliwgAn5": "2026-12-21",
+  "73LEqnV0JnO1a41qxdkgn3": "2026-12-17",
+  "73RyhUtQnXgHB0Ko51EniR": "2026-12-05",
+  "73dvJeU6RwHP4ECdj903Zm": "2026-12-12",
+  "74UM7gkutdIql2YsLkyOLI": "2026-12-19",
+  "74Yrlq2CTZMeOD9mi6HPQN": "2026-12-10",
+  "74hjiZoQINrtmJkElf6qdx": "2026-12-23",
+  "74hpO9h4PYyG6KLvtWBc33": "2026-12-10",
+  "74qb3JkPrM1cBHfYi4eeOH": "2026-12-25",
+  "75JlUgJb8uwmDnASQpZfvY": "2026-12-23",
+  "75TCFoLDgCDSRRwIYaOWMd": "2026-12-22",
+  "75VpZsDKLdytihwwreAZUm": "2026-12-23",
+  "75cBW5IXH1DK9Sa8GiiyeZ": "2026-12-24",
+  "75iPqrBdyUSziSBEXfSoPe": "2026-12-04",
+  "76oWruR7pYy8Fjvgn4KBUA": "2026-12-03",
+  "773RodRRxIv0AaWAB3sPYv": "2026-12-23",
+  "77V8QD2ofscKhbKvFFQByG": "2026-12-04",
+  "77VCh47G2NW2R9MrhE4GSP": "2026-12-26",
+  "77lQGzU90LoGROufn1K2UN": "2026-12-21",
+  "783kXN9tusrzVvfxK0rUjq": "2026-12-02",
+  "78cqRhOvekGl76Pdn7t2rq": "2026-12-22",
+  "794t8xjE1odkdLmNb42nqu": "2026-12-24",
+  "79GwxbEyNYTEzlsXQZv5WR": "2026-12-13",
+  "79ZTPlwiT9cqL5XomV8xtc": "2026-12-21",
+  "79kstZTkUCmvCytM39J5si": "2026-12-27",
+  "79kyt7H7G3J0nNCUOAI6sV": "2026-12-28",
+  "79uf4T9oqDNjPKd8eCKtha": "2026-12-27",
+  "79wi2ySG9bkAKFMmqOda7E": "2026-12-27",
+  "7A03KORUIbh0hPUBlgiO78": "2026-12-03",
+  "7A7HCFHCI3Ofp7lKSsJtx2": "2026-12-25",
+  "7AHaKrKuhzpl4xK0r2Jd9g": "2026-12-01",
+  "7AKasNKBUKxNgstSkXwgK1": "2026-12-21",
+  "7AMmX0Fvl6jL7ED0790s9m": "2026-12-28",
+  "7APhqUsL3lD6qxMwYGx5uf": "2026-12-26",
+  "7AYkceUpzKqVA2BMURCx9e": "2026-12-28",
+  "7AdHRAyBV5ggRlnZ8K166d": "2026-12-25",
+  "7AvuIMRKdo5RvS6YIzXjsj": "2026-12-03",
+  "7B4kunbjorfg8McC4rsVPV": "2026-12-17",
+  "7B9mrBInPGrovwjntOpznS": "2026-12-26",
+  "7BDbTgU3yAWStKCvKPk6Xe": "2026-12-27",
+  "7BDlvmpaGXafXJLi8Aw1Q6": "2026-12-28",
+  "7BMmOgvx42D7Xn3K9wivSH": "2026-12-25",
+  "7BPFGUUcPiIaj89HeQjhdx": "2026-12-21",
+  "7Bj4xa7cXi0m3em6xnmM5d": "2026-12-21",
+  "7BrXygaE3fz0fyLUqvcTEX": "2026-12-25",
+  "7CRPXJt3IVC7V0VcM0PSQi": "2026-12-24",
+  "7CuXB3Dr61IvDFEWfqG3sE": "2026-12-13",
+  "7DkabQv05RGD0Pj9zFhKKG": "2026-12-22",
+  "7Duz1lXRfECWROhjHQ5dWk": "2026-12-26",
+  "7DvibYkjEw9EYyMFW4b4Yw": "2026-12-16",
+  "7E73l0yJ9RfdOpA6f2WBMM": "2026-12-03",
+  "7EBN9Y0YidxcuRMznlHb3z": "2026-12-19",
+  "7EQvdUJqZ2i7SWvSB2VqGA": "2026-12-28",
+  "7ERGIxyDrPPrSswQWCssK6": "2026-12-28",
+  "7EXvLXBRxHl3yBCr83zoGf": "2026-12-23",
+  "7Ei7oWBLBbcshmjdfsoNYq": "2026-12-26",
+  "7G3lxTsMfSx4yarMkfgnTC": "2026-12-21",
+  "7HARo0TZ38IK458jT0nwGa": "2026-12-12",
+  "7HHt5IAH7bl725WpYzafRm": "2026-12-03",
+  "7HTTX1bAueqIsakTgH5len": "2026-12-13",
+  "7HZ7bIV9cQwnoLrZbKzIMk": "2026-12-27",
+  "7HdNIMT96j8p5vAM8wA1NL": "2026-12-17",
+  "7HrrI0MX1NLvsIaUlBVB5E": "2026-12-22",
+  "7IBWlNRVBR945liVMncmcL": "2026-12-22",
+  "7IJdJtvkpovoiRVSYDgdAj": "2026-12-28",
+  "7IObwnOcCkqDIHbe2WJRP9": "2026-12-21",
+  "7IUTDUSbzmnRpVNywuuiEV": "2026-12-27",
+  "7K754L2T4EKKSrD2XXj5pt": "2026-12-09",
+  "7KJWb7cCVfchW4zRjvjgpJ": "2026-12-11",
+  "7KReeqzDWnzpz1jma5q5GM": "2026-12-22",
+  "7KnywfsUuBa2Uq2rbDyVzX": "2026-12-25",
+  "7Kp5eFVz4kykfj8myTBvHz": "2026-12-24",
+  "7KtbZxJU9ZdIyJJ4QMzx66": "2026-12-19",
+  "7Kutf53V4k0CvU4nKu5oK6": "2026-12-21",
+  "7L91TzFocp9ridztsLLAsH": "2026-12-27",
+  "7LLXkKQsUgwe8N9d3O07xv": "2026-12-26",
+  "7LZa6QEgUB5ZOVyWoudT42": "2026-12-25",
+  "7MCBAmkfRQfEXG8RaKgDqQ": "2026-12-28",
+  "7MZitNYMeHDjFamSe2azBa": "2026-12-27",
+  "7a4BMX5kI8P2CqXZrwoyrC": "2026-12-15",
+  "7aBKM12O2iuVVbNIasjmYC": "2026-12-25",
+  "7aZdQpV56UcKPbR4lDQJi4": "2026-12-12",
+  "7bUBzJIkjbcua9kOLdFLEX": "2026-12-19",
+  "7beoRG4NavkhAbOEXtqwpK": "2026-12-22",
+  "7bhp992MbLQU8QKxT4DXZy": "2026-12-07",
+  "7cNlP8j97DxWC6rG9ZCSCj": "2026-12-24",
+  "7cYSQ4M48bgy8xWKkK8Yu8": "2026-12-14",
+  "7cjwp1kToRye3ZX5ZiwYh5": "2026-12-26",
+  "7cmnxZinUFs7jyjdHh9vY8": "2026-12-15",
+  "7dFvYtokT2xQH1HvaQgbgY": "2026-12-26",
+  "7dHuoVLjhk2dqnbLGvfsh5": "2026-12-01",
+  "7dYjEwbLJ1B5reoz3lWra0": "2026-12-27",
+  "7dvgYLO6r33uGK11GYDoJA": "2026-12-22",
+  "7e12lmQyOvHsBlcGFYaEK6": "2026-12-21",
+  "7eCPfz3sQMAchKLlaqRAME": "2026-12-22",
+  "7eCimJGL6bdTonzItE9xLQ": "2026-12-22",
+  "7eCutpKdHjTduOGxDIXufO": "2026-12-19",
+  "7f1UEGMBMuXfLBP5XANfrW": "2026-12-19",
+  "7fXG7ckCxQZNmWX6IzWWAO": "2026-12-28",
+  "7fdbQg6XpbZdfxE1tJuWLz": "2026-12-23",
+  "7fr2HovJJNoKghyCyqHEFt": "2026-12-19",
+  "7fuimZp7YH3YJ17a3reXj9": "2026-12-23",
+  "7gN41eRbzEDiPVe4JVlZXP": "2026-12-28",
+  "7gwB872zS8guMxYTyQSwxY": "2026-12-26",
+  "7h14W1uQK7sjpVI1oVTobt": "2026-12-25",
+  "7h6mGOFYh0cwrMVegxU0kb": "2026-12-26",
+  "7hajpxF9ecBbWO5Z7P7OCt": "2026-12-03",
+  "7i04EIGhl9IUhHyUnJIMpJ": "2026-12-12",
+  "7icTQjIbMxfkOU71InqarB": "2026-12-09",
+  "7ixEtip4qy1uAOIXUrRbvh": "2026-12-24",
+  "7j3yWJ4l2qhDA3O4CM29he": "2026-12-22",
+  "7jHjcWlsnPrRINATYYM59o": "2026-12-21",
+  "7jK3R3DF85fzKn1q4F26nS": "2026-12-24",
+  "7jnkDs3IgZvchIeH0vNgnF": "2026-12-27",
+  "7jrQxiBMFmlnmB6CWuJXIP": "2026-12-19",
+  "7jymQiABdVyX4GDAFA6OjO": "2026-12-17",
+  "7kAJWULoQUsWiiTJp2951Y": "2026-12-26",
+  "7lENoqmFI6LkW1MtcPHwP7": "2026-12-22",
+  "7lEq8OSHkr51R3R3wHnbWx": "2026-12-25",
+  "7lLuAZCes4jKORs3ak8xZP": "2026-12-09",
+  "7meJ8QcZsFz2ZndIg3g8ap": "2026-12-14",
+  "7mp7xiw8cUpLPDTSZ1v5BS": "2026-12-21",
+  "7nPceegKb09DiqLsXabSEs": "2026-12-26",
+  "7nQG8LCK4GlYL0cPUW7v6C": "2026-12-16",
+  "7o8KnfGSB4rmxmc9ZHJUNP": "2026-12-14",
+  "7o9BhqkVb5x4vIrDHoxvAg": "2026-12-19",
+  "7oCZpPJcPDZfeIy2t6gqSg": "2026-12-22",
+  "7oDiMDVGDBPc05gOxMUn1D": "2026-12-03",
+  "7pYV0VoeIuqoHfOuQfuBLz": "2026-12-24",
+  "7qEKqBCD2vE5vIBsrUitpD": "2026-12-23",
+  "7qIKh1DjIxP5WLFAFIqqyj": "2026-12-09",
+  "7qQHY37ivWoAEk6tMu2fhr": "2026-12-26",
+  "7sR4Ki74YLsynxtuJH89Nn": "2026-12-27",
+  "7sT3O2PXs1o12XnCKlv204": "2026-12-24",
+  "7tEvC7X9FSUbkUmJaAANzP": "2026-12-21",
+  "7tRbtYZJMVSFrvRvcBZ0N9": "2026-12-25",
+  "7tZdkPtebOG29TzPPHlsem": "2026-12-16",
+  "7tqqjaAAS8K1Stnz5EpGVl": "2026-12-25",
+  "7tx1TUJrT6qxXFXAELqbev": "2026-12-25",
+  "7uCadARWYtoFEizMnhVQeH": "2026-12-23",
+  "7uTnU6npz09UgqCYA29bnK": "2026-12-12",
+  "7ugIm8ReiveXtrK9jpqOJ4": "2026-12-08",
+  "7vxJgirYSdpSyAXCNS8k0S": "2026-12-01",
+  "7wM8qOvfxqkLVusNfpO2Dc": "2026-12-22",
+  "7wZah8SqV9RbUHTndGPZkW": "2026-12-26",
+  "7xLYUeJqr9DbpskHCaL2ep": "2026-12-12",
+  "7xa08WQouRXXLnwMC5whsW": "2026-12-06",
+  "7xgfSlAPUouBAquQZkAUdq": "2026-12-26",
+  "7xoEL2u1YxCCiUj9tSTXSr": "2026-12-23",
+  "7yD4QluvUrfxJi9W5PJwXI": "2026-12-15",
+  "7yTCabijQeTbFH5F8OXG8j": "2026-12-26",
+  "7yU6xmRV36pHpsGTO9QMli": "2026-12-08",
+  "7zzGwCXKG4ZAJfssOHniKP": "2026-12-27"
+ },
+ "orders": {
+  "2026-12-16 Broken refresh": [
+   [
+    "5sFGw5RFZshnmpC1tpSSK6",
+    [
+     "space"
+    ]
+   ],
+   [
+    "0sI829c7BjI69iQI4EjR0l",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "7DvibYkjEw9EYyMFW4b4Yw",
+    [
+     "returning motif"
+    ]
+   ],
+   [
+    "0YX34LfBKvdDHSwvKg5jyW",
+    [
+     "tension",
+     "release"
+    ]
+   ],
+   [
+    "06lUNKFTFL1pU63KrZEiKU",
+    []
+   ],
+   [
+    "1RsmUVfFi8PGR8OzC048pz",
+    [
+     "space"
+    ]
+   ],
+   [
+    "074QcaL1dOTcTWBUjybynd",
+    []
+   ],
+   [
+    "0DfZuMDWCiDufGCyO83vcG",
+    [
+     "returning motif",
+     "tension"
+    ]
+   ]
+  ],
+  "2026-12-16 Deep refresh": [
+   [
+    "5cqnF2ZnMMvlqnghj2LP0m",
+    [
+     "returning motif",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "64TNpXsQO1uX6E1aY4OuWd",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "5sFx6SyVsHpumNO83hqDvX",
+    [
+     "tension"
+    ]
+   ],
+   [
+    "0LpPhbUeBxuPlw02CLh0k0",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "5pNQpkL9IkTIlXrdWKqsUz",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "5fyN2HN5aDGNmx5NIEo5di",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "5vZFFeR5TC8SNFicU0TPI8",
+    [
+     "space"
+    ]
+   ],
+   [
+    "2YgoqabVqFY4BhOBsBQ7zs",
+    []
+   ],
+   [
+    "2UMVukG9i4xl1vwyprFF5b",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "4bGr8OqIy8bpi0Z670bH06",
+    [
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-16 Gilt refresh": [
+   [
+    "1FA0Adwe8FnRNpja1KYyT5",
+    []
+   ],
+   [
+    "4sm8VExBOkWbqwygAXnO4z",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "2pwlVdMGPKB23qWzjX63mq",
+    [
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "5FqkzIYfV8lCZzO61wou0D",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "4LmH6inyhNTxrEJvRxvXw8",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "0h467C8iLWdgfW58aj0X0o",
+    []
+   ],
+   [
+    "64R5nizEfE6iDvt6lQj27v",
+    [
+     "returning motif",
+     "tension"
+    ]
+   ],
+   [
+    "6wIlFCtQHeC8UyljWYnMoI",
+    [
+     "returning motif"
+    ]
+   ],
+   [
+    "4IwrYj9eqq6IFjmXqttipX",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "7nQG8LCK4GlYL0cPUW7v6C",
+    [
+     "pulse"
+    ]
+   ]
+  ],
+  "2026-12-16 Trip refresh": [
+   [
+    "27mT3JdR3sRJyiMBFHdhB4",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "7tZdkPtebOG29TzPPHlsem",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "2BndJYJQ17UcEeUFJP5JmY",
+    [
+     "returning motif",
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "4sRmzVSedvFkENbSJ342Ex",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "50MQNenAEkztyzMrBE78s7",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "release"
+    ]
+   ],
+   [
+    "0aWhxzFrP2Yyz3CetJe0xE",
+    [
+     "returning motif",
+     "texture"
+    ]
+   ],
+   [
+    "4G60BJTF32klpYbEl8XTDi",
+    [
+     "returning motif",
+     "bass",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "4nfFMIApEfEfvPbVB7RyH5",
+    [
+     "returning motif",
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "6brXmrMbY4TdC6vQTxyLNW",
+    [
+     "bass",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "2ZkODU4orraEj9QP0wUNy8",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "6hXp7Zx16FaDAMDXg4DQxC",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "0rbJVTAjQBzLKpPkMRsz8C",
+    [
+     "voice",
+     "pulse",
+     "strings"
+    ]
+   ]
+  ],
+  "2026-12-16 Wax refresh": [
+   [
+    "1p2460gsFzAH46mPneG0uL",
+    []
+   ],
+   [
+    "0KKp7xeQXELarzMXLBDtmy",
+    []
+   ],
+   [
+    "51xZPwWfHZGav7v9gY3Zuu",
+    []
+   ],
+   [
+    "0FMMLKHb74VB0H5u2fP6xo",
+    []
+   ],
+   [
+    "1B53Y95tPd4ah4FExO0egE",
+    []
+   ],
+   [
+    "1FSAicgrLLyE6yHgoAOauO",
+    []
+   ],
+   [
+    "0XSfovDbAxQ2xL07T6qlSN",
+    []
+   ],
+   [
+    "3wB0FPg7QFDEkvRBam0qKg",
+    []
+   ],
+   [
+    "3DC6AWwtPhlhsBOm4pFkt1",
+    []
+   ],
+   [
+    "4omO3Xwm4REEK5HGT6e6yY",
+    []
+   ]
+  ],
+  "2026-12-17 Broken refresh": [
+   [
+    "1BFGIaYghEYMioJy9Uva0g",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "4iBFh0tqdp8E1nW8nm1nwc",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "7jymQiABdVyX4GDAFA6OjO",
+    []
+   ],
+   [
+    "0gmR9uKfKvpYwEJErCs3gU",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "6JTGUbwGRhzGezRLgA0aOY",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "7HdNIMT96j8p5vAM8wA1NL",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "0t95UfnwWVuQ1WBvgQqJ5j",
+    []
+   ],
+   [
+    "52MtEXiPQYAWwFFJuK4Ydi",
+    [
+     "tension",
+     "release"
+    ]
+   ]
+  ],
+  "2026-12-17 Deep refresh": [
+   [
+    "4qKMpKiVp4dnpkQKThNMjE",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "1MxeXqqsCYq6wnWHEriBGn",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "3U7uR1jCwIdzDa1o4Z0oPY",
+    [
+     "bass",
+     "harmony"
+    ]
+   ],
+   [
+    "2qvbCWmTZLjFrwbMxFaTR6",
+    [
+     "pulse",
+     "space",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "0KOgmHoxljZpdq9iTRXRBM",
+    []
+   ],
+   [
+    "6o6LRX4HHHGKgH7NuMxw6u",
+    [
+     "returning motif"
+    ]
+   ],
+   [
+    "6cwFDG3zFru9eCZgqMLAx3",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "41LflMrHRumXjTMgmT8ATy",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "73LEqnV0JnO1a41qxdkgn3",
+    [
+     "returning motif",
+     "space"
+    ]
+   ],
+   [
+    "45tvwhiwD9ADDxz8c4VnuE",
+    [
+     "pulse",
+     "tension"
+    ]
+   ]
+  ],
+  "2026-12-17 Gilt refresh": [
+   [
+    "447hIum9e6lQ5tLfa35a4y",
+    [
+     "returning motif"
+    ]
+   ],
+   [
+    "5dxVa2HfMjJ6UNCPsXJOdD",
+    [
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "3R0PBZGBL7YSTgmSYG1anY",
+    [
+     "returning motif",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "0vT7fkRnp7y7qiEmYHVKUz",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "12cknKcAEanf3PlwPOYvg5",
+    [
+     "returning motif",
+     "bass",
+     "voice"
+    ]
+   ],
+   [
+    "5H5wa2EQJyOkR0ghHZDcNI",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "4aJo4L06xodly3Gam3MSoP",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "0pkJaytE8r2ocz9QNOgoc7",
+    []
+   ],
+   [
+    "4sk6hDeVfL3nBLCnCyfqhm",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "4O2xx1GL1WIhqZIwIJauPY",
+    [
+     "pulse"
+    ]
+   ]
+  ],
+  "2026-12-17 Trip refresh": [
+   [
+    "28cA6WKdOIrJB6wqTkgtLi",
+    [
+     "space"
+    ]
+   ],
+   [
+    "1t41tkfkwjVzozdbs246Tu",
+    [
+     "bass",
+     "voice",
+     "release"
+    ]
+   ],
+   [
+    "0EuwSjXlnu6gisdne0vY1A",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "5SJ7mZ4HZWbhFcHpBvHU55",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "40Gp0YR5kj8vT7Z55YzTFM",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "5eXZE17efbLzcdakBMEb4j",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "0TeybZKbODYrRTYMTNkTHb",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "5ydSuyvMIS3FAA53Fhhf0L",
+    [
+     "voice",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "7B4kunbjorfg8McC4rsVPV",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "1VCoybYCipmP5K22gu1S8y",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "0oeEqyEAavgPfFxDYvjAP6",
+    [
+     "tension"
+    ]
+   ],
+   [
+    "2sW8fmnISifQTRgnRrQTYW",
+    [
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-19 Broken extended": [
+   [
+    "1Xz9c57i5GtIzsdovuJW4e",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "3PjRV95sT0mJueW41N8Atx",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "7EBN9Y0YidxcuRMznlHb3z",
+    [
+     "bass",
+     "tension"
+    ]
+   ],
+   [
+    "0gpsp7PWYe2bdR3mkv9WHw",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "4jfomGp5fjammnSymVhttF",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "3ZfDn0vR0R83XIXsGN5Tkj",
+    []
+   ],
+   [
+    "1EmIQ5vvhrOzvIubrjiMbv",
+    [
+     "bass",
+     "pulse",
+     "tension",
+     "release"
+    ]
+   ],
+   [
+    "2OXhSDdsshj59qzUCUSo9t",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "0TFrtmuoWyGdqP6c5pL6Bg",
+    [
+     "pulse",
+     "space",
+     "echo",
+     "texture"
+    ]
+   ],
+   [
+    "105oUt7CKsq7mPR9rvsmJb",
+    []
+   ],
+   [
+    "7fr2HovJJNoKghyCyqHEFt",
+    [
+     "pulse",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "1FH9P0p3crNYiav02r6ubL",
+    [
+     "returning motif",
+     "tension"
+    ]
+   ],
+   [
+    "6kqa34UdMHBvR2VOBLSxE0",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "1BZu2lxjwVKS4usBtIaJIn",
+    [
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "517pUobOwR2qPgUgk0ZbUM",
+    [
+     "pulse",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "5SknLPSOaepdHK4hUbiL43",
+    [
+     "returning motif",
+     "tension",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-19 Broken refresh": [
+   [
+    "1Xz9c57i5GtIzsdovuJW4e",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "3PjRV95sT0mJueW41N8Atx",
+    [
+     "bass",
+     "pulse",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "7EBN9Y0YidxcuRMznlHb3z",
+    [
+     "tension"
+    ]
+   ],
+   [
+    "0gpsp7PWYe2bdR3mkv9WHw",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "4jfomGp5fjammnSymVhttF",
+    []
+   ],
+   [
+    "3ZfDn0vR0R83XIXsGN5Tkj",
+    []
+   ],
+   [
+    "1EmIQ5vvhrOzvIubrjiMbv",
+    [
+     "bass",
+     "pulse",
+     "release"
+    ]
+   ],
+   [
+    "2OXhSDdsshj59qzUCUSo9t",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-19 Classical refresh": [
+   [
+    "3VA5Ba50BV9teYFJdgrPGG",
+    [
+     "returning motif",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "3N7GpFlh7BkEftNaEmJjnU",
+    []
+   ],
+   [
+    "6pav0iCuiavJDmWS76Jxin",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "0FkUgUcYhBeoWcnWxkHgq2",
+    [
+     "voice",
+     "pulse",
+     "space",
+     "strings"
+    ]
+   ],
+   [
+    "4fBqGaGJfEqTQDX4d7Hcil",
+    [
+     "voice",
+     "strings"
+    ]
+   ],
+   [
+    "0439DZVsZ4wBTrCUmTPIlI",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "4rYEz24HCr8xhIKxDrZgxU",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "32JpzAxaRAnhyEqJ0l3HTY",
+    []
+   ],
+   [
+    "6iMYojFXR1xReBoWHHKbCk",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "1LQH4gr8HpQpSbSLoiGRkD",
+    []
+   ],
+   [
+    "3SEELECyGF6MnYFvxA20sj",
+    [
+     "harmony",
+     "strings"
+    ]
+   ],
+   [
+    "6tmzIxHREnZzKSDMm6CNNS",
+    [
+     "strings"
+    ]
+   ],
+   [
+    "2K7qpI7rrThrlDgICtPRMc",
+    [
+     "voice",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "58u2ioRiKOWieJCjix01BE",
+    []
+   ],
+   [
+    "4flnchHcYfFtZMWuikP7zk",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "1saCKTst3kjchoiNkwt3el",
+    [
+     "returning motif"
+    ]
+   ],
+   [
+    "1MpCGpXC1IXBRUsJBRcA1Q",
+    [
+     "voice",
+     "harmony",
+     "strings"
+    ]
+   ],
+   [
+    "6MC5NV7ihoyyauUukya1mr",
+    []
+   ],
+   [
+    "4820SC1xnUaabzzYQTDkP2",
+    [
+     "pulse",
+     "keys"
+    ]
+   ],
+   [
+    "1G3QPQkoXvpChjNUhd6Tfs",
+    [
+     "returning motif"
+    ]
+   ]
+  ],
+  "2026-12-19 Deep refresh": [
+   [
+    "4km48etH1GAlDCVa6Lli37",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "3ns3k6Kc7Q1U7ek0EqbyGR",
+    [
+     "bass",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "5Z6XH2ti6sAucDhFv8xx1G",
+    [
+     "space"
+    ]
+   ],
+   [
+    "6bIw63QT4jb3yBnKmaLzv1",
+    []
+   ],
+   [
+    "25FF5pOnPLbSvipr0Z8UZc",
+    [
+     "returning motif",
+     "bass",
+     "space"
+    ]
+   ],
+   [
+    "3RoFl6FKPkxQy3mcpLvDCI",
+    [
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "305UYS4pfLTwYvw6m79RMc",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "4JaCQuCXKEMo3jVDql5pqY",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "4tG64TPxTY7Ke2qKJc4yAk",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "1LJP0CBP64Ve7NYun2kKNt",
+    [
+     "pulse",
+     "release",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-19 Drift refresh": [
+   [
+    "43i5luUdQbSG2EIML3gB0O",
+    []
+   ],
+   [
+    "7o9BhqkVb5x4vIrDHoxvAg",
+    []
+   ],
+   [
+    "3aBIGzDlzBpYj9dPPBn9yj",
+    [
+     "bass",
+     "space"
+    ]
+   ],
+   [
+    "1XoYwaLh96iYCzhfzNBG7X",
+    [
+     "returning motif"
+    ]
+   ],
+   [
+    "61V9pwmCiikTyZ5xEDfEkz",
+    []
+   ],
+   [
+    "2KtdpknATn8dwPif12hNvU",
+    [
+     "space",
+     "strings"
+    ]
+   ],
+   [
+    "6MeDBklhnhAE1CuY7cClaz",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "6bsaqjuk7KIxAU8CNXc26t",
+    []
+   ],
+   [
+    "1tzXb0kRm7DA45EUen0TqM",
+    [
+     "voice",
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "6Q5uDNuuFYa8ToL3CCoHPC",
+    [
+     "voice",
+     "texture"
+    ]
+   ],
+   [
+    "2Uy2p6tkVLj6vaVznKpNCs",
+    [
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "74UM7gkutdIql2YsLkyOLI",
+    [
+     "returning motif",
+     "release",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-19 Gilt refresh": [
+   [
+    "1Q8llZhuKOb5oZTpKla4GS",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "4SQsOPbodBtlSHc7KtafSu",
+    [
+     "returning motif"
+    ]
+   ],
+   [
+    "1qX3kSjUNJkUlVSPDXGGP1",
+    [
+     "voice",
+     "pulse",
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "6Foln5Lsw0LVzoMdsj5ty8",
+    [
+     "voice",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "7bUBzJIkjbcua9kOLdFLEX",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "49T4tjyFAyzi1CxRNeja89",
+    []
+   ],
+   [
+    "5l3TZLe5uEk7vdXbHghZZW",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "3TzdAptrboz9BXmJrd1hKk",
+    [
+     "returning motif",
+     "pulse"
+    ]
+   ],
+   [
+    "1D6F7vYMlHW3Zm7c8RVsq1",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "3xe8P71ZbZ7fc6UQbb8lfh",
+    [
+     "returning motif",
+     "tension"
+    ]
+   ]
+  ],
+  "2026-12-19 Haze refresh": [
+   [
+    "62b1FMnxp03vQsS2dYAAWa",
+    [
+     "echo"
+    ]
+   ],
+   [
+    "2CBC3KJXiPi88JZGY4KoP1",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "2rD1f87nJi5m4Ui86mSmZp",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "4WOmFmr0FVQyhVji655Io5",
+    [
+     "bass",
+     "texture"
+    ]
+   ],
+   [
+    "6o8CBBLC1azyOEaerBAvGL",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "28JjujCG37W53gg1RFMN0G",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "7KtbZxJU9ZdIyJJ4QMzx66",
+    []
+   ],
+   [
+    "7jrQxiBMFmlnmB6CWuJXIP",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "4Zj2LMXmr4k3LOZmPTYI4T",
+    [
+     "returning motif",
+     "pulse",
+     "space",
+     "echo"
+    ]
+   ],
+   [
+    "3NN6YXqfnhqrzyTM2idZdo",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "29Bx7ullHh1OeH0lpNS0X7",
+    [
+     "bass",
+     "harmony"
+    ]
+   ],
+   [
+    "2KU6gFjtZCICVN9cmVj7Vg",
+    [
+     "pulse",
+     "space",
+     "echo"
+    ]
+   ]
+  ],
+  "2026-12-19 Trip refresh": [
+   [
+    "64vNKBA9dpXgQhQfuMocSG",
+    [
+     "release"
+    ]
+   ],
+   [
+    "104n46NrvCQ2qXoBWY35ch",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "7eCutpKdHjTduOGxDIXufO",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "1Rezzt36ybaT2ZbDZpv83D",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "3zUMbNzbCix8BiBoIhTjM4",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "1nzut4USzei148WgwHmPxH",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "2cSRuejq6DU9U6OkSmUw17",
+    [
+     "returning motif",
+     "voice",
+     "tension"
+    ]
+   ],
+   [
+    "3gVWGSR3lVN0hQFySNMMX8",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "4WJDGPjU9iHEBNeJ2RStKA",
+    [
+     "tension"
+    ]
+   ],
+   [
+    "0rbvjJu9ws4Ye1vurZM2fW",
+    [
+     "voice",
+     "pulse",
+     "release",
+     "texture"
+    ]
+   ],
+   [
+    "4PxGz2rLQ1jN1gZHjuoxOL",
+    [
+     "bass",
+     "space",
+     "strings"
+    ]
+   ],
+   [
+    "3zsRP8rH1kaIAo9fmiP4El",
+    [
+     "voice",
+     "pulse"
+    ]
+   ]
+  ],
+  "2026-12-19 Wax refresh": [
+   [
+    "5vxII6AxXbPsAJE5dAdBo9",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "2W58HMaCbjcUfZnZaeHtcC",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "21lrMVzxVDmDJ3bvyriGVW",
+    []
+   ],
+   [
+    "1h20yRsf5WeuHbohrlfcCt",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "4uEgNznLaLZAfkHn36s7cC",
+    []
+   ],
+   [
+    "7f1UEGMBMuXfLBP5XANfrW",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "1l7xvA5XajmKQDo1h8Vc3K",
+    []
+   ],
+   [
+    "6jZ1SNPuYqCqJsZhJlSGe1",
+    []
+   ],
+   [
+    "0XgpiStoxq1IJncYlPrvZ5",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "4JtyhaCvPL7fSXuUoQ1Xsj",
+    [
+     "voice"
+    ]
+   ]
+  ],
+  "2026-12-21 Broken refresh": [
+   [
+    "3zDSNlxD62sMA7ymMy5SPM",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "50PEMu59qndogCugIZVIik",
+    [
+     "pulse",
+     "space",
+     "release"
+    ]
+   ],
+   [
+    "7AKasNKBUKxNgstSkXwgK1",
+    [
+     "pulse",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "0kIk64JIblLWwNpxl6ozbN",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "57zfFaJ138U8Y4YSxfVl3R",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "79ZTPlwiT9cqL5XomV8xtc",
+    [
+     "tension"
+    ]
+   ],
+   [
+    "0kt4gOQahZxBAJnPbjLbc5",
+    []
+   ],
+   [
+    "1H1SlXdlBLb47jyATJw2yo",
+    [
+     "bass",
+     "texture"
+    ]
+   ],
+   [
+    "1358TlzG0KrzARmA2LUYxg",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "77lQGzU90LoGROufn1K2UN",
+    [
+     "space",
+     "release"
+    ]
+   ],
+   [
+    "1Ul5tjUFE0gPOVbZuKgsgg",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "6RgREJANWTC4pJBLhdeTSD",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "4hm9lNOG1bYLmWs3Bosow6",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "0BafCWKOVsG8qBisugCK82",
+    []
+   ],
+   [
+    "65UtOogCq1xANLheeo208U",
+    [
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "7tEvC7X9FSUbkUmJaAANzP",
+    []
+   ]
+  ],
+  "2026-12-21 Classical refresh": [
+   [
+    "1URKZCF0l4pzwj61q0MukM",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "432wVZnpi6ZWQI4ak714On",
+    []
+   ],
+   [
+    "1FcWbPjfy4pg7OTbXqaa4V",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "6Yr8XXRxBU0LiFU3AnAP8y",
+    [
+     "strings"
+    ]
+   ],
+   [
+    "6M1pzGOOqnRye8SKe3pn9V",
+    [
+     "returning motif",
+     "bass",
+     "space",
+     "strings"
+    ]
+   ],
+   [
+    "5AC06ZbD3BWi8gYdIijDXp",
+    [
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "66QRzzefs9WxKEEaZ8Oiq5",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "2kvBgJ3J2B3PMhsmcJgasc",
+    [
+     "voice",
+     "space",
+     "strings"
+    ]
+   ],
+   [
+    "2ZoSiPSkWqz36Qqtl940zr",
+    [
+     "harmony",
+     "strings"
+    ]
+   ],
+   [
+    "16gPkzO59TtYNAfqnyIyaP",
+    []
+   ],
+   [
+    "5Vj0EXGmRUN2zbEkKX3eu2",
+    []
+   ],
+   [
+    "32FOR8COACgMbAg8M5G5AY",
+    [
+     "returning motif",
+     "pulse",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "4w1cIoPF3rc9tJrE0pQ0qe",
+    []
+   ],
+   [
+    "0hZBK2IS2uKdWVwEWXX1vB",
+    [
+     "bass",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "2XYEu7Deyz20WeL6Py3XLc",
+    [
+     "returning motif",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "1NlERAAQeQOT0H9nNTJ0sE",
+    [
+     "returning motif",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "4IPuAWf9lGjzdthmfqpKJq",
+    [
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "7IObwnOcCkqDIHbe2WJRP9",
+    [
+     "returning motif",
+     "bass",
+     "voice",
+     "keys"
+    ]
+   ],
+   [
+    "67N2IvstYvCgJub1SrixLd",
+    [
+     "texture",
+     "keys"
+    ]
+   ],
+   [
+    "2Lio4KTzsA8BPLhXmyo4CQ",
+    [
+     "space",
+     "release"
+    ]
+   ]
+  ],
+  "2026-12-21 Deep refresh": [
+   [
+    "053Ewopea6DgRM2EB1PLEs",
+    [
+     "bass",
+     "release"
+    ]
+   ],
+   [
+    "7e12lmQyOvHsBlcGFYaEK6",
+    [
+     "returning motif",
+     "bass",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "52h4gBemygTJwwPfVcASsr",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2xxgOj48O3qC4Aw8Xgr5fG",
+    [
+     "pulse",
+     "space",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "3CoXzpJExs6A23Y9r8WM4c",
+    [
+     "returning motif",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "58YFmCgDBp0cP9DafwUcsK",
+    []
+   ],
+   [
+    "2JZ5v61ewoKEi2csUbn9yd",
+    [
+     "bass",
+     "voice"
+    ]
+   ],
+   [
+    "5AOuy4P24oD7quMlBswsGF",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "1MVOC493IYDo0oUKelRCN2",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "6uMHEPcwP1wKSucfD62grz",
+    [
+     "pulse",
+     "release",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-21 Drift refresh": [
+   [
+    "51FrgYhmmI1I5Cje1Ub0zC",
+    [
+     "space"
+    ]
+   ],
+   [
+    "0WbxDRY4uF8KKoRn1vqtRv",
+    [
+     "returning motif",
+     "bass",
+     "voice",
+     "strings"
+    ]
+   ],
+   [
+    "7jHjcWlsnPrRINATYYM59o",
+    [
+     "bass",
+     "space",
+     "texture",
+     "strings"
+    ]
+   ],
+   [
+    "73IwbqCjmJjRihiliwgAn5",
+    [
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "6RuXSWAJPH03M7CVzU2V2k",
+    [
+     "tension",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "2s7hK5CjZ6mGhUn4zy9Nz2",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "4K4kedXFAuW6gn8iwgGFTw",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "1zkg1Iy9lFRF5ZQHMEiR9y",
+    []
+   ],
+   [
+    "4EDj8GXOlI45vG4SOfswK3",
+    [
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "3ohYAC4qiN3DwpYzain1gu",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "0QWg9GVhRxE2r72Tw7PIzF",
+    [
+     "release",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "4Oz9xYb1Vbq588ulcBnDGd",
+    [
+     "release",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-21 Gilt refresh": [
+   [
+    "14nUTHoq6kIzWaoKuhPQG9",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2OmFoGiKQhaDddkxIyb4LI",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "5xDG76yP96AWoBMaX9Hfbs",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "1C1UpaKtlzAUpcFkFnI59Y",
+    [
+     "returning motif",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "0XBjuhpiYKYObByQrud95Z",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "56sgFLEpybDF9AbXujAqse",
+    [
+     "voice",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "3iyYkvYTaPTCK4NEKZxcci",
+    [
+     "returning motif",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "3zIBoyqzG3S8UobIPt0wY3",
+    [
+     "voice",
+     "pulse",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "3PGwNzt7sph4PFuTgMYZH2",
+    [
+     "tension"
+    ]
+   ],
+   [
+    "4EVrPksbQEneWN3VWK1K9t",
+    [
+     "returning motif",
+     "tension"
+    ]
+   ]
+  ],
+  "2026-12-21 Haze refresh": [
+   [
+    "0CkygKJcfPkOIDsSZnBUMp",
+    [
+     "returning motif",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "3iMHAIB5c9vZexrGLNpryG",
+    [
+     "bass",
+     "release"
+    ]
+   ],
+   [
+    "2JBGSWxVKA5axvZOorOOBl",
+    [
+     "bass",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "1fvHJJ7Ai2obOE36aKPcgQ",
+    [
+     "bass",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "0BNJ3ih7UfXag9J3O8fzfA",
+    [
+     "echo"
+    ]
+   ],
+   [
+    "5aoxYe3QNoWwwdodeJi7Qt",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2l8DHlAVd5LVYs7fct0PDG",
+    [
+     "pulse",
+     "space",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "1EHrAebnd7VbIyS0nA4wDy",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "3yZwXJlTzN7mMoiqOSVZTz",
+    [
+     "returning motif",
+     "echo",
+     "harmony"
+    ]
+   ],
+   [
+    "0wiUvfYaazZAhCNjJZ3TXZ",
+    [
+     "bass",
+     "space"
+    ]
+   ],
+   [
+    "2pomRfi7JllgPiKg4PEt42",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "6ClK9UBoKzhPC9BJ0L6Bcg",
+    [
+     "space",
+     "echo"
+    ]
+   ]
+  ],
+  "2026-12-21 Klangkörper refresh": [
+   [
+    "385poZDk3lEmonwvCr5XUl",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "46b09xLBljdav3EfWH909F",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "727wYwHcq5pXeN9GNyWJUk",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "72A0okGwGlwc9cKSgmjKV1",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "551nBhuW8stts7DyY5zeaL",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "1fETECH6hbkVzZUzyJtZKY",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "543rnl651yHWLNP41A5D1t",
+    [
+     "voice",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "6BKOKeqouDs496WU4tXb5v",
+    [
+     "returning motif",
+     "pulse",
+     "space",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "1gPVr558E2qmEHR5hf4Lz2",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "2Spjer6kxlvDuRQZZoE48W",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "17c3HPIGv3zFu5N1ow7EPT",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "7Bj4xa7cXi0m3em6xnmM5d",
+    [
+     "returning motif",
+     "pulse"
+    ]
+   ],
+   [
+    "3Z2DU1Dy4u9HxCwcXnJ0j0",
+    [
+     "tension",
+     "release"
+    ]
+   ],
+   [
+    "0ZG5EiTjLZJRAEr05efBUS",
+    [
+     "release"
+    ]
+   ],
+   [
+    "008b4ht7djFxqqZWUGZZ7D",
+    [
+     "voice",
+     "pulse",
+     "tension"
+    ]
+   ]
+  ],
+  "2026-12-21 Trip refresh": [
+   [
+    "4dDoIid58lgImNuYAxTRyM",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "1cpnpMvnvmdy3hzYgd5oo9",
+    [
+     "bass",
+     "voice",
+     "release"
+    ]
+   ],
+   [
+    "2wC0qK8JN6gblb0ZJzE2d9",
+    [
+     "returning motif",
+     "voice"
+    ]
+   ],
+   [
+    "67Hna13dNDkZvBpTXRIaOJ",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "5drK2kTE2mrUdV33iHWyrx",
+    [
+     "strings"
+    ]
+   ],
+   [
+    "5UBBJnFxsfjFxfrtvErQoH",
+    [
+     "voice",
+     "space",
+     "strings"
+    ]
+   ],
+   [
+    "6V0LX0hP1S0qH513CChAKt",
+    [
+     "bass",
+     "voice"
+    ]
+   ],
+   [
+    "66vv7zJWgrSgteTJw53zVY",
+    [
+     "bass",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "7mp7xiw8cUpLPDTSZ1v5BS",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "7BPFGUUcPiIaj89HeQjhdx",
+    [
+     "voice",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "3eJyXwiYepWvEDKABhm7lL",
+    [
+     "returning motif",
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "2nh7EgCBZOQD4dbeWRK1VO",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ]
+  ],
+  "2026-12-21 Wax refresh": [
+   [
+    "7G3lxTsMfSx4yarMkfgnTC",
+    [
+     "space",
+     "keys"
+    ]
+   ],
+   [
+    "4HfxDJ0uLHTLe0fZrx0MbQ",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "4k9EkhkFZY8Bk41Qi0Ob7P",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "7Kutf53V4k0CvU4nKu5oK6",
+    [
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "11EKqwTjmJJuvIIbtJzIyh",
+    [
+     "voice",
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "5eWj4hoqE9cf8mCE1pkB7M",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2XDl246r1e0JyBXHsP8zM5",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "2Ih217RCGAmyQR68Nn7Cqo",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "6CWr1idsezAPaeAmdBwII3",
+    [
+     "voice",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "4ZNNJqTWE4hxLkSSpMqjxr",
+    [
+     "returning motif",
+     "voice",
+     "pulse"
+    ]
+   ]
+  ],
+  "2026-12-22 Broken refresh": [
+   [
+    "17R5gnmuGGgSaUVGaOdVPC",
+    [
+     "bass",
+     "tension"
+    ]
+   ],
+   [
+    "4kdqFeIUFfieNIjnsuExS5",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "6fnrZPSJdI8fULqAcuJazs",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "3BaMyHpR3DJNj116GaZXaa",
+    [
+     "bass",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "1eRLJrFULJt7eoJCjm1KZE",
+    [
+     "tension"
+    ]
+   ],
+   [
+    "38igN6VW7c9pEvmYeX9usD",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "release"
+    ]
+   ],
+   [
+    "5tDhgsIJX2LZNoEXdcuymr",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "7beoRG4NavkhAbOEXtqwpK",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "2oGYxgu2ztDaf64of4edww",
+    [
+     "space"
+    ]
+   ],
+   [
+    "10HBrYFMGLZtS26YR8ERjl",
+    [
+     "returning motif",
+     "bass",
+     "release"
+    ]
+   ],
+   [
+    "0admeoEN6WeEuIfQtwWf9u",
+    [
+     "returning motif",
+     "bass",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "0QeQS6CZt5fk9I8F6UpJLg",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "3xvgznhutNDIoZGg8h8OJl",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "6vThtIilRWGUJosLDHX7hO",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "3vdfXbnOa3rhDd0Quq4p4y",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "07skNZ5IjAu15dLHYSSeuc",
+    [
+     "tension"
+    ]
+   ]
+  ],
+  "2026-12-22 Classical refresh": [
+   [
+    "5m1QVDrXOH3mfM2SrvHBFE",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "70TgmL8FnojcKT7NmJV7at",
+    [
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "52A0NxdyvaARyppXbos6XA",
+    [
+     "release",
+     "keys"
+    ]
+   ],
+   [
+    "2wYFYm4fxT4367bc4XYTMc",
+    [
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "7j3yWJ4l2qhDA3O4CM29he",
+    [
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "152KGlWI6CphcTY57o4NGY",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "3rZK9LQ3YxLgGOfc35D3Xn",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "6wBtOYP6IpTKstJuIBwrJV",
+    [
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "3NG22KKplOm5AjObTLluIW",
+    [
+     "returning motif",
+     "voice",
+     "keys"
+    ]
+   ],
+   [
+    "6uLDs1gQpuYxzoOjzV6hp6",
+    [
+     "returning motif",
+     "keys"
+    ]
+   ],
+   [
+    "3iL8CAqNobV1Bp0NFR86Zi",
+    [
+     "echo",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "2uQmCKsDAOH9d5O5id7gXI",
+    [
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "21fKxwvy0G2pXaZvGww9oO",
+    [
+     "returning motif",
+     "bass",
+     "release"
+    ]
+   ],
+   [
+    "6CJ4hBy0vlcW3vS7msEUUK",
+    [
+     "returning motif",
+     "bass",
+     "harmony"
+    ]
+   ],
+   [
+    "6dWn6JNLa3CtKleAy5d15u",
+    [
+     "space",
+     "keys"
+    ]
+   ],
+   [
+    "4xLZnZ2uewP67g0cOvu1iZ",
+    [
+     "returning motif",
+     "voice",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "7wM8qOvfxqkLVusNfpO2Dc",
+    [
+     "voice",
+     "strings"
+    ]
+   ],
+   [
+    "5SBERonheeqbIhNqPTctU6",
+    [
+     "bass",
+     "voice",
+     "space",
+     "tension",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "6OfoClXtwp8U4tvHh9nQXU",
+    [
+     "bass",
+     "harmony"
+    ]
+   ],
+   [
+    "0aUtp8tTfNMwSJlFdaL2HB",
+    []
+   ]
+  ],
+  "2026-12-22 Deep refresh": [
+   [
+    "1lftkpNYXFdB5R04LfXsL3",
+    [
+     "bass",
+     "pulse",
+     "release"
+    ]
+   ],
+   [
+    "6c9yXB9hRWVufHBAzZAqcR",
+    [
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "67VcJJtlGtY5uOPvMmdGWW",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "57QlZU1KYXnoDNZLuvFK4e",
+    [
+     "bass",
+     "pulse",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "7eCimJGL6bdTonzItE9xLQ",
+    [
+     "returning motif",
+     "texture"
+    ]
+   ],
+   [
+    "4Fyx4oIUF8egXSYIZ8cWab",
+    [
+     "returning motif",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "6AZ1PKVFkvcYIbETLjsK2H",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "6ozDVG93VTQBuBKA2SmgRe",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "1MpciNHGaGjEpdto0sk9Oq",
+    [
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "5YzartgHqkwB5qWC14bEvj",
+    [
+     "pulse",
+     "space",
+     "release"
+    ]
+   ]
+  ],
+  "2026-12-22 Drift refresh": [
+   [
+    "3I6J7zLXCGDwqm0PaNKqWI",
+    [
+     "space"
+    ]
+   ],
+   [
+    "7HrrI0MX1NLvsIaUlBVB5E",
+    [
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "1mMMpiuaPQe9I6RIqtFWql",
+    []
+   ],
+   [
+    "1UzgPUXCW1YkdKTa2U2fpT",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "5uE7CpImPBnxvseuMcFEHh",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "6ds0x30rudFBtBRA0G7tNT",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "5R8sdsSEMTHnBpHHcMdBC1",
+    [
+     "texture",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "26CbOaU48hRjpyDmRnapQZ",
+    [
+     "space",
+     "texture",
+     "keys"
+    ]
+   ],
+   [
+    "6Jg3CGUHB9nt9N0SOBj6Fs",
+    [
+     "space"
+    ]
+   ],
+   [
+    "47JKSnbM992KC8rZ2wph0e",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "2wUujeRMhcXXettDljS5Hl",
+    [
+     "returning motif",
+     "texture"
+    ]
+   ],
+   [
+    "7KReeqzDWnzpz1jma5q5GM",
+    [
+     "space",
+     "release",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-22 Gilt refresh": [
+   [
+    "4v6sh0roVtsDwDLCCRIFeV",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "1YKNNhIys3VyjLGkLz8Ij5",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "1Mxat2LxVXooG1L2C3BxfQ",
+    [
+     "returning motif",
+     "bass",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "75TCFoLDgCDSRRwIYaOWMd",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "3JQDrQiKdQHKP4c65rR6GC",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "7DkabQv05RGD0Pj9zFhKKG",
+    [
+     "bass",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "2Yf9B8lnLfZ4cLMuae38CG",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "2l8B9ppQORprzBRf3wMNU7",
+    [
+     "returning motif",
+     "harmony"
+    ]
+   ],
+   [
+    "5FvDi7pnXcsTGxyzIEcpl1",
+    [
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "78cqRhOvekGl76Pdn7t2rq",
+    [
+     "returning motif",
+     "bass",
+     "tension",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-22 Haze refresh": [
+   [
+    "3zZ6nBltQxzvgUH7iZYlXz",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "3WPATcJqdkzVt9rZHmCTZT",
+    [
+     "pulse",
+     "space",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "4cNzR9qeeTLUYpG4KMHEmT",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "5wyoe5LQ6qQdb3PJoJbvau",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "6XEOi9vdDVWdDybzRgd2bQ",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "00yi1AfNw6ecr0smdSkdQW",
+    [
+     "pulse",
+     "echo"
+    ]
+   ],
+   [
+    "1mqrmE1SeH3O97Pr0IuLni",
+    [
+     "pulse",
+     "echo",
+     "texture"
+    ]
+   ],
+   [
+    "7lENoqmFI6LkW1MtcPHwP7",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "7IBWlNRVBR945liVMncmcL",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "tension",
+     "release"
+    ]
+   ],
+   [
+    "56blK4wrfSASmWtoQJoDaH",
+    []
+   ],
+   [
+    "50eIPS9VKa5muQlPm6gXiq",
+    [
+     "echo"
+    ]
+   ],
+   [
+    "5Y8wnxTidCwRnvrB7YbUcg",
+    [
+     "returning motif",
+     "pulse",
+     "space"
+    ]
+   ]
+  ],
+  "2026-12-22 Klangkörper refresh": [
+   [
+    "0aIGrY4Gy2moSOMOupucef",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "5HG6r7VZTrPq5AHHI9qIt7",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "0ccyXEKie4wSZ9ymCpZ1Iy",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2HrxuIQLaHHaDV74oPq0oB",
+    [
+     "voice",
+     "pulse",
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "2lYxJyemy6xyccCLknXMcY",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "1M8OIuvHtmLf7qeinxrwAj",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "33cwanZqoTSRn0k4tSYkrF",
+    [
+     "voice",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "0IA4IUq0n5QuIdDnLDLmum",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "46W9myny3qIz4u6AMOBNYL",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "1fUaHDlXA4L8zoX9YcqeVK",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "0fykbZadW4o9fXPxtk8A97",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "4XmgcfoPotycybuYhv3eFk",
+    [
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "2lAzUbKLpCrMVxsuXtkhRG",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "7eCPfz3sQMAchKLlaqRAME",
+    [
+     "returning motif",
+     "pulse",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "3GQ9HJj1KlkGGpzlviUwIP",
+    [
+     "pulse",
+     "release"
+    ]
+   ]
+  ],
+  "2026-12-22 Trip refresh": [
+   [
+    "4zXZ5Mq2L6jnsOsTssgRh8",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "7dvgYLO6r33uGK11GYDoJA",
+    [
+     "bass",
+     "space"
+    ]
+   ],
+   [
+    "6GbWNeR3P9MTCmSyPVHgb1",
+    [
+     "bass",
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "3Q6mwJseOFYBJ10d5CXp4o",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "0AO80Js6EdjP87Jr1RhoOD",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "6TeKbncyK62smlAvPy1dNa",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "5mZKv22ul72uhdfPAx9lEC",
+    [
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "0tYEsmdrsv5Fi3UOn58bou",
+    [
+     "bass",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "3Ty7OTBNSigGEpeW2PqcsC",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2IqjKEBiz0CdLKdkXhxw84",
+    [
+     "returning motif",
+     "harmony",
+     "strings"
+    ]
+   ],
+   [
+    "4WiPFfmc0Tj20xBnCA2ndZ",
+    [
+     "pulse",
+     "space",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "4VxaUj96W2jw9UOtKHu51p",
+    [
+     "returning motif",
+     "voice",
+     "tension",
+     "release"
+    ]
+   ]
+  ],
+  "2026-12-22 Wax refresh": [
+   [
+    "5esVkhazOeanQVdlJUkNpY",
+    [
+     "voice",
+     "release"
+    ]
+   ],
+   [
+    "4UZlEcQmkAeh4mYokk8TNs",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "6xQ8drnnljrgBscmT5ZqBw",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "1EiLrPd8JMTcQUr1aLEUKi",
+    [
+     "returning motif",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "1phAamfbuHtTx7NsxFwArx",
+    [
+     "bass",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "0yf6ORR6kV4iEn6T78XKbZ",
+    [
+     "voice",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "20DcrlNK0NcRknbX4wcEO4",
+    [
+     "space"
+    ]
+   ],
+   [
+    "4MbV8zrWudQflnbiIzp29t",
+    [
+     "bass",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "7oCZpPJcPDZfeIy2t6gqSg",
+    [
+     "returning motif",
+     "voice"
+    ]
+   ],
+   [
+    "5mxVKAuunOKqcBfR5ivbRf",
+    [
+     "voice",
+     "space"
+    ]
+   ]
+  ],
+  "2026-12-23 Broken refresh": [
+   [
+    "7fdbQg6XpbZdfxE1tJuWLz",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "43pfwZjgh4ehc12kwgu3Yd",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "1g44A83UZPDzuiqvds59j6",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "08gTdspL31q1fRmWZPQCYj",
+    [
+     "bass",
+     "space"
+    ]
+   ],
+   [
+    "7EXvLXBRxHl3yBCr83zoGf",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2Sv9T375D6IzJ1ymGHAZjx",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "3ikMDllLbnYs6koDICrMgy",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "1M1B39uXtePV8rB47HW6qB",
+    [
+     "bass",
+     "pulse",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "75VpZsDKLdytihwwreAZUm",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "0C4xXnehUDeuOHsQUf7r9X",
+    [
+     "bass",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "6KKPbGWsziQI0VWguAymEN",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "0qXdfatxUjbo1BsgPnoDqt",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "12GatvPiorJFRxqwyr5NBM",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "5jlufHkY4ik6pSRizBV7BE",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "6T4lVEiHrcqASYXOg0nPrN",
+    [
+     "returning motif",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "0sJOKfENvWDSLrgOj19Uxw",
+    [
+     "pulse",
+     "release",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-23 Classical refresh": [
+   [
+    "5kOsuc4JgtYomC3KuPibZD",
+    [
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "6jZj45D2jdR6fMEb58TlSc",
+    [
+     "pulse",
+     "tension",
+     "keys"
+    ]
+   ],
+   [
+    "0sWx8MfpDDYDNqUEP1qc2s",
+    [
+     "voice",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "0MwRY3dFYXyvKHdROjCEJI",
+    [
+     "returning motif",
+     "voice",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "0Pf03NLVqgqT223UEdeWQM",
+    [
+     "strings"
+    ]
+   ],
+   [
+    "5uHpGAaIgwHrqsi7iHvnbp",
+    [
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "47LQdgE7ILX4dZDvM8BGZc",
+    [
+     "voice",
+     "harmony",
+     "strings"
+    ]
+   ],
+   [
+    "34znZJZIAe7jDjqfU0ORdv",
+    [
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "3sYxdBHuVJKPabo75YxgNX",
+    [
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "1ydSSd3qrfhef9cmoB5j7p",
+    [
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "74hjiZoQINrtmJkElf6qdx",
+    []
+   ],
+   [
+    "0kZEU0AeyhyVLoe1V6Gauj",
+    [
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "2rqXHaTS4Em23cfPCLBYyo",
+    [
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "3c58ZVEbMUjWsmy4N84kPv",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "4ExtqIKNZLLmatRTVzlzFu",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "1zLg0RtzhXJV7aWSb1wC4A",
+    [
+     "pulse",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "2U6Vg3VwADQFxZbVvY0Hln",
+    [
+     "voice",
+     "strings"
+    ]
+   ],
+   [
+    "4v6tUYejx48ZyOlXO3mOqn",
+    [
+     "returning motif",
+     "voice",
+     "keys"
+    ]
+   ],
+   [
+    "1OaQjzWeSvEswHJ5JkP9S3",
+    [
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "3KLfMMx6Db6C9VKgagHaZV",
+    []
+   ]
+  ],
+  "2026-12-23 Deep refresh": [
+   [
+    "1CzfZY7lXaysy84x3a2jix",
+    [
+     "bass",
+     "release"
+    ]
+   ],
+   [
+    "0Fbrzh7TmUG1CEQ5XLzaOP",
+    [
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "1lnGZiCBcjmIqk1VWFjDG6",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "4VF4VRWf2ahT9EV4GQFeQO",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "3zId5kEMBeuJ9OlBSDb2Zu",
+    [
+     "harmony",
+     "texture",
+     "keys"
+    ]
+   ],
+   [
+    "6gWwDlXoYPFqrIdEjivBh5",
+    [
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "0G3l6OIwaz0NLe7cz7iuum",
+    [
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "5ZpBbz1lZ8dYi7zO8PNsP6",
+    [
+     "voice",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "4wVejTBvDXbnAA7cvlC4rU",
+    [
+     "returning motif",
+     "bass",
+     "voice",
+     "pulse",
+     "echo"
+    ]
+   ],
+   [
+    "2qkLDgsFCECHvDrqGlh9wG",
+    [
+     "voice",
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-23 Drift refresh": [
+   [
+    "1JbOPs3cUNseKh4hiUj3PJ",
+    []
+   ],
+   [
+    "5D8OKYxxSUs6PNGO2obgDr",
+    [
+     "pulse",
+     "space",
+     "echo"
+    ]
+   ],
+   [
+    "3NGPRUuBOfGJx7PVT68sEg",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "6XPrRywSWoUrfbZskQFGm8",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "28OWvFUrRAElcHXsm5mZ3w",
+    [
+     "returning motif",
+     "tension"
+    ]
+   ],
+   [
+    "0Q2uvPNXHGIi6cHAcfuJkj",
+    [
+     "release",
+     "strings"
+    ]
+   ],
+   [
+    "5yt5EtQsHHFhlwv72SYAeK",
+    [
+     "space"
+    ]
+   ],
+   [
+    "4Cmd1VtINcoXtXjlrie0TG",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "16CMp2RKshLATGZnpjPPgB",
+    [
+     "bass",
+     "voice",
+     "space",
+     "keys"
+    ]
+   ],
+   [
+    "6Le1Cc6RGvSJjOcqNmrVL0",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "20gKABAypQi1rOYTtoS0ca",
+    [
+     "returning motif",
+     "harmony"
+    ]
+   ],
+   [
+    "7uCadARWYtoFEizMnhVQeH",
+    [
+     "returning motif",
+     "release",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-23 Gilt refresh": [
+   [
+    "49ko2Zmn9Od0nmds5UpZel",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "1vsnAZGVWcy5OSthCvUoim",
+    [
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "1etY9iz6nBJbBI06CdgiPy",
+    [
+     "returning motif"
+    ]
+   ],
+   [
+    "4jbcLHbQOYycRFTZQGaSH3",
+    [
+     "returning motif",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "4sMZRdsxNpAN5zmUOmYFXd",
+    [
+     "returning motif",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "6FjOAo8EbgWNDFR8Qd2IvA",
+    [
+     "voice",
+     "tension"
+    ]
+   ],
+   [
+    "3opxRoiuQuyDrkdnfTAPlH",
+    [
+     "returning motif",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "53NV6WwHWFVZVtrFd8Awb5",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "3fDv3H85PgOOg65JZZP6ki",
+    [
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "1cJmgV9NhvQCBjYAtYobPN",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "tension"
+    ]
+   ]
+  ],
+  "2026-12-23 Haze refresh": [
+   [
+    "5usWGgD3RfyUwPLXy6vgwm",
+    [
+     "pulse",
+     "space",
+     "echo"
+    ]
+   ],
+   [
+    "2FxtIQg7J4PEtrRPLiscBR",
+    [
+     "pulse",
+     "release"
+    ]
+   ],
+   [
+    "7xoEL2u1YxCCiUj9tSTXSr",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "6dnLArPG5UbrhIfQw7RDsz",
+    [
+     "bass",
+     "harmony"
+    ]
+   ],
+   [
+    "44iufXOjxY3uYZf1ZvbDkJ",
+    [
+     "pulse",
+     "space",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "4eX2iblV5U60rzTikKkyrN",
+    [
+     "pulse",
+     "echo",
+     "texture"
+    ]
+   ],
+   [
+    "41MWmJpGqByZHD1WzV1mp7",
+    [
+     "space",
+     "echo",
+     "release"
+    ]
+   ],
+   [
+    "5eQV0AvbqNHJnpcjCwMRfx",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "0IS1suFcLRha4dotjSltIJ",
+    [
+     "bass",
+     "echo",
+     "tension",
+     "release"
+    ]
+   ],
+   [
+    "773RodRRxIv0AaWAB3sPYv",
+    [
+     "pulse",
+     "echo"
+    ]
+   ],
+   [
+    "53S7s83fJczn01tYo4aJCs",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "44TBZU6m4dh3HfJGP0r09d",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-23 Klangkörper refresh": [
+   [
+    "50QQFc6NQkMHjR59ByTr8P",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "4bakznhqCKWR9FHiGuk0n6",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "67wpgNP46NIoSSTAk6dBWF",
+    [
+     "voice",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "2WwDhGpN1EQNrxq4Xu4wMw",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "0G2Zh6wvKw2553snGtWYu5",
+    [
+     "pulse",
+     "tension",
+     "release",
+     "texture"
+    ]
+   ],
+   [
+    "2ELSoWMfDEQPG2FYUVKOkR",
+    [
+     "returning motif",
+     "pulse",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "4StyBcYOxmeXSVHNxqLLFO",
+    [
+     "returning motif",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "2EbuP3BqLCT1jkaP0GnfpR",
+    [
+     "pulse",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "5Y1wxlzOn26L6ctjYMdFhb",
+    [
+     "echo",
+     "tension"
+    ]
+   ],
+   [
+    "2Bho3UG1kVVUIc0q2MaVfx",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "0uHS1MKITY16y53E7FOgWL",
+    [
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "50AwyRWFaTJ5yNHSRraWB0",
+    [
+     "returning motif",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "2vyj0VvrDqhKVjcDXTdDgC",
+    [
+     "bass",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "1FpND8kNtomHEDPAU1mszS",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "4y4NBmnV3QWygYpjLNDWOw",
+    [
+     "voice",
+     "pulse",
+     "tension",
+     "release",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-23 Trip refresh": [
+   [
+    "0G1Lnbm8oXN5Wzn9e729gK",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "0pAm6ZzjWmwmxNUPPepV1R",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "5EAIvJhrfTJJEc0JH5q8m7",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "5huAmsYWJiJ1q24lb4eqzZ",
+    [
+     "bass",
+     "voice",
+     "tension"
+    ]
+   ],
+   [
+    "5uTjNzGKCQ50synrf9dWmT",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "3gpTmtwDhuWAJhqzZnmmUT",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "5aJmSzmuhLI6fr1Rm0EnkS",
+    [
+     "voice",
+     "pulse",
+     "space",
+     "release"
+    ]
+   ],
+   [
+    "7qEKqBCD2vE5vIBsrUitpD",
+    [
+     "space",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "6wXnz6589mpY25ssWZ0P93",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "6vTtCOimcPs5H1Jr9d0Aep",
+    [
+     "voice",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "5VRkJsYcf9z4Wni19FxICi",
+    [
+     "pulse",
+     "tension",
+     "strings"
+    ]
+   ],
+   [
+    "7fuimZp7YH3YJ17a3reXj9",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "release"
+    ]
+   ]
+  ],
+  "2026-12-23 Wax refresh": [
+   [
+    "6yZAdQyPJtXjATvAT8ERQg",
+    []
+   ],
+   [
+    "3Cmel92VSiZQiOmZzENWUb",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "40AbVw7NEu78pgafTWKZxJ",
+    [
+     "bass",
+     "voice",
+     "strings"
+    ]
+   ],
+   [
+    "4J9X8X9LA10qwcgqm1HS7l",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "0NSYVDo4ryxNWln7TfEyex",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "5LN1B9uVAVleCZ2euGarvi",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "3gRlmtdCyNoKiyozn2pqc9",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "75JlUgJb8uwmDnASQpZfvY",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "0msneWUDfYKAGrifwEDhtl",
+    [
+     "space"
+    ]
+   ],
+   [
+    "5sfXK6yQlY9vSzuR3f3oD8",
+    [
+     "voice",
+     "pulse"
+    ]
+   ]
+  ],
+  "2026-12-24 Broken refresh": [
+   [
+    "2MftV9RtfDEOBMu2lPygIR",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "1fJYAyzLaFspfxpt5TXO2E",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "2OhIkkN4ozg7955pCSZjCV",
+    [
+     "bass",
+     "pulse",
+     "release"
+    ]
+   ],
+   [
+    "21p0s087ZsnNbdqeeC1kRL",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "099f1Jx8I4SRsGhrNioic1",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "2O14onb1HOBuF0OEqjOo9N",
+    [
+     "bass",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "5LGbUZo4ImrU5ecxCJBnf3",
+    [
+     "returning motif",
+     "bass",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "0zLmmSHWRQOZ8TVFPeoCHF",
+    [
+     "bass",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "1bqqhCrqjjLLl4B7APrIIE",
+    []
+   ],
+   [
+    "2NLRdSwQu7Gee5HTcnuXWd",
+    []
+   ],
+   [
+    "4Ks5b3LBaoZbX6AQtuQQGI",
+    [
+     "bass",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "7jK3R3DF85fzKn1q4F26nS",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "1sY6G7vvQeJZ5GEc1TsN6T",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "2BuO0LrrtcGVBe8pJJKg6m",
+    [
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "3RSEk8vMSQK73oKbak3f2c",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "4iSvaHHAQhOTPdZWyTpTeM",
+    [
+     "returning motif",
+     "bass",
+     "pulse"
+    ]
+   ]
+  ],
+  "2026-12-24 Classical refresh": [
+   [
+    "2KZSFNDGZja4bvGS2NP36Q",
+    [
+     "space",
+     "keys"
+    ]
+   ],
+   [
+    "5ezrRG0rU9dL3zCQQFMW8X",
+    [
+     "returning motif",
+     "strings"
+    ]
+   ],
+   [
+    "6LlRSV2uUiNEHhyPAnMeah",
+    [
+     "returning motif",
+     "keys"
+    ]
+   ],
+   [
+    "5xn9O2C3C9f1fYKfaE74so",
+    [
+     "returning motif"
+    ]
+   ],
+   [
+    "3j7U2y33ImH6JTpenn2sXt",
+    [
+     "space"
+    ]
+   ],
+   [
+    "4b59u2E74KcDuyHCRBkf5v",
+    [
+     "voice",
+     "texture",
+     "keys"
+    ]
+   ],
+   [
+    "4VSwlWkPZmxb1A8AJaEEZB",
+    [
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "64KCwFySziL8WAD5gvvSq9",
+    [
+     "space",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "4Napz68rNFSuAovM68yddA",
+    [
+     "voice",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "5mIt4PMYh6CTfDKktaROYH",
+    [
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "1VeLaEjEn90XovPGJYbXiI",
+    [
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "1XuHUsjHjrIUhclJGxRiwI",
+    [
+     "returning motif",
+     "voice",
+     "harmony",
+     "texture",
+     "keys"
+    ]
+   ],
+   [
+    "4Rzurxc7j13fhCLnyu7ns8",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "0tP5zFnTaXEAvsEvSdLbsz",
+    [
+     "returning motif",
+     "pulse",
+     "keys"
+    ]
+   ],
+   [
+    "1lOVilzLQuYY2fnFrQ76DK",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "5O2hS75kNiRorTT6o6PrmP",
+    [
+     "voice",
+     "space",
+     "harmony",
+     "strings"
+    ]
+   ],
+   [
+    "2vqUId1biRXkaxKejxXnKQ",
+    [
+     "bass",
+     "voice",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "18JxYMTSFKZlxqdNFrOs1r",
+    [
+     "returning motif",
+     "harmony"
+    ]
+   ],
+   [
+    "6fbVEr7GDlQJybegYNivik",
+    [
+     "returning motif",
+     "harmony"
+    ]
+   ],
+   [
+    "7ixEtip4qy1uAOIXUrRbvh",
+    [
+     "tension",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-24 Deep refresh": [
+   [
+    "1Fs3DEJsYoT1jsK9sNGRaK",
+    [
+     "returning motif",
+     "bass",
+     "pulse",
+     "space",
+     "release"
+    ]
+   ],
+   [
+    "3Cn6clPw1B4Vgjvy8XfXTB",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2Qwppp9nCGoyVRNF3NPx5Y",
+    [
+     "voice",
+     "release"
+    ]
+   ],
+   [
+    "2jzdxxtPk8hI5AlVJMI1dh",
+    [
+     "bass",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "69CDqUSbInrIg3UBqTNh0o",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "21LyMYrk6aJTCskpQ5Vd77",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "18pRut9oDmBSr0Vh6QFLo9",
+    [
+     "bass",
+     "pulse",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "11wWtPBQl4ExG2hvjUe0Al",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "48ka9HjNzpE9DOTNNPLjG7",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "794t8xjE1odkdLmNb42nqu",
+    [
+     "bass",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-24 Drift refresh": [
+   [
+    "67F9o4pmEbG1HSA5A4Gysq",
+    [
+     "space"
+    ]
+   ],
+   [
+    "1th6fqfR5KFXbXgYzqxbIy",
+    [
+     "voice",
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "4p3ZtwNmJ3oWS4GQREEX4N",
+    [
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "400CvG5y0hW3kem5bCv8OM",
+    [
+     "space",
+     "strings"
+    ]
+   ],
+   [
+    "2RNk8qvbrl7CnvPJJyRwMT",
+    [
+     "strings"
+    ]
+   ],
+   [
+    "3enFTlwkCRF5HUM8xX6FKB",
+    [
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "5BU2xQh5hTf2hvs3MF1vcD",
+    [
+     "space"
+    ]
+   ],
+   [
+    "2RitHzVqdyfdU6TUsxnXDE",
+    [
+     "space",
+     "keys"
+    ]
+   ],
+   [
+    "6nI1FAfYETS7qtrPpyg3d7",
+    [
+     "voice",
+     "texture",
+     "keys"
+    ]
+   ],
+   [
+    "0T5TOmR4kSYHWioYmU72bH",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "0JgjdmBcylKDChfB1lKmLZ",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2tSyI5vd1WVpCLjJYGf3Iq",
+    [
+     "release",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-24 Gilt refresh": [
+   [
+    "4ZIMJvY5y0OAxuNTBgSGbE",
+    [
+     "returning motif",
+     "bass",
+     "echo"
+    ]
+   ],
+   [
+    "4oHAI2kmcxaSezwqyc2iw2",
+    [
+     "returning motif",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "4yaMxpixIRN5S7UrNBOCny",
+    [
+     "voice",
+     "texture"
+    ]
+   ],
+   [
+    "2jhNFsCzqbgxFzg2ogvjFk",
+    [
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "5QMwjXSRfhHm7l7DNC2pJC",
+    [
+     "returning motif",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "5DLMmdgn5VTl65HReOC0Hm",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "3aVW4PFviqBpEXj6596brG",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "7cNlP8j97DxWC6rG9ZCSCj",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "04bdy9h9LXPBiMARxGFhcb",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "5plDcIUqvmCsbc1rvJRfk1",
+    [
+     "returning motif",
+     "bass",
+     "tension",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-24 Haze refresh": [
+   [
+    "32LgooLCkPuizz73EeERaz",
+    [
+     "pulse",
+     "space",
+     "echo",
+     "harmony"
+    ]
+   ],
+   [
+    "13UfEgpxDANje89IrFESY2",
+    [
+     "bass",
+     "echo",
+     "harmony"
+    ]
+   ],
+   [
+    "75cBW5IXH1DK9Sa8GiiyeZ",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2AayHtTVZkkQz2Ng4YXqVr",
+    [
+     "pulse",
+     "release"
+    ]
+   ],
+   [
+    "6jwSCpciVspEMv5orf5mYG",
+    [
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "5gmXnGeozKOzIglwa8FVyX",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "2zk7IoOyTJkJ4FexIzO99W",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "7Kp5eFVz4kykfj8myTBvHz",
+    [
+     "bass",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "7pYV0VoeIuqoHfOuQfuBLz",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "4xYfJxKXlPklmenVQc3OZR",
+    [
+     "bass",
+     "space",
+     "echo",
+     "release"
+    ]
+   ],
+   [
+    "6iDHlX4mf9m7AJOXVBvRI9",
+    [
+     "bass",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "0IrrY7K6VwEjuhQTogbIAy",
+    [
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-24 Klangkörper refresh": [
+   [
+    "3D2z5t946Ykvge7hgJYiAW",
+    [
+     "tension"
+    ]
+   ],
+   [
+    "3UTX0VYZG922d8k6c6AypU",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "12mJb0uSofmtzTcqbad1bk",
+    [
+     "pulse",
+     "space",
+     "echo"
+    ]
+   ],
+   [
+    "5qkyxuFsAbxYq6m13Dej5W",
+    [
+     "tension",
+     "release",
+     "texture"
+    ]
+   ],
+   [
+    "4VS48oZoNDqFAw8m8uKbpq",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "5u7eoTEoObJIjI6PqRcWHK",
+    [
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "5kJK3IcbcLaXcuOnwfHdAV",
+    [
+     "tension",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "1lSBdNr8PLbF0tzA6ig4bO",
+    [
+     "returning motif",
+     "pulse"
+    ]
+   ],
+   [
+    "4O8tFhMc0Al9qmfxWiEe9K",
+    [
+     "bass",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "2bwWLGTNn4sCh6G02HEoww",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "526xkQdAzOiTmvIBHXMIMn",
+    [
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "1dzRxBKZiE1ka8hJDzBQSg",
+    [
+     "returning motif",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "4BeKfUBIUn8Jp8JDgLKS2f",
+    [
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "3UZfkCudjLVX74uQZrLEUa",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "0HADhMmMkB2BMPV0K2Hazp",
+    [
+     "voice",
+     "pulse",
+     "release",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-24 Trip refresh": [
+   [
+    "73C8W2PBSEbfoNIi1J93MN",
+    [
+     "bass",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "0oGzdzQ8v91ppdUskuzOxM",
+    [
+     "bass",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "2746pcTPaE9FBHkvUivCsg",
+    [
+     "voice",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "3q7kZXtFYQHfZ6kuiXLvRG",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "5fdzPMOxUqVJYSzTP5cFP7",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "2aiog3jkiKKI6G91SLUWaQ",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "3knjH2NQ4OC9pgXnoHKkmh",
+    [
+     "returning motif",
+     "bass",
+     "voice"
+    ]
+   ],
+   [
+    "3N2UhXZI4Gf64Ku3cCjz2g",
+    [
+     "returning motif",
+     "bass",
+     "pulse",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "26GaafCq5fOfFnGEk2wT2k",
+    [
+     "returning motif",
+     "pulse",
+     "tension",
+     "release",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "25G1w3E4OMrovtPE5F510g",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "5IpTvvTopPoAhJLbtQ798i",
+    [
+     "pulse",
+     "strings"
+    ]
+   ],
+   [
+    "6L5RI9isQPvFyl1yCxnFFb",
+    [
+     "returning motif",
+     "bass",
+     "voice",
+     "pulse",
+     "strings"
+    ]
+   ]
+  ],
+  "2026-12-24 Wax refresh": [
+   [
+    "0s1nGaLTeCvTl3if7sllIG",
+    [
+     "release",
+     "keys"
+    ]
+   ],
+   [
+    "3fmcUdEviDS838lC5rNRGi",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "keys"
+    ]
+   ],
+   [
+    "6HeccrcTWgYZVpuTSS7mT5",
+    [
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "3J0OszMlEDocWzllz5SnGQ",
+    [
+     "pulse",
+     "keys"
+    ]
+   ],
+   [
+    "71hXKEDaKHgYrn7kdLFpOx",
+    [
+     "voice",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "7sT3O2PXs1o12XnCKlv204",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "71XhXay6rKPZCVAaDtFlSR",
+    [
+     "returning motif",
+     "strings"
+    ]
+   ],
+   [
+    "3r7WTNjlxxTXParQCQeGZ8",
+    [
+     "voice",
+     "release"
+    ]
+   ],
+   [
+    "7CRPXJt3IVC7V0VcM0PSQi",
+    [
+     "returning motif",
+     "pulse"
+    ]
+   ],
+   [
+    "4TlYG3mKosVWfGbb9VfDh3",
+    [
+     "space",
+     "strings"
+    ]
+   ]
+  ],
+  "2026-12-25 Broken refresh": [
+   [
+    "3bI2DKFTv8WN67yh5wvA2y",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "2HrEXKUSICBr1Iha05Qd54",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "3vwMCcNAiWyF2z4lmPx0yj",
+    [
+     "bass",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "1wcDHqk4YbAvfKuSmKUfMX",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "5DleOS6sc6C4xVUphyihK1",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "4DGEKJlGKqGTP2njETIOtA",
+    [
+     "bass",
+     "tension",
+     "release"
+    ]
+   ],
+   [
+    "0DRsOtPcsQwU5PqDTpTQRi",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "2XbNH69E98h0vBumtI0em4",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "28nwinMYKqgReQywFElhPJ",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "3ueun9UnHNbrb1Y5WgrImb",
+    [
+     "pulse",
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "5OJKQ0XxzySUWxI0cHykP9",
+    [
+     "bass",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "1rV54Y5IS05R2aASdd4lSF",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "4GTvZzgcjMrMdJj3UwX4Q4",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "0720bxZxj5x9JJkNh5BTKh",
+    [
+     "returning motif",
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "1FKSpdecDK5svKHJ1lXFmt",
+    [
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "6o9QEH3TZBb1POBPF3NUco",
+    [
+     "pulse",
+     "tension"
+    ]
+   ]
+  ],
+  "2026-12-25 Classical refresh": [
+   [
+    "6oZO7D7f4An8z6cb9tO62J",
+    [
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "20wevAQgxdWGDLiabzxMtB",
+    [
+     "echo"
+    ]
+   ],
+   [
+    "0P938bjeXplys5LdpI70Nb",
+    [
+     "texture",
+     "strings"
+    ]
+   ],
+   [
+    "0ygdstmtus7t8xkRbO737t",
+    [
+     "returning motif",
+     "voice"
+    ]
+   ],
+   [
+    "1070RoiVhquYhjPf7yJRhq",
+    [
+     "returning motif",
+     "bass",
+     "strings"
+    ]
+   ],
+   [
+    "7A7HCFHCI3Ofp7lKSsJtx2",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "7BrXygaE3fz0fyLUqvcTEX",
+    [
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "1IbO6gnssVeQ6wKTpGCw7j",
+    [
+     "voice",
+     "pulse",
+     "release",
+     "texture",
+     "strings"
+    ]
+   ],
+   [
+    "3tSlhSUwbdmotHs9WphSEL",
+    [
+     "voice",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "4AZ8Wgw7OZnVo8LOvTnKpm",
+    [
+     "voice",
+     "space",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "20IVeNmEXUcDdU87f2FblK",
+    [
+     "returning motif",
+     "harmony",
+     "texture",
+     "keys"
+    ]
+   ],
+   [
+    "2nGDfVEff1xisrxeERQkwT",
+    [
+     "space"
+    ]
+   ],
+   [
+    "5I72UJwBH4DM6CLAj15As3",
+    [
+     "pulse",
+     "release",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "0cyEpt2426ShSAPVM5uqYf",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "3JNIFJ0WLJKE0iNE6m6mRL",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "7tqqjaAAS8K1Stnz5EpGVl",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "6zrtRfHvmi7KaLFRQ4zIPS",
+    [
+     "returning motif",
+     "strings"
+    ]
+   ],
+   [
+    "2GasSRXAul8ufrazCVZveL",
+    [
+     "returning motif",
+     "space",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "4h9vlseGdTyZnGikwQGRYz",
+    [
+     "bass",
+     "voice",
+     "keys"
+    ]
+   ],
+   [
+    "7aBKM12O2iuVVbNIasjmYC",
+    [
+     "voice",
+     "release",
+     "harmony",
+     "keys"
+    ]
+   ]
+  ],
+  "2026-12-25 Deep refresh": [
+   [
+    "3lTE4JqzjyE6vHNkFrECGE",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "49OdWCAgYQEsEqZjjXK6vU",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "44OBsxo39KQWjT2Esg7oih",
+    [
+     "bass",
+     "pulse",
+     "tension",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "2VDjRvz0igYJln9rjq5m7I",
+    [
+     "returning motif",
+     "pulse"
+    ]
+   ],
+   [
+    "45TasNnzq9fKFAnlqBSQTh",
+    [
+     "returning motif",
+     "pulse"
+    ]
+   ],
+   [
+    "7LZa6QEgUB5ZOVyWoudT42",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "6h0UKzcHd8s5xjFIghKOHK",
+    [
+     "pulse",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "4pNlEl7y5pT9f9zFy0oxXb",
+    [
+     "returning motif",
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "0vBujj9O6f5ZYJbfWiqAoR",
+    [
+     "voice",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "2xbcexFbubTa7mpSYgXRZF",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "release",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-25 Drift refresh": [
+   [
+    "5xYR2G6YOEzX2X9asFUrOE",
+    [
+     "space"
+    ]
+   ],
+   [
+    "5TMmTwtc177hoT6AxYDJDK",
+    [
+     "space"
+    ]
+   ],
+   [
+    "2Yuy2DI5jeMzYjpwDu7J0E",
+    [
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "6KCuQs760UZC3Y0sh2K8SQ",
+    [
+     "space"
+    ]
+   ],
+   [
+    "5c9QOZ23T5jyaPe0qdXDNx",
+    [
+     "space"
+    ]
+   ],
+   [
+    "5Sbde5cV6XOAqMc8x0LHIm",
+    [
+     "space"
+    ]
+   ],
+   [
+    "6mDd3RgbVydn3da0pd3uq7",
+    [
+     "echo",
+     "keys"
+    ]
+   ],
+   [
+    "37w68HoPKVnKdzmODQM9XJ",
+    [
+     "pulse",
+     "keys"
+    ]
+   ],
+   [
+    "7BMmOgvx42D7Xn3K9wivSH",
+    [
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "2h8rBNuhRrt5WGsiTW80X1",
+    [
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "54jfKURsR06QUOHaGUsuIk",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "3sLgMuBTIEp761Zi7bl5im",
+    [
+     "release",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-25 Gilt refresh": [
+   [
+    "4tw10EXA9KL9xM9LG0eK8J",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "2CHZ1uU6pcuuO3WLmRVED8",
+    [
+     "returning motif",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "3b1mVAKBglJdwsmA9DT00c",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "4ktiNowV2inYBmjNCsm7XI",
+    [
+     "space"
+    ]
+   ],
+   [
+    "57A4FadRwIa41JsdGxh0w3",
+    [
+     "returning motif",
+     "bass",
+     "tension"
+    ]
+   ],
+   [
+    "20HjoBT4aiWPnRC8RaNLZj",
+    [
+     "pulse",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "17IhCy8uqksemcCYebwPiB",
+    [
+     "returning motif",
+     "pulse",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "5RFkE7ft6raJIzIhJCZ6yx",
+    [
+     "voice",
+     "pulse",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "09eWLCCXXypdgrlfLAMy3n",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "0oO9K2r1088lMSABTKMRRh",
+    [
+     "returning motif",
+     "voice",
+     "pulse"
+    ]
+   ]
+  ],
+  "2026-12-25 Haze refresh": [
+   [
+    "1nbDAvk3u03efirEfYtnwI",
+    [
+     "space"
+    ]
+   ],
+   [
+    "7lEq8OSHkr51R3R3wHnbWx",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "1Pco2829dmZtQgJfJwnCEi",
+    [
+     "pulse",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "4qfK8HvJNmZSrdN8jDHsRt",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "6NSQ95iEEVzHaAirFG1uoE",
+    [
+     "returning motif",
+     "pulse",
+     "echo"
+    ]
+   ],
+   [
+    "5f6YiV5aMvRKtIjvXtPiBX",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "4zqhOP61XrwwFtJhRJUfpA",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "4c6JgEzcCkAxEhjw0WwLXX",
+    [
+     "bass",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "4aGxw5PdLT2JSuUodNtDGB",
+    [
+     "pulse",
+     "space",
+     "echo",
+     "tension",
+     "release",
+     "texture"
+    ]
+   ],
+   [
+    "3Qr2CEtfH60Mt0qxdZUqb0",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "1fiGSw5tkZcSAszDwHq02G",
+    [
+     "bass",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "2faQhjDAhyh12jdV7sdWtQ",
+    [
+     "pulse"
+    ]
+   ]
+  ],
+  "2026-12-25 Klangkörper refresh": [
+   [
+    "74qb3JkPrM1cBHfYi4eeOH",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "3WCs1E3wOYzpMrSHMrOywJ",
+    [
+     "pulse",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "0zLZgoFMC57buXBJ6KgnjH",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "39778qR7S0E5lSKX141o1G",
+    [
+     "bass",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "3eGE5o9pzEGgIahB4lrqvX",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "2pzBZpi7Z5QbQo3tMx5D6d",
+    [
+     "space",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "2JHjXoX84Qwt89OmKcgZYS",
+    [
+     "voice",
+     "pulse",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "5HIMbg9zpha87nd5nJEFpF",
+    [
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "4HGjWiStSdlinW8khbK5ju",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "3Zt4crN1Fae0z75wt0EulH",
+    [
+     "returning motif",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "0fHBv8LzASwiUBs38mpkkv",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "5J8yBFCicjmQfD8Y4p3ZYS",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "2KyXtMnbXRGa1nO1gSP2UO",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "4Il4fFhZyKZZCo1yAGuHcf",
+    [
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "73I1KKAUf5yMqxXcLTaDI4",
+    [
+     "voice",
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-25 Trip refresh": [
+   [
+    "4RQc9qX2xu0mnR30aGcyjO",
+    [
+     "pulse",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "1Ll09EiN5ffeFl1xNZB2Uk",
+    [
+     "voice",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "5bBrbeCtAntjU0SOUXnIC8",
+    [
+     "returning motif",
+     "voice",
+     "release"
+    ]
+   ],
+   [
+    "29cFQgGtO9EjEVPS24KVac",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "3yUJ9gOvw1bGFiVhAyta1P",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "1FpGZT5rvTjPIbYeYpfckR",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "10PQft8rchXDCw5UNu91Di",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "7h14W1uQK7sjpVI1oVTobt",
+    [
+     "returning motif",
+     "bass",
+     "voice",
+     "tension"
+    ]
+   ],
+   [
+    "51BNtB8pe00pzc6oa36G3C",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "5HzGKiPXvj8E5bUkbi3H09",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "5erTWXdADowSkh825UUOho",
+    [
+     "bass",
+     "space",
+     "release"
+    ]
+   ],
+   [
+    "6EOJjwcPgGWe98IDyCsBmY",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-25 Wax refresh": [
+   [
+    "7KnywfsUuBa2Uq2rbDyVzX",
+    [
+     "returning motif",
+     "pulse",
+     "release"
+    ]
+   ],
+   [
+    "7AdHRAyBV5ggRlnZ8K166d",
+    [
+     "voice",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "1b6fmULpHj08RMmHfARJ4e",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "6Ea9EY7aoNSz3QlpG3ORPT",
+    [
+     "voice",
+     "pulse",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "2z3yusFTUqBSSmxRPk9Bzn",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "6YRZngBVAy2FgUQWk3lwL1",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "7tRbtYZJMVSFrvRvcBZ0N9",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "3QGLr4Fn3Zup0iz0SYc8nX",
+    [
+     "pulse",
+     "space",
+     "tension",
+     "release",
+     "keys"
+    ]
+   ],
+   [
+    "5zcRPNrvp8agDQbBMewzRt",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "7tx1TUJrT6qxXFXAELqbev",
+    [
+     "returning motif",
+     "voice",
+     "pulse"
+    ]
+   ]
+  ],
+  "2026-12-26 Afterimage extended": [
+   [
+    "5kadOt1O3LrIV46dns9v7u",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "14gYIWhaZ3kKQiwr7kI4JQ",
+    [
+     "returning motif",
+     "bass",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "7APhqUsL3lD6qxMwYGx5uf",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "1tsoKfM2I3a1VGpkjhzFTw",
+    [
+     "returning motif",
+     "voice",
+     "space",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "57p1UwuJ19XMaC7gF9B52h",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "4KjNEsQ4jkqXwCmsn71a9p",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "0ytLO9sVjY5ex6sk0wEVtP",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "7kAJWULoQUsWiiTJp2951Y",
+    [
+     "returning motif",
+     "bass",
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "5b8yttQjXgh03MjFQDxO1c",
+    [
+     "voice",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "5QxTm2jeDnx1dotrO7YuYZ",
+    [
+     "returning motif",
+     "bass",
+     "pulse",
+     "tension",
+     "release",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-26 Afterimage sample": [
+   [
+    "5kadOt1O3LrIV46dns9v7u",
+    []
+   ],
+   [
+    "14gYIWhaZ3kKQiwr7kI4JQ",
+    []
+   ]
+  ],
+  "2026-12-26 Broken refresh": [
+   [
+    "5HxjgK6uucceOzSVI1IkRR",
+    [
+     "bass",
+     "voice",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "1XcqcFqbGS27KDskh8UJ1T",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "6K5eGdrTXazR2e98hDkcw0",
+    [
+     "returning motif",
+     "bass"
+    ]
+   ],
+   [
+    "0XKCsKLJ7UJKsVIMrefKAG",
+    [
+     "bass",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "4XxEZECwEarUIfii3Qt5w2",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "05xUyK76yHvgNhqzajp5Ck",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "7cjwp1kToRye3ZX5ZiwYh5",
+    [
+     "bass",
+     "space"
+    ]
+   ],
+   [
+    "4QKmww8tGJNvBxhdmmY8Po",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "56nFpXKO3fQRd2fQHTT9RI",
+    [
+     "returning motif",
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "1zCYEn1bfT4ZcAj36lgqsq",
+    [
+     "returning motif",
+     "pulse"
+    ]
+   ],
+   [
+    "68VecvXC4K2nljAi39Pl9m",
+    [
+     "returning motif",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "3ByifUh9N4lbzrC87JRpKp",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "3ry8o4KQrq9fuI1hGxBMK2",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "6CX5LVdOBZQrxn8y9Pdwli",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "4NVV0HBWBpP5cBPfmfLxNk",
+    [
+     "bass",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "4qNEq8TIbsYAyLmJQ4Gr5V",
+    [
+     "returning motif",
+     "pulse",
+     "space",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-26 Caña sample": [
+   [
+    "1oCHMNWzKJdwdwjsPMjXf3",
+    []
+   ],
+   [
+    "4YCpEzUJ9E4tLllcG5Lo7u",
+    []
+   ]
+  ],
+  "2026-12-26 Classical refresh": [
+   [
+    "0sixK2hnyZuZAkVw6uxP4Y",
+    []
+   ],
+   [
+    "4ohW8XSrmkoU15UMEJZZef",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "4lKyRS8q88ibG5Dqa7hP4Q",
+    [
+     "voice",
+     "harmony",
+     "texture",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "7nPceegKb09DiqLsXabSEs",
+    [
+     "returning motif",
+     "voice"
+    ]
+   ],
+   [
+    "5QZfSMiK0ltDWxK0jr2XZd",
+    [
+     "voice",
+     "space",
+     "keys"
+    ]
+   ],
+   [
+    "6cVbylnc94N36hdr0wy4rP",
+    [
+     "voice",
+     "keys"
+    ]
+   ],
+   [
+    "1tYqCn1chXLkb0iCYKguPW",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "05rne9cCOpLnUK8Qu6Nca9",
+    [
+     "voice",
+     "strings"
+    ]
+   ],
+   [
+    "5abgPE5SEDMWjauaRzHrxH",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "7yTCabijQeTbFH5F8OXG8j",
+    [
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "3FMv5IC5wxQbPp8UPfUS2f",
+    [
+     "texture",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "5EvrR8bCuyCRZtvcVcXsRg",
+    [
+     "returning motif",
+     "strings"
+    ]
+   ],
+   [
+    "0jPXe6rFZ3xs2hEIBop134",
+    [
+     "strings"
+    ]
+   ],
+   [
+    "6xgVaSbbOXwoiiCvbLz8dw",
+    [
+     "returning motif",
+     "voice",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "0cVZ8uxj8aBvSaAODQ9mQt",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "5LcTOXeYTSMnHbIxNbkgnS",
+    [
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "7h6mGOFYh0cwrMVegxU0kb",
+    [
+     "space",
+     "harmony",
+     "texture",
+     "strings"
+    ]
+   ],
+   [
+    "6DzqY2uwUuI40hwC8J5QeI",
+    [
+     "space",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "2X2kviHQUtSDG5WlXhzXjd",
+    [
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "7Ei7oWBLBbcshmjdfsoNYq",
+    [
+     "tension"
+    ]
+   ]
+  ],
+  "2026-12-26 Deep refresh": [
+   [
+    "6NPAdr7Kc9Dy0tTdGkNwLL",
+    [
+     "bass",
+     "pulse",
+     "keys"
+    ]
+   ],
+   [
+    "0e7JG6DL6edqrAlPMMmQAw",
+    [
+     "returning motif",
+     "bass",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "0sJjrH6kQRbSilg4IO2itn",
+    [
+     "voice",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "5LaFLRPrb7yhc3x46Ktn6B",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "69uPNh3b6VKdMZMbIKYQ1l",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "2veLnenW3fky3BBOKWFfwH",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "4rKjc7imRb8G7DWHuUcccH",
+    [
+     "bass",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "0reCzcvOzjHMH0aYqwOQiW",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "7dFvYtokT2xQH1HvaQgbgY",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "strings"
+    ]
+   ],
+   [
+    "69hLdzC1eKDLHibDgIeq0J",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "release",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-26 Drift refresh": [
+   [
+    "4RWPfyAtyDtA0zebsL2pqc",
+    [
+     "space",
+     "release"
+    ]
+   ],
+   [
+    "1vURPjO77768wcWRvUtiTC",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "0Sx3eaWAyyVtGYAnURyVzC",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2u6XGGc6mcMeRbZlnu2ZvC",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "1u3gt8ujPwrnf6VKtYVf5l",
+    [
+     "strings"
+    ]
+   ],
+   [
+    "6pYthXH3mAEwbS4GhfqBb6",
+    [
+     "harmony",
+     "strings"
+    ]
+   ],
+   [
+    "0mILNrJIRsv5Zby7PNfobw",
+    [
+     "returning motif",
+     "strings"
+    ]
+   ],
+   [
+    "0FtU0WoHUGjNPvnQGKXqO2",
+    [
+     "space",
+     "texture",
+     "strings"
+    ]
+   ],
+   [
+    "3dyfZh1vGxN2hOhM4jr7E7",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "3c7CEnNLplZu4C11H6xBkl",
+    [
+     "bass",
+     "voice",
+     "texture"
+    ]
+   ],
+   [
+    "5aZ4Ndbyho3fbuoShwh28T",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "4KYxazq96k4YnJbyJnARQ2",
+    [
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-26 Gilt refresh": [
+   [
+    "71gMh2YxeEnvlCoEXlIm40",
+    [
+     "bass",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "7LLXkKQsUgwe8N9d3O07xv",
+    [
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "2MRGDwMYSdBFRHEQZj9Ua9",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "3nZgoaaTq9Y79gsZsGoqEh",
+    [
+     "returning motif",
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "1cra7nJ9pJSZLHOiJUQtwc",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "6qtYg4sxsAXV4qcET5udIS",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "5sbNHhj1pwmG58r6iWzFBi",
+    [
+     "returning motif",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "7gwB872zS8guMxYTyQSwxY",
+    [
+     "returning motif",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "0eNz0AKsQTVDIwW0VnJT5s",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "2pbpXNltcgS4dVWEHjNr8e",
+    [
+     "returning motif",
+     "pulse",
+     "tension",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-26 Haze refresh": [
+   [
+    "06SUVGqplyySIqWCweU7Io",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "0qYeoxeiLsPfSD3KEfF9gv",
+    [
+     "pulse",
+     "release"
+    ]
+   ],
+   [
+    "1ahpxfLY1i2tHreocYIZFy",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "6PMfJ0NoZAlEwlAnxGcihD",
+    [
+     "space"
+    ]
+   ],
+   [
+    "15QxVy6d8RrbPKmsYyuVbT",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2NrB8pGPxThO478wdIG5Np",
+    [
+     "returning motif",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "1ejSu9ayUmJ0WKJT8dhaVN",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "2eA1lj8WhvU5nKmJl1BvXT",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "2gRn9FpbPoGPzVZhalx6xQ",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "7B9mrBInPGrovwjntOpznS",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "echo"
+    ]
+   ],
+   [
+    "4WtRZcg0O6TqxXvnzuBycM",
+    [
+     "pulse",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "3AmxXtFySiFDQJblJmaGjx",
+    [
+     "pulse",
+     "space",
+     "harmony",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-26 Klangkörper refresh": [
+   [
+    "6x7IsH95sCnSGcInOw3orI",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "1ivz7icSlv0RvYQJR9lHiV",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "12pjGZHDyQxuROgK2gZ4My",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "6mB2F14ELNQqRKT1EifO1r",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2fEMGsxbomxvcIV4bLI8Lh",
+    [
+     "pulse",
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "3mZ2RvcTuBxe7O1y7EMl4d",
+    [
+     "returning motif",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "5dIsgh4d38CD02jYCzVLF2",
+    [
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "4hlGtdhAGMZ6V1PSYfV52g",
+    [
+     "returning motif",
+     "pulse"
+    ]
+   ],
+   [
+    "0TgjUpA2VGAol8qZvoBJQg",
+    [
+     "voice",
+     "pulse",
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "0XoxOVnoNGVEwZFf5n98vn",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2EU5ZbtMNdMEdrS3aFyv4J",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "3Kc6w3LQ9V7kS5ofTJJidm",
+    [
+     "bass",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "3DjOxoBpdAzhEcScImts3H",
+    [
+     "returning motif",
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "4BwXgzTLlA1Bvws64X4E4K",
+    [
+     "returning motif",
+     "tension"
+    ]
+   ],
+   [
+    "3Y1p3HnhMXLYyoxJs15w7V",
+    [
+     "pulse",
+     "tension"
+    ]
+   ]
+  ],
+  "2026-12-26 Pocket sample": [
+   [
+    "1Sc2RHxyKHMeyCChQTWTnp",
+    []
+   ],
+   [
+    "77VCh47G2NW2R9MrhE4GSP",
+    []
+   ]
+  ],
+  "2026-12-26 Trip refresh": [
+   [
+    "6QgHszGtM7odHsJ0UhaH9m",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "0LdUEe1iAVklYWgYAKBi5t",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "0vTRzQ8v0ma3FUaHPFllKO",
+    [
+     "bass",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "2RAXAF7qjvn0FsRuMMTlBx",
+    [
+     "bass",
+     "voice",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "3zkPvQZx6ZflYZtw6PZ82X",
+    [
+     "bass",
+     "voice",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "5reVzrX7DYn3v3Db6OmtYE",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "7qQHY37ivWoAEk6tMu2fhr",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "harmony",
+     "texture",
+     "keys"
+    ]
+   ],
+   [
+    "7xgfSlAPUouBAquQZkAUdq",
+    [
+     "voice",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "4AFpvq7RIoky0hxjn1fKoO",
+    [
+     "voice",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "0KVNBXWdsyZs5dicoOTUyq",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "tension",
+     "release"
+    ]
+   ],
+   [
+    "391mvKww8maKnSXlwm20BL",
+    [
+     "bass",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "145xZcFMv1ccyKBgEMtV3y",
+    [
+     "returning motif",
+     "voice",
+     "pulse"
+    ]
+   ]
+  ],
+  "2026-12-26 Umber sample": [
+   [
+    "4YKSJHezbvr4e0026rz8Zo",
+    []
+   ],
+   [
+    "3sXAAkkejrZAs57QHjnuZf",
+    []
+   ]
+  ],
+  "2026-12-26 Wax refresh": [
+   [
+    "2EsBCpGIwi0GqhaFmNOPIS",
+    [
+     "voice",
+     "pulse",
+     "keys"
+    ]
+   ],
+   [
+    "7wZah8SqV9RbUHTndGPZkW",
+    [
+     "voice",
+     "pulse",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "1962ZwEY7WNQLcmYFn3eR9",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "1VzhfMEGIIkn5hFITMJzW1",
+    [
+     "bass",
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "2avmI53DtuX5r32jnx3rxt",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "4paRDS0LDHtb5WvwJ1Ahwb",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "7Duz1lXRfECWROhjHQ5dWk",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "2R0MySb9tgrWIv2mttYAYR",
+    [
+     "voice",
+     "texture"
+    ]
+   ],
+   [
+    "4TIaZQlv6wM07hTc3uHSVV",
+    [
+     "voice",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "4pdLZsxq0y5oJDb6Cxlokw",
+    [
+     "pulse"
+    ]
+   ]
+  ],
+  "2026-12-27 Afterimage refresh": [
+   [
+    "2ayBzO5ksnFYcRiGttHNfL",
+    [
+     "returning motif",
+     "bass",
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "1gGR1vc9aFMDEhiO3SvHM4",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "1trLI0S0vx58WgYa4CX8ef",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "4nT9x3zgwomLhyuc6ZXPeD",
+    [
+     "returning motif",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "6gHmpuWHqlIlcgTOrBestP",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "release",
+     "texture"
+    ]
+   ],
+   [
+    "71zylRWfB5UP5O4t6RX5vf",
+    [
+     "returning motif",
+     "bass",
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "3BEGSRPgeIOUKdMXzJL84R",
+    [
+     "bass",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "58eWUMFPVu4aCl1sEoNa8a",
+    [
+     "returning motif",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "1ZnghCVtXCrtmKJH32z4UK",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "7dYjEwbLJ1B5reoz3lWra0",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "echo",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-27 Broken refresh": [
+   [
+    "3s1wgSgvqgl3Cwt4sZ7BJ8",
+    [
+     "returning motif",
+     "bass",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "1IJxQBIv6UlgVVrBOm7NnY",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "6MH5a7SRJnZcrsIB2OoUFV",
+    [
+     "bass",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "1wtKJIeSFgRvyMNjWJSG9E",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "0hQN3fUP4zLuRFsLtCL0Ep",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "60aqC0tBKnktyYZH2cm8jn",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "2tDlLmAadEtCcMEqNhGl0y",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "4aL8tikYrTisTM4hVpU7qD",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "50WESf8OFSgOZu4bEs9KTz",
+    [
+     "pulse",
+     "release",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "5AZmRHXjWKGWMlAf8cz8T2",
+    [
+     "tension",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "1S1TaFrOt09CPWdJUFIoGp",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "3F0faokDPlKUrTdkUefvZx",
+    [
+     "returning motif",
+     "bass"
+    ]
+   ],
+   [
+    "6JJK3kv0L41Y61ZH7tUh9g",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "4jrciexTOEPdT1mifigVzx",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "30xcrS4CWWFuYtVOgqgkYV",
+    [
+     "space",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "79kstZTkUCmvCytM39J5si",
+    [
+     "pulse",
+     "release",
+     "harmony",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-27 Classical refresh": [
+   [
+    "69kphnroqCZIwmHZq3qnIB",
+    [
+     "returning motif"
+    ]
+   ],
+   [
+    "1aiFOWKIFMFh4QZxgAAZH2",
+    [
+     "voice",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "1TXoSECH3IFtIqb1niKvSJ",
+    [
+     "voice",
+     "space",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "1Tfz89SV820E3ElP1fTeSZ",
+    [
+     "returning motif",
+     "texture"
+    ]
+   ],
+   [
+    "1vpgscDGpNb8VQJASXwCHW",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "20106hEbZRoRKCjRjQ9zAJ",
+    [
+     "bass",
+     "strings"
+    ]
+   ],
+   [
+    "6kmiO9bhzrCLklb3lwpU0U",
+    [
+     "voice",
+     "space",
+     "strings"
+    ]
+   ],
+   [
+    "37zbBlbOAzWgFDCyP99dfq",
+    [
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "6OAxSbsA6vvxv5SFfnBWjB",
+    [
+     "returning motif",
+     "voice",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "4mRd7U4Njuy4FLx0rLZWb7",
+    [
+     "returning motif",
+     "echo",
+     "harmony"
+    ]
+   ],
+   [
+    "3VmMBdfvvTdcNFU9pcSSkJ",
+    [
+     "returning motif"
+    ]
+   ],
+   [
+    "7IUTDUSbzmnRpVNywuuiEV",
+    [
+     "release"
+    ]
+   ],
+   [
+    "5JvrByzyTI9lfwHWunaXkx",
+    [
+     "returning motif",
+     "pulse",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "66hmFhdoI5YyDtNQYF2LoW",
+    [
+     "returning motif",
+     "harmony",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "4Fjv84kmmnz02yCyAsHYxb",
+    [
+     "returning motif",
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "2gTrrcvyY6Juc2T4MgOIf2",
+    [
+     "returning motif",
+     "voice"
+    ]
+   ],
+   [
+    "3Vh1HcmPj5cyZngT4oizF2",
+    [
+     "returning motif",
+     "space"
+    ]
+   ],
+   [
+    "0DxTEuqiERU7W4Cfy6IeLa",
+    [
+     "voice",
+     "release",
+     "harmony",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "3iRdHzqddEUBqCcFhlIaik",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "79wi2ySG9bkAKFMmqOda7E",
+    [
+     "returning motif",
+     "space",
+     "harmony",
+     "keys"
+    ]
+   ]
+  ],
+  "2026-12-27 Deep refresh": [
+   [
+    "4mYDWmlkTTZ2jmHukYppym",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "0CPEvRFKdvpK0veEeY56T6",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "56DJ3LbdAjY9MgO7nkJd7w",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "4VAdq9M22v99JHIXNv8TZ6",
+    [
+     "returning motif",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "12OGDOFXnFjglpMNlUXw7r",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "0fJHimebZEeYOtFNT5vu7W",
+    [
+     "space",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "3pOnjFb8q7itcxMfyvOIuP",
+    [
+     "voice",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "0mlPb5OIEHIFhYLO9XfA6D",
+    [
+     "returning motif",
+     "bass",
+     "pulse",
+     "space",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "0nMVtLxgC3NdnhGamj6cS5",
+    [
+     "returning motif",
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "0nlHn9kzk2xxhcI2X7WbUz",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "release",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-27 Drift refresh": [
+   [
+    "5Q427qiOu3zUMjgUrTdIR9",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "2lTRH2krr96RS1yR7P8Vjn",
+    [
+     "space"
+    ]
+   ],
+   [
+    "1p20W6r8q2AigkadJVyVQe",
+    [
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "5oGEygNkh7URfLjq8IfW7H",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "6zXEQFLdQNssVve8ce98sx",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "7MZitNYMeHDjFamSe2azBa",
+    [
+     "space"
+    ]
+   ],
+   [
+    "3Sy6wgTNEp6vSgLs4EyXAf",
+    [
+     "returning motif",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "6AD9CfUxQscQJFA6cWIBfZ",
+    [
+     "returning motif",
+     "keys"
+    ]
+   ],
+   [
+    "7L91TzFocp9ridztsLLAsH",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "5gJOdVKBXmyXLHQzLxNDbD",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "5GozfZdVsrFrv9p8XeLr74",
+    []
+   ],
+   [
+    "0u9ampCt6WxtQVI6KbAiCJ",
+    [
+     "returning motif",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-27 Gilt refresh": [
+   [
+    "6OxBIH2h7kQDV0bilRbvoX",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "2o9fz1ALwGI65oMzueYMUI",
+    [
+     "returning motif",
+     "pulse",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "79uf4T9oqDNjPKd8eCKtha",
+    [
+     "bass",
+     "voice"
+    ]
+   ],
+   [
+    "5nFk84BnSMagKAS1exyWsd",
+    [
+     "returning motif",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "3gA3UvnTI1r7p37pCWQrLM",
+    [
+     "returning motif",
+     "pulse"
+    ]
+   ],
+   [
+    "0tOdCIqyux2HIZF1v55Xi1",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "tension",
+     "release"
+    ]
+   ],
+   [
+    "16h1oek8xjdszxudIyjFg3",
+    [
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "5nuh0PXwSJ2rPjsRAI8Zfv",
+    [
+     "returning motif",
+     "tension"
+    ]
+   ],
+   [
+    "4o9XrRSQhyCi8O3jglCaIg",
+    [
+     "tension"
+    ]
+   ],
+   [
+    "2o9XDwndOF3b3uQqoI6N53",
+    [
+     "returning motif",
+     "voice",
+     "pulse"
+    ]
+   ]
+  ],
+  "2026-12-27 Haze refresh": [
+   [
+    "6oX4vqQlAiDaMhLSuVPlBi",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "7sR4Ki74YLsynxtuJH89Nn",
+    [
+     "bass",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "30drdNUCXGZGRMsa4m8AdJ",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "1uQeuV5VG4PKalJQyJxRzo",
+    [
+     "pulse",
+     "echo",
+     "harmony"
+    ]
+   ],
+   [
+    "3yMmxpT2GmDzPZ4ygvjVyt",
+    [
+     "pulse",
+     "space",
+     "echo"
+    ]
+   ],
+   [
+    "6qIPPbbUK9PtEVJP6xmnvC",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "0KEblemOrtcIV7NLW9d3PT",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "0nJ2XPnBmcJaTgkBspKJHj",
+    [
+     "bass",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "4IpaKRrQMDoFC3Uhu8OPdk",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "6qV1QJJN8kZAofeUmMfGvd",
+    [
+     "pulse",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "3KRTlHHqU5m5sJpHaCvhl7",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "3wL1bXT9qjQrdGcbWA38cl",
+    [
+     "bass",
+     "space",
+     "echo",
+     "release"
+    ]
+   ]
+  ],
+  "2026-12-27 Klangkörper refresh": [
+   [
+    "4ymeWQSBEUT0u8c7TWNz7A",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "7jnkDs3IgZvchIeH0vNgnF",
+    [
+     "space",
+     "echo",
+     "harmony"
+    ]
+   ],
+   [
+    "7zzGwCXKG4ZAJfssOHniKP",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "0RIw8KOynMvuJkx21EWwHZ",
+    [
+     "returning motif",
+     "pulse"
+    ]
+   ],
+   [
+    "4VSV8oyD0wSDWZ36IcaP0i",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "2WMCZV7hceXdzwSo075WqI",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "5MD3DAoDDAYi3L4XaLRrGv",
+    [
+     "returning motif",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "6lS5nn9rEmbcT0gFeVxPJM",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "67CNvpfsRqeO1NZ1vxd40A",
+    [
+     "returning motif",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "2nAKA9wX0jtG4K4jW37Cas",
+    [
+     "returning motif",
+     "pulse",
+     "tension",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "4hi7S6UIzOYCiK1cavCNBc",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "4dYuVL4pcOPcesDnVqWBFS",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "7HZ7bIV9cQwnoLrZbKzIMk",
+    [
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "0kmBjC3lWvVzVUGktd95vV",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "2DnEfGLI7hIzKfnBaxfM9Y",
+    [
+     "pulse",
+     "harmony",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-27 Trip refresh": [
+   [
+    "0TxQOJfZ8GgotoZWbhqi5Y",
+    [
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "0fiTN2N5HEIefAHtm00vYG",
+    [
+     "returning motif",
+     "bass",
+     "voice"
+    ]
+   ],
+   [
+    "3l2cGeI9PMuURRkbgwyMqa",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "0vduvDIA5KjiidpVFRJfpG",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "0Zaq26GPf2emAuRPsMXKGC",
+    [
+     "voice",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "2wGwNMirSo326drCxmx42v",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "release",
+     "texture"
+    ]
+   ],
+   [
+    "7BDbTgU3yAWStKCvKPk6Xe",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "3fS3LM344MRvONggObgYW0",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "3lxMUurlrWmJi4oe7RHUNp",
+    [
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "6vcd0sKmiioXQKbcZPr7gq",
+    [
+     "voice",
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "5KX2DSPC6aCA0pdDidTmBC",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "0xjkgYSzHjBZNvyUaC9cXX",
+    [
+     "returning motif",
+     "bass",
+     "voice",
+     "space"
+    ]
+   ]
+  ],
+  "2026-12-27 Wax refresh": [
+   [
+    "03jztaly5BSOC3pCY5XMxS",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "4MdEYuoGhG2RTG3erOiu2H",
+    [
+     "bass",
+     "voice",
+     "space",
+     "echo"
+    ]
+   ],
+   [
+    "4u7hiFNXUeTG3A4dqQrkcd",
+    [
+     "keys"
+    ]
+   ],
+   [
+    "3Dh10QBwBWVQAMJNNhLRq4",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "keys"
+    ]
+   ],
+   [
+    "0ohevmkspqkIe3gd4JXVPi",
+    [
+     "returning motif",
+     "voice"
+    ]
+   ],
+   [
+    "4C7Ss9bTPOWJMh3rarF1mN",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "0XtcvtK0d2dbBZSBQIP7XU",
+    [
+     "returning motif"
+    ]
+   ],
+   [
+    "64I9byMYBlS1ARsC3vtpgW",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "5v62yYE9oyTpnjgHpECtN2",
+    [
+     "voice",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "0SPOBDQDwcLFC3hFjqZX5V",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-28 Afterimage refresh": [
+   [
+    "3rJvQb0Msq7sEorMowlQ7j",
+    [
+     "voice",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "0CMKTLnZYIt1qghPGiEumJ",
+    [
+     "bass",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "4fHBDvQjpnnnPnY1jXknoz",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "6XpwX0JJ1GXLgJaAUA7Tbb",
+    [
+     "bass",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "0SSnMauqGYhmbc4eQl2wCT",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "3gCurfVJRI2d5vov0eF6ka",
+    [
+     "returning motif",
+     "pulse",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "2VnPtz0mVbQSRNhTk5Pimp",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "space",
+     "release"
+    ]
+   ],
+   [
+    "0EoXqDmWtaAWUBsa2bYxrk",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "5d3qZ4xZv0inQK292Mmnhh",
+    [
+     "voice",
+     "pulse",
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "50MnmucGmvG6uhawvgSrYt",
+    [
+     "voice",
+     "pulse",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-28 Broken refresh": [
+   [
+    "5OVVlhgtTUljPp8v0IRt21",
+    [
+     "returning motif",
+     "texture"
+    ]
+   ],
+   [
+    "2bRrS14BvmAjjM0vpx1cEJ",
+    [
+     "bass"
+    ]
+   ],
+   [
+    "3gAxKrBOs7wfopovDLqDtp",
+    [
+     "pulse",
+     "space",
+     "echo",
+     "tension",
+     "harmony"
+    ]
+   ],
+   [
+    "4tPq3kRdzptdKlq8pmViPr",
+    []
+   ],
+   [
+    "2GarBn8CKx3UWwnw1EpJfj",
+    [
+     "bass",
+     "tension"
+    ]
+   ],
+   [
+    "6dZSrp9vxe8J3hOzYAdbTE",
+    [
+     "returning motif",
+     "tension",
+     "release"
+    ]
+   ],
+   [
+    "0ca5zBdQxQVLVnPRArtP66",
+    [
+     "pulse",
+     "release"
+    ]
+   ],
+   [
+    "4WtGL6AylotJWefqknzn5Q",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "556LqP9C6AFSi8XAahs6bD",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "1a3nACS1x7bfVVxOWofZsg",
+    [
+     "bass",
+     "tension"
+    ]
+   ],
+   [
+    "6xeNylT64WNYW4PyV6BFOk",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "0k1l243shjamayJ5s8EtTy",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "6f6TFpPvPzjeYSnSn3jt1e",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "2a9njN8l4fNKX2pO47wPkC",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "19YdOKzHMlIabIrL0IussA",
+    [
+     "returning motif",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "2SS7ok6zUz7t5ZCwtET4tX",
+    [
+     "bass",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-28 Classical refresh": [
+   [
+    "7ERGIxyDrPPrSswQWCssK6",
+    [
+     "returning motif",
+     "strings"
+    ]
+   ],
+   [
+    "6iOaNplcmJNuQVAyF8vttn",
+    [
+     "voice",
+     "strings"
+    ]
+   ],
+   [
+    "0zY8KWRIQNMW6X6galwOx8",
+    [
+     "echo",
+     "harmony",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "6T5LLHTZYBRalbXSsJVK93",
+    [
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "1D2hF6h1ykvYx1NIsNF5F0",
+    [
+     "returning motif",
+     "pulse",
+     "keys"
+    ]
+   ],
+   [
+    "504wsV4Br1jy9xUvWzpAog",
+    [
+     "returning motif",
+     "release",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "3cpl51fqhfIo7ci1hwP2DF",
+    [
+     "voice",
+     "keys"
+    ]
+   ],
+   [
+    "4PtG51prdF81wQ8G1CY97o",
+    [
+     "returning motif",
+     "voice",
+     "tension",
+     "release",
+     "keys"
+    ]
+   ],
+   [
+    "2dlgYSIDsskzOmqU073j1y",
+    [
+     "returning motif",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "66R7GUwSlUDNYjzeAQhPYK",
+    [
+     "texture",
+     "keys"
+    ]
+   ],
+   [
+    "1vRDKkxMscAH1o8emcDbcw",
+    [
+     "space",
+     "keys"
+    ]
+   ],
+   [
+    "24tY5ITJAaXPERB4DWf2UI",
+    [
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "7AYkceUpzKqVA2BMURCx9e",
+    [
+     "voice",
+     "release"
+    ]
+   ],
+   [
+    "6D5BfttjyN5O3Yr1IBIvky",
+    [
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "7fXG7ckCxQZNmWX6IzWWAO",
+    [
+     "voice",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "27g6tNKQ7sVUpiO1yYZ6iZ",
+    [
+     "returning motif",
+     "voice",
+     "echo",
+     "harmony",
+     "keys"
+    ]
+   ],
+   [
+    "0QlvUG5rEnYgBxQKfP5YkZ",
+    [
+     "voice",
+     "tension",
+     "strings",
+     "keys"
+    ]
+   ],
+   [
+    "6Gf2VpQMbUhOUBWXfzrbeV",
+    [
+     "returning motif",
+     "texture",
+     "strings"
+    ]
+   ],
+   [
+    "35d13DSF2nu9rO3xSfyIIS",
+    [
+     "returning motif",
+     "strings"
+    ]
+   ],
+   [
+    "0lqmrHlyKP3CUwAb0GChdN",
+    [
+     "voice",
+     "release",
+     "harmony",
+     "strings"
+    ]
+   ]
+  ],
+  "2026-12-28 Deep refresh": [
+   [
+    "5sPQZv8GaaGrRFLa5dDzRK",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "space",
+     "release"
+    ]
+   ],
+   [
+    "6PKGtCqGQAPebTu7SsZI9V",
+    [
+     "pulse",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "2DeV4SryfbbEM1YgedzKP4",
+    [
+     "returning motif",
+     "bass",
+     "voice"
+    ]
+   ],
+   [
+    "6zvTlQOx8nm8PGVFOVkCuB",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "6kpQMGYt2JijlUapbK7MdE",
+    [
+     "returning motif",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "3Kqal9UQe2cgDKpox4uAiG",
+    [
+     "voice",
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "2Iq6DfOHiZ4njiAFsxyUz1",
+    [
+     "bass",
+     "pulse",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "308ht8jmkm9XE1Hh0aotnI",
+    [
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "0yYoKlMGObYCS9FErMq6iz",
+    [
+     "returning motif",
+     "bass",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "0bOmdhkHHfYBiTjPaEexwR",
+    [
+     "pulse",
+     "release",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-28 Drift refresh": [
+   [
+    "04W6LcbcR35cBYZxpFXlvT",
+    [
+     "space"
+    ]
+   ],
+   [
+    "3SvZ4re22GdLKna9jdZtHY",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "keys"
+    ]
+   ],
+   [
+    "6uDu0t0qcg2lIhCYBJdXFy",
+    [
+     "space",
+     "texture",
+     "keys"
+    ]
+   ],
+   [
+    "395Q0boRmhhBENbU1R8wNh",
+    []
+   ],
+   [
+    "1Wuv7cIGZSuMbGiZnOn2cw",
+    [
+     "space",
+     "echo"
+    ]
+   ],
+   [
+    "02QTbDphw88yuDpYRiX6yu",
+    [
+     "texture"
+    ]
+   ],
+   [
+    "7IJdJtvkpovoiRVSYDgdAj",
+    [
+     "returning motif",
+     "pulse",
+     "texture",
+     "strings"
+    ]
+   ],
+   [
+    "6Py6ERVoAbMCwQhTatlluh",
+    [
+     "returning motif",
+     "pulse",
+     "texture",
+     "strings"
+    ]
+   ],
+   [
+    "36BGk42n6upPWiMCWpBQKL",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "1YN0mPPnVPtLc5PCSjwAqA",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "25VHQADMwrk2fiEUZ3BqqL",
+    [
+     "texture",
+     "strings"
+    ]
+   ],
+   [
+    "6iGNMNHHbsdSh0f14q3jcS",
+    [
+     "release",
+     "texture",
+     "strings"
+    ]
+   ]
+  ],
+  "2026-12-28 Gilt refresh": [
+   [
+    "30tJgmNHCen9Ue04E5KCUJ",
+    [
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "3u3IGWIu876rwYC8pQZh6l",
+    [
+     "voice",
+     "harmony"
+    ]
+   ],
+   [
+    "2nfHtKszA0Ae7vQJXbARp7",
+    [
+     "returning motif"
+    ]
+   ],
+   [
+    "131U89GavgzmxIQ6F2KXSP",
+    [
+     "bass",
+     "pulse",
+     "space",
+     "tension",
+     "keys"
+    ]
+   ],
+   [
+    "4cZOwKSKDeX537CySUEzwz",
+    [
+     "bass",
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "2m2Si8RtoOGPfbIjDx9Ug7",
+    [
+     "returning motif",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "1B7fAlgbTEp1vvezBHQ0jI",
+    [
+     "voice"
+    ]
+   ],
+   [
+    "0FibDOltyBD3ACAcpOJFbF",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "space",
+     "release"
+    ]
+   ],
+   [
+    "7gN41eRbzEDiPVe4JVlZXP",
+    [
+     "bass",
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "79kyt7H7G3J0nNCUOAI6sV",
+    [
+     "voice",
+     "pulse"
+    ]
+   ]
+  ],
+  "2026-12-28 Haze refresh": [
+   [
+    "6EISSBMKpELkAyMLNoA1Fs",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "2iJErKcrRFyRwDGryPFhPE",
+    [
+     "bass",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "27aktQ41pdU3OxG0M2p79V",
+    [
+     "pulse",
+     "echo",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "346XbCvGztd2kQ59LFCquh",
+    [
+     "returning motif",
+     "bass",
+     "pulse"
+    ]
+   ],
+   [
+    "7MCBAmkfRQfEXG8RaKgDqQ",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "0WyXnp18jjXG5LUpYRlgRl",
+    [
+     "pulse",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "1g0hYNGaOzsqpIWY4Khlzm",
+    [
+     "pulse",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "7AMmX0Fvl6jL7ED0790s9m",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "3JHqqinoS526oIA8Rfpood",
+    [
+     "pulse",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "5Z8xJ8H58K3IirpmEFEpTX",
+    [
+     "pulse",
+     "echo"
+    ]
+   ],
+   [
+    "5YYCHaV376XJq5qD6q0kxA",
+    [
+     "pulse",
+     "space",
+     "echo",
+     "texture"
+    ]
+   ],
+   [
+    "2m8sGzJCmXOgPJwrnTU4LO",
+    [
+     "bass",
+     "space",
+     "echo"
+    ]
+   ]
+  ],
+  "2026-12-28 Klangkörper refresh": [
+   [
+    "2v2Br2dgPgJ9LuRVXR4bk8",
+    [
+     "pulse",
+     "tension",
+     "release",
+     "harmony"
+    ]
+   ],
+   [
+    "3V1K26ZmGSXDM9BZhokrK5",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "1D5UoGL7dwoOTDvyBOHjAN",
+    [
+     "pulse",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "6pCsB5Jk6po7ugv8Zr1OCJ",
+    [
+     "pulse",
+     "tension",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "63VLs2wpZCPYHhoNjVJao2",
+    [
+     "returning motif",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "0t4973wJdeftKuXaONaR4t",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "30oh6ztGl5QkIUVCyaKNH4",
+    [
+     "harmony"
+    ]
+   ],
+   [
+    "1u3JDrB6aWtckipUyTN2Cz",
+    [
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "73AKSCc1nH9M6klhdbR8Mm",
+    [
+     "pulse"
+    ]
+   ],
+   [
+    "5qBtQLg06D5Focn3hKzmmJ",
+    [
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "1pxn9vFQkHsVutQKoEcAzd",
+    [
+     "pulse",
+     "space",
+     "harmony"
+    ]
+   ],
+   [
+    "301WC3NBZmlsJltREjxOVT",
+    [
+     "returning motif",
+     "pulse",
+     "harmony"
+    ]
+   ],
+   [
+    "2FD937djLjwwCYJPu7pcxa",
+    [
+     "pulse",
+     "texture"
+    ]
+   ],
+   [
+    "0hcdchr8aZrtMEp27E8uyg",
+    [
+     "space",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "0KT4jWQ68bVGWIYyJnuu2r",
+    [
+     "pulse",
+     "release",
+     "texture"
+    ]
+   ]
+  ],
+  "2026-12-28 Trip refresh": [
+   [
+    "0pAiyIHt9DyHOjWgF41kp6",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "3Oh5AwYc1V3KC4BlSTFt3R",
+    [
+     "returning motif",
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "53WnMsDx4FY9ozO8u8Rr4d",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "4ZW7w36xfKuH5KndE37s5C",
+    [
+     "pulse",
+     "space",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "3CKtuzQRKk4KDhaIRFHH56",
+    [
+     "voice",
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "0Uc1kywLKWHjqRbuY6OJvK",
+    [
+     "bass",
+     "voice",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "0jqrMvtKgZ3RrddEngSfUd",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "4sLqcpvMrIJUyOs7x6fl5m",
+    [
+     "pulse",
+     "tension",
+     "texture"
+    ]
+   ],
+   [
+    "4g4OWGH9Ot5ADifs7ikCMl",
+    [
+     "returning motif",
+     "voice",
+     "space",
+     "tension"
+    ]
+   ],
+   [
+    "688DZF6e1MH5Uf409dwaHm",
+    [
+     "voice",
+     "harmony",
+     "texture"
+    ]
+   ],
+   [
+    "32CFVYfYT4wE1MTNWj66Rt",
+    [
+     "voice",
+     "pulse",
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "622fSIVOm6SPcLPNOoYeJn",
+    [
+     "voice",
+     "pulse",
+     "space",
+     "tension",
+     "release",
+     "harmony"
+    ]
+   ]
+  ],
+  "2026-12-28 Wax refresh": [
+   [
+    "5HWe3SQt84D5jBbFQP73Dx",
+    [
+     "pulse",
+     "tension",
+     "release"
+    ]
+   ],
+   [
+    "5RmxfYeyheGn4ExexjnKuy",
+    [
+     "voice",
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "6Gkdq550XBZoACE78rYD6g",
+    [
+     "bass",
+     "voice"
+    ]
+   ],
+   [
+    "2H3Ee8gYFvCZ2ivuOl5wwI",
+    [
+     "voice",
+     "pulse"
+    ]
+   ],
+   [
+    "7BDlvmpaGXafXJLi8Aw1Q6",
+    [
+     "pulse",
+     "space"
+    ]
+   ],
+   [
+    "7EQvdUJqZ2i7SWvSB2VqGA",
+    [
+     "returning motif",
+     "voice",
+     "space",
+     "texture"
+    ]
+   ],
+   [
+    "0Ia3ltPsp0amOXCa4TaHin",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "strings"
+    ]
+   ],
+   [
+    "5mT9hEnaAKdTElPcCZ9IFu",
+    [
+     "returning motif",
+     "voice",
+     "pulse",
+     "tension"
+    ]
+   ],
+   [
+    "3rHiCp6kDv1BoFBIgzyZgt",
+    [
+     "voice",
+     "space"
+    ]
+   ],
+   [
+    "65vz0DIT9due1KWYaVmNim",
+    [
+     "voice",
+     "space",
+     "texture"
+    ]
+   ]
+  ]
+ }
+}
